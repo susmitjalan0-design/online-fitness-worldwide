@@ -4,7 +4,7 @@
 // FAQPage JSON-LD that mirrors the visible FAQ, <title> at most 78 characters, meta description at most 160, no English advice phrases (data-only rule) in the
 // <article> of English posts or the <main> of the fat-loss page, no time-zone claim ("On IST" or a translation), and the ebook block: at most once per page,
 // every Amazon link rel="sponsored nofollow noopener" target="_blank", no placeholder value from data/ebooks.json, no price or rating in the block,
-// cover and sample PDF files present.
+// cover and sample PDF files present; blog index cards of evidence posts use EVIDENCE_READ_LABEL, not "Read the list".
 //   node verify.mjs [path to a merged public_html (zip contents + cpanel-overlay)]
 // Without a path it checks cpanel-overlay alone and accepts links to the 6 posts that live only in the zip.
 import { readFileSync, readdirSync, statSync, existsSync } from "node:fs";
@@ -33,6 +33,9 @@ const strings = (v) => (typeof v === "string" ? [v] : v && typeof v === "object"
 const placeholderValues = Object.entries(ebookData.ebooks ?? {})
   .flatMap(([id, b]) => [...(b.placeholder ? [id] : []), ...strings({ t: b.title, d: b.description, a: b.amazonUrl, c: b.coverPath, p: b.samplePdfPath }).filter((v) => b.placeholder || /placeholder/i.test(v))])
   .filter((v) => v.trim().length >= 6);
+const shared = JSON.parse(readFileSync(join(here, "data/shared.json"), "utf8"));
+const postsDir = join(here, "data/posts");
+const evidenceSlugs = new Set(readdirSync(postsDir).filter((f) => f.endsWith(".json")).map((f) => JSON.parse(readFileSync(join(postsDir, f), "utf8"))).filter((p) => p.format === "evidence").map((p) => p.slug));
 let checked = 0;
 const pages = walk(overlay).filter((f) => f.endsWith("index.html"));
 for (const file of pages) {
@@ -97,6 +100,15 @@ for (const file of pages) {
   const logos = h.match(/<img src="\/assets\/ofw-logo-[^"]*"[^>]*>/g) ?? [];
   if (logos.length < 2) bad(rel, `expected header and footer logo <img>, found ${logos.length}`);
   for (const img of logos) if (!img.includes('width="184" height="33"')) bad(rel, `logo <img> without width="184" height="33": ${img.slice(0, 90)}`);
+  // Blog index cards: generated evidence posts must not reuse the zip's "Read the list" button label (EVIDENCE_READ_LABEL).
+  if (/^(\/(ar|hi|es|zh|ja|gu))?\/blog$/.test(rel)) {
+    const want = shared.EVIDENCE_READ_LABEL?.[lang];
+    for (const m of h.matchAll(/<a href="([^"]*)" aria-label="([^"]*)" class="btn mt-5[^"]*">([^<]*)/g)) {
+      const slug = m[1].split("/").pop();
+      if (existing.includes(slug) || !evidenceSlugs.has(slug)) continue;
+      if (!want || m[3] !== want || !m[2].startsWith(`${want}: `)) bad(rel, `index card button for ${slug} is not "${want}"`);
+    }
+  }
   const title = h.match(/<title>([^<]*)<\/title>/)?.[1] ?? "";
   if ([...title].length > 78) bad(rel, `title over 78 characters (${[...title].length})`);
   const desc = h.match(/<meta name="description" content="([^"]*)"/)?.[1] ?? "";

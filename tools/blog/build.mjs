@@ -549,7 +549,10 @@ export function renderIndex(T, posts, lang, ctx) {
           return i === 0 ? `<span>${a}</span>` : `<span> · ${a}</span>`;
         })
         .join("");
-      return `<li class="card-lift rounded-2xl border border-line bg-ink-2 p-5 sm:p-6"><p class="text-sm text-mist"><time dateTime="${post.modified}">${esc(copy.updated)}</time></p><h3 class="mt-2 font-display text-2xl"><a href="${path}" class="underline-offset-4 hover:underline">${esc(copy.h1)}</a></h3><p class="mt-2 leading-relaxed text-mist">${esc(copy.dek)}</p><p class="mt-4 text-sm"><span class="text-mist">${esc(alsoIn)}<!-- --> </span>${others}</p><a href="${path}" aria-label="${esc(read)}: ${esc(copy.h1)}" class="btn mt-5 inline-flex min-h-11 items-center gap-1 rounded-full px-5 text-sm font-semibold">${esc(read)}${ARROW("size-4 rtl:-scale-x-100")}</a></li>`;
+      // Evidence posts are articles, not lists: their card button says "Read the article" in the page language
+      // (EVIDENCE_READ_LABEL). The zip's 6 cards keep their own "Read the list" label.
+      const label = (post.format === "evidence" && shared.EVIDENCE_READ_LABEL?.[lang]) || read;
+      return `<li class="card-lift rounded-2xl border border-line bg-ink-2 p-5 sm:p-6"><p class="text-sm text-mist"><time dateTime="${post.modified}">${esc(copy.updated)}</time></p><h3 class="mt-2 font-display text-2xl"><a href="${path}" class="underline-offset-4 hover:underline">${esc(copy.h1)}</a></h3><p class="mt-2 leading-relaxed text-mist">${esc(copy.dek)}</p><p class="mt-4 text-sm"><span class="text-mist">${esc(alsoIn)}<!-- --> </span>${others}</p><a href="${path}" aria-label="${esc(label)}: ${esc(copy.h1)}" class="btn mt-5 inline-flex min-h-11 items-center gap-1 rounded-full px-5 text-sm font-semibold">${esc(label)}${ARROW("size-4 rtl:-scale-x-100")}</a></li>`;
     })
     .join("");
   const marker = '<ul class="mt-10 space-y-4">';
