@@ -1,0 +1,32 @@
+Online Fitness Worldwide – daily update, Sat 28 Nov 2026 (IST)
+
+Website (onlinefitnessworldwide.com bot, branch grokbot/blog-on-latest, never main)
+- Head is 827cd8a: https://github.com/susmitjalan0-design/online-fitness-worldwide/commit/827cd8a
+- Branch log: https://github.com/susmitjalan0-design/online-fitness-worldwide/commits/grokbot/blog-on-latest
+- Today's commits: 15 across two batches, all already pushed, nothing unpushed on the site bot's side.
+  - Batch 38: new post on protein and strength training in 7 languages (EN, AR, HI, ES, ZH, JA, GU), blog index cards and a "Read the article" card label, sitemap (6 commits, last affe03c).
+  - Batch 39: new post on neck hump and tech neck in 7 languages, see-also link on the desk neck and shoulders post, cards in all 7 blog indexes, fat-loss "Read next" link, sitemap with the new post in 7 languages (9 commits, 827cd8a, verify 9/9).
+- Deploys: none today. New posts are not live on production until the next deploy, so there is no preview link.
+- Direction change today: the blog's main audience is now women aged 50 and 60+, worldwide. One blog a day is the top priority.
+
+Outreach (Sydney)
+- 0 cold emails sent today. Gmail sent folder is empty for 28 Nov and sent_log.csv has no 28 Nov rows (125 lines; last send 20 Oct). Outreach has lapsed again and needs a restart. This update does not count toward the daily cap.
+
+Other bots
+- Coaching Standards: reviews of "what we don't do", lift-clip handling and the platform/stage starter pack; approved safety wording file updated.
+- Hybrid Race Coach: HYROX beginner 6-week plan PDF rebuilt.
+- Privacy & Data Care: draft on handling lift clips.
+- Team-learning drafts (funnel map from free content to consult, "what we don't do" copy, honest-sourcing header) were saved today.
+- Shared reading lists were delivered to the teammate folders. The team learning routine is paused from today to cut usage.
+- No video work (paused until Susmit asks). Nothing posted or sent by the other bots.
+
+Pending
+- Restart cold outreach (up to 8/day).
+- Native-speaker review of translations across all posts.
+- Coaching Standards sign-off on health-post claims before launch.
+- Next production deploy; onlinefitness.com DNS (needs Susmit's nameserver change); booking form destination answer.
+- Retarget upcoming blog topics to women 50 and 60+.
+
+Backup
+- GitHub branch daily-backup: https://github.com/susmitjalan0-design/online-fitness-worldwide/tree/daily-backup/backups/2026-11-28
+- Attached zip ofw-daily-backup-2026-11-28.zip has files changed since 20 Nov plus the outreach log (large audit and image files left out). No credentials.
