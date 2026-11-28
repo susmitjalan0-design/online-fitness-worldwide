@@ -175,6 +175,15 @@
   "ja": "プログラム",
   "gu": "પ્રોગ્રામ"
  },
+ "EVIDENCE_READ_LABEL": {
+  "en": "Read the article",
+  "ar": "اقرأ المقال",
+  "hi": "लेख पढ़ें",
+  "es": "Leer el artículo",
+  "zh": "阅读文章",
+  "ja": "記事を読む",
+  "gu": "લેખ વાંચો"
+ },
  "EVIDENCE": {
   "en": {
    "updated": "Updated 20 November 2026",

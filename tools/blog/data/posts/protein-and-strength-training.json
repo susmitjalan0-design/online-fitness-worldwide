@@ -1,0 +1,657 @@
+{
+ "slug": "protein-and-strength-training",
+ "published": "2026-11-28",
+ "modified": "2026-11-28",
+ "about": "Dietary protein intake and resistance training",
+ "sources": [
+  {
+   "cite": "Jäger R, Kerksick CM, Campbell BI, et al. International Society of Sports Nutrition Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20.",
+   "url": "https://doi.org/10.1186/s12970-017-0177-8"
+  },
+  {
+   "cite": "Thomas DT, Erdman KA, Burke LM. Position of the Academy of Nutrition and Dietetics, Dietitians of Canada, and the American College of Sports Medicine: Nutrition and Athletic Performance. J Acad Nutr Diet. 2016;116(3):501–528. (Also published as the ACSM Joint Position Statement in Med Sci Sports Exerc. 2016;48(3):543–568, doi:10.1249/MSS.0000000000000852.)",
+   "url": "https://doi.org/10.1016/j.jand.2015.12.006"
+  },
+  {
+   "cite": "EFSA Panel on Dietetic Products, Nutrition and Allergies (NDA). Scientific Opinion on Dietary Reference Values for protein. EFSA Journal. 2012;10(2):2557.",
+   "url": "https://doi.org/10.2903/j.efsa.2012.2557"
+  },
+  {
+   "cite": "Morton RW, Murphy KT, McKellar SR, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. Br J Sports Med. 2018;52(6):376–384.",
+   "url": "https://doi.org/10.1136/bjsports-2017-097608"
+  },
+  {
+   "cite": "Nunes EA, Colenso-Semple L, McKellar SR, et al. Systematic review and meta-analysis of protein intake to support muscle mass and function in healthy adults. J Cachexia Sarcopenia Muscle. 2022;13(2):795–810.",
+   "url": "https://doi.org/10.1002/jcsm.12922"
+  },
+  {
+   "cite": "Schoenfeld BJ, Aragon AA, Krieger JW. The effect of protein timing on muscle strength and hypertrophy: a meta-analysis. J Int Soc Sports Nutr. 2013;10(1):53.",
+   "url": "https://doi.org/10.1186/1550-2783-10-53"
+  },
+  {
+   "cite": "Devries MC, Sithamparapillai A, Brimble KS, et al. Changes in kidney function do not differ between healthy adults consuming higher- compared with lower- or normal-protein diets: a systematic review and meta-analysis. J Nutr. 2018;148(11):1760–1775.",
+   "url": "https://doi.org/10.1093/jn/nxy197"
+  },
+  {
+   "cite": "Bauer J, Biolo G, Cederholm T, et al. Evidence-based recommendations for optimal dietary protein intake in older people: a position paper from the PROT-AGE Study Group. J Am Med Dir Assoc. 2013;14(8):542–559.",
+   "url": "https://doi.org/10.1016/j.jamda.2013.05.021"
+  }
+ ],
+ "seeAlso": [
+  "best-strength-exercises-for-over-60s",
+  "best-strength-exercises-for-fat-loss",
+  "hybrid-strength-training"
+ ],
+ "copy": {
+  "en": {
+   "metaTitle": "Protein and strength training: the evidence | Online Fitness Worldwide",
+   "metaDescription": "Protein and resistance training: ISSN 2017 and ACSM/AND/DC 2016 wording, the EFSA reference intake, and meta-analyses on muscle and strength. Sources cited.",
+   "h1": "Protein and strength training: what position statements and meta-analyses report",
+   "dek": "What two sports nutrition position statements, a European reference intake, an older-adult consensus and four meta-analyses report on protein intake alongside resistance training.",
+   "intro": [
+    "The European Food Safety Authority (EFSA) set the Population Reference Intake for protein for healthy adults of all ages at 0.83 g per kg of body weight per day, derived from nitrogen balance studies, with an average requirement of 0.66 g/kg per day. EFSA found the data insufficient to set a Tolerable Upper Intake Level, and states that intakes up to twice the Population Reference Intake are regularly consumed from mixed diets by some physically active and healthy adults in Europe and are considered safe.{3}",
+    "The 2016 joint position paper of the Academy of Nutrition and Dietetics, Dietitians of Canada and the American College of Sports Medicine states that current data suggest that dietary protein intake necessary to support metabolic adaptation, repair, remodelling and protein turnover \"generally ranges from 1.2 to 2.0 g/kg/day\", and that higher intakes may be indicated for short periods during intensified training or when reducing energy intake. The paper also states that individuals should no longer be solely categorised as strength or endurance athletes and given static daily protein targets.{2}",
+    "The 2017 position stand of the International Society of Sports Nutrition (ISSN), which reviews protein intake for healthy, exercising individuals, states that an overall daily intake of 1.4 to 2.0 g of protein per kg of body weight per day \"is sufficient for most exercising individuals\" for building and maintaining muscle mass. It states that higher intakes (2.3 to 3.1 g/kg per day) \"may be needed to maximize the retention of lean body mass in resistance-trained subjects during hypocaloric periods\", and that there is novel evidence that intakes above 3.0 g/kg per day may have positive effects on body composition in resistance-trained individuals.{1}",
+    "The three figures address different groups: EFSA's value is for the healthy adult population, the joint position paper addresses athletes and active adults, and the ISSN stand addresses healthy, exercising individuals.{1}{2}{3}"
+   ],
+   "listHeading": "What the cited meta-analyses and consensus papers report",
+   "items": [
+    {
+     "name": "Protein supplementation during resistance training (49 trials)",
+     "why": "A meta-analysis of 49 randomised trials with 1,863 healthy adults (resistance training for at least 6 weeks) found that protein supplementation increased gains in one-repetition-maximum strength by 2.49 kg (95% CI 0.64 to 4.33) and in fat-free mass by 0.30 kg (95% CI 0.09 to 0.52). The effect on fat-free mass was smaller with increasing age and larger in resistance-trained individuals, and supplementation beyond total protein intakes of 1.62 g/kg per day resulted in no further training-induced gains in fat-free mass.{4}"
+    },
+    {
+     "name": "Higher daily protein intake (74 trials)",
+     "why": "A meta-analysis of 74 randomised trials in healthy, non-obese adults found that increasing daily protein intake may enhance gains in lean body mass in studies that included resistance exercise (standardised mean difference 0.22, 95% CI 0.14 to 0.30; 62 studies; moderate level of evidence). The effect on lean body mass was significant in people aged 65 or over at 1.2 to 1.59 g/kg per day and in people under 65 at 1.6 g/kg per day or more. The authors describe the additional gains in lean body mass and lower-body strength as small, the effect on bench press strength as slight, on physical function tests as marginal, and on handgrip strength as unclear.{5}"
+    },
+    {
+     "name": "Protein timing around the training session (2013 meta-regression)",
+     "why": "A meta-regression of randomised trials (strength: 20 studies, 478 participants; hypertrophy: 23 studies, 525 participants) found a small to moderate effect of protein timing on hypertrophy and no significant effect on strength in a simple pooled analysis. With all covariates controlled, there was no significant difference between timing and control groups for strength or hypertrophy, and total protein intake was the strongest predictor of the hypertrophy effect size.{6}"
+    },
+    {
+     "name": "Higher-protein diets and kidney function (28 trials)",
+     "why": "A meta-analysis of 28 trials with 1,358 adults without kidney disease compared higher-protein intakes (at least 1.5 g/kg per day, 20% of energy or 100 g a day) with normal or lower intakes. Glomerular filtration rate after the intervention was slightly higher with higher protein (standardised mean difference 0.19, described by the authors as trivial), and the change in filtration rate did not differ between groups. The authors name an unclear risk of selection bias in the included trials as the main limitation.{7}"
+    },
+    {
+     "name": "Adults over 65 (PROT-AGE consensus)",
+     "why": "The PROT-AGE Study Group, appointed by the European Union Geriatric Medicine Society, recommends for people over 65 an average daily intake of at least 1.0 to 1.2 g/kg per day, at least 1.2 g/kg per day for those who are exercising or otherwise active, and 1.2 to 1.5 g/kg per day for most older adults with acute or chronic disease. It states that evidence on protein quality and timing is not yet sufficient for specific recommendations.{8}"
+    }
+   ],
+   "enoughHeading": "Per-serving and timing wording in the position statements",
+   "enough": [
+    "The ISSN position stand states that recommendations on protein per serving are mixed and depend on age and recent resistance exercise. It gives as general recommendations 0.25 g of high-quality protein per kg of body weight, or an absolute dose of 20 to 40 g, ideally evenly distributed every 3 to 4 hours across the day, and describes the optimal timing as likely a matter of individual tolerance, since benefits are derived from pre- or post-workout ingestion.{1}",
+    "The joint position paper states that laboratory studies show muscle protein synthesis is optimised by protein providing about 10 g of essential amino acids in the early recovery phase (0 to 2 hours after exercise), which it translates to 0.25 to 0.3 g/kg of body weight or 15 to 25 g of protein across the typical range of athlete body sizes, and that higher doses (over 40 g) have not yet been shown to further augment muscle protein synthesis. It states that while protein timing affects synthesis rates, the magnitude of mass and strength changes over time is less clear, and that longitudinal training studies currently suggest the greatest increases with immediate post-exercise protein.{2} The 2013 meta-regression reported no significant timing effect once total protein intake and other covariates were controlled.{6}",
+    "The ISSN position stand states that physically active individuals can obtain their daily protein requirements through whole foods, and describes supplementation as a practical way of ensuring adequate protein quality and quantity while minimising caloric intake.{1}",
+    "The meta-analysis figures are group averages from trials, not a prediction for any individual."
+   ],
+   "safety": [
+    "The PROT-AGE Study Group states that older people with severe kidney disease (estimated GFR below 30 mL/min/1.73 m²) who are not on dialysis are an exception to its higher-intake recommendations, and that these individuals may need to limit protein intake.{8}",
+    "The 2018 kidney-function meta-analysis included only adults without kidney disease, and its authors state their conclusion (higher protein intakes did not adversely influence glomerular filtration rate) for healthy adults.{7}",
+    "The joint position paper states that athletes should be referred to a registered dietitian nutritionist for a personalised nutrition plan.{2}",
+    "This page does not diagnose, treat, or set a protein intake for anyone."
+   ],
+   "faq": [
+    {
+     "q": "What protein range does the ISSN position stand give for exercising people?",
+     "a": "It states that 1.4 to 2.0 g of protein per kg of body weight per day is sufficient for most exercising individuals for building and maintaining muscle mass.{1}"
+    },
+    {
+     "q": "What range does the ACSM, Academy of Nutrition and Dietetics and Dietitians of Canada paper give?",
+     "a": "It states that dietary protein intake to support metabolic adaptation, repair, remodelling and protein turnover generally ranges from 1.2 to 2.0 g/kg/day.{2}"
+    },
+    {
+     "q": "What is EFSA's protein reference intake for adults?",
+     "a": "A Population Reference Intake of 0.83 g per kg of body weight per day for healthy adults of all ages.{3}"
+    },
+    {
+     "q": "Did protein supplements add to strength-training gains in the 49-trial meta-analysis?",
+     "a": "On average, supplementation added 2.49 kg of one-repetition-maximum strength and 0.30 kg of fat-free mass, with no further fat-free mass gains beyond total intakes of 1.62 g/kg per day.{4}"
+    },
+    {
+     "q": "Did protein timing around training matter in the 2013 meta-regression?",
+     "a": "With covariates such as total protein intake controlled, it found no significant difference between timing and control groups for strength or hypertrophy.{6}"
+    }
+   ],
+   "updated": "Updated 28 November 2026",
+   "credentialsNote": "ASCA Level 1 (strength and conditioning) and ACE (anatomy and biomechanics). These are credentials held by the coach; neither is a dietetics qualification. Neither body endorses this business or this article. EFSA, the ISSN, the Academy of Nutrition and Dietetics, Dietitians of Canada, the American College of Sports Medicine and the other organisations cited on this page are cited only as sources and do not endorse OnlineFitnessWorldwide or this article.",
+   "labels": {
+    "home": "Home",
+    "blog": "Blog",
+    "why": "Why",
+    "how": "How",
+    "dose": "Dose",
+    "sources": "Sources",
+    "readIn": "Read this in",
+    "programs": "See the programs",
+    "whatsapp": "Ask on WhatsApp",
+    "whatsappText": "Hi Susmit, I read the article on protein and strength training and want to book a consultation",
+    "skip": "Skip to content",
+    "crumb": "Protein and strength training"
+   },
+   "authorLine": "By Susmit Jalan, strength and conditioning coach at Online Fitness Worldwide."
+  },
+  "ar": {
+   "metaTitle": "البروتين وتمارين القوة: الأدلة | Online Fitness Worldwide",
+   "metaDescription": "البروتين وتمارين المقاومة: صياغة ISSN 2017 وACSM/AND/DC 2016، والمدخول المرجعي لـEFSA، وتحليلات تلوية عن العضلات والقوة. مع المصادر.",
+   "h1": "البروتين وتمارين القوة: ما تذكره بيانات الموقف والتحليلات التلوية",
+   "dek": "ما يذكره بيانا موقف في التغذية الرياضية، ومدخول مرجعي أوروبي، وإجماع خاص بكبار السن، وأربعة تحليلات تلوية عن تناول البروتين مع تمارين المقاومة.",
+   "intro": [
+    "حددت الهيئة الأوروبية لسلامة الأغذية (EFSA) المدخول المرجعي للسكان من البروتين للبالغين الأصحاء من جميع الأعمار بـ0.83 غ لكل كغ من وزن الجسم يوميًا، مستمدًا من دراسات توازن النيتروجين، بمتوسط احتياج قدره 0.66 غ/كغ يوميًا. ورأت EFSA أن البيانات غير كافية لتحديد حد أعلى للمدخول المحتمل، وتذكر أن بعض البالغين الأصحاء النشطين بدنيًا في أوروبا يتناولون بانتظام من أنظمة غذائية مختلطة ما يصل إلى ضعف المدخول المرجعي للسكان، وأن هذه الكميات تُعدّ آمنة.{3}",
+    "تذكر ورقة الموقف المشتركة لعام 2016 الصادرة عن Academy of Nutrition and Dietetics وDietitians of Canada والكلية الأمريكية للطب الرياضي (ACSM) أن البيانات الحالية تشير إلى أن مدخول البروتين الغذائي اللازم لدعم التكيف الأيضي والإصلاح وإعادة البناء وتجدد البروتين «يتراوح عمومًا بين 1.2 و2.0 غ/كغ/يوم»، وأن كميات أعلى قد تكون مُستطبّة لفترات قصيرة أثناء التدريب المكثف أو عند خفض مدخول الطاقة. وتذكر الورقة أيضًا أنه لم يعد ينبغي تصنيف الأفراد فقط كرياضيي قوة أو تحمّل مع أهداف يومية ثابتة للبروتين.{2}",
+    "يذكر بيان موقف الجمعية الدولية للتغذية الرياضية (ISSN) لعام 2017، الذي يراجع مدخول البروتين لدى الأفراد الأصحاء الذين يمارسون الرياضة، أن مدخولًا يوميًا إجماليًا من 1.4 إلى 2.0 غ من البروتين لكل كغ من وزن الجسم يوميًا «كافٍ لمعظم الأفراد الذين يمارسون الرياضة» لبناء الكتلة العضلية والحفاظ عليها. ويذكر أن كميات أعلى (2.3 إلى 3.1 غ/كغ يوميًا) «قد تكون لازمة لتعظيم الحفاظ على الكتلة الخالية من الدهون لدى المتدربين على المقاومة خلال فترات نقص السعرات»، وأن هناك أدلة حديثة على أن كميات تزيد على 3.0 غ/كغ يوميًا قد يكون لها آثار إيجابية على تركيب الجسم لدى المتدربين على المقاومة.{1}",
+    "تتناول الأرقام الثلاثة فئات مختلفة: قيمة EFSA مخصّصة لعموم البالغين الأصحاء، وورقة الموقف المشتركة موجّهة إلى الرياضيين والبالغين النشطين، وبيان ISSN موجّه إلى الأفراد الأصحاء الذين يمارسون الرياضة.{1}{2}{3}"
+   ],
+   "listHeading": "ما تذكره التحليلات التلوية وأوراق الإجماع المذكورة",
+   "items": [
+    {
+     "name": "مكملات البروتين أثناء تمارين المقاومة (49 تجربة)",
+     "why": "وجد تحليل تلوي لـ49 تجربة معشّاة شملت 1,863 بالغًا سليمًا (تمارين مقاومة لمدة 6 أسابيع على الأقل) أن مكملات البروتين زادت مكاسب قوة التكرار الأقصى الواحد بمقدار 2.49 كغ (فاصل ثقة 95%: 0.64 إلى 4.33) ومكاسب الكتلة الخالية من الدهون بمقدار 0.30 كغ (فاصل ثقة 95%: 0.09 إلى 0.52). وكان الأثر على الكتلة الخالية من الدهون أصغر مع تقدّم العمر وأكبر لدى المتدربين على المقاومة، ولم تؤدِّ المكملات بعد تجاوز مدخول بروتين إجمالي قدره 1.62 غ/كغ يوميًا إلى مكاسب إضافية في الكتلة الخالية من الدهون مع التدريب.{4}"
+    },
+    {
+     "name": "زيادة مدخول البروتين اليومي (74 تجربة)",
+     "why": "وجد تحليل تلوي لـ74 تجربة معشّاة لدى بالغين أصحاء غير مصابين بالسمنة أن زيادة مدخول البروتين اليومي قد تعزز مكاسب الكتلة الجسمية الخالية من الدهون في الدراسات التي شملت تمارين المقاومة (الفرق المعياري في المتوسطات 0.22، فاصل ثقة 95%: 0.14 إلى 0.30؛ 62 دراسة؛ مستوى أدلة متوسط). وكان الأثر على الكتلة الخالية من الدهون دالًّا لدى من تبلغ أعمارهم 65 عامًا فأكثر عند 1.2 إلى 1.59 غ/كغ يوميًا، ولدى من هم دون 65 عند 1.6 غ/كغ يوميًا أو أكثر. ويصف المؤلفون المكاسب الإضافية في الكتلة الخالية من الدهون وقوة الجزء السفلي من الجسم بأنها صغيرة، والأثر على قوة ضغط البنش بأنه طفيف، وعلى اختبارات الوظيفة البدنية بأنه هامشي، وعلى قوة القبضة بأنه غير واضح.{5}"
+    },
+    {
+     "name": "توقيت البروتين حول الحصة التدريبية (انحدار تلوي 2013)",
+     "why": "وجد انحدار تلوي لتجارب معشّاة (القوة: 20 دراسة، 478 مشاركًا؛ التضخم العضلي: 23 دراسة، 525 مشاركًا) في تحليل تجميعي بسيط أثرًا صغيرًا إلى متوسط لتوقيت البروتين على التضخم العضلي ولا أثر دالًّا على القوة. وبعد ضبط جميع المتغيرات المشتركة، لم توجد فروق دالة بين مجموعات التوقيت والمجموعات الضابطة في القوة أو التضخم، وكان مدخول البروتين الإجمالي أقوى متنبئ بحجم الأثر على التضخم.{6}"
+    },
+    {
+     "name": "الأنظمة الغذائية الغنية بالبروتين ووظائف الكلى (28 تجربة)",
+     "why": "قارن تحليل تلوي لـ28 تجربة شملت 1,358 بالغًا غير مصابين بأمراض الكلى بين مدخول مرتفع من البروتين (1.5 غ/كغ يوميًا على الأقل، أو 20% من الطاقة، أو 100 غ يوميًا) ومدخول عادي أو أقل. وكان معدل الترشيح الكبيبي بعد التدخل أعلى قليلًا مع البروتين المرتفع (الفرق المعياري في المتوسطات 0.19، ووصفه المؤلفون بأنه ضئيل)، ولم يختلف التغيّر في معدل الترشيح بين المجموعات. ويذكر المؤلفون أن القيد الرئيسي هو عدم وضوح خطر تحيّز الاختيار في التجارب المشمولة.{7}"
+    },
+    {
+     "name": "البالغون فوق 65 عامًا (إجماع PROT-AGE)",
+     "why": "يوصي فريق دراسة PROT-AGE، الذي عيّنته الجمعية الأوروبية لطب الشيخوخة (EUGMS)، لمن تجاوزوا 65 عامًا بمتوسط مدخول يومي لا يقل عن 1.0 إلى 1.2 غ/كغ يوميًا، ولا يقل عن 1.2 غ/كغ يوميًا لمن يمارسون الرياضة أو النشطين بطرق أخرى، و1.2 إلى 1.5 غ/كغ يوميًا لمعظم كبار السن المصابين بأمراض حادة أو مزمنة. ويذكر أن الأدلة بشأن جودة البروتين وتوقيت تناوله لا تكفي بعد لتوصيات محددة.{8}"
+    }
+   ],
+   "enoughHeading": "ما تذكره بيانات الموقف عن الكمية في الوجبة الواحدة والتوقيت",
+   "enough": [
+    "يذكر بيان موقف ISSN أن التوصيات بشأن كمية البروتين في الحصة الواحدة متباينة وتعتمد على العمر وتمارين المقاومة الأخيرة. ويقدّم توصيات عامة قدرها 0.25 غ من البروتين عالي الجودة لكل كغ من وزن الجسم، أو جرعة مطلقة من 20 إلى 40 غ، موزّعة بالتساوي على مدار اليوم كل 3 إلى 4 ساعات في الوضع المثالي، ويصف التوقيت الأمثل بأنه على الأرجح مسألة تحمّل فردي، إذ تتحقق الفوائد من التناول قبل التمرين أو بعده.{1}",
+    "تذكر ورقة الموقف المشتركة أن الدراسات المخبرية تُظهر أن تخليق البروتين العضلي يبلغ أمثله ببروتين يوفّر نحو 10 غ من الأحماض الأمينية الأساسية في مرحلة التعافي المبكرة (من 0 إلى ساعتين بعد التمرين)، وهو ما تترجمه إلى 0.25 إلى 0.3 غ/كغ من وزن الجسم أو 15 إلى 25 غ من البروتين عبر النطاق المعتاد لأحجام أجسام الرياضيين، وأنه لم يثبت بعد أن الجرعات الأعلى (أكثر من 40 غ) تزيد التخليق أكثر. وتذكر أنه رغم تأثير التوقيت في معدلات التخليق، فإن حجم التغيرات في الكتلة والقوة بمرور الوقت أقل وضوحًا، وأن دراسات التدريب الطولية تشير حاليًا إلى أكبر الزيادات مع البروتين بعد التمرين مباشرة.{2} ولم يجد الانحدار التلوي لعام 2013 أثرًا دالًّا للتوقيت بعد ضبط مدخول البروتين الإجمالي والمتغيرات المشتركة الأخرى.{6}",
+    "يذكر بيان موقف ISSN أن الأفراد النشطين بدنيًا يمكنهم الحصول على احتياجاتهم اليومية من البروتين من الأطعمة الكاملة، ويصف المكملات بأنها وسيلة عملية لضمان جودة وكمية كافيتين من البروتين مع تقليل السعرات الحرارية.{1}",
+    "أرقام التحليلات التلوية متوسطات جماعية من التجارب، وليست تنبؤًا لأي فرد."
+   ],
+   "safety": [
+    "يذكر فريق دراسة PROT-AGE أن كبار السن المصابين بمرض كلوي شديد (معدل ترشيح كبيبي تقديري أقل من 30 مل/دقيقة/1.73 م²) وغير الخاضعين للغسيل الكلوي يُستثنون من توصياته بزيادة المدخول، وأن هؤلاء الأفراد قد يحتاجون إلى الحدّ من مدخول البروتين.{8}",
+    "شمل التحليل التلوي لعام 2018 عن وظائف الكلى بالغين غير مصابين بأمراض الكلى فقط، ويصوغ مؤلفوه استنتاجهم (أن المدخول المرتفع من البروتين لم يؤثر سلبًا في معدل الترشيح الكبيبي) للبالغين الأصحاء.{7}",
+    "تذكر ورقة الموقف المشتركة أنه ينبغي إحالة الرياضيين إلى اختصاصي تغذية مسجّل للحصول على خطة تغذية شخصية.{2}",
+    "لا تشخّص هذه الصفحة أي حالة ولا تعالجها، ولا تحدد مدخولًا من البروتين لأي شخص."
+   ],
+   "faq": [
+    {
+     "q": "ما نطاق البروتين الذي يذكره بيان موقف ISSN للأشخاص الذين يمارسون الرياضة؟",
+     "a": "يذكر أن 1.4 إلى 2.0 غ من البروتين لكل كغ من وزن الجسم يوميًا كافٍ لمعظم الأفراد الذين يمارسون الرياضة لبناء الكتلة العضلية والحفاظ عليها.{1}"
+    },
+    {
+     "q": "ما النطاق الذي تذكره ورقة ACSM وAcademy of Nutrition and Dietetics وDietitians of Canada؟",
+     "a": "تذكر أن مدخول البروتين الغذائي لدعم التكيف الأيضي والإصلاح وإعادة البناء وتجدد البروتين يتراوح عمومًا بين 1.2 و2.0 غ/كغ/يوم.{2}"
+    },
+    {
+     "q": "ما المدخول المرجعي للبروتين لدى EFSA للبالغين؟",
+     "a": "مدخول مرجعي للسكان قدره 0.83 غ لكل كغ من وزن الجسم يوميًا للبالغين الأصحاء من جميع الأعمار.{3}"
+    },
+    {
+     "q": "هل أضافت مكملات البروتين إلى مكاسب تمارين القوة في التحليل التلوي لـ49 تجربة؟",
+     "a": "في المتوسط، أضافت المكملات 2.49 كغ إلى قوة التكرار الأقصى الواحد و0.30 كغ إلى الكتلة الخالية من الدهون، دون مكاسب إضافية في الكتلة الخالية من الدهون بعد تجاوز مدخول إجمالي قدره 1.62 غ/كغ يوميًا.{4}"
+    },
+    {
+     "q": "هل كان لتوقيت البروتين حول التدريب أهمية في الانحدار التلوي لعام 2013؟",
+     "a": "بعد ضبط متغيرات مشتركة مثل مدخول البروتين الإجمالي، لم يجد فروقًا دالة بين مجموعات التوقيت والمجموعات الضابطة في القوة أو التضخم العضلي.{6}"
+    }
+   ],
+   "updated": "حدّث في 28 نوفمبر 2026",
+   "credentialsNote": "ASCA المستوى 1 (القوة والتكييف البدني) وACE (التشريح والميكانيكا الحيوية). هذه شهادات يحملها المدرب، وليست أيٌّ منهما مؤهلًا في علم التغذية. لا تؤيد أيّ من الجهتين هذا العمل أو هذا المقال. تُذكر EFSA وISSN وAcademy of Nutrition and Dietetics وDietitians of Canada والكلية الأمريكية للطب الرياضي والمنظمات الأخرى المذكورة في هذه الصفحة بوصفها مصادر فقط، ولا تؤيد OnlineFitnessWorldwide أو هذا المقال.",
+   "labels": {
+    "home": "الرئيسية",
+    "blog": "المدونة",
+    "why": "لماذا",
+    "how": "كيف",
+    "dose": "الجرعة",
+    "sources": "المصادر",
+    "readIn": "اقرأ بلغة أخرى",
+    "programs": "اطّلع على البرامج",
+    "whatsapp": "اسأل عبر واتساب",
+    "whatsappText": "مرحبًا سوسميت، قرأت المقال عن البروتين وتمارين القوة وأريد حجز استشارة",
+    "skip": "انتقل إلى المحتوى",
+    "crumb": "البروتين وتمارين القوة"
+   },
+   "authorLine": "بقلم سوسميت جالان، مدرب القوة والتكييف البدني في Online Fitness Worldwide."
+  },
+  "hi": {
+   "metaTitle": "प्रोटीन और स्ट्रेंथ ट्रेनिंग: प्रमाण | Online Fitness Worldwide",
+   "metaDescription": "प्रोटीन और रेज़िस्टेंस ट्रेनिंग: ISSN 2017 और ACSM/AND/DC 2016 के शब्द, EFSA का संदर्भ सेवन, और मांसपेशी व ताकत पर मेटा-एनालिसिस। स्रोत सहित।",
+   "h1": "प्रोटीन और स्ट्रेंथ ट्रेनिंग: पोज़िशन स्टेटमेंट और मेटा-एनालिसिस क्या बताते हैं",
+   "dek": "रेज़िस्टेंस ट्रेनिंग के साथ प्रोटीन सेवन पर दो स्पोर्ट्स न्यूट्रिशन पोज़िशन स्टेटमेंट, एक यूरोपीय संदर्भ सेवन, बुज़ुर्गों पर एक सहमति पत्र और चार मेटा-एनालिसिस क्या बताते हैं।",
+   "intro": [
+    "यूरोपियन फ़ूड सेफ़्टी अथॉरिटी (EFSA) ने सभी उम्र के स्वस्थ वयस्कों के लिए प्रोटीन का पॉपुलेशन रेफ़रेंस इनटेक 0.83 ग्राम प्रति किलो शरीर-भार प्रति दिन तय किया, जो नाइट्रोजन बैलेंस अध्ययनों से निकाला गया है; औसत आवश्यकता 0.66 ग्राम/किलो प्रति दिन है। EFSA ने टॉलरेबल अपर इनटेक लेवल तय करने के लिए डेटा अपर्याप्त पाया, और बताता है कि यूरोप में कुछ शारीरिक रूप से सक्रिय और स्वस्थ वयस्क मिश्रित आहार से नियमित रूप से पॉपुलेशन रेफ़रेंस इनटेक के दोगुने तक का सेवन करते हैं और इसे सुरक्षित माना जाता है।{3}",
+    "Academy of Nutrition and Dietetics, Dietitians of Canada और अमेरिकन कॉलेज ऑफ़ स्पोर्ट्स मेडिसिन (ACSM) के 2016 के संयुक्त पोज़िशन पेपर के अनुसार मौजूदा डेटा बताते हैं कि मेटाबॉलिक अनुकूलन, मरम्मत, रीमॉडलिंग और प्रोटीन टर्नओवर के लिए ज़रूरी आहार प्रोटीन सेवन \"आम तौर पर 1.2 से 2.0 ग्राम/किलो/दिन के बीच होता है\", और गहन ट्रेनिंग की छोटी अवधियों में या ऊर्जा सेवन घटाते समय अधिक सेवन संकेतित हो सकता है। पेपर यह भी कहता है कि व्यक्तियों को अब केवल स्ट्रेंथ या एंड्यूरेंस एथलीट की श्रेणी में रखकर स्थिर दैनिक प्रोटीन लक्ष्य नहीं दिए जाने चाहिए।{2}",
+    "इंटरनेशनल सोसाइटी ऑफ़ स्पोर्ट्स न्यूट्रिशन (ISSN) का 2017 का पोज़िशन स्टैंड, जो व्यायाम करने वाले स्वस्थ लोगों में प्रोटीन सेवन की समीक्षा करता है, कहता है कि मांसपेशी बनाने और बनाए रखने के लिए 1.4 से 2.0 ग्राम प्रोटीन प्रति किलो शरीर-भार प्रति दिन का कुल दैनिक सेवन \"व्यायाम करने वाले अधिकांश लोगों के लिए पर्याप्त है\"। उसके अनुसार अधिक सेवन (2.3 से 3.1 ग्राम/किलो प्रति दिन) \"कम कैलोरी वाली अवधियों में रेज़िस्टेंस-प्रशिक्षित लोगों में लीन बॉडी मास को अधिकतम बचाए रखने के लिए ज़रूरी हो सकता है\", और नए प्रमाण हैं कि 3.0 ग्राम/किलो प्रति दिन से अधिक सेवन रेज़िस्टेंस-प्रशिक्षित लोगों में शरीर-संरचना पर सकारात्मक प्रभाव डाल सकता है।{1}",
+    "तीनों आँकड़े अलग-अलग समूहों के लिए हैं: EFSA का मान स्वस्थ वयस्क आबादी के लिए है, संयुक्त पोज़िशन पेपर एथलीटों और सक्रिय वयस्कों के लिए है, और ISSN स्टैंड व्यायाम करने वाले स्वस्थ लोगों के लिए है।{1}{2}{3}"
+   ],
+   "listHeading": "उद्धृत मेटा-एनालिसिस और सहमति पत्र क्या बताते हैं",
+   "items": [
+    {
+     "name": "रेज़िस्टेंस ट्रेनिंग के दौरान प्रोटीन सप्लीमेंट (49 ट्रायल)",
+     "why": "1,863 स्वस्थ वयस्कों (कम से कम 6 हफ़्ते की रेज़िस्टेंस ट्रेनिंग) वाले 49 रैंडमाइज़्ड ट्रायल के एक मेटा-एनालिसिस में प्रोटीन सप्लीमेंट से वन-रेपिटिशन-मैक्सिमम ताकत में बढ़त 2.49 किलो (95% CI 0.64 से 4.33) और फ़ैट-फ़्री मास में 0.30 किलो (95% CI 0.09 से 0.52) अधिक रही। फ़ैट-फ़्री मास पर प्रभाव उम्र बढ़ने के साथ कम और रेज़िस्टेंस-प्रशिक्षित लोगों में अधिक था, और 1.62 ग्राम/किलो प्रति दिन के कुल प्रोटीन सेवन से आगे सप्लीमेंट से ट्रेनिंग के कारण फ़ैट-फ़्री मास में कोई अतिरिक्त बढ़त नहीं हुई।{4}"
+    },
+    {
+     "name": "अधिक दैनिक प्रोटीन सेवन (74 ट्रायल)",
+     "why": "स्वस्थ, गैर-मोटे वयस्कों में 74 रैंडमाइज़्ड ट्रायल के एक मेटा-एनालिसिस में पाया गया कि रेज़िस्टेंस एक्सरसाइज़ वाले अध्ययनों में दैनिक प्रोटीन सेवन बढ़ाने से लीन बॉडी मास में बढ़त अधिक हो सकती है (स्टैंडर्डाइज़्ड मीन डिफ़रेंस 0.22, 95% CI 0.14 से 0.30; 62 अध्ययन; मध्यम स्तर का प्रमाण)। लीन बॉडी मास पर प्रभाव 65 वर्ष या अधिक उम्र के लोगों में 1.2 से 1.59 ग्राम/किलो प्रति दिन पर और 65 से कम उम्र वालों में 1.6 ग्राम/किलो प्रति दिन या अधिक पर सांख्यिकीय रूप से महत्वपूर्ण था। लेखक लीन बॉडी मास और निचले शरीर की ताकत में अतिरिक्त बढ़त को छोटा, बेंच प्रेस ताकत पर प्रभाव को हल्का, शारीरिक कार्य परीक्षणों पर मामूली और ग्रिप ताकत पर अस्पष्ट बताते हैं।{5}"
+    },
+    {
+     "name": "ट्रेनिंग सेशन के आसपास प्रोटीन का समय (2013 मेटा-रिग्रेशन)",
+     "why": "रैंडमाइज़्ड ट्रायल के एक मेटा-रिग्रेशन (ताकत: 20 अध्ययन, 478 प्रतिभागी; हाइपरट्रॉफ़ी: 23 अध्ययन, 525 प्रतिभागी) में साधारण पूल्ड विश्लेषण में प्रोटीन टाइमिंग का हाइपरट्रॉफ़ी पर छोटा से मध्यम प्रभाव और ताकत पर कोई महत्वपूर्ण प्रभाव नहीं मिला। सभी कोवेरिएट नियंत्रित करने पर ताकत या हाइपरट्रॉफ़ी में टाइमिंग और कंट्रोल समूहों के बीच कोई महत्वपूर्ण अंतर नहीं था, और कुल प्रोटीन सेवन हाइपरट्रॉफ़ी के प्रभाव-आकार का सबसे मज़बूत प्रेडिक्टर था।{6}"
+    },
+    {
+     "name": "उच्च-प्रोटीन आहार और किडनी का कार्य (28 ट्रायल)",
+     "why": "किडनी रोग रहित 1,358 वयस्कों वाले 28 ट्रायल के एक मेटा-एनालिसिस ने उच्च प्रोटीन सेवन (कम से कम 1.5 ग्राम/किलो प्रति दिन, ऊर्जा का 20%, या 100 ग्राम प्रति दिन) की तुलना सामान्य या कम सेवन से की। हस्तक्षेप के बाद ग्लोमेरुलर फ़िल्ट्रेशन रेट उच्च प्रोटीन के साथ थोड़ा अधिक था (स्टैंडर्डाइज़्ड मीन डिफ़रेंस 0.19, जिसे लेखक नगण्य बताते हैं), और फ़िल्ट्रेशन रेट में बदलाव समूहों के बीच अलग नहीं था। लेखक शामिल ट्रायल में सेलेक्शन बायस के अस्पष्ट जोखिम को मुख्य सीमा बताते हैं।{7}"
+    },
+    {
+     "name": "65 से अधिक उम्र के वयस्क (PROT-AGE सहमति)",
+     "why": "यूरोपियन यूनियन जेरियाट्रिक मेडिसिन सोसाइटी (EUGMS) द्वारा नियुक्त PROT-AGE स्टडी ग्रुप 65 से अधिक उम्र के लोगों के लिए कम से कम 1.0 से 1.2 ग्राम/किलो प्रति दिन का औसत दैनिक सेवन, व्यायाम करने वाले या अन्यथा सक्रिय लोगों के लिए कम से कम 1.2 ग्राम/किलो प्रति दिन, और तीव्र या दीर्घकालिक रोग वाले अधिकांश बुज़ुर्गों के लिए 1.2 से 1.5 ग्राम/किलो प्रति दिन की सिफ़ारिश करता है। उसके अनुसार प्रोटीन की गुणवत्ता और सेवन के समय पर प्रमाण अभी विशिष्ट सिफ़ारिशों के लिए पर्याप्त नहीं हैं।{8}"
+    }
+   ],
+   "enoughHeading": "प्रति सर्विंग मात्रा और समय पर पोज़िशन स्टेटमेंट के शब्द",
+   "enough": [
+    "ISSN पोज़िशन स्टैंड कहता है कि प्रति सर्विंग प्रोटीन पर सिफ़ारिशें मिली-जुली हैं और उम्र तथा हाल की रेज़िस्टेंस एक्सरसाइज़ पर निर्भर करती हैं। वह सामान्य सिफ़ारिश के रूप में 0.25 ग्राम उच्च-गुणवत्ता प्रोटीन प्रति किलो शरीर-भार, या 20 से 40 ग्राम की निश्चित मात्रा देता है, जो आदर्श रूप से दिन भर हर 3 से 4 घंटे में बराबर बँटी हो, और सबसे अच्छे समय को संभवतः व्यक्तिगत सहनशीलता का विषय बताता है, क्योंकि लाभ वर्कआउट से पहले या बाद में सेवन से मिलते हैं।{1}",
+    "संयुक्त पोज़िशन पेपर कहता है कि प्रयोगशाला अध्ययन दिखाते हैं कि शुरुआती रिकवरी चरण (व्यायाम के 0 से 2 घंटे बाद) में लगभग 10 ग्राम आवश्यक अमीनो एसिड देने वाले प्रोटीन से मसल प्रोटीन सिंथेसिस इष्टतम होता है, जिसे वह एथलीटों के सामान्य शरीर-आकार के दायरे में 0.25 से 0.3 ग्राम/किलो शरीर-भार या 15 से 25 ग्राम प्रोटीन के रूप में व्यक्त करता है, और यह कि अधिक मात्रा (40 ग्राम से अधिक) से सिंथेसिस और बढ़ना अभी तक नहीं दिखाया गया है। वह कहता है कि प्रोटीन का समय सिंथेसिस दरों को प्रभावित करता है, पर समय के साथ मास और ताकत में बदलाव का परिमाण कम स्पष्ट है, और लॉन्गिट्यूडिनल ट्रेनिंग अध्ययन फ़िलहाल व्यायाम के तुरंत बाद प्रोटीन के साथ सबसे अधिक बढ़त का संकेत देते हैं।{2} 2013 के मेटा-रिग्रेशन में कुल प्रोटीन सेवन और अन्य कोवेरिएट नियंत्रित करने पर समय का कोई महत्वपूर्ण प्रभाव नहीं मिला।{6}",
+    "ISSN पोज़िशन स्टैंड कहता है कि शारीरिक रूप से सक्रिय लोग अपनी दैनिक प्रोटीन आवश्यकता साबुत खाद्य पदार्थों से पूरी कर सकते हैं, और सप्लीमेंट को कम कैलोरी के साथ पर्याप्त प्रोटीन गुणवत्ता और मात्रा सुनिश्चित करने का एक व्यावहारिक तरीका बताता है।{1}",
+    "मेटा-एनालिसिस के आँकड़े ट्रायल के समूह-औसत हैं, किसी व्यक्ति के लिए भविष्यवाणी नहीं।"
+   ],
+   "safety": [
+    "PROT-AGE स्टडी ग्रुप कहता है कि गंभीर किडनी रोग (अनुमानित GFR 30 mL/min/1.73 m² से कम) वाले बुज़ुर्ग जो डायलिसिस पर नहीं हैं, उसकी अधिक सेवन वाली सिफ़ारिशों का अपवाद हैं, और ऐसे लोगों को प्रोटीन सेवन सीमित करने की ज़रूरत हो सकती है।{8}",
+    "किडनी कार्य पर 2018 के मेटा-एनालिसिस में केवल किडनी रोग रहित वयस्क शामिल थे, और उसके लेखक अपना निष्कर्ष (उच्च प्रोटीन सेवन से ग्लोमेरुलर फ़िल्ट्रेशन रेट पर प्रतिकूल प्रभाव नहीं पड़ा) स्वस्थ वयस्कों के लिए बताते हैं।{7}",
+    "संयुक्त पोज़िशन पेपर कहता है कि एथलीटों को व्यक्तिगत पोषण योजना के लिए पंजीकृत डाइटीशियन न्यूट्रिशनिस्ट के पास भेजा जाना चाहिए।{2}",
+    "यह पेज किसी स्थिति का निदान या उपचार नहीं करता, और किसी के लिए प्रोटीन सेवन तय नहीं करता।"
+   ],
+   "faq": [
+    {
+     "q": "ISSN पोज़िशन स्टैंड व्यायाम करने वालों के लिए प्रोटीन का कौन-सा दायरा देता है?",
+     "a": "वह कहता है कि मांसपेशी बनाने और बनाए रखने के लिए 1.4 से 2.0 ग्राम प्रोटीन प्रति किलो शरीर-भार प्रति दिन व्यायाम करने वाले अधिकांश लोगों के लिए पर्याप्त है।{1}"
+    },
+    {
+     "q": "ACSM, Academy of Nutrition and Dietetics और Dietitians of Canada का पेपर कौन-सा दायरा देता है?",
+     "a": "वह कहता है कि मेटाबॉलिक अनुकूलन, मरम्मत, रीमॉडलिंग और प्रोटीन टर्नओवर के लिए आहार प्रोटीन सेवन आम तौर पर 1.2 से 2.0 ग्राम/किलो/दिन के बीच होता है।{2}"
+    },
+    {
+     "q": "वयस्कों के लिए EFSA का प्रोटीन संदर्भ सेवन क्या है?",
+     "a": "सभी उम्र के स्वस्थ वयस्कों के लिए 0.83 ग्राम प्रति किलो शरीर-भार प्रति दिन का पॉपुलेशन रेफ़रेंस इनटेक।{3}"
+    },
+    {
+     "q": "49 ट्रायल वाले मेटा-एनालिसिस में क्या प्रोटीन सप्लीमेंट से स्ट्रेंथ ट्रेनिंग की बढ़त में इज़ाफ़ा हुआ?",
+     "a": "औसतन, सप्लीमेंट से वन-रेपिटिशन-मैक्सिमम ताकत में 2.49 किलो और फ़ैट-फ़्री मास में 0.30 किलो की अतिरिक्त बढ़त हुई, और 1.62 ग्राम/किलो प्रति दिन के कुल सेवन से आगे फ़ैट-फ़्री मास में कोई अतिरिक्त बढ़त नहीं हुई।{4}"
+    },
+    {
+     "q": "2013 के मेटा-रिग्रेशन में क्या ट्रेनिंग के आसपास प्रोटीन के समय से फ़र्क पड़ा?",
+     "a": "कुल प्रोटीन सेवन जैसे कोवेरिएट नियंत्रित करने पर उसे ताकत या हाइपरट्रॉफ़ी में टाइमिंग और कंट्रोल समूहों के बीच कोई महत्वपूर्ण अंतर नहीं मिला।{6}"
+    }
+   ],
+   "updated": "अपडेट 28 नवंबर 2026",
+   "credentialsNote": "ASCA लेवल 1 (स्ट्रेंथ और कंडीशनिंग) और ACE (एनाटॉमी और बायोमैकेनिक्स)। ये कोच के क्रेडेंशियल हैं; इनमें से कोई भी डाइटेटिक्स की योग्यता नहीं है। इनमें से कोई भी संस्था इस व्यवसाय या इस लेख का समर्थन नहीं करती। EFSA, ISSN, Academy of Nutrition and Dietetics, Dietitians of Canada, अमेरिकन कॉलेज ऑफ़ स्पोर्ट्स मेडिसिन और इस पेज पर उद्धृत अन्य संगठन केवल स्रोत के रूप में उद्धृत हैं और OnlineFitnessWorldwide या इस लेख का समर्थन नहीं करते।",
+   "labels": {
+    "home": "होम",
+    "blog": "ब्लॉग",
+    "why": "क्यों",
+    "how": "कैसे",
+    "dose": "डोज़",
+    "sources": "स्रोत",
+    "readIn": "इसे इस भाषा में पढ़ें",
+    "programs": "प्रोग्राम देखें",
+    "whatsapp": "WhatsApp पर पूछें",
+    "whatsappText": "नमस्ते सुस्मित, मैंने प्रोटीन और स्ट्रेंथ ट्रेनिंग पर लेख पढ़ा और कंसल्टेशन बुक करना चाहता/चाहती हूँ",
+    "skip": "सामग्री पर जाएँ",
+    "crumb": "प्रोटीन और स्ट्रेंथ ट्रेनिंग"
+   },
+   "authorLine": "लेखक: सुस्मित जालान, स्ट्रेंथ एंड कंडीशनिंग कोच, Online Fitness Worldwide।"
+  },
+  "es": {
+   "metaTitle": "Proteína y entrenamiento de fuerza: la evidencia | Online Fitness Worldwide",
+   "metaDescription": "Proteína y entrenamiento de fuerza: lo que dicen ISSN 2017, ACSM/AND/DC 2016, la ingesta de referencia de la EFSA y metaanálisis sobre músculo y fuerza.",
+   "h1": "Proteína y entrenamiento de fuerza: qué informan las declaraciones de posición y los metaanálisis",
+   "dek": "Qué informan dos declaraciones de posición de nutrición deportiva, una ingesta de referencia europea, un consenso sobre personas mayores y cuatro metaanálisis sobre la ingesta de proteína junto con el entrenamiento de fuerza.",
+   "intro": [
+    "La Autoridad Europea de Seguridad Alimentaria (EFSA) fijó la Ingesta de Referencia para la Población de proteína para adultos sanos de todas las edades en 0,83 g por kg de peso corporal al día, derivada de estudios de balance de nitrógeno, con un requerimiento medio de 0,66 g/kg al día. La EFSA consideró los datos insuficientes para fijar un Nivel Máximo de Ingesta Tolerable y afirma que algunos adultos sanos y físicamente activos de Europa consumen habitualmente, con dietas mixtas, hasta el doble de la Ingesta de Referencia para la Población, y que estas ingestas se consideran seguras.{3}",
+    "La declaración de posición conjunta de 2016 de la Academy of Nutrition and Dietetics, Dietitians of Canada y el American College of Sports Medicine afirma que los datos actuales indican que la ingesta de proteína necesaria para apoyar la adaptación metabólica, la reparación, la remodelación y el recambio proteico «generalmente oscila entre 1,2 y 2,0 g/kg/día», y que pueden estar indicadas ingestas más altas durante periodos cortos de entrenamiento intensificado o cuando se reduce la ingesta de energía. El documento también afirma que ya no se debe clasificar a las personas solo como atletas de fuerza o de resistencia con objetivos diarios de proteína fijos.{2}",
+    "La declaración de posición de 2017 de la International Society of Sports Nutrition (ISSN), que revisa la ingesta de proteína en personas sanas que hacen ejercicio, afirma que una ingesta diaria total de 1,4 a 2,0 g de proteína por kg de peso corporal al día «es suficiente para la mayoría de las personas que hacen ejercicio» para ganar y mantener masa muscular. Afirma que ingestas más altas (2,3 a 3,1 g/kg al día) «pueden ser necesarias para maximizar la retención de masa magra en sujetos entrenados en fuerza durante periodos hipocalóricos», y que hay evidencia novedosa de que ingestas superiores a 3,0 g/kg al día pueden tener efectos positivos sobre la composición corporal en personas entrenadas en fuerza.{1}",
+    "Las tres cifras se refieren a grupos distintos: el valor de la EFSA es para la población adulta sana, la declaración conjunta se dirige a atletas y adultos activos, y la de la ISSN a personas sanas que hacen ejercicio.{1}{2}{3}"
+   ],
+   "listHeading": "Qué informan los metaanálisis y los documentos de consenso citados",
+   "items": [
+    {
+     "name": "Suplementos de proteína durante el entrenamiento de fuerza (49 ensayos)",
+     "why": "Un metaanálisis de 49 ensayos aleatorizados con 1.863 adultos sanos (entrenamiento de fuerza de al menos 6 semanas) encontró que la suplementación con proteína aumentó las ganancias de fuerza en una repetición máxima en 2,49 kg (IC 95 % 0,64 a 4,33) y de masa libre de grasa en 0,30 kg (IC 95 % 0,09 a 0,52). El efecto sobre la masa libre de grasa fue menor a mayor edad y mayor en personas entrenadas en fuerza, y la suplementación por encima de una ingesta total de proteína de 1,62 g/kg al día no produjo más ganancias de masa libre de grasa con el entrenamiento.{4}"
+    },
+    {
+     "name": "Mayor ingesta diaria de proteína (74 ensayos)",
+     "why": "Un metaanálisis de 74 ensayos aleatorizados en adultos sanos sin obesidad encontró que aumentar la ingesta diaria de proteína puede potenciar las ganancias de masa corporal magra en los estudios que incluían ejercicio de fuerza (diferencia de medias estandarizada 0,22, IC 95 % 0,14 a 0,30; 62 estudios; nivel de evidencia moderado). El efecto sobre la masa magra fue significativo en personas de 65 años o más con 1,2 a 1,59 g/kg al día y en menores de 65 con 1,6 g/kg al día o más. Los autores describen las ganancias adicionales de masa magra y de fuerza del tren inferior como pequeñas, el efecto sobre la fuerza en press de banca como leve, sobre las pruebas de función física como marginal y sobre la fuerza de prensión como incierto.{5}"
+    },
+    {
+     "name": "Momento de la ingesta de proteína en torno a la sesión (metarregresión de 2013)",
+     "why": "Una metarregresión de ensayos aleatorizados (fuerza: 20 estudios, 478 participantes; hipertrofia: 23 estudios, 525 participantes) encontró en un análisis agrupado simple un efecto pequeño a moderado del momento de la ingesta sobre la hipertrofia y ningún efecto significativo sobre la fuerza. Con todas las covariables controladas, no hubo diferencias significativas entre los grupos de momento de ingesta y los de control en fuerza ni en hipertrofia, y la ingesta total de proteína fue el predictor más fuerte del tamaño del efecto sobre la hipertrofia.{6}"
+    },
+    {
+     "name": "Dietas altas en proteína y función renal (28 ensayos)",
+     "why": "Un metaanálisis de 28 ensayos con 1.358 adultos sin enfermedad renal comparó ingestas altas de proteína (al menos 1,5 g/kg al día, el 20 % de la energía o 100 g al día) con ingestas normales o más bajas. La tasa de filtración glomerular tras la intervención fue ligeramente mayor con más proteína (diferencia de medias estandarizada 0,19, descrita por los autores como trivial), y el cambio en la tasa de filtración no difirió entre grupos. Los autores señalan como principal limitación un riesgo de sesgo de selección poco claro en los ensayos incluidos.{7}"
+    },
+    {
+     "name": "Mayores de 65 años (consenso PROT-AGE)",
+     "why": "El PROT-AGE Study Group, designado por la European Union Geriatric Medicine Society, recomienda para mayores de 65 años una ingesta diaria media de al menos 1,0 a 1,2 g/kg al día, de al menos 1,2 g/kg al día para quienes hacen ejercicio o son activos de otro modo, y de 1,2 a 1,5 g/kg al día para la mayoría de las personas mayores con enfermedades agudas o crónicas. Afirma que la evidencia sobre la calidad de la proteína y el momento de la ingesta aún no basta para recomendaciones específicas.{8}"
+    }
+   ],
+   "enoughHeading": "Lo que dicen las declaraciones de posición sobre la cantidad por toma y el momento",
+   "enough": [
+    "La declaración de la ISSN afirma que las recomendaciones sobre la proteína por toma son variadas y dependen de la edad y del ejercicio de fuerza reciente. Da como recomendaciones generales 0,25 g de proteína de alta calidad por kg de peso corporal o una dosis absoluta de 20 a 40 g, idealmente repartidas de forma uniforme cada 3 a 4 horas a lo largo del día, y describe el momento óptimo como probablemente una cuestión de tolerancia individual, ya que los beneficios se obtienen con la ingesta antes o después del entrenamiento.{1}",
+    "La declaración conjunta afirma que los estudios de laboratorio muestran que la síntesis de proteína muscular se optimiza con proteína que aporte unos 10 g de aminoácidos esenciales en la fase inicial de recuperación (0 a 2 horas después del ejercicio), lo que traduce en 0,25 a 0,3 g/kg de peso corporal o 15 a 25 g de proteína según el rango habitual de tamaños corporales de los atletas, y que aún no se ha demostrado que dosis mayores (más de 40 g) aumenten más la síntesis. Afirma que, aunque el momento de la ingesta afecta a las tasas de síntesis, la magnitud de los cambios de masa y fuerza a lo largo del tiempo es menos clara, y que los estudios longitudinales de entrenamiento indican actualmente los mayores aumentos con proteína inmediatamente después del ejercicio.{2} La metarregresión de 2013 no encontró un efecto significativo del momento una vez controladas la ingesta total de proteína y otras covariables.{6}",
+    "La declaración de la ISSN afirma que las personas físicamente activas pueden obtener sus necesidades diarias de proteína con alimentos integrales, y describe la suplementación como una forma práctica de asegurar una calidad y cantidad adecuadas de proteína con una ingesta calórica mínima.{1}",
+    "Las cifras de los metaanálisis son promedios de grupo de ensayos, no una predicción para ninguna persona concreta."
+   ],
+   "safety": [
+    "El PROT-AGE Study Group afirma que las personas mayores con enfermedad renal grave (filtración glomerular estimada inferior a 30 mL/min/1,73 m²) que no están en diálisis son una excepción a sus recomendaciones de mayor ingesta, y que pueden necesitar limitar la ingesta de proteína.{8}",
+    "El metaanálisis de 2018 sobre función renal incluyó solo adultos sin enfermedad renal, y sus autores formulan su conclusión (las ingestas altas de proteína no afectaron negativamente a la tasa de filtración glomerular) para adultos sanos.{7}",
+    "La declaración conjunta afirma que los atletas deben ser derivados a un dietista-nutricionista registrado para un plan de nutrición personalizado.{2}",
+    "Esta página no diagnostica, no trata ni fija una ingesta de proteína para nadie."
+   ],
+   "faq": [
+    {
+     "q": "¿Qué rango de proteína da la declaración de la ISSN para personas que hacen ejercicio?",
+     "a": "Afirma que 1,4 a 2,0 g de proteína por kg de peso corporal al día es suficiente para la mayoría de las personas que hacen ejercicio para ganar y mantener masa muscular.{1}"
+    },
+    {
+     "q": "¿Qué rango da el documento del ACSM, la Academy of Nutrition and Dietetics y Dietitians of Canada?",
+     "a": "Afirma que la ingesta de proteína para apoyar la adaptación metabólica, la reparación, la remodelación y el recambio proteico generalmente oscila entre 1,2 y 2,0 g/kg/día.{2}"
+    },
+    {
+     "q": "¿Cuál es la ingesta de referencia de proteína de la EFSA para adultos?",
+     "a": "Una Ingesta de Referencia para la Población de 0,83 g por kg de peso corporal al día para adultos sanos de todas las edades.{3}"
+    },
+    {
+     "q": "¿Añadieron los suplementos de proteína ganancias al entrenamiento de fuerza en el metaanálisis de 49 ensayos?",
+     "a": "En promedio, la suplementación añadió 2,49 kg de fuerza en una repetición máxima y 0,30 kg de masa libre de grasa, sin más ganancias de masa libre de grasa por encima de una ingesta total de 1,62 g/kg al día.{4}"
+    },
+    {
+     "q": "¿Importó el momento de la ingesta de proteína en la metarregresión de 2013?",
+     "a": "Con covariables como la ingesta total de proteína controladas, no encontró diferencias significativas entre los grupos de momento de ingesta y los de control en fuerza ni en hipertrofia.{6}"
+    }
+   ],
+   "updated": "Actualizado el 28 de noviembre de 2026",
+   "credentialsNote": "ASCA Nivel 1 (fuerza y acondicionamiento) y ACE (anatomía y biomecánica). Son credenciales del entrenador; ninguna es una titulación en dietética. Ninguna de las dos entidades respalda este negocio ni este artículo. La EFSA, la ISSN, la Academy of Nutrition and Dietetics, Dietitians of Canada, el American College of Sports Medicine y las demás organizaciones citadas en esta página se citan solo como fuentes y no respaldan a OnlineFitnessWorldwide ni este artículo.",
+   "labels": {
+    "home": "Inicio",
+    "blog": "Blog",
+    "why": "Por qué",
+    "how": "Cómo",
+    "dose": "Dosis",
+    "sources": "Fuentes",
+    "readIn": "Leer en",
+    "programs": "Ver los programas",
+    "whatsapp": "Pregunta por WhatsApp",
+    "whatsappText": "Hola Susmit, leí el artículo sobre proteína y entrenamiento de fuerza y quiero reservar una consulta",
+    "skip": "Saltar al contenido",
+    "crumb": "Proteína y entrenamiento de fuerza"
+   },
+   "authorLine": "Por Susmit Jalan, entrenador de fuerza y acondicionamiento en Online Fitness Worldwide."
+  },
+  "zh": {
+   "metaTitle": "蛋白质与力量训练：证据 | Online Fitness Worldwide",
+   "metaDescription": "蛋白质与抗阻训练：ISSN 2017与ACSM/AND/DC 2016立场声明的原文表述、EFSA参考摄入量，以及关于肌肉和力量的荟萃分析。附来源。",
+   "h1": "蛋白质与力量训练：立场声明与荟萃分析的报告",
+   "dek": "两份运动营养立场声明、一项欧洲参考摄入量、一份老年人共识和四项荟萃分析对抗阻训练期间蛋白质摄入的报告。",
+   "intro": [
+    "欧洲食品安全局（EFSA）将各年龄段健康成年人的蛋白质人群参考摄入量定为每日每千克体重0.83克，该值源自氮平衡研究，平均需要量为每日每千克0.66克。EFSA认为数据不足以设定可耐受最高摄入量，并指出欧洲一些身体活跃的健康成年人经常从混合膳食中摄入最多相当于人群参考摄入量两倍的蛋白质，这些摄入量被认为是安全的。{3}",
+    "美国营养与饮食学会（Academy of Nutrition and Dietetics）、加拿大营养师协会（Dietitians of Canada）和美国运动医学会（ACSM）2016年的联合立场文件指出，现有数据表明，支持代谢适应、修复、重塑和蛋白质周转所需的膳食蛋白质摄入量“一般为每日每千克1.2至2.0克”，在短期强化训练或减少能量摄入时可能需要更高的摄入量。该文件还指出，不应再仅将个人归类为力量型或耐力型运动员并给出固定的每日蛋白质目标。{2}",
+    "国际运动营养学会（ISSN）2017年的立场声明综述了健康运动人群的蛋白质摄入，指出每日每千克体重1.4至2.0克的总蛋白质摄入量“对大多数运动人群来说是足够的”，可用于增加和维持肌肉量。它指出，更高的摄入量（每日每千克2.3至3.1克）“可能是在低热量期间最大限度保留抗阻训练者瘦体重所需的”，并且有新证据表明，每日每千克超过3.0克的摄入量可能对抗阻训练者的身体成分产生积极影响。{1}",
+    "这三个数字针对不同人群：EFSA的数值针对健康成年人群，联合立场文件针对运动员和活跃的成年人，ISSN立场声明针对健康的运动人群。{1}{2}{3}"
+   ],
+   "listHeading": "所引用的荟萃分析和共识文件的报告",
+   "items": [
+    {
+     "name": "抗阻训练期间补充蛋白质（49项试验）",
+     "why": "一项纳入49项随机试验、1,863名健康成年人（抗阻训练至少6周）的荟萃分析发现，补充蛋白质使一次最大重复力量的增幅多出2.49千克（95% CI 0.64至4.33），去脂体重增幅多出0.30千克（95% CI 0.09至0.52）。对去脂体重的效应随年龄增长而减小，在有抗阻训练经验者中更大；当总蛋白质摄入量超过每日每千克1.62克时，补充蛋白质未带来训练引起的去脂体重的进一步增加。{4}"
+    },
+    {
+     "name": "提高每日蛋白质摄入量（74项试验）",
+     "why": "一项针对健康、非肥胖成年人的74项随机试验的荟萃分析发现，在包含抗阻运动的研究中，提高每日蛋白质摄入量可能增加瘦体重的增幅（标准化均数差0.22，95% CI 0.14至0.30；62项研究；中等证据等级）。对瘦体重的效应在65岁及以上、摄入每日每千克1.2至1.59克的人群中，以及65岁以下、摄入每日每千克1.6克或以上的人群中具有统计学意义。作者将瘦体重和下肢力量的额外增幅描述为较小，对卧推力量的效应为轻微，对身体功能测试为边际性，对握力则不明确。{5}"
+    },
+    {
+     "name": "训练前后的蛋白质摄入时机（2013年元回归）",
+     "why": "一项随机试验的元回归（力量：20项研究，478名参与者；肌肥大：23项研究，525名参与者）在简单合并分析中发现，蛋白质摄入时机对肌肥大有小到中等的效应，对力量无显著效应。在控制所有协变量后，时机组与对照组在力量或肌肥大方面均无显著差异，总蛋白质摄入量是肌肥大效应量最强的预测因素。{6}"
+    },
+    {
+     "name": "高蛋白饮食与肾功能（28项试验）",
+     "why": "一项纳入28项试验、1,358名无肾脏疾病成年人的荟萃分析，比较了高蛋白摄入（每日每千克至少1.5克、占能量20%或每日100克）与正常或较低摄入。干预后的肾小球滤过率在高蛋白组略高（标准化均数差0.19，作者描述为微不足道），而滤过率的变化在组间无差异。作者指出，主要局限是纳入试验的选择偏倚风险不明确。{7}"
+    },
+    {
+     "name": "65岁以上成年人（PROT-AGE共识）",
+     "why": "由欧盟老年医学会（EUGMS）任命的PROT-AGE研究组建议，65岁以上人群的平均每日摄入量至少为每日每千克1.0至1.2克，进行运动或以其他方式保持活跃者至少为每日每千克1.2克，大多数患有急性或慢性疾病的老年人为每日每千克1.2至1.5克。该研究组指出，关于蛋白质质量和摄入时机的证据尚不足以支持具体建议。{8}"
+    }
+   ],
+   "enoughHeading": "立场声明中关于每次摄入量和时机的表述",
+   "enough": [
+    "ISSN立场声明指出，关于每份蛋白质摄入量的建议并不一致，取决于年龄和近期的抗阻运动。它给出的一般建议是每千克体重0.25克优质蛋白质，或20至40克的绝对剂量，理想情况下在一天中每3至4小时均匀分配；并将最佳时机描述为很可能取决于个人耐受性，因为在训练前或训练后摄入均可获益。{1}",
+    "联合立场文件指出，实验室研究显示，在恢复早期（运动后0至2小时）摄入提供约10克必需氨基酸的蛋白质，可使肌肉蛋白质合成达到最佳，它将此换算为每千克体重0.25至0.3克，或按运动员常见体型范围计15至25克蛋白质；并指出更高剂量（超过40克）尚未被证明能进一步增加合成。它指出，虽然摄入时机会影响合成速率，但随时间推移肌肉量和力量变化的幅度尚不明确，而目前的纵向训练研究提示，运动后立即摄入蛋白质时增幅最大。{2} 2013年的元回归在控制总蛋白质摄入量和其他协变量后，未发现时机的显著效应。{6}",
+    "ISSN立场声明指出，身体活跃的人可以通过天然食物满足每日蛋白质需求，并将补充剂描述为在尽量减少热量摄入的同时确保足够蛋白质质量和数量的一种实用方式。{1}",
+    "荟萃分析的数字是试验的群体平均值，并非对任何个人的预测。"
+   ],
+   "safety": [
+    "PROT-AGE研究组指出，患有严重肾病（估算肾小球滤过率低于30 mL/min/1.73 m²）且未接受透析的老年人不适用其提高摄入量的建议，这些人可能需要限制蛋白质摄入。{8}",
+    "2018年关于肾功能的荟萃分析仅纳入无肾脏疾病的成年人，作者的结论（高蛋白摄入未对肾小球滤过率产生不利影响）是针对健康成年人表述的。{7}",
+    "联合立场文件指出，运动员应被转介给注册营养师以制定个性化营养计划。{2}",
+    "本页不对任何病症作出诊断或治疗，也不为任何人设定蛋白质摄入量。"
+   ],
+   "faq": [
+    {
+     "q": "ISSN立场声明为运动人群给出的蛋白质范围是多少？",
+     "a": "它指出，每日每千克体重1.4至2.0克蛋白质对大多数运动人群增加和维持肌肉量来说是足够的。{1}"
+    },
+    {
+     "q": "ACSM、美国营养与饮食学会和加拿大营养师协会的文件给出的范围是多少？",
+     "a": "它指出，支持代谢适应、修复、重塑和蛋白质周转的膳食蛋白质摄入量一般为每日每千克1.2至2.0克。{2}"
+    },
+    {
+     "q": "EFSA对成年人的蛋白质参考摄入量是多少？",
+     "a": "各年龄段健康成年人的人群参考摄入量为每日每千克体重0.83克。{3}"
+    },
+    {
+     "q": "在49项试验的荟萃分析中，补充蛋白质是否增加了力量训练的收益？",
+     "a": "平均而言，补充蛋白质使一次最大重复力量多增加2.49千克，去脂体重多增加0.30千克；总摄入量超过每日每千克1.62克后，去脂体重没有进一步增加。{4}"
+    },
+    {
+     "q": "在2013年的元回归中，训练前后的蛋白质摄入时机是否有影响？",
+     "a": "在控制总蛋白质摄入量等协变量后，它未发现时机组与对照组在力量或肌肥大方面存在显著差异。{6}"
+    }
+   ],
+   "updated": "更新于2026年11月28日",
+   "credentialsNote": "ASCA一级（力量与体能）和ACE（解剖学与生物力学）。这些是教练持有的资质证书，均不属于营养学资质。两家机构均不为本业务或本文背书。EFSA、ISSN、美国营养与饮食学会、加拿大营养师协会、美国运动医学会及本页引用的其他机构仅作为来源被引用，并不为OnlineFitnessWorldwide或本文背书。",
+   "labels": {
+    "home": "首页",
+    "blog": "博客",
+    "why": "为什么",
+    "how": "怎么做",
+    "dose": "训练量",
+    "sources": "参考来源",
+    "readIn": "其他语言版本",
+    "programs": "查看课程",
+    "whatsapp": "通过WhatsApp咨询",
+    "whatsappText": "你好 Susmit，我读了关于蛋白质与力量训练的文章，想预约咨询",
+    "skip": "跳到正文",
+    "crumb": "蛋白质与力量训练"
+   },
+   "authorLine": "作者：Susmit Jalan，Online Fitness Worldwide 力量与体能教练。"
+  },
+  "ja": {
+   "metaTitle": "たんぱく質と筋トレ：エビデンス | Online Fitness Worldwide",
+   "metaDescription": "たんぱく質とレジスタンストレーニング：ISSN 2017とACSM/AND/DC 2016の記述、EFSAの参照摂取量、筋量と筋力に関するメタ分析。出典付き。",
+   "h1": "たんぱく質と筋力トレーニング：ポジションステートメントとメタ分析が報告していること",
+   "dek": "レジスタンストレーニングと併せたたんぱく質摂取について、2つのスポーツ栄養ポジションステートメント、欧州の参照摂取量、高齢者に関するコンセンサス、4件のメタ分析が報告していること。",
+   "intro": [
+    "欧州食品安全機関（EFSA）は、すべての年齢の健康な成人のたんぱく質の集団参照摂取量を、窒素出納研究に基づき体重1kgあたり1日0.83gと定め、平均必要量を1日0.66g/kgとしています。EFSAは耐容上限量を設定するにはデータが不十分であるとし、欧州の身体活動量が多い健康な成人の一部は混合食から集団参照摂取量の2倍までを日常的に摂取しており、それらの摂取量は安全と考えられると述べています。{3}",
+    "Academy of Nutrition and Dietetics、Dietitians of Canada、米国スポーツ医学会（ACSM）による2016年の共同ポジションペーパーは、代謝適応、修復、リモデリング、たんぱく質代謝回転を支えるために必要な食事性たんぱく質の摂取量は「一般に1日1.2〜2.0g/kgの範囲」であることを現在のデータが示唆しており、トレーニングを強化する短期間やエネルギー摂取を減らす際にはより多い摂取が適応となる場合があると述べています。また、個人を筋力系または持久系アスリートとしてのみ分類し、固定的な1日のたんぱく質目標を与えるべきではないとも述べています。{2}",
+    "国際スポーツ栄養学会（ISSN）の2017年のポジションスタンドは、運動する健康な人のたんぱく質摂取をレビューし、筋量の増加と維持のためには体重1kgあたり1日1.4〜2.0gの総摂取量が「運動するほとんどの人にとって十分」であると述べています。より多い摂取量（1日2.3〜3.1g/kg）は「低エネルギー期間中のレジスタンストレーニング実施者の除脂肪量の保持を最大化するために必要となる可能性がある」とし、1日3.0g/kgを超える摂取がレジスタンストレーニング実施者の身体組成に好ましい影響を与える可能性を示す新しいエビデンスがあると述べています。{1}",
+    "3つの数値は対象が異なります。EFSAの値は健康な成人集団、共同ポジションペーパーはアスリートと活動的な成人、ISSNのスタンドは運動する健康な人を対象としています。{1}{2}{3}"
+   ],
+   "listHeading": "引用したメタ分析とコンセンサス文書が報告していること",
+   "items": [
+    {
+     "name": "レジスタンストレーニング中のたんぱく質補給（49試験）",
+     "why": "健康な成人1,863人（6週間以上のレジスタンストレーニング）を対象とした49件のランダム化試験のメタ分析では、たんぱく質補給により1回最大挙上重量の増加が2.49kg（95% CI 0.64〜4.33）、除脂肪量の増加が0.30kg（95% CI 0.09〜0.52）上回りました。除脂肪量への効果は年齢が上がるほど小さく、レジスタンストレーニング経験者で大きく、総たんぱく質摂取量が1日1.62g/kgを超えると、補給によるトレーニング由来の除脂肪量のさらなる増加は見られませんでした。{4}"
+    },
+    {
+     "name": "1日のたんぱく質摂取量の増加（74試験）",
+     "why": "肥満のない健康な成人を対象とした74件のランダム化試験のメタ分析では、レジスタンス運動を含む研究において、1日のたんぱく質摂取量を増やすと除脂肪体重の増加が大きくなる可能性が示されました（標準化平均差0.22、95% CI 0.14〜0.30、62研究、中等度のエビデンス）。除脂肪体重への効果は、65歳以上では1日1.2〜1.59g/kg、65歳未満では1日1.6g/kg以上で有意でした。著者らは、除脂肪体重と下半身筋力の追加的な増加を小さい、ベンチプレス筋力への効果をわずか、身体機能テストへの効果を限定的、握力への効果を不明確と述べています。{5}"
+    },
+    {
+     "name": "トレーニング前後のたんぱく質摂取タイミング（2013年のメタ回帰）",
+     "why": "ランダム化試験のメタ回帰（筋力：20研究、478人、筋肥大：23研究、525人）では、単純な統合解析で摂取タイミングの筋肥大への小〜中程度の効果が見られ、筋力への有意な効果は見られませんでした。すべての共変量を調整すると、タイミング群と対照群の間に筋力・筋肥大とも有意差はなく、総たんぱく質摂取量が筋肥大の効果量の最も強い予測因子でした。{6}"
+    },
+    {
+     "name": "高たんぱく食と腎機能（28試験）",
+     "why": "腎疾患のない成人1,358人を対象とした28件の試験のメタ分析では、高たんぱく摂取（1日1.5g/kg以上、エネルギーの20%以上、または1日100g以上）と通常または低い摂取を比較しました。介入後の糸球体ろ過量は高たんぱく群でわずかに高く（標準化平均差0.19、著者らは些細と表現）、ろ過量の変化は群間で差がありませんでした。著者らは、組み入れた試験の選択バイアスのリスクが不明確であることを主な限界としています。{7}"
+    },
+    {
+     "name": "65歳以上の成人（PROT-AGEコンセンサス）",
+     "why": "欧州連合老年医学会（EUGMS）が任命したPROT-AGEスタディグループは、65歳以上の人に1日平均少なくとも1.0〜1.2g/kg、運動しているかその他の形で活動的な人には少なくとも1日1.2g/kg、急性または慢性疾患のある高齢者の多くには1日1.2〜1.5g/kgを推奨しています。たんぱく質の質と摂取タイミングについては、具体的な推奨を行うにはエビデンスがまだ不十分であると述べています。{8}"
+    }
+   ],
+   "enoughHeading": "1回あたりの量とタイミングに関するポジションステートメントの記述",
+   "enough": [
+    "ISSNのポジションスタンドは、1回あたりのたんぱく質量に関する推奨はまちまちで、年齢と直近のレジスタンス運動に左右されると述べています。一般的な推奨として体重1kgあたり0.25gの良質なたんぱく質、または20〜40gの絶対量を挙げ、理想的には1日を通じて3〜4時間ごとに均等に配分するとし、最適なタイミングはおそらく個人の耐性の問題であり、運動前・運動後いずれの摂取でも効果が得られるとしています。{1}",
+    "共同ポジションペーパーは、実験室研究では回復初期（運動後0〜2時間）に約10gの必須アミノ酸を含むたんぱく質を摂ると筋たんぱく質合成が最適化されることが示されており、これはアスリートの一般的な体格の範囲で体重1kgあたり0.25〜0.3g、またはたんぱく質15〜25gに相当し、それより多い量（40g超）で合成がさらに高まることはまだ示されていないと述べています。また、摂取タイミングは合成速度に影響するものの、時間経過に伴う筋量と筋力の変化の大きさはそれほど明確ではなく、現在の縦断的トレーニング研究は運動直後のたんぱく質摂取で最も大きな増加を示唆しているとしています。{2} 2013年のメタ回帰では、総たんぱく質摂取量とその他の共変量を調整すると、タイミングの有意な効果は見られませんでした。{6}",
+    "ISSNのポジションスタンドは、身体活動量の多い人は1日のたんぱく質必要量を自然な食品から得ることができると述べ、サプリメントを、エネルギー摂取を抑えつつ十分なたんぱく質の質と量を確保する実用的な方法と説明しています。{1}",
+    "メタ分析の数値は試験の集団平均であり、個人に対する予測ではありません。"
+   ],
+   "safety": [
+    "PROT-AGEスタディグループは、透析を受けていない重度の腎疾患（推算糸球体ろ過量30 mL/min/1.73 m²未満）のある高齢者は、より多い摂取の推奨の例外であり、たんぱく質摂取を制限する必要がある場合があると述べています。{8}",
+    "腎機能に関する2018年のメタ分析は腎疾患のない成人のみを対象としており、著者らは結論（高たんぱく摂取は糸球体ろ過量に悪影響を及ぼさなかった）を健康な成人について述べています。{7}",
+    "共同ポジションペーパーは、個別の栄養計画のためにアスリートを登録栄養士に紹介すべきであると述べています。{2}",
+    "このページはいかなる状態についても診断や治療を行うものではなく、誰に対してもたんぱく質摂取量を定めるものではありません。"
+   ],
+   "faq": [
+    {
+     "q": "ISSNのポジションスタンドは運動する人にどのたんぱく質量の範囲を示していますか？",
+     "a": "筋量の増加と維持のためには、体重1kgあたり1日1.4〜2.0gのたんぱく質が運動するほとんどの人にとって十分であると述べています。{1}"
+    },
+    {
+     "q": "ACSM、Academy of Nutrition and Dietetics、Dietitians of Canadaの文書はどの範囲を示していますか？",
+     "a": "代謝適応、修復、リモデリング、たんぱく質代謝回転を支える食事性たんぱく質の摂取量は、一般に1日1.2〜2.0g/kgの範囲であると述べています。{2}"
+    },
+    {
+     "q": "成人に対するEFSAのたんぱく質参照摂取量はどれくらいですか？",
+     "a": "すべての年齢の健康な成人について、集団参照摂取量は体重1kgあたり1日0.83gです。{3}"
+    },
+    {
+     "q": "49試験のメタ分析で、たんぱく質補給は筋トレの効果を上乗せしましたか？",
+     "a": "平均で、補給により1回最大挙上重量が2.49kg、除脂肪量が0.30kg上乗せされ、総摂取量が1日1.62g/kgを超えると除脂肪量のさらなる増加は見られませんでした。{4}"
+    },
+    {
+     "q": "2013年のメタ回帰で、トレーニング前後の摂取タイミングは影響しましたか？",
+     "a": "総たんぱく質摂取量などの共変量を調整すると、タイミング群と対照群の間に筋力・筋肥大とも有意差は見られませんでした。{6}"
+    }
+   ],
+   "updated": "2026年11月28日更新",
+   "credentialsNote": "ASCA レベル1（ストレングス＆コンディショニング）と ACE（解剖学とバイオメカニクス）。これらはコーチが保有する資格であり、いずれも栄養学の資格ではありません。いずれの団体も本事業および本記事を推奨するものではありません。EFSA、ISSN、Academy of Nutrition and Dietetics、Dietitians of Canada、米国スポーツ医学会、およびこのページで引用したその他の組織は出典として引用しているのみであり、OnlineFitnessWorldwide および本記事を推奨するものではありません。",
+   "labels": {
+    "home": "ホーム",
+    "blog": "ブログ",
+    "why": "なぜ",
+    "how": "やり方",
+    "dose": "回数・量",
+    "sources": "出典",
+    "readIn": "他の言語で読む",
+    "programs": "プログラムを見る",
+    "whatsapp": "WhatsAppで質問する",
+    "whatsappText": "こんにちは Susmit さん、たんぱく質と筋力トレーニングの記事を読み、相談を予約したいです",
+    "skip": "本文へスキップ",
+    "crumb": "たんぱく質と筋力トレーニング"
+   },
+   "authorLine": "執筆：スシュミット・ジャラン（Online Fitness Worldwide ストレングス＆コンディショニングコーチ）"
+  },
+  "gu": {
+   "metaTitle": "પ્રોટીન અને સ્ટ્રેન્થ ટ્રેનિંગ: પુરાવા | Online Fitness Worldwide",
+   "metaDescription": "પ્રોટીન અને રેઝિસ્ટન્સ ટ્રેનિંગ: ISSN 2017 અને ACSM/AND/DC 2016ના શબ્દો, EFSAનું સંદર્ભ સેવન, અને સ્નાયુ તથા તાકાત પર મેટા-એનાલિસિસ. સ્રોત સાથે.",
+   "h1": "પ્રોટીન અને સ્ટ્રેન્થ ટ્રેનિંગ: પોઝિશન સ્ટેટમેન્ટ અને મેટા-એનાલિસિસ શું જણાવે છે",
+   "dek": "રેઝિસ્ટન્સ ટ્રેનિંગ સાથે પ્રોટીન સેવન વિશે બે સ્પોર્ટ્સ ન્યુટ્રિશન પોઝિશન સ્ટેટમેન્ટ, એક યુરોપિયન સંદર્ભ સેવન, વૃદ્ધો પરનું એક સર્વસંમતિ પત્ર અને ચાર મેટા-એનાલિસિસ શું જણાવે છે.",
+   "intro": [
+    "યુરોપિયન ફૂડ સેફ્ટી ઑથોરિટી (EFSA)એ તમામ ઉંમરના સ્વસ્થ પુખ્તો માટે પ્રોટીનનું પોપ્યુલેશન રેફરન્સ ઇનટેક 0.83 ગ્રામ પ્રતિ કિલો શરીર-વજન પ્રતિ દિવસ નક્કી કર્યું છે, જે નાઇટ્રોજન બેલેન્સ અભ્યાસોમાંથી મેળવાયું છે; સરેરાશ જરૂરિયાત 0.66 ગ્રામ/કિલો પ્રતિ દિવસ છે. EFSAને ટોલરેબલ અપર ઇનટેક લેવલ નક્કી કરવા માટે ડેટા અપૂરતો લાગ્યો, અને તે જણાવે છે કે યુરોપમાં કેટલાક શારીરિક રીતે સક્રિય અને સ્વસ્થ પુખ્તો મિશ્ર આહારમાંથી નિયમિત રીતે પોપ્યુલેશન રેફરન્સ ઇનટેકના બમણા સુધીનું સેવન કરે છે અને તેને સલામત ગણવામાં આવે છે.{3}",
+    "Academy of Nutrition and Dietetics, Dietitians of Canada અને અમેરિકન કૉલેજ ઑફ સ્પોર્ટ્સ મેડિસિન (ACSM)ના 2016ના સંયુક્ત પોઝિશન પેપર મુજબ વર્તમાન ડેટા સૂચવે છે કે મેટાબોલિક અનુકૂલન, મરામત, રીમોડલિંગ અને પ્રોટીન ટર્નઓવર માટે જરૂરી આહાર પ્રોટીન સેવન \"સામાન્ય રીતે 1.2થી 2.0 ગ્રામ/કિલો/દિવસ વચ્ચે હોય છે\", અને તીવ્ર ટ્રેનિંગના ટૂંકા ગાળામાં અથવા ઊર્જા સેવન ઘટાડતી વખતે વધુ સેવન સૂચવાઈ શકે છે. પેપર એમ પણ જણાવે છે કે વ્યક્તિઓને હવે ફક્ત સ્ટ્રેન્થ કે એન્ડ્યુરન્સ એથ્લીટ તરીકે વર્ગીકૃત કરીને સ્થિર દૈનિક પ્રોટીન લક્ષ્ય ન આપવા જોઈએ.{2}",
+    "ઇન્ટરનેશનલ સોસાયટી ઑફ સ્પોર્ટ્સ ન્યુટ્રિશન (ISSN)નું 2017નું પોઝિશન સ્ટેન્ડ, જે કસરત કરતા સ્વસ્થ લોકોમાં પ્રોટીન સેવનની સમીક્ષા કરે છે, જણાવે છે કે સ્નાયુ બનાવવા અને જાળવવા માટે 1.4થી 2.0 ગ્રામ પ્રોટીન પ્રતિ કિલો શરીર-વજન પ્રતિ દિવસનું કુલ દૈનિક સેવન \"કસરત કરતા મોટાભાગના લોકો માટે પૂરતું છે\". તે મુજબ વધુ સેવન (2.3થી 3.1 ગ્રામ/કિલો પ્રતિ દિવસ) \"ઓછી કૅલરીના ગાળામાં રેઝિસ્ટન્સ-પ્રશિક્ષિત લોકોમાં લીન બૉડી માસને મહત્તમ જાળવવા માટે જરૂરી હોઈ શકે છે\", અને નવા પુરાવા છે કે 3.0 ગ્રામ/કિલો પ્રતિ દિવસથી વધુ સેવન રેઝિસ્ટન્સ-પ્રશિક્ષિત લોકોમાં શરીર-રચના પર સકારાત્મક અસર કરી શકે છે.{1}",
+    "ત્રણેય આંકડા જુદા જુદા જૂથો માટે છે: EFSAનું મૂલ્ય સ્વસ્થ પુખ્ત વસ્તી માટે છે, સંયુક્ત પોઝિશન પેપર એથ્લીટો અને સક્રિય પુખ્તો માટે છે, અને ISSN સ્ટેન્ડ કસરત કરતા સ્વસ્થ લોકો માટે છે.{1}{2}{3}"
+   ],
+   "listHeading": "ઉદ્ધૃત મેટા-એનાલિસિસ અને સર્વસંમતિ પત્રો શું જણાવે છે",
+   "items": [
+    {
+     "name": "રેઝિસ્ટન્સ ટ્રેનિંગ દરમિયાન પ્રોટીન સપ્લિમેન્ટ (49 ટ્રાયલ)",
+     "why": "1,863 સ્વસ્થ પુખ્તો (ઓછામાં ઓછી 6 અઠવાડિયાની રેઝિસ્ટન્સ ટ્રેનિંગ) ધરાવતા 49 રેન્ડમાઇઝ્ડ ટ્રાયલના એક મેટા-એનાલિસિસમાં પ્રોટીન સપ્લિમેન્ટથી વન-રેપિટિશન-મેક્સિમમ તાકાતમાં વધારો 2.49 કિલો (95% CI 0.64થી 4.33) અને ફેટ-ફ્રી માસમાં 0.30 કિલો (95% CI 0.09થી 0.52) વધુ રહ્યો. ફેટ-ફ્રી માસ પરની અસર ઉંમર વધવા સાથે ઓછી અને રેઝિસ્ટન્સ-પ્રશિક્ષિત લોકોમાં વધુ હતી, અને 1.62 ગ્રામ/કિલો પ્રતિ દિવસના કુલ પ્રોટીન સેવનથી આગળ સપ્લિમેન્ટથી ટ્રેનિંગને કારણે ફેટ-ફ્રી માસમાં કોઈ વધારાનો વધારો થયો નહીં.{4}"
+    },
+    {
+     "name": "વધુ દૈનિક પ્રોટીન સેવન (74 ટ્રાયલ)",
+     "why": "સ્વસ્થ, બિન-મેદસ્વી પુખ્તોમાં 74 રેન્ડમાઇઝ્ડ ટ્રાયલના એક મેટા-એનાલિસિસમાં જણાયું કે રેઝિસ્ટન્સ એક્સરસાઇઝ ધરાવતા અભ્યાસોમાં દૈનિક પ્રોટીન સેવન વધારવાથી લીન બૉડી માસમાં વધારો વધુ થઈ શકે છે (સ્ટાન્ડર્ડાઇઝ્ડ મીન ડિફરન્સ 0.22, 95% CI 0.14થી 0.30; 62 અભ્યાસ; મધ્યમ સ્તરના પુરાવા). લીન બૉડી માસ પરની અસર 65 વર્ષ કે વધુ ઉંમરના લોકોમાં 1.2થી 1.59 ગ્રામ/કિલો પ્રતિ દિવસે અને 65થી ઓછી ઉંમરના લોકોમાં 1.6 ગ્રામ/કિલો પ્રતિ દિવસ કે વધુ પર આંકડાકીય રીતે નોંધપાત્ર હતી. લેખકો લીન બૉડી માસ અને નીચલા શરીરની તાકાતમાં વધારાના વધારાને નાનો, બેન્ચ પ્રેસ તાકાત પરની અસરને હળવી, શારીરિક કાર્ય પરીક્ષણો પર નજીવી અને ગ્રિપ તાકાત પર અસ્પષ્ટ ગણાવે છે.{5}"
+    },
+    {
+     "name": "ટ્રેનિંગ સેશનની આસપાસ પ્રોટીનનો સમય (2013 મેટા-રિગ્રેશન)",
+     "why": "રેન્ડમાઇઝ્ડ ટ્રાયલના એક મેટા-રિગ્રેશન (તાકાત: 20 અભ્યાસ, 478 સહભાગી; હાઇપરટ્રોફી: 23 અભ્યાસ, 525 સહભાગી)માં સાદા પૂલ્ડ વિશ્લેષણમાં પ્રોટીન ટાઇમિંગની હાઇપરટ્રોફી પર નાનીથી મધ્યમ અસર અને તાકાત પર કોઈ નોંધપાત્ર અસર ન મળી. તમામ કોવેરિએટ નિયંત્રિત કર્યા પછી તાકાત કે હાઇપરટ્રોફીમાં ટાઇમિંગ અને કંટ્રોલ જૂથો વચ્ચે કોઈ નોંધપાત્ર તફાવત નહોતો, અને કુલ પ્રોટીન સેવન હાઇપરટ્રોફીના અસર-કદનો સૌથી મજબૂત પ્રેડિક્ટર હતો.{6}"
+    },
+    {
+     "name": "ઉચ્ચ-પ્રોટીન આહાર અને કિડનીનું કાર્ય (28 ટ્રાયલ)",
+     "why": "કિડની રોગ વિનાના 1,358 પુખ્તો ધરાવતા 28 ટ્રાયલના એક મેટા-એનાલિસિસે ઉચ્ચ પ્રોટીન સેવન (ઓછામાં ઓછું 1.5 ગ્રામ/કિલો પ્રતિ દિવસ, ઊર્જાના 20%, અથવા 100 ગ્રામ પ્રતિ દિવસ)ની સરખામણી સામાન્ય કે ઓછા સેવન સાથે કરી. હસ્તક્ષેપ પછી ગ્લોમેરુલર ફિલ્ટ્રેશન રેટ ઉચ્ચ પ્રોટીન સાથે થોડો વધુ હતો (સ્ટાન્ડર્ડાઇઝ્ડ મીન ડિફરન્સ 0.19, જેને લેખકો નગણ્ય ગણાવે છે), અને ફિલ્ટ્રેશન રેટમાં ફેરફાર જૂથો વચ્ચે અલગ નહોતો. લેખકો સમાવિષ્ટ ટ્રાયલમાં સિલેક્શન બાયસના અસ્પષ્ટ જોખમને મુખ્ય મર્યાદા ગણાવે છે.{7}"
+    },
+    {
+     "name": "65થી વધુ ઉંમરના પુખ્તો (PROT-AGE સર્વસંમતિ)",
+     "why": "યુરોપિયન યુનિયન જેરિયાટ્રિક મેડિસિન સોસાયટી (EUGMS) દ્વારા નિયુક્ત PROT-AGE સ્ટડી ગ્રુપ 65થી વધુ ઉંમરના લોકો માટે ઓછામાં ઓછું 1.0થી 1.2 ગ્રામ/કિલો પ્રતિ દિવસનું સરેરાશ દૈનિક સેવન, કસરત કરતા કે અન્ય રીતે સક્રિય લોકો માટે ઓછામાં ઓછું 1.2 ગ્રામ/કિલો પ્રતિ દિવસ, અને તીવ્ર કે લાંબા ગાળાના રોગ ધરાવતા મોટાભાગના વૃદ્ધો માટે 1.2થી 1.5 ગ્રામ/કિલો પ્રતિ દિવસની ભલામણ કરે છે. તે મુજબ પ્રોટીનની ગુણવત્તા અને સેવનના સમય પરના પુરાવા હજુ ચોક્કસ ભલામણો માટે પૂરતા નથી.{8}"
+    }
+   ],
+   "enoughHeading": "પ્રતિ સર્વિંગ માત્રા અને સમય વિશે પોઝિશન સ્ટેટમેન્ટના શબ્દો",
+   "enough": [
+    "ISSN પોઝિશન સ્ટેન્ડ જણાવે છે કે પ્રતિ સર્વિંગ પ્રોટીન વિશેની ભલામણો મિશ્ર છે અને ઉંમર તથા તાજેતરની રેઝિસ્ટન્સ એક્સરસાઇઝ પર આધાર રાખે છે. તે સામાન્ય ભલામણ તરીકે 0.25 ગ્રામ ઉચ્ચ-ગુણવત્તાનું પ્રોટીન પ્રતિ કિલો શરીર-વજન, અથવા 20થી 40 ગ્રામની નિશ્ચિત માત્રા આપે છે, જે આદર્શ રીતે દિવસ દરમિયાન દર 3થી 4 કલાકે સરખી વહેંચાયેલી હોય, અને શ્રેષ્ઠ સમયને સંભવતઃ વ્યક્તિગત સહનશીલતાનો વિષય ગણાવે છે, કારણ કે લાભ વર્કઆઉટ પહેલાં કે પછીના સેવનથી મળે છે.{1}",
+    "સંયુક્ત પોઝિશન પેપર જણાવે છે કે પ્રયોગશાળા અભ્યાસો દર્શાવે છે કે શરૂઆતના રિકવરી તબક્કામાં (કસરત પછી 0થી 2 કલાક) લગભગ 10 ગ્રામ આવશ્યક એમિનો એસિડ આપતા પ્રોટીનથી મસલ પ્રોટીન સિન્થેસિસ શ્રેષ્ઠ થાય છે, જેને તે એથ્લીટોના સામાન્ય શરીર-કદના દાયરામાં 0.25થી 0.3 ગ્રામ/કિલો શરીર-વજન અથવા 15થી 25 ગ્રામ પ્રોટીન તરીકે રજૂ કરે છે, અને વધુ માત્રા (40 ગ્રામથી વધુ)થી સિન્થેસિસ વધુ વધે છે એવું હજુ દર્શાવાયું નથી. તે જણાવે છે કે પ્રોટીનનો સમય સિન્થેસિસ દરને અસર કરે છે, પરંતુ સમય જતાં માસ અને તાકાતમાં ફેરફારનું પ્રમાણ ઓછું સ્પષ્ટ છે, અને લૉન્ગિટ્યુડિનલ ટ્રેનિંગ અભ્યાસો હાલમાં કસરત પછી તરત પ્રોટીન સાથે સૌથી વધુ વધારો સૂચવે છે.{2} 2013ના મેટા-રિગ્રેશનમાં કુલ પ્રોટીન સેવન અને અન્ય કોવેરિએટ નિયંત્રિત કર્યા પછી સમયની કોઈ નોંધપાત્ર અસર ન મળી.{6}",
+    "ISSN પોઝિશન સ્ટેન્ડ જણાવે છે કે શારીરિક રીતે સક્રિય લોકો પોતાની દૈનિક પ્રોટીન જરૂરિયાત આખા ખાદ્ય પદાર્થોમાંથી મેળવી શકે છે, અને સપ્લિમેન્ટને ઓછી કૅલરી સાથે પૂરતી પ્રોટીન ગુણવત્તા અને માત્રા સુનિશ્ચિત કરવાનો એક વ્યવહારુ માર્ગ ગણાવે છે.{1}",
+    "મેટા-એનાલિસિસના આંકડા ટ્રાયલના જૂથ-સરેરાશ છે, કોઈ વ્યક્તિ માટેની આગાહી નથી."
+   ],
+   "safety": [
+    "PROT-AGE સ્ટડી ગ્રુપ જણાવે છે કે ગંભીર કિડની રોગ (અંદાજિત GFR 30 mL/min/1.73 m²થી ઓછો) ધરાવતા અને ડાયાલિસિસ પર ન હોય તેવા વૃદ્ધો તેની વધુ સેવનની ભલામણોનો અપવાદ છે, અને આવા લોકોને પ્રોટીન સેવન મર્યાદિત કરવાની જરૂર પડી શકે છે.{8}",
+    "કિડની કાર્ય પરના 2018ના મેટા-એનાલિસિસમાં ફક્ત કિડની રોગ વિનાના પુખ્તો સામેલ હતા, અને તેના લેખકો પોતાનો નિષ્કર્ષ (ઉચ્ચ પ્રોટીન સેવનથી ગ્લોમેરુલર ફિલ્ટ્રેશન રેટ પર પ્રતિકૂળ અસર થઈ નહીં) સ્વસ્થ પુખ્તો માટે જણાવે છે.{7}",
+    "સંયુક્ત પોઝિશન પેપર જણાવે છે કે એથ્લીટોને વ્યક્તિગત પોષણ યોજના માટે રજિસ્ટર્ડ ડાયટિશિયન ન્યુટ્રિશનિસ્ટ પાસે મોકલવા જોઈએ.{2}",
+    "આ પેજ કોઈ સ્થિતિનું નિદાન કે સારવાર કરતું નથી, અને કોઈના માટે પ્રોટીન સેવન નક્કી કરતું નથી."
+   ],
+   "faq": [
+    {
+     "q": "ISSN પોઝિશન સ્ટેન્ડ કસરત કરતા લોકો માટે પ્રોટીનનો કયો દાયરો આપે છે?",
+     "a": "તે જણાવે છે કે સ્નાયુ બનાવવા અને જાળવવા માટે 1.4થી 2.0 ગ્રામ પ્રોટીન પ્રતિ કિલો શરીર-વજન પ્રતિ દિવસ કસરત કરતા મોટાભાગના લોકો માટે પૂરતું છે.{1}"
+    },
+    {
+     "q": "ACSM, Academy of Nutrition and Dietetics અને Dietitians of Canadaનું પેપર કયો દાયરો આપે છે?",
+     "a": "તે જણાવે છે કે મેટાબોલિક અનુકૂલન, મરામત, રીમોડલિંગ અને પ્રોટીન ટર્નઓવર માટે આહાર પ્રોટીન સેવન સામાન્ય રીતે 1.2થી 2.0 ગ્રામ/કિલો/દિવસ વચ્ચે હોય છે.{2}"
+    },
+    {
+     "q": "પુખ્તો માટે EFSAનું પ્રોટીન સંદર્ભ સેવન શું છે?",
+     "a": "તમામ ઉંમરના સ્વસ્થ પુખ્તો માટે 0.83 ગ્રામ પ્રતિ કિલો શરીર-વજન પ્રતિ દિવસનું પોપ્યુલેશન રેફરન્સ ઇનટેક.{3}"
+    },
+    {
+     "q": "49 ટ્રાયલવાળા મેટા-એનાલિસિસમાં શું પ્રોટીન સપ્લિમેન્ટથી સ્ટ્રેન્થ ટ્રેનિંગના વધારામાં ઉમેરો થયો?",
+     "a": "સરેરાશ, સપ્લિમેન્ટથી વન-રેપિટિશન-મેક્સિમમ તાકાતમાં 2.49 કિલો અને ફેટ-ફ્રી માસમાં 0.30 કિલોનો વધારાનો વધારો થયો, અને 1.62 ગ્રામ/કિલો પ્રતિ દિવસના કુલ સેવનથી આગળ ફેટ-ફ્રી માસમાં કોઈ વધારાનો વધારો થયો નહીં.{4}"
+    },
+    {
+     "q": "2013ના મેટા-રિગ્રેશનમાં શું ટ્રેનિંગની આસપાસ પ્રોટીનના સમયથી ફરક પડ્યો?",
+     "a": "કુલ પ્રોટીન સેવન જેવા કોવેરિએટ નિયંત્રિત કર્યા પછી તેને તાકાત કે હાઇપરટ્રોફીમાં ટાઇમિંગ અને કંટ્રોલ જૂથો વચ્ચે કોઈ નોંધપાત્ર તફાવત ન મળ્યો.{6}"
+    }
+   ],
+   "updated": "અપડેટ 28 નવેમ્બર 2026",
+   "credentialsNote": "ASCA લેવલ 1 (સ્ટ્રેન્થ અને કન્ડિશનિંગ) અને ACE (એનાટોમી અને બાયોમિકેનિક્સ). આ કોચ પાસેના ક્રેડેન્શિયલ છે; આમાંથી કોઈ ડાયટેટિક્સની લાયકાત નથી. આમાંથી કોઈ સંસ્થા આ વ્યવસાય કે આ લેખને સમર્થન આપતી નથી. EFSA, ISSN, Academy of Nutrition and Dietetics, Dietitians of Canada, અમેરિકન કૉલેજ ઑફ સ્પોર્ટ્સ મેડિસિન અને આ પેજ પર ઉદ્ધૃત અન્ય સંસ્થાઓ ફક્ત સ્રોત તરીકે ઉદ્ધૃત છે અને OnlineFitnessWorldwide કે આ લેખને સમર્થન આપતી નથી.",
+   "labels": {
+    "home": "હોમ",
+    "blog": "બ્લોગ",
+    "why": "શા માટે",
+    "how": "કેવી રીતે",
+    "dose": "ડોઝ",
+    "sources": "સ્રોતો",
+    "readIn": "આ ભાષામાં વાંચો",
+    "programs": "પ્રોગ્રામ જુઓ",
+    "whatsapp": "WhatsApp પર પૂછો",
+    "whatsappText": "નમસ્તે સુસ્મિત, મેં પ્રોટીન અને સ્ટ્રેન્થ ટ્રેનિંગ પરનો લેખ વાંચ્યો અને કન્સલ્ટેશન બુક કરવું છે",
+    "skip": "સામગ્રી પર જાઓ",
+    "crumb": "પ્રોટીન અને સ્ટ્રેન્થ ટ્રેનિંગ"
+   },
+   "authorLine": "લેખક: સુસ્મિત જાલાન, સ્ટ્રેન્થ એન્ડ કન્ડિશનિંગ કોચ, Online Fitness Worldwide."
+  }
+ },
+ "format": "evidence"
+}
