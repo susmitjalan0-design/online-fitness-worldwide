@@ -1,0 +1,764 @@
+{
+ "slug": "sarcopenia-in-women-and-resistance-training",
+ "published": "2026-11-30",
+ "modified": "2026-11-30",
+ "about": "Sarcopenia (age-related loss of muscle strength and mass) in women over 50 and 60: EWGSOP2 and AWGS 2019 definitions, prevalence and resistance training trials",
+ "sources": [
+  {
+   "cite": "Bull FC, Al-Ansari SS, Biddle S, et al. World Health Organization 2020 guidelines on physical activity and sedentary behaviour. Br J Sports Med. 2020;54(24):1451–1462.",
+   "url": "https://doi.org/10.1136/bjsports-2020-102955"
+  },
+  {
+   "cite": "Cruz-Jentoft AJ, Bahat G, Bauer J, et al. Sarcopenia: revised European consensus on definition and diagnosis. Age Ageing. 2019;48(1):16–31.",
+   "url": "https://doi.org/10.1093/ageing/afy169"
+  },
+  {
+   "cite": "Chen LK, Woo J, Assantachai P, et al. Asian Working Group for Sarcopenia: 2019 consensus update on sarcopenia diagnosis and treatment. J Am Med Dir Assoc. 2020;21(3):300–307.e2.",
+   "url": "https://doi.org/10.1016/j.jamda.2019.12.012"
+  },
+  {
+   "cite": "Petermann-Rocha F, Balntzi V, Gray SR, et al. Global prevalence of sarcopenia and severe sarcopenia: a systematic review and meta-analysis. J Cachexia Sarcopenia Muscle. 2022;13(1):86–99.",
+   "url": "https://doi.org/10.1002/jcsm.12783"
+  },
+  {
+   "cite": "Mitchell WK, Williams J, Atherton P, Larvin M, Lund J, Narici M. Sarcopenia, dynapenia, and the impact of advancing age on human skeletal muscle size and strength; a quantitative review. Front Physiol. 2012;3:260.",
+   "url": "https://doi.org/10.3389/fphys.2012.00260"
+  },
+  {
+   "cite": "Dent E, Morley JE, Cruz-Jentoft AJ, et al. International Clinical Practice Guidelines for Sarcopenia (ICFSR): screening, diagnosis and management. J Nutr Health Aging. 2018;22(10):1148–1161.",
+   "url": "https://doi.org/10.1007/s12603-018-1139-9"
+  },
+  {
+   "cite": "Zhou Y, Wen K, Zhang X, Sun Y. Effects of resistance training on muscle mass, strength, and physical function in older women with sarcopenia: a systematic review and meta-analysis. Front Public Health. 2025;13:1735899.",
+   "url": "https://doi.org/10.3389/fpubh.2025.1735899"
+  },
+  {
+   "cite": "Liao CD, Tsauo JY, Huang SW, Ku JW, Hsiao DJ, Liou TH. Effects of elastic band exercise on lean mass and physical capacity in older women with sarcopenic obesity: a randomized controlled trial. Sci Rep. 2018;8(1):2317.",
+   "url": "https://doi.org/10.1038/s41598-018-20677-7"
+  }
+ ],
+ "seeAlso": [
+  "strength-training-for-women-over-50-and-60",
+  "best-strength-exercises-for-over-60s",
+  "protein-and-strength-training",
+  "best-exercises-for-grip-strength"
+ ],
+ "ctaMid": true,
+ "copy": {
+  "en": {
+   "metaTitle": "Sarcopenia (muscle loss with age) in women: the evidence",
+   "metaDescription": "Sarcopenia in women over 50 and 60: EWGSOP2 and AWGS 2019 cut-offs, how common it is, and what resistance training trials in older women report.",
+   "h1": "Sarcopenia (muscle loss with age) in women: what the definitions and studies report",
+   "dek": "How the European (EWGSOP2) and Asian (AWGS 2019) working groups define sarcopenia, the cut-off points they give for women, how common it is, and what trials of resistance training in older women with sarcopenia measured.",
+   "intro": [
+    "This page reports what named sources state about sarcopenia, the loss of muscle strength and mass with age, and what studies of resistance training in older women with sarcopenia measured. The group studied is given beside each result, because some sources cover women and men together and some cover only women. Separate pages cover strength training for women over 50 and 60, over-60s in general, protein and grip strength.",
+    "The European Working Group on Sarcopenia in Older People (EWGSOP2, Cruz-Jentoft and colleagues, Age and Ageing, 2019) states: \"Sarcopenia is a progressive and generalised skeletal muscle disorder that is associated with increased likelihood of adverse outcomes including falls, fractures, physical disability and mortality.\" It states that sarcopenia is probable when low muscle strength is detected, that the diagnosis is confirmed by low muscle quantity or quality, and that sarcopenia is considered severe when low physical performance is also present.{2}"
+   ],
+   "sections": [
+    {
+     "heading": "The cut-off points for women: EWGSOP2 and AWGS 2019",
+     "paras": [
+      "EWGSOP2 gives these cut-off points for women: grip strength below 16 kg (men below 27 kg); chair stand test longer than 15 seconds for five rises (same for men); appendicular skeletal muscle mass below 15 kg, or below 5.5 kg/m² when adjusted for height (men below 20 kg and 7.0 kg/m²). For low physical performance it gives gait speed of 0.8 m/s or less, a Short Physical Performance Battery score of 8 points or less, a Timed Up and Go of 20 seconds or more, or not completing a 400 m walk or taking 6 minutes or more. The group states that its recommendations focus on European populations and that, because gait speed and strength depend on stature, regional normative populations should be used when available.{2}",
+      "The Asian Working Group for Sarcopenia 2019 update (Chen and colleagues, Journal of the American Medical Directors Association, 2020) defines low muscle strength as grip strength below 18 kg for women (below 28 kg for men). Its criteria for low physical performance are a 6 m walk slower than 1.0 m/s, a Short Physical Performance Battery score of 9 or less, or a five-time chair stand test of 12 seconds or more. Height-adjusted muscle mass cut-offs for women are below 5.4 kg/m² by dual-energy X-ray absorptiometry and below 5.7 kg/m² by bioimpedance (men below 7.0 kg/m² for both). For screening it lists calf circumference below 33 cm in women (below 34 cm in men), a SARC-F score of 4 or more, or a SARC-CalF score of 11 or more, and it introduces \"possible sarcopenia\" (low muscle strength or low physical performance only) for primary care and community settings.{3}"
+     ]
+    },
+    {
+     "heading": "How common sarcopenia is, and how fast muscle is lost",
+     "paras": [
+      "A 2022 meta-analysis (Petermann-Rocha and colleagues, Journal of Cachexia, Sarcopenia and Muscle) included 151 studies (692,056 people, mean age 68.5 years). Depending on the definition and cut-off points used, the prevalence of sarcopenia ranged from 10% to 27% (the same range in people aged 60 and over, and 8% to 36% in people under 60); severe sarcopenia ranged from 2% to 9%. Using EWGSOP2, prevalence was higher in men than in women (11% versus 2%); using the International Working Group on Sarcopenia definition, it was higher in women (17% versus 12%). The authors state that prevalence \"varied considerably according to the classification and cut-off point used\".{4}",
+      "A 2012 quantitative review (Mitchell and colleagues, Frontiers in Physiology) reports that longitudinal studies show that at age 75, muscle mass is lost at 0.64% to 0.70% a year in women and 0.80% to 0.98% a year in men, and strength at 2.5% to 3% a year in women and 3% to 4% a year in men. Studies that measured both in the same people reported that strength was lost 2 to 5 times faster than mass. The authors state that loss of strength is a more consistent risk for disability and death than loss of muscle mass.{5}"
+     ]
+    },
+    {
+     "heading": "Resistance training in older women with sarcopenia",
+     "paras": [
+      "A meta-analysis of 12 randomised trials (Zhou and colleagues, Frontiers in Public Health, 2025) included 518 women aged 60 and older with sarcopenia (mean age 72.4 years), from China (5 trials), Japan (4), Spain, Korea and Brazil, comparing resistance training with usual care, health education or no intervention. Resistance training improved grip strength (SMD 0.43, 95% CI 0.11 to 0.74), gait speed (SMD 0.37, 0.09 to 0.64), knee extension strength (SMD 0.85, 0.37 to 1.33), Timed Up and Go (SMD −0.68, −0.95 to −0.41) and the 30-second chair stand (SMD 0.52, 0.19 to 0.86). It did not significantly change the skeletal muscle mass index (6 studies, SMD 0.13, 95% CI −0.13 to 0.38). Certainty of evidence was rated moderate for all outcomes. Three trials reported adverse events, all described as mild.{7}",
+      "In one of the included trials (Liao and colleagues, Scientific Reports, 2018), 56 women in Taiwan with sarcopenic obesity (mean age 67.3 ± 5.1 years) were randomised to 12 weeks of elastic band resistance training (3 supervised sessions a week, at an effort rated \"somewhat hard\") or no exercise. Compared with the control group, total skeletal muscle mass was 0.70 kg higher at 3 months (95% CI 0.12 to 1.28) and 0.72 kg higher at 9 months (95% CI 0.21 to 1.23); muscle quality and physical capacity results were similar in direction.{8}"
+     ]
+    }
+   ],
+   "listHeading": "Exercise types used in the studies of older women with sarcopenia",
+   "items": [
+    {
+     "name": "Resistance training programmes (12 randomised trials)",
+     "why": "The interventions pooled in the 2025 meta-analysis of women aged 60 and older with sarcopenia, compared with usual care, health education or no intervention.{7}"
+    },
+    {
+     "name": "Elastic band resistance training (Liao 2018)",
+     "why": "12 weeks, 3 supervised sessions a week, seated chest press, seated row and seated shoulder press, then knee extension, knee flexion, hip flexion and hip extension, in women with sarcopenic obesity.{8}"
+    }
+   ],
+   "enoughHeading": "Who was studied and the limits",
+   "enough": [
+    "The EWGSOP2 and AWGS 2019 cut-off points differ, and the prevalence meta-analysis found that the share of people classed as having sarcopenia depends on which definition and cut-off points are used; it included women and men.{2}{3}{4}",
+    "The Mitchell review pools studies of women and men; its yearly rates refer to people aged 75 in longitudinal studies.{5}",
+    "The Zhou meta-analysis included only women aged 60 and older with sarcopenia, in 12 trials with 518 participants in total; it found no significant change in the skeletal muscle mass index. The Liao trial enrolled 56 women with sarcopenic obesity and measured lean mass, not a sarcopenia diagnosis.{7}{8}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "What the ICFSR guidelines and WHO 2020 state",
+     "paras": [
+      "The International Clinical Practice Guidelines for Sarcopenia (ICFSR; Dent and colleagues, Journal of Nutrition, Health and Aging, 2018) state: \"In patients with sarcopenia, prescription of resistance-based training can be effective to improve muscle strength, skeletal muscle mass and physical function\" (strong recommendation, moderate certainty of evidence). They conditionally recommend that clinicians consider protein supplementation or a protein-rich diet for older adults with sarcopenia (low certainty), and give no recommendation for vitamin D supplementation or anabolic hormones.{6}",
+      "The WHO 2020 guidelines state for adults: \"Adults should also do muscle-strengthening activities at moderate or greater intensity that involve all major muscle groups on 2 or more days a week, as these provide additional health benefits.\" For adults aged 65 and older they add: \"As part of their weekly physical activity, older adults should do varied multicomponent physical activity that emphasises functional balance and strength training at moderate or greater intensity on 3 or more days a week, to enhance functional capacity and to prevent falls.\" The wording is the same for women and men.{1}"
+     ]
+    }
+   ],
+   "safety": [
+    "The ICFSR guidelines state: \"Older adults aged 65 years and older should be screened for sarcopenia annually, or after the occurrence of major health events\" and \"Individuals screened as positive for sarcopenia should be referred for further assessment to confirm the presence of the disease\" (both conditional recommendations).{6}",
+    "The WHO 2020 guidelines state: \"Adults with chronic conditions may wish to consult with a physical activity specialist or healthcare professional for advice on the types and amounts of activity appropriate for their individual needs, abilities, functional limitations/complications, medications and overall treatment plan.\"{1}"
+   ],
+   "faq": [
+    {
+     "q": "What is sarcopenia?",
+     "a": "EWGSOP2 defines sarcopenia as a progressive and generalised skeletal muscle disorder associated with increased likelihood of falls, fractures, physical disability and mortality. Low muscle strength makes it probable; low muscle quantity or quality confirms it.{2}"
+    },
+    {
+     "q": "What grip strength counts as low for women?",
+     "a": "EWGSOP2 gives below 16 kg for women (below 27 kg for men). The Asian Working Group for Sarcopenia 2019 gives below 18 kg for women (below 28 kg for men).{2}{3}"
+    },
+    {
+     "q": "How common is sarcopenia?",
+     "a": "A 2022 meta-analysis of 151 studies found prevalence between 10% and 27% depending on the definition and cut-off points; with EWGSOP2 it was 2% in women and 11% in men.{4}"
+    },
+    {
+     "q": "What did resistance training trials in older women with sarcopenia find?",
+     "a": "A 2025 meta-analysis of 12 trials in 518 women aged 60 and older with sarcopenia found improvements in grip strength, gait speed, knee extension strength, Timed Up and Go and chair stand, and no significant change in the skeletal muscle mass index.{7}"
+    },
+    {
+     "q": "What do the ICFSR guidelines state about treatment?",
+     "a": "They give a strong recommendation that resistance-based training can be effective to improve muscle strength, muscle mass and physical function in people with sarcopenia, and a conditional recommendation for protein supplementation or a protein-rich diet.{6}"
+    }
+   ],
+   "updated": "Updated 30 November 2026",
+   "credentialsNote": "ASCA Level 1 (strength and conditioning) and ACE (anatomy and biomechanics). These are credentials held by the coach; neither is a medical or physiotherapy qualification. Neither body endorses this business or this article. EWGSOP, AWGS, ICFSR, WHO and the other organisations and journals cited on this page are cited only as sources and do not endorse OnlineFitnessWorldwide or this article.",
+   "labels": {
+    "home": "Home",
+    "blog": "Blog",
+    "why": "Why",
+    "how": "How",
+    "dose": "Dose",
+    "sources": "Sources",
+    "readIn": "Read this in",
+    "programs": "See the programs",
+    "whatsapp": "Ask on WhatsApp",
+    "whatsappText": "Hi Susmit, I read the article on sarcopenia in women and want to book a consultation",
+    "skip": "Skip to content",
+    "crumb": "Sarcopenia in women"
+   },
+   "authorLine": "By Susmit Jalan, strength and conditioning coach at Online Fitness Worldwide."
+  },
+  "ar": {
+   "metaTitle": "الساركوبينيا (فقدان العضلات مع التقدم في العمر) لدى النساء: الأدلة",
+   "metaDescription": "الساركوبينيا لدى النساء فوق 50 و60 عامًا: حدود EWGSOP2 وAWGS 2019، ومدى شيوعها، وما تفيد به تجارب تمارين المقاومة لدى النساء الأكبر سنًا.",
+   "h1": "الساركوبينيا (فقدان العضلات مع التقدم في العمر) لدى النساء: ما تفيد به التعريفات والدراسات",
+   "dek": "كيف تعرّف مجموعتا العمل الأوروبية (EWGSOP2) والآسيوية (AWGS 2019) الساركوبينيا، والحدود الفاصلة التي تحددانها للنساء، ومدى شيوعها، وما قاسته تجارب تمارين المقاومة لدى النساء الأكبر سنًا المصابات بالساركوبينيا.",
+   "intro": [
+    "تعرض هذه الصفحة ما تذكره مصادر مسمّاة عن الساركوبينيا، أي فقدان قوة العضلات وكتلتها مع التقدم في العمر، وما قاسته دراسات تمارين المقاومة لدى النساء الأكبر سنًا المصابات بالساركوبينيا. تُذكر المجموعة المدروسة بجانب كل نتيجة، لأن بعض المصادر تشمل النساء والرجال معًا وبعضها النساء فقط. وتتناول صفحات منفصلة تمارين القوة للنساء فوق 50 و60 عامًا، وما بعد سن 60 عمومًا، والبروتين، وقوة القبضة.",
+    "تذكر مجموعة العمل الأوروبية المعنية بالساركوبينيا لدى كبار السن (EWGSOP2، كروز-جنتوفت وزملاؤه، Age and Ageing، 2019): \"الساركوبينيا اضطراب تدريجي ومعمم في العضلات الهيكلية يرتبط بزيادة احتمال حدوث نتائج سلبية، منها السقوط والكسور والإعاقة الجسدية والوفاة.\" وتذكر أن الساركوبينيا محتملة عند رصد ضعف القوة العضلية، وأن التشخيص يتأكد بانخفاض كمية العضلات أو جودتها، وأنها تُعد شديدة عند وجود ضعف الأداء البدني أيضًا.{2}"
+   ],
+   "sections": [
+    {
+     "heading": "الحدود الفاصلة للنساء: EWGSOP2 وAWGS 2019",
+     "paras": [
+      "تحدد EWGSOP2 هذه الحدود للنساء: قوة قبضة أقل من 16 كغ (الرجال أقل من 27 كغ)؛ واختبار النهوض من الكرسي لأكثر من 15 ثانية لخمس مرات (الحد نفسه للرجال)؛ وكتلة العضلات الهيكلية الطرفية أقل من 15 كغ، أو أقل من 5.5 كغ/م² عند تعديلها حسب الطول (الرجال أقل من 20 كغ و7.0 كغ/م²). ولضعف الأداء البدني تحدد سرعة مشي 0.8 م/ث أو أقل، أو درجة 8 أو أقل في Short Physical Performance Battery، أو 20 ثانية أو أكثر في اختبار Timed Up and Go، أو عدم إكمال مشي 400 م أو استغراق 6 دقائق أو أكثر. وتذكر المجموعة أن توصياتها تركز على السكان الأوروبيين، وأنه نظرًا لأن سرعة المشي والقوة تعتمدان على طول القامة، ينبغي استخدام مجموعات مرجعية إقليمية عند توفرها.{2}",
+      "يعرّف تحديث 2019 لمجموعة العمل الآسيوية المعنية بالساركوبينيا (تشن وزملاؤه، Journal of the American Medical Directors Association، 2020) ضعف القوة العضلية بأنه قوة قبضة أقل من 18 كغ لدى النساء (أقل من 28 كغ لدى الرجال). ومعاييره لضعف الأداء البدني هي مشي 6 م بسرعة أبطأ من 1.0 م/ث، أو درجة 9 أو أقل في Short Physical Performance Battery، أو 12 ثانية أو أكثر في اختبار النهوض من الكرسي خمس مرات. وحدود كتلة العضلات المعدّلة حسب الطول لدى النساء أقل من 5.4 كغ/م² بقياس امتصاص الأشعة السينية ثنائي الطاقة وأقل من 5.7 كغ/م² بالمعاوقة الكهربائية الحيوية (الرجال أقل من 7.0 كغ/م² في الحالتين). وللفحص الأولي يذكر محيط ربلة الساق أقل من 33 سم لدى النساء (أقل من 34 سم لدى الرجال)، أو درجة SARC-F تبلغ 4 أو أكثر، أو درجة SARC-CalF تبلغ 11 أو أكثر، ويقدّم فئة \"الساركوبينيا الممكنة\" (ضعف القوة العضلية فقط أو ضعف الأداء البدني فقط) للرعاية الأولية والبيئات المجتمعية.{3}"
+     ]
+    },
+    {
+     "heading": "مدى شيوع الساركوبينيا وسرعة فقدان العضلات",
+     "paras": [
+      "شمل تحليل تجميعي لعام 2022 (بيترمان-روتشا وزملاؤه، Journal of Cachexia, Sarcopenia and Muscle) 151 دراسة (692,056 شخصًا، متوسط العمر 68.5 عامًا). وحسب التعريف والحدود المستخدمة، تراوح انتشار الساركوبينيا بين 10% و27% (النطاق نفسه لدى من هم في سن 60 عامًا فأكثر، ومن 8% إلى 36% لدى من هم دون 60 عامًا)؛ وتراوحت الساركوبينيا الشديدة بين 2% و9%. وباستخدام EWGSOP2 كان الانتشار أعلى لدى الرجال منه لدى النساء (11% مقابل 2%)؛ وباستخدام تعريف International Working Group on Sarcopenia كان أعلى لدى النساء (17% مقابل 12%). ويذكر المؤلفون أن الانتشار \"تفاوت بشكل كبير بحسب التصنيف والحد الفاصل المستخدم\".{4}",
+      "تفيد مراجعة كمية لعام 2012 (ميتشل وزملاؤه، Frontiers in Physiology) بأن الدراسات الطولية تُظهر أنه في سن 75 عامًا تُفقد الكتلة العضلية بمعدل 0.64% إلى 0.70% سنويًا لدى النساء و0.80% إلى 0.98% سنويًا لدى الرجال، وتُفقد القوة بمعدل 2.5% إلى 3% سنويًا لدى النساء و3% إلى 4% سنويًا لدى الرجال. وأفادت الدراسات التي قاست الاثنين لدى الأشخاص أنفسهم بأن القوة فُقدت أسرع من الكتلة بمقدار 2 إلى 5 مرات. ويذكر المؤلفون أن فقدان القوة خطر أكثر ثباتًا للإعاقة والوفاة من فقدان الكتلة العضلية.{5}"
+     ]
+    },
+    {
+     "heading": "تمارين المقاومة لدى النساء الأكبر سنًا المصابات بالساركوبينيا",
+     "paras": [
+      "شمل تحليل تجميعي لـ12 تجربة عشوائية (تشو وزملاؤه، Frontiers in Public Health، 2025) 518 امرأة في سن 60 عامًا فأكثر مصابات بالساركوبينيا (متوسط العمر 72.4 عامًا)، من الصين (5 تجارب) واليابان (4) وإسبانيا وكوريا والبرازيل، وقارن تمارين المقاومة بالرعاية المعتادة أو التثقيف الصحي أو عدم التدخل. حسّنت تمارين المقاومة قوة القبضة (SMD 0.43، فترة ثقة 95%: 0.11 إلى 0.74)، وسرعة المشي (SMD 0.37، 0.09 إلى 0.64)، وقوة مدّ الركبة (SMD 0.85، 0.37 إلى 1.33)، واختبار Timed Up and Go (SMD −0.68، −0.95 إلى −0.41)، واختبار النهوض من الكرسي لمدة 30 ثانية (SMD 0.52، 0.19 إلى 0.86). ولم تغيّر مؤشر كتلة العضلات الهيكلية تغييرًا معنويًا (6 دراسات، SMD 0.13، فترة ثقة 95%: −0.13 إلى 0.38). وقُيّمت درجة اليقين في الأدلة بأنها متوسطة لجميع النتائج. وأبلغت ثلاث تجارب عن أحداث سلبية وُصفت جميعها بأنها خفيفة.{7}",
+      "في إحدى التجارب المشمولة (لياو وزملاؤه، Scientific Reports، 2018)، وُزّعت 56 امرأة في تايوان مصابات بالسمنة الساركوبينية (متوسط العمر 67.3 ± 5.1 عامًا) عشوائيًا على 12 أسبوعًا من تمارين المقاومة بالأشرطة المطاطية (3 جلسات تحت الإشراف أسبوعيًا، بجهد قُيّم بأنه \"صعب نوعًا ما\") أو على عدم ممارسة التمارين. ومقارنة بمجموعة الضبط، كانت الكتلة العضلية الهيكلية الكلية أعلى بمقدار 0.70 كغ بعد 3 أشهر (فترة ثقة 95%: 0.12 إلى 1.28) وبمقدار 0.72 كغ بعد 9 أشهر (فترة ثقة 95%: 0.21 إلى 1.23)؛ وكانت نتائج جودة العضلات والقدرة البدنية في الاتجاه نفسه.{8}"
+     ]
+    }
+   ],
+   "listHeading": "أنواع التمارين المستخدمة في دراسات النساء الأكبر سنًا المصابات بالساركوبينيا",
+   "items": [
+    {
+     "name": "برامج تمارين المقاومة (12 تجربة عشوائية)",
+     "why": "التدخلات التي جمعها التحليل التجميعي لعام 2025 لدى النساء في سن 60 عامًا فأكثر المصابات بالساركوبينيا، مقارنة بالرعاية المعتادة أو التثقيف الصحي أو عدم التدخل.{7}"
+    },
+    {
+     "name": "تمارين المقاومة بالأشرطة المطاطية (لياو 2018)",
+     "why": "12 أسبوعًا، 3 جلسات تحت الإشراف أسبوعيًا: ضغط الصدر جلوسًا، والتجديف جلوسًا، وضغط الكتفين جلوسًا، ثم مدّ الركبة وثني الركبة وثني الورك ومدّ الورك، لدى نساء مصابات بالسمنة الساركوبينية.{8}"
+    }
+   ],
+   "enoughHeading": "من شملتهم الدراسات والقيود",
+   "enough": [
+    "تختلف حدود EWGSOP2 عن حدود AWGS 2019، ووجد التحليل التجميعي للانتشار أن نسبة من يُصنَّفون مصابين بالساركوبينيا تعتمد على التعريف والحدود المستخدمة؛ وقد شمل النساء والرجال.{2}{3}{4}",
+    "تجمع مراجعة ميتشل دراسات على النساء والرجال؛ وتشير معدلاتها السنوية إلى أشخاص في سن 75 عامًا في دراسات طولية.{5}",
+    "شمل تحليل تشو التجميعي نساء فقط في سن 60 عامًا فأكثر مصابات بالساركوبينيا، في 12 تجربة بإجمالي 518 مشاركة؛ ولم يجد تغييرًا معنويًا في مؤشر كتلة العضلات الهيكلية. وشملت تجربة لياو 56 امرأة مصابات بالسمنة الساركوبينية وقاست الكتلة الخالية من الدهون، لا تشخيص الساركوبينيا.{7}{8}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "ما تذكره إرشادات ICFSR ومنظمة الصحة العالمية 2020",
+     "paras": [
+      "تذكر الإرشادات الدولية للممارسة السريرية للساركوبينيا (ICFSR؛ دنت وزملاؤه، Journal of Nutrition, Health and Aging، 2018): \"لدى المرضى المصابين بالساركوبينيا، يمكن أن يكون وصف التدريب القائم على المقاومة فعالًا في تحسين القوة العضلية وكتلة العضلات الهيكلية والوظيفة البدنية\" (توصية قوية، يقين متوسط في الأدلة). وتوصي توصية مشروطة بأن ينظر الأطباء في مكملات البروتين أو نظام غذائي غني بالبروتين لكبار السن المصابين بالساركوبينيا (يقين منخفض)، ولا تقدم أي توصية بشأن مكملات فيتامين د أو الهرمونات البنائية.{6}",
+      "تذكر إرشادات منظمة الصحة العالمية لعام 2020 للبالغين: \"ينبغي للبالغين أيضًا ممارسة أنشطة تقوية العضلات بشدة معتدلة أو أعلى تشمل جميع مجموعات العضلات الرئيسية يومين أو أكثر في الأسبوع، لأنها توفر فوائد صحية إضافية.\" وللبالغين في سن 65 عامًا فأكثر تضيف: \"كجزء من نشاطهم البدني الأسبوعي، ينبغي لكبار السن ممارسة نشاط بدني متنوع ومتعدد المكونات يركز على التوازن الوظيفي وتمارين القوة بشدة معتدلة أو أعلى 3 أيام أو أكثر في الأسبوع، لتعزيز القدرة الوظيفية والوقاية من السقوط.\" والصياغة واحدة للنساء والرجال.{1}"
+     ]
+    }
+   ],
+   "safety": [
+    "تذكر إرشادات ICFSR: \"ينبغي فحص كبار السن في سن 65 عامًا فأكثر للكشف عن الساركوبينيا سنويًا، أو بعد حدوث أحداث صحية كبرى\" و\"ينبغي إحالة الأفراد الذين تكون نتيجة فحصهم للساركوبينيا إيجابية لمزيد من التقييم لتأكيد وجود المرض\" (وكلتاهما توصية مشروطة).{6}",
+    "تذكر إرشادات منظمة الصحة العالمية لعام 2020: \"قد يرغب البالغون المصابون بحالات مزمنة في استشارة أخصائي نشاط بدني أو أخصائي رعاية صحية للحصول على المشورة بشأن أنواع النشاط وكمياته المناسبة لاحتياجاتهم الفردية وقدراتهم وقيودهم الوظيفية أو مضاعفاتهم وأدويتهم وخطة علاجهم العامة.\"{1}"
+   ],
+   "faq": [
+    {
+     "q": "ما الساركوبينيا؟",
+     "a": "تعرّف EWGSOP2 الساركوبينيا بأنها اضطراب تدريجي ومعمم في العضلات الهيكلية يرتبط بزيادة احتمال السقوط والكسور والإعاقة الجسدية والوفاة. ويجعلها ضعف القوة العضلية محتملة، ويؤكدها انخفاض كمية العضلات أو جودتها.{2}"
+    },
+    {
+     "q": "ما قوة القبضة التي تُعد منخفضة لدى النساء؟",
+     "a": "تحدد EWGSOP2 أقل من 16 كغ للنساء (أقل من 27 كغ للرجال). وتحدد مجموعة العمل الآسيوية المعنية بالساركوبينيا 2019 أقل من 18 كغ للنساء (أقل من 28 كغ للرجال).{2}{3}"
+    },
+    {
+     "q": "ما مدى شيوع الساركوبينيا؟",
+     "a": "وجد تحليل تجميعي لعام 2022 شمل 151 دراسة أن الانتشار يتراوح بين 10% و27% حسب التعريف والحدود؛ وباستخدام EWGSOP2 كان 2% لدى النساء و11% لدى الرجال.{4}"
+    },
+    {
+     "q": "ماذا وجدت تجارب تمارين المقاومة لدى النساء الأكبر سنًا المصابات بالساركوبينيا؟",
+     "a": "وجد تحليل تجميعي لعام 2025 شمل 12 تجربة و518 امرأة في سن 60 عامًا فأكثر مصابات بالساركوبينيا تحسنًا في قوة القبضة وسرعة المشي وقوة مدّ الركبة واختبار Timed Up and Go واختبار الكرسي، دون تغيير معنوي في مؤشر كتلة العضلات الهيكلية.{7}"
+    },
+    {
+     "q": "ماذا تذكر إرشادات ICFSR عن العلاج؟",
+     "a": "تقدم توصية قوية بأن التدريب القائم على المقاومة يمكن أن يكون فعالًا في تحسين القوة العضلية والكتلة العضلية والوظيفة البدنية لدى المصابين بالساركوبينيا، وتوصية مشروطة بمكملات البروتين أو نظام غذائي غني بالبروتين.{6}"
+    }
+   ],
+   "updated": "حدّث في 30 نوفمبر 2026",
+   "credentialsNote": "ASCA Level 1 (القوة واللياقة البدنية) وACE (التشريح والميكانيكا الحيوية). هذه شهادات يحملها المدرب، وليست أيٌّ منهما مؤهلًا طبيًا أو في العلاج الطبيعي. ولا تؤيد أيٌّ من الجهتين هذا النشاط أو هذا المقال. وتُذكر EWGSOP وAWGS وICFSR ومنظمة الصحة العالمية وسائر المنظمات والمجلات المذكورة في هذه الصفحة بوصفها مصادر فقط، ولا تؤيد OnlineFitnessWorldwide أو هذا المقال.",
+   "labels": {
+    "home": "الرئيسية",
+    "blog": "المدونة",
+    "why": "لماذا",
+    "how": "كيف",
+    "dose": "الجرعة",
+    "sources": "المصادر",
+    "readIn": "اقرأ بلغة أخرى",
+    "programs": "اطّلع على البرامج",
+    "whatsapp": "اسأل عبر واتساب",
+    "whatsappText": "مرحبًا سوسميت، قرأت المقال عن الساركوبينيا لدى النساء وأرغب في حجز استشارة",
+    "skip": "انتقل إلى المحتوى",
+    "crumb": "الساركوبينيا لدى النساء"
+   },
+   "authorLine": "بقلم سوسميت جالان، مدرب القوة واللياقة البدنية في Online Fitness Worldwide."
+  },
+  "hi": {
+   "metaTitle": "महिलाओं में सार्कोपेनिया (उम्र के साथ मांसपेशी क्षय): प्रमाण",
+   "metaDescription": "50 और 60 से अधिक उम्र की महिलाओं में सार्कोपेनिया: EWGSOP2 और AWGS 2019 की कट-ऑफ, यह कितना आम है और वृद्ध महिलाओं पर ट्रायल क्या बताते हैं।",
+   "h1": "महिलाओं में सार्कोपेनिया (उम्र के साथ मांसपेशी क्षय): परिभाषाएँ और अध्ययन क्या बताते हैं",
+   "dek": "यूरोपीय (EWGSOP2) और एशियाई (AWGS 2019) कार्य समूह सार्कोपेनिया को कैसे परिभाषित करते हैं, महिलाओं के लिए वे कौन-सी कट-ऑफ देते हैं, यह कितना आम है, और सार्कोपेनिया वाली वृद्ध महिलाओं पर रेज़िस्टेंस ट्रेनिंग के ट्रायल ने क्या मापा।",
+   "intro": [
+    "यह पृष्ठ बताता है कि नामित स्रोत सार्कोपेनिया, यानी उम्र के साथ मांसपेशियों की ताकत और द्रव्यमान में कमी, के बारे में क्या कहते हैं, और सार्कोपेनिया वाली वृद्ध महिलाओं पर रेज़िस्टेंस ट्रेनिंग के अध्ययनों ने क्या मापा। हर परिणाम के साथ अध्ययन किया गया समूह दिया गया है, क्योंकि कुछ स्रोतों में महिलाएँ और पुरुष दोनों शामिल हैं और कुछ में केवल महिलाएँ। 50 और 60 से अधिक उम्र की महिलाओं के लिए स्ट्रेंथ ट्रेनिंग, सामान्य रूप से 60 से अधिक उम्र, प्रोटीन और ग्रिप स्ट्रेंथ पर अलग पृष्ठ हैं।",
+    "यूरोपियन वर्किंग ग्रुप ऑन सार्कोपेनिया इन ओल्डर पीपल (EWGSOP2, क्रूज़-जेंटोफ़्ट और सहयोगी, Age and Ageing, 2019) कहता है: \"सार्कोपेनिया कंकाल मांसपेशियों का एक प्रगतिशील और व्यापक विकार है, जो गिरने, फ्रैक्चर, शारीरिक अक्षमता और मृत्यु सहित प्रतिकूल परिणामों की बढ़ी हुई संभावना से जुड़ा है।\" इसके अनुसार कम मांसपेशी ताकत पाए जाने पर सार्कोपेनिया संभावित है, कम मांसपेशी मात्रा या गुणवत्ता से निदान की पुष्टि होती है, और कम शारीरिक प्रदर्शन भी होने पर सार्कोपेनिया को गंभीर माना जाता है।{2}"
+   ],
+   "sections": [
+    {
+     "heading": "महिलाओं के लिए कट-ऑफ: EWGSOP2 और AWGS 2019",
+     "paras": [
+      "EWGSOP2 महिलाओं के लिए ये कट-ऑफ देता है: ग्रिप स्ट्रेंथ 16 kg से कम (पुरुष 27 kg से कम); पाँच बार कुर्सी से उठने का टेस्ट 15 सेकंड से अधिक (पुरुषों के लिए भी यही); एपेंडिकुलर कंकाल मांसपेशी द्रव्यमान 15 kg से कम, या ऊँचाई के अनुसार समायोजित करने पर 5.5 kg/m² से कम (पुरुष 20 kg और 7.0 kg/m² से कम)। कम शारीरिक प्रदर्शन के लिए यह 0.8 m/s या उससे कम चलने की गति, Short Physical Performance Battery में 8 या कम अंक, Timed Up and Go में 20 सेकंड या अधिक, या 400 m की पैदल चाल पूरी न कर पाना या उसमें 6 मिनट या अधिक लगना बताता है। समूह कहता है कि उसकी सिफ़ारिशें यूरोपीय आबादी पर केंद्रित हैं और चूँकि चलने की गति और ताकत कद पर निर्भर करती है, इसलिए उपलब्ध होने पर क्षेत्रीय मानक आबादी का उपयोग किया जाना चाहिए।{2}",
+      "एशियन वर्किंग ग्रुप फ़ॉर सार्कोपेनिया का 2019 अपडेट (चेन और सहयोगी, Journal of the American Medical Directors Association, 2020) महिलाओं में 18 kg से कम ग्रिप स्ट्रेंथ (पुरुषों में 28 kg से कम) को कम मांसपेशी ताकत मानता है। कम शारीरिक प्रदर्शन के इसके मानदंड हैं: 6 m की चाल 1.0 m/s से धीमी, Short Physical Performance Battery में 9 या कम अंक, या पाँच बार कुर्सी से उठने का टेस्ट 12 सेकंड या अधिक। महिलाओं के लिए ऊँचाई-समायोजित मांसपेशी द्रव्यमान की कट-ऑफ ड्यूल-एनर्जी एक्स-रे एब्ज़ॉर्प्शियोमेट्री से 5.4 kg/m² से कम और बायोइम्पीडेंस से 5.7 kg/m² से कम है (पुरुषों में दोनों के लिए 7.0 kg/m² से कम)। स्क्रीनिंग के लिए यह महिलाओं में 33 cm से कम पिंडली की परिधि (पुरुषों में 34 cm से कम), SARC-F स्कोर 4 या अधिक, या SARC-CalF स्कोर 11 या अधिक बताता है, और प्राथमिक देखभाल व सामुदायिक सेटिंग के लिए \"संभावित सार्कोपेनिया\" (केवल कम मांसपेशी ताकत या केवल कम शारीरिक प्रदर्शन) की श्रेणी जोड़ता है।{3}"
+     ]
+    },
+    {
+     "heading": "सार्कोपेनिया कितना आम है, और मांसपेशी कितनी तेज़ी से घटती है",
+     "paras": [
+      "2022 के एक मेटा-विश्लेषण (पीटरमैन-रोचा और सहयोगी, Journal of Cachexia, Sarcopenia and Muscle) में 151 अध्ययन (692,056 लोग, औसत आयु 68.5 वर्ष) शामिल थे। इस्तेमाल की गई परिभाषा और कट-ऑफ के आधार पर सार्कोपेनिया की व्यापकता 10% से 27% के बीच रही (60 वर्ष और उससे अधिक उम्र के लोगों में भी यही सीमा, और 60 से कम उम्र में 8% से 36%); गंभीर सार्कोपेनिया 2% से 9% के बीच रहा। EWGSOP2 के अनुसार व्यापकता पुरुषों में महिलाओं से अधिक थी (11% बनाम 2%); International Working Group on Sarcopenia की परिभाषा से यह महिलाओं में अधिक थी (17% बनाम 12%)। लेखक कहते हैं कि व्यापकता \"इस्तेमाल किए गए वर्गीकरण और कट-ऑफ के अनुसार काफ़ी भिन्न थी\"।{4}",
+      "2012 की एक मात्रात्मक समीक्षा (मिचेल और सहयोगी, Frontiers in Physiology) बताती है कि अनुदैर्ध्य अध्ययनों के अनुसार 75 वर्ष की उम्र में मांसपेशी द्रव्यमान महिलाओं में हर साल 0.64% से 0.70% और पुरुषों में 0.80% से 0.98% घटता है, और ताकत महिलाओं में हर साल 2.5% से 3% और पुरुषों में 3% से 4% घटती है। जिन अध्ययनों ने एक ही लोगों में दोनों को मापा, उनमें ताकत द्रव्यमान की तुलना में 2 से 5 गुना तेज़ी से घटी। लेखक कहते हैं कि ताकत में कमी, मांसपेशी द्रव्यमान में कमी की तुलना में अक्षमता और मृत्यु का अधिक सुसंगत जोखिम है।{5}"
+     ]
+    },
+    {
+     "heading": "सार्कोपेनिया वाली वृद्ध महिलाओं में रेज़िस्टेंस ट्रेनिंग",
+     "paras": [
+      "12 रैंडमाइज़्ड ट्रायल के एक मेटा-विश्लेषण (झोउ और सहयोगी, Frontiers in Public Health, 2025) में सार्कोपेनिया वाली 60 वर्ष और उससे अधिक उम्र की 518 महिलाएँ (औसत आयु 72.4 वर्ष) शामिल थीं, जो चीन (5 ट्रायल), जापान (4), स्पेन, कोरिया और ब्राज़ील से थीं; इसमें रेज़िस्टेंस ट्रेनिंग की तुलना सामान्य देखभाल, स्वास्थ्य शिक्षा या कोई हस्तक्षेप नहीं से की गई। रेज़िस्टेंस ट्रेनिंग से ग्रिप स्ट्रेंथ (SMD 0.43, 95% CI 0.11 से 0.74), चलने की गति (SMD 0.37, 0.09 से 0.64), घुटना फैलाने की ताकत (SMD 0.85, 0.37 से 1.33), Timed Up and Go (SMD −0.68, −0.95 से −0.41) और 30-सेकंड कुर्सी टेस्ट (SMD 0.52, 0.19 से 0.86) में सुधार हुआ। कंकाल मांसपेशी द्रव्यमान सूचकांक में कोई महत्वपूर्ण बदलाव नहीं हुआ (6 अध्ययन, SMD 0.13, 95% CI −0.13 से 0.38)। सभी परिणामों के लिए प्रमाण की निश्चितता मध्यम आँकी गई। तीन ट्रायल ने प्रतिकूल घटनाएँ बताईं, जिन्हें सभी हल्की बताया गया।{7}",
+      "शामिल ट्रायल में से एक (लियाओ और सहयोगी, Scientific Reports, 2018) में ताइवान की सार्कोपेनिक मोटापे वाली 56 महिलाओं (औसत आयु 67.3 ± 5.1 वर्ष) को रैंडम तरीके से 12 सप्ताह की इलास्टिक बैंड रेज़िस्टेंस ट्रेनिंग (हफ़्ते में 3 पर्यवेक्षित सत्र, \"कुछ कठिन\" आँके गए प्रयास पर) या कोई व्यायाम नहीं, में बाँटा गया। कंट्रोल समूह की तुलना में कुल कंकाल मांसपेशी द्रव्यमान 3 महीने पर 0.70 kg अधिक (95% CI 0.12 से 1.28) और 9 महीने पर 0.72 kg अधिक (95% CI 0.21 से 1.23) था; मांसपेशी गुणवत्ता और शारीरिक क्षमता के परिणाम भी इसी दिशा में थे।{8}"
+     ]
+    }
+   ],
+   "listHeading": "सार्कोपेनिया वाली वृद्ध महिलाओं के अध्ययनों में इस्तेमाल व्यायाम के प्रकार",
+   "items": [
+    {
+     "name": "रेज़िस्टेंस ट्रेनिंग कार्यक्रम (12 रैंडमाइज़्ड ट्रायल)",
+     "why": "सार्कोपेनिया वाली 60 वर्ष और उससे अधिक उम्र की महिलाओं पर 2025 के मेटा-विश्लेषण में शामिल हस्तक्षेप, जिनकी तुलना सामान्य देखभाल, स्वास्थ्य शिक्षा या कोई हस्तक्षेप नहीं से की गई।{7}"
+    },
+    {
+     "name": "इलास्टिक बैंड रेज़िस्टेंस ट्रेनिंग (लियाओ 2018)",
+     "why": "12 सप्ताह, हफ़्ते में 3 पर्यवेक्षित सत्र: बैठकर चेस्ट प्रेस, बैठकर रो और बैठकर शोल्डर प्रेस, फिर नी एक्सटेंशन, नी फ़्लेक्शन, हिप फ़्लेक्शन और हिप एक्सटेंशन, सार्कोपेनिक मोटापे वाली महिलाओं में।{8}"
+    }
+   ],
+   "enoughHeading": "किनका अध्ययन हुआ और सीमाएँ",
+   "enough": [
+    "EWGSOP2 और AWGS 2019 की कट-ऑफ अलग-अलग हैं, और व्यापकता वाले मेटा-विश्लेषण में पाया गया कि सार्कोपेनिया वाले माने गए लोगों का अनुपात इस पर निर्भर करता है कि कौन-सी परिभाषा और कट-ऑफ इस्तेमाल हुई; इसमें महिलाएँ और पुरुष दोनों शामिल थे।{2}{3}{4}",
+    "मिचेल समीक्षा महिलाओं और पुरुषों दोनों के अध्ययनों को जोड़ती है; इसकी वार्षिक दरें अनुदैर्ध्य अध्ययनों में 75 वर्ष के लोगों से संबंधित हैं।{5}",
+    "झोउ मेटा-विश्लेषण में केवल सार्कोपेनिया वाली 60 वर्ष और उससे अधिक उम्र की महिलाएँ थीं, 12 ट्रायल में कुल 518 प्रतिभागी; इसमें कंकाल मांसपेशी द्रव्यमान सूचकांक में कोई महत्वपूर्ण बदलाव नहीं मिला। लियाओ ट्रायल में सार्कोपेनिक मोटापे वाली 56 महिलाएँ थीं और इसने लीन मास मापा, सार्कोपेनिया का निदान नहीं।{7}{8}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "ICFSR दिशानिर्देश और WHO 2020 क्या कहते हैं",
+     "paras": [
+      "सार्कोपेनिया के लिए अंतरराष्ट्रीय क्लिनिकल प्रैक्टिस दिशानिर्देश (ICFSR; डेंट और सहयोगी, Journal of Nutrition, Health and Aging, 2018) कहते हैं: \"सार्कोपेनिया वाले रोगियों में रेज़िस्टेंस-आधारित ट्रेनिंग का प्रिस्क्रिप्शन मांसपेशी ताकत, कंकाल मांसपेशी द्रव्यमान और शारीरिक कार्यक्षमता सुधारने में प्रभावी हो सकता है\" (मज़बूत सिफ़ारिश, प्रमाण की मध्यम निश्चितता)। वे सशर्त सिफ़ारिश करते हैं कि चिकित्सक सार्कोपेनिया वाले वृद्ध वयस्कों के लिए प्रोटीन सप्लीमेंट या प्रोटीन-समृद्ध आहार पर विचार करें (कम निश्चितता), और विटामिन D सप्लीमेंट या एनाबॉलिक हार्मोन के लिए कोई सिफ़ारिश नहीं देते।{6}",
+      "WHO 2020 दिशानिर्देश वयस्कों के लिए कहते हैं: \"वयस्कों को सभी प्रमुख मांसपेशी समूहों को शामिल करने वाली मध्यम या अधिक तीव्रता की मांसपेशी-मज़बूती गतिविधियाँ भी सप्ताह में 2 या अधिक दिन करनी चाहिए, क्योंकि ये अतिरिक्त स्वास्थ्य लाभ देती हैं।\" 65 वर्ष और उससे अधिक उम्र के वयस्कों के लिए वे जोड़ते हैं: \"अपनी साप्ताहिक शारीरिक गतिविधि के हिस्से के रूप में, वृद्ध वयस्कों को विविध बहु-घटक शारीरिक गतिविधि करनी चाहिए जो कार्यात्मक संतुलन और मध्यम या अधिक तीव्रता की स्ट्रेंथ ट्रेनिंग पर ज़ोर दे, सप्ताह में 3 या अधिक दिन, ताकि कार्यात्मक क्षमता बढ़े और गिरने से बचाव हो।\" यह शब्दावली महिलाओं और पुरुषों के लिए एक जैसी है।{1}"
+     ]
+    }
+   ],
+   "safety": [
+    "ICFSR दिशानिर्देश कहते हैं: \"65 वर्ष और उससे अधिक उम्र के वृद्ध वयस्कों की सार्कोपेनिया के लिए हर साल, या किसी बड़ी स्वास्थ्य घटना के बाद, स्क्रीनिंग की जानी चाहिए\" और \"सार्कोपेनिया के लिए स्क्रीनिंग में पॉज़िटिव पाए गए व्यक्तियों को बीमारी की पुष्टि के लिए आगे के मूल्यांकन हेतु भेजा जाना चाहिए\" (दोनों सशर्त सिफ़ारिशें)।{6}",
+    "WHO 2020 दिशानिर्देश कहते हैं: \"दीर्घकालिक बीमारियों वाले वयस्क अपनी व्यक्तिगत ज़रूरतों, क्षमताओं, कार्यात्मक सीमाओं/जटिलताओं, दवाओं और समग्र उपचार योजना के अनुसार उपयुक्त गतिविधि के प्रकार और मात्रा पर सलाह के लिए किसी शारीरिक गतिविधि विशेषज्ञ या स्वास्थ्य पेशेवर से परामर्श करना चाह सकते हैं।\"{1}"
+   ],
+   "faq": [
+    {
+     "q": "सार्कोपेनिया क्या है?",
+     "a": "EWGSOP2 सार्कोपेनिया को कंकाल मांसपेशियों का एक प्रगतिशील और व्यापक विकार बताता है, जो गिरने, फ्रैक्चर, शारीरिक अक्षमता और मृत्यु की बढ़ी हुई संभावना से जुड़ा है। कम मांसपेशी ताकत इसे संभावित बनाती है; कम मांसपेशी मात्रा या गुणवत्ता इसकी पुष्टि करती है।{2}"
+    },
+    {
+     "q": "महिलाओं के लिए कितनी ग्रिप स्ट्रेंथ कम मानी जाती है?",
+     "a": "EWGSOP2 महिलाओं के लिए 16 kg से कम (पुरुषों के लिए 27 kg से कम) बताता है। एशियन वर्किंग ग्रुप फ़ॉर सार्कोपेनिया 2019 महिलाओं के लिए 18 kg से कम (पुरुषों के लिए 28 kg से कम) बताता है।{2}{3}"
+    },
+    {
+     "q": "सार्कोपेनिया कितना आम है?",
+     "a": "151 अध्ययनों के 2022 के एक मेटा-विश्लेषण में परिभाषा और कट-ऑफ के आधार पर व्यापकता 10% से 27% के बीच मिली; EWGSOP2 से यह महिलाओं में 2% और पुरुषों में 11% थी।{4}"
+    },
+    {
+     "q": "सार्कोपेनिया वाली वृद्ध महिलाओं पर रेज़िस्टेंस ट्रेनिंग के ट्रायल में क्या मिला?",
+     "a": "सार्कोपेनिया वाली 60 वर्ष और उससे अधिक उम्र की 518 महिलाओं के 12 ट्रायल के 2025 के मेटा-विश्लेषण में ग्रिप स्ट्रेंथ, चलने की गति, घुटना फैलाने की ताकत, Timed Up and Go और कुर्सी टेस्ट में सुधार मिला, और कंकाल मांसपेशी द्रव्यमान सूचकांक में कोई महत्वपूर्ण बदलाव नहीं।{7}"
+    },
+    {
+     "q": "ICFSR दिशानिर्देश उपचार के बारे में क्या कहते हैं?",
+     "a": "वे मज़बूत सिफ़ारिश देते हैं कि सार्कोपेनिया वाले लोगों में रेज़िस्टेंस-आधारित ट्रेनिंग मांसपेशी ताकत, मांसपेशी द्रव्यमान और शारीरिक कार्यक्षमता सुधारने में प्रभावी हो सकती है, और प्रोटीन सप्लीमेंट या प्रोटीन-समृद्ध आहार के लिए सशर्त सिफ़ारिश देते हैं।{6}"
+    }
+   ],
+   "updated": "अपडेट 30 नवंबर 2026",
+   "credentialsNote": "ASCA Level 1 (स्ट्रेंथ और कंडीशनिंग) और ACE (एनाटॉमी और बायोमैकेनिक्स)। ये कोच के पास मौजूद प्रमाणपत्र हैं; इनमें से कोई भी चिकित्सा या फ़िज़ियोथेरेपी योग्यता नहीं है। इनमें से कोई भी संस्था इस व्यवसाय या इस लेख का समर्थन नहीं करती। EWGSOP, AWGS, ICFSR, WHO और इस पृष्ठ पर उद्धृत अन्य संगठन और पत्रिकाएँ केवल स्रोत के रूप में उद्धृत हैं और OnlineFitnessWorldwide या इस लेख का समर्थन नहीं करतीं।",
+   "labels": {
+    "home": "होम",
+    "blog": "ब्लॉग",
+    "why": "क्यों",
+    "how": "कैसे",
+    "dose": "डोज़",
+    "sources": "स्रोत",
+    "readIn": "इसे इस भाषा में पढ़ें",
+    "programs": "प्रोग्राम देखें",
+    "whatsapp": "WhatsApp पर पूछें",
+    "whatsappText": "नमस्ते सुस्मित, मैंने महिलाओं में सार्कोपेनिया पर लेख पढ़ा और परामर्श बुक करना चाहती/चाहता हूँ",
+    "skip": "सामग्री पर जाएँ",
+    "crumb": "महिलाओं में सार्कोपेनिया"
+   },
+   "authorLine": "लेखक: सुस्मित जालान, Online Fitness Worldwide में स्ट्रेंथ और कंडीशनिंग कोच।"
+  },
+  "es": {
+   "metaTitle": "Sarcopenia (pérdida muscular con la edad) en mujeres: la evidencia",
+   "metaDescription": "Sarcopenia en mujeres de más de 50 y 60: puntos de corte EWGSOP2 y AWGS 2019, su frecuencia y lo que informan los ensayos de fuerza en mujeres mayores.",
+   "h1": "Sarcopenia (pérdida muscular con la edad) en mujeres: lo que informan las definiciones y los estudios",
+   "dek": "Cómo definen la sarcopenia los grupos de trabajo europeo (EWGSOP2) y asiático (AWGS 2019), los puntos de corte que dan para mujeres, su frecuencia y lo que midieron los ensayos de entrenamiento de fuerza en mujeres mayores con sarcopenia.",
+   "intro": [
+    "Esta página recoge lo que afirman fuentes identificadas sobre la sarcopenia, la pérdida de fuerza y masa muscular con la edad, y lo que midieron los estudios de entrenamiento de fuerza en mujeres mayores con sarcopenia. Junto a cada resultado se indica el grupo estudiado, porque algunas fuentes incluyen a mujeres y hombres juntos y otras solo a mujeres. Otras páginas tratan el entrenamiento de fuerza para mujeres de más de 50 y 60 años, para mayores de 60 en general, la proteína y la fuerza de agarre.",
+    "El Grupo de Trabajo Europeo sobre la Sarcopenia en Personas de Edad Avanzada (EWGSOP2, Cruz-Jentoft y colaboradores, Age and Ageing, 2019) afirma: «La sarcopenia es un trastorno progresivo y generalizado del músculo esquelético que se asocia con una mayor probabilidad de resultados adversos, como caídas, fracturas, discapacidad física y mortalidad». Indica que la sarcopenia es probable cuando se detecta baja fuerza muscular, que el diagnóstico se confirma con baja cantidad o calidad muscular y que se considera grave cuando también hay bajo rendimiento físico.{2}"
+   ],
+   "sections": [
+    {
+     "heading": "Los puntos de corte para mujeres: EWGSOP2 y AWGS 2019",
+     "paras": [
+      "EWGSOP2 da estos puntos de corte para mujeres: fuerza de agarre inferior a 16 kg (hombres, inferior a 27 kg); prueba de levantarse de la silla de más de 15 segundos para cinco repeticiones (igual en hombres); masa muscular esquelética apendicular inferior a 15 kg, o inferior a 5,5 kg/m² ajustada por la talla (hombres, inferior a 20 kg y 7,0 kg/m²). Para el bajo rendimiento físico da una velocidad de marcha de 0,8 m/s o menos, una puntuación de 8 o menos en la Short Physical Performance Battery, un Timed Up and Go de 20 segundos o más, o no completar una caminata de 400 m o tardar 6 minutos o más. El grupo afirma que sus recomendaciones se centran en poblaciones europeas y que, como la velocidad de marcha y la fuerza dependen de la estatura, deben usarse poblaciones normativas regionales cuando estén disponibles.{2}",
+      "La actualización de 2019 del Grupo de Trabajo Asiático sobre la Sarcopenia (Chen y colaboradores, Journal of the American Medical Directors Association, 2020) define la baja fuerza muscular como una fuerza de agarre inferior a 18 kg en mujeres (inferior a 28 kg en hombres). Sus criterios de bajo rendimiento físico son una marcha de 6 m más lenta de 1,0 m/s, una puntuación de 9 o menos en la Short Physical Performance Battery o una prueba de cinco levantamientos de la silla de 12 segundos o más. Los puntos de corte de masa muscular ajustada por la talla en mujeres son inferior a 5,4 kg/m² por absorciometría de rayos X de doble energía e inferior a 5,7 kg/m² por bioimpedancia (hombres, inferior a 7,0 kg/m² en ambos). Para el cribado enumera un perímetro de pantorrilla inferior a 33 cm en mujeres (inferior a 34 cm en hombres), una puntuación SARC-F de 4 o más o una puntuación SARC-CalF de 11 o más, e introduce la «posible sarcopenia» (solo baja fuerza muscular o solo bajo rendimiento físico) para atención primaria y entornos comunitarios.{3}"
+     ]
+    },
+    {
+     "heading": "Con qué frecuencia aparece la sarcopenia y a qué ritmo se pierde músculo",
+     "paras": [
+      "Un metaanálisis de 2022 (Petermann-Rocha y colaboradores, Journal of Cachexia, Sarcopenia and Muscle) incluyó 151 estudios (692.056 personas, edad media 68,5 años). Según la definición y los puntos de corte usados, la prevalencia de sarcopenia osciló entre el 10% y el 27% (el mismo intervalo en personas de 60 años o más, y del 8% al 36% en menores de 60); la sarcopenia grave osciló entre el 2% y el 9%. Con EWGSOP2, la prevalencia fue mayor en hombres que en mujeres (11% frente a 2%); con la definición del International Working Group on Sarcopenia fue mayor en mujeres (17% frente a 12%). Los autores afirman que la prevalencia «varió considerablemente según la clasificación y el punto de corte utilizados».{4}",
+      "Una revisión cuantitativa de 2012 (Mitchell y colaboradores, Frontiers in Physiology) informa de que los estudios longitudinales muestran que, a los 75 años, la masa muscular se pierde a un ritmo del 0,64% al 0,70% anual en mujeres y del 0,80% al 0,98% anual en hombres, y la fuerza del 2,5% al 3% anual en mujeres y del 3% al 4% anual en hombres. Los estudios que midieron ambas en las mismas personas observaron que la fuerza se perdía de 2 a 5 veces más rápido que la masa. Los autores afirman que la pérdida de fuerza es un riesgo de discapacidad y muerte más constante que la pérdida de masa muscular.{5}"
+     ]
+    },
+    {
+     "heading": "Entrenamiento de fuerza en mujeres mayores con sarcopenia",
+     "paras": [
+      "Un metaanálisis de 12 ensayos aleatorizados (Zhou y colaboradores, Frontiers in Public Health, 2025) incluyó a 518 mujeres de 60 años o más con sarcopenia (edad media 72,4 años), de China (5 ensayos), Japón (4), España, Corea y Brasil, y comparó el entrenamiento de fuerza con la atención habitual, la educación sanitaria o ninguna intervención. El entrenamiento de fuerza mejoró la fuerza de agarre (DME 0,43; IC 95% 0,11 a 0,74), la velocidad de marcha (DME 0,37; 0,09 a 0,64), la fuerza de extensión de rodilla (DME 0,85; 0,37 a 1,33), el Timed Up and Go (DME −0,68; −0,95 a −0,41) y la prueba de levantarse de la silla en 30 segundos (DME 0,52; 0,19 a 0,86). No cambió de forma significativa el índice de masa muscular esquelética (6 estudios; DME 0,13; IC 95% −0,13 a 0,38). La certeza de la evidencia se calificó como moderada para todos los resultados. Tres ensayos informaron de efectos adversos, todos descritos como leves.{7}",
+      "En uno de los ensayos incluidos (Liao y colaboradores, Scientific Reports, 2018), 56 mujeres de Taiwán con obesidad sarcopénica (edad media 67,3 ± 5,1 años) fueron asignadas al azar a 12 semanas de entrenamiento de fuerza con bandas elásticas (3 sesiones supervisadas por semana, con un esfuerzo valorado como «algo duro») o a no hacer ejercicio. Frente al grupo control, la masa muscular esquelética total fue 0,70 kg mayor a los 3 meses (IC 95% 0,12 a 1,28) y 0,72 kg mayor a los 9 meses (IC 95% 0,21 a 1,23); los resultados de calidad muscular y capacidad física fueron en la misma dirección.{8}"
+     ]
+    }
+   ],
+   "listHeading": "Tipos de ejercicio usados en los estudios de mujeres mayores con sarcopenia",
+   "items": [
+    {
+     "name": "Programas de entrenamiento de fuerza (12 ensayos aleatorizados)",
+     "why": "Las intervenciones agrupadas en el metaanálisis de 2025 de mujeres de 60 años o más con sarcopenia, comparadas con la atención habitual, la educación sanitaria o ninguna intervención.{7}"
+    },
+    {
+     "name": "Entrenamiento de fuerza con bandas elásticas (Liao 2018)",
+     "why": "12 semanas, 3 sesiones supervisadas por semana: press de pecho sentada, remo sentada y press de hombros sentada, seguidos de extensión de rodilla, flexión de rodilla, flexión de cadera y extensión de cadera, en mujeres con obesidad sarcopénica.{8}"
+    }
+   ],
+   "enoughHeading": "A quién se estudió y los límites",
+   "enough": [
+    "Los puntos de corte de EWGSOP2 y AWGS 2019 difieren, y el metaanálisis de prevalencia observó que la proporción de personas clasificadas con sarcopenia depende de la definición y los puntos de corte usados; incluyó a mujeres y hombres.{2}{3}{4}",
+    "La revisión de Mitchell agrupa estudios de mujeres y hombres; sus tasas anuales se refieren a personas de 75 años en estudios longitudinales.{5}",
+    "El metaanálisis de Zhou incluyó solo a mujeres de 60 años o más con sarcopenia, en 12 ensayos con 518 participantes en total; no encontró un cambio significativo en el índice de masa muscular esquelética. El ensayo de Liao incluyó a 56 mujeres con obesidad sarcopénica y midió la masa magra, no un diagnóstico de sarcopenia.{7}{8}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "Lo que afirman las guías ICFSR y la OMS 2020",
+     "paras": [
+      "Las Guías Internacionales de Práctica Clínica para la Sarcopenia (ICFSR; Dent y colaboradores, Journal of Nutrition, Health and Aging, 2018) afirman: «En pacientes con sarcopenia, la prescripción de entrenamiento basado en la resistencia puede ser eficaz para mejorar la fuerza muscular, la masa muscular esquelética y la función física» (recomendación fuerte, certeza de la evidencia moderada). Recomiendan de forma condicional que los clínicos consideren suplementos de proteína o una dieta rica en proteína para personas mayores con sarcopenia (certeza baja), y no dan ninguna recomendación sobre suplementos de vitamina D ni hormonas anabólicas.{6}",
+      "Las directrices de la OMS de 2020 afirman para adultos: «Los adultos también deberían realizar actividades de fortalecimiento muscular de intensidad moderada o mayor que trabajen todos los grandes grupos musculares 2 o más días a la semana, ya que aportan beneficios adicionales para la salud». Para los adultos de 65 años o más añaden: «Como parte de su actividad física semanal, las personas mayores deberían realizar actividades físicas variadas y multicomponente que den prioridad al equilibrio funcional y al entrenamiento de fuerza a una intensidad moderada o mayor 3 o más días a la semana, para mejorar su capacidad funcional y evitar caídas». La redacción es la misma para mujeres y hombres.{1}"
+     ]
+    }
+   ],
+   "safety": [
+    "Las guías ICFSR afirman: «Las personas mayores de 65 años o más deberían someterse a un cribado de sarcopenia cada año o tras un acontecimiento de salud importante» y «Las personas con un cribado positivo de sarcopenia deberían ser derivadas para una evaluación adicional que confirme la presencia de la enfermedad» (ambas recomendaciones condicionales).{6}",
+    "Las directrices de la OMS de 2020 afirman: «Los adultos con enfermedades crónicas quizá deseen consultar a un especialista en actividad física o a un profesional sanitario para recibir asesoramiento sobre los tipos y la cantidad de actividad adecuados para sus necesidades individuales, capacidades, limitaciones funcionales o complicaciones, medicamentos y plan de tratamiento general».{1}"
+   ],
+   "faq": [
+    {
+     "q": "¿Qué es la sarcopenia?",
+     "a": "EWGSOP2 define la sarcopenia como un trastorno progresivo y generalizado del músculo esquelético asociado con una mayor probabilidad de caídas, fracturas, discapacidad física y mortalidad. La baja fuerza muscular la hace probable; la baja cantidad o calidad muscular la confirma.{2}"
+    },
+    {
+     "q": "¿Qué fuerza de agarre se considera baja en mujeres?",
+     "a": "EWGSOP2 da menos de 16 kg en mujeres (menos de 27 kg en hombres). El Grupo de Trabajo Asiático sobre la Sarcopenia 2019 da menos de 18 kg en mujeres (menos de 28 kg en hombres).{2}{3}"
+    },
+    {
+     "q": "¿Con qué frecuencia aparece la sarcopenia?",
+     "a": "Un metaanálisis de 2022 de 151 estudios halló una prevalencia de entre el 10% y el 27% según la definición y los puntos de corte; con EWGSOP2 fue del 2% en mujeres y del 11% en hombres.{4}"
+    },
+    {
+     "q": "¿Qué hallaron los ensayos de entrenamiento de fuerza en mujeres mayores con sarcopenia?",
+     "a": "Un metaanálisis de 2025 de 12 ensayos con 518 mujeres de 60 años o más con sarcopenia halló mejoras en la fuerza de agarre, la velocidad de marcha, la fuerza de extensión de rodilla, el Timed Up and Go y la prueba de la silla, y ningún cambio significativo en el índice de masa muscular esquelética.{7}"
+    },
+    {
+     "q": "¿Qué afirman las guías ICFSR sobre el tratamiento?",
+     "a": "Dan una recomendación fuerte de que el entrenamiento basado en la resistencia puede ser eficaz para mejorar la fuerza muscular, la masa muscular y la función física en personas con sarcopenia, y una recomendación condicional para los suplementos de proteína o una dieta rica en proteína.{6}"
+    }
+   ],
+   "updated": "Actualizado el 30 de noviembre de 2026",
+   "credentialsNote": "ASCA Level 1 (fuerza y acondicionamiento) y ACE (anatomía y biomecánica). Son credenciales del entrenador; ninguna es una titulación médica ni de fisioterapia. Ninguno de los dos organismos respalda este negocio ni este artículo. EWGSOP, AWGS, ICFSR, la OMS y las demás organizaciones y revistas citadas en esta página se citan solo como fuentes y no respaldan a OnlineFitnessWorldwide ni este artículo.",
+   "labels": {
+    "home": "Inicio",
+    "blog": "Blog",
+    "why": "Por qué",
+    "how": "Cómo",
+    "dose": "Dosis",
+    "sources": "Fuentes",
+    "readIn": "Leer en",
+    "programs": "Ver los programas",
+    "whatsapp": "Pregunta por WhatsApp",
+    "whatsappText": "Hola Susmit, leí el artículo sobre la sarcopenia en mujeres y quiero reservar una consulta",
+    "skip": "Saltar al contenido",
+    "crumb": "Sarcopenia en mujeres"
+   },
+   "authorLine": "Por Susmit Jalan, entrenador de fuerza y acondicionamiento en Online Fitness Worldwide."
+  },
+  "zh": {
+   "metaTitle": "女性肌少症（随年龄增长的肌肉流失）：证据",
+   "metaDescription": "50岁和60岁以上女性的肌少症：EWGSOP2与AWGS 2019的切点、患病率，以及老年女性抗阻训练试验的结果。",
+   "h1": "女性肌少症（随年龄增长的肌肉流失）：定义与研究报告了什么",
+   "dek": "欧洲（EWGSOP2）和亚洲（AWGS 2019）工作组如何定义肌少症、给出的女性切点、肌少症有多常见，以及针对患有肌少症的老年女性的抗阻训练试验测量了什么。",
+   "intro": [
+    "本页报告具名来源关于肌少症（随年龄增长而出现的肌肉力量和肌肉量下降）的表述，以及针对患有肌少症的老年女性的抗阻训练研究测量了什么。每项结果旁都注明了研究人群，因为有些来源同时包括女性和男性，有些只包括女性。另有页面介绍50岁和60岁以上女性的力量训练、60岁以上人群、蛋白质和握力。",
+    "欧洲老年人肌少症工作组（EWGSOP2，Cruz-Jentoft 等，Age and Ageing，2019）指出：“肌少症是一种进行性、全身性的骨骼肌疾病，与跌倒、骨折、身体残疾和死亡等不良结局的可能性增加相关。”该工作组指出，检测到肌肉力量低时肌少症为“可能”，肌肉量或肌肉质量低可确诊，若同时存在躯体功能低下则视为严重肌少症。{2}"
+   ],
+   "sections": [
+    {
+     "heading": "女性切点：EWGSOP2 与 AWGS 2019",
+     "paras": [
+      "EWGSOP2 给出的女性切点为：握力低于16 kg（男性低于27 kg）；五次起坐试验超过15秒（男性相同）；四肢骨骼肌量低于15 kg，或按身高校正后低于5.5 kg/m²（男性低于20 kg和7.0 kg/m²）。躯体功能低下的标准为：步速不超过0.8 m/s、简易体能状况量表（SPPB）评分不超过8分、计时起立行走测试（TUG）不少于20秒，或无法完成400米步行或用时不少于6分钟。该工作组指出，其建议以欧洲人群为重点，由于步速和力量取决于身高，在有条件时应使用本地区的常模人群。{2}",
+      "亚洲肌少症工作组2019年更新（Chen 等，Journal of the American Medical Directors Association，2020）将女性握力低于18 kg（男性低于28 kg）定义为肌肉力量低。其躯体功能低下的标准为：6米步行速度低于1.0 m/s、SPPB评分不超过9分，或五次起坐试验不少于12秒。女性按身高校正的肌肉量切点为：双能X线吸收法低于5.4 kg/m²，生物电阻抗法低于5.7 kg/m²（男性两种方法均低于7.0 kg/m²）。筛查方面列出女性小腿围低于33 cm（男性低于34 cm）、SARC-F评分不低于4分或SARC-CalF评分不低于11分，并为基层医疗和社区场景提出“可能肌少症”（仅肌肉力量低或仅躯体功能低下）。{3}"
+     ]
+    },
+    {
+     "heading": "肌少症有多常见，肌肉流失有多快",
+     "paras": [
+      "2022年的一项荟萃分析（Petermann-Rocha 等，Journal of Cachexia, Sarcopenia and Muscle）纳入151项研究（692,056人，平均年龄68.5岁）。根据所用定义和切点不同，肌少症患病率在10%至27%之间（60岁及以上人群范围相同，60岁以下为8%至36%）；严重肌少症在2%至9%之间。采用EWGSOP2时，男性患病率高于女性（11%对2%）；采用国际肌少症工作组（IWGS）定义时，女性更高（17%对12%）。作者指出，患病率“因所用分类和切点不同而差异很大”。{4}",
+      "2012年的一篇定量综述（Mitchell 等，Frontiers in Physiology）报告，纵向研究显示在75岁时，女性肌肉量每年减少0.64%至0.70%，男性每年减少0.80%至0.98%；女性力量每年减少2.5%至3%，男性每年减少3%至4%。在同一批人中同时测量两者的研究报告，力量下降速度是肌肉量的2至5倍。作者指出，与肌肉量减少相比，力量减少是更一致的残疾和死亡风险因素。{5}"
+     ]
+    },
+    {
+     "heading": "患有肌少症的老年女性的抗阻训练",
+     "paras": [
+      "一项纳入12项随机试验的荟萃分析（Zhou 等，Frontiers in Public Health，2025）包括518名60岁及以上患有肌少症的女性（平均年龄72.4岁），来自中国（5项试验）、日本（4项）、西班牙、韩国和巴西，将抗阻训练与常规护理、健康教育或不干预进行比较。抗阻训练改善了握力（SMD 0.43，95% CI 0.11至0.74）、步速（SMD 0.37，0.09至0.64）、膝伸展力量（SMD 0.85，0.37至1.33）、计时起立行走测试（SMD −0.68，−0.95至−0.41）和30秒起坐试验（SMD 0.52，0.19至0.86）。骨骼肌质量指数无显著变化（6项研究，SMD 0.13，95% CI −0.13至0.38）。所有结局的证据确定性均评为中等。三项试验报告了不良事件，均描述为轻微。{7}",
+      "在其中一项纳入的试验中（Liao 等，Scientific Reports，2018），56名台湾地区患有肌少性肥胖的女性（平均年龄67.3 ± 5.1岁）被随机分配到12周弹力带抗阻训练组（每周3次有监督的训练，用力程度评为“有点吃力”）或不运动组。与对照组相比，总骨骼肌量在3个月时高0.70 kg（95% CI 0.12至1.28），在9个月时高0.72 kg（95% CI 0.21至1.23）；肌肉质量和身体能力结果方向相同。{8}"
+     ]
+    }
+   ],
+   "listHeading": "患有肌少症的老年女性研究中使用的运动类型",
+   "items": [
+    {
+     "name": "抗阻训练方案（12项随机试验）",
+     "why": "2025年荟萃分析中针对60岁及以上患有肌少症女性的干预措施，对照为常规护理、健康教育或不干预。{7}"
+    },
+    {
+     "name": "弹力带抗阻训练（Liao 2018）",
+     "why": "12周，每周3次有监督的训练：坐姿推胸、坐姿划船和坐姿肩推，然后是伸膝、屈膝、屈髋和伸髋，对象为患有肌少性肥胖的女性。{8}"
+    }
+   ],
+   "enoughHeading": "研究对象与局限",
+   "enough": [
+    "EWGSOP2和AWGS 2019的切点不同；患病率荟萃分析发现，被归为肌少症的人群比例取决于所用定义和切点；该分析包括女性和男性。{2}{3}{4}",
+    "Mitchell 综述汇总了女性和男性的研究；其年变化率指纵向研究中75岁的人群。{5}",
+    "Zhou 荟萃分析只纳入60岁及以上患有肌少症的女性，共12项试验518名参与者；未发现骨骼肌质量指数有显著变化。Liao 试验纳入56名患有肌少性肥胖的女性，测量的是瘦体重，而不是肌少症诊断。{7}{8}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "ICFSR 指南和世卫组织2020年指南的表述",
+     "paras": [
+      "国际肌少症临床实践指南（ICFSR；Dent 等，Journal of Nutrition, Health and Aging，2018）指出：“对于肌少症患者，开具以抗阻为基础的训练处方可有效改善肌肉力量、骨骼肌量和身体功能”（强推荐，中等确定性证据）。指南有条件地推荐临床医生为患有肌少症的老年人考虑补充蛋白质或富含蛋白质的饮食（低确定性），对维生素D补充或合成代谢激素不作推荐。{6}",
+      "世卫组织2020年指南对成年人指出：“成年人还应每周至少2天进行涉及所有主要肌群的中等或更高强度的肌肉强化活动，因为这些活动能带来额外的健康益处。”对65岁及以上成年人补充指出：“作为每周身体活动的一部分，老年人应每周至少3天进行多样化的多成分身体活动，侧重于中等或更高强度的功能性平衡和力量训练，以增强功能能力和预防跌倒。”女性和男性的表述相同。{1}"
+     ]
+    }
+   ],
+   "safety": [
+    "ICFSR 指南指出：“65岁及以上的老年人应每年或在发生重大健康事件后接受肌少症筛查”，以及“肌少症筛查呈阳性的个体应转诊接受进一步评估以确认疾病”（均为有条件推荐）。{6}",
+    "世卫组织2020年指南指出：“患有慢性疾病的成年人可能希望咨询身体活动专家或医疗卫生专业人员，以获得适合其个人需求、能力、功能限制/并发症、药物和总体治疗计划的活动类型和活动量的建议。”{1}"
+   ],
+   "faq": [
+    {
+     "q": "什么是肌少症？",
+     "a": "EWGSOP2 将肌少症定义为一种进行性、全身性的骨骼肌疾病，与跌倒、骨折、身体残疾和死亡的可能性增加相关。肌肉力量低提示可能，肌肉量或肌肉质量低可确诊。{2}"
+    },
+    {
+     "q": "女性握力多少算低？",
+     "a": "EWGSOP2 给出女性低于16 kg（男性低于27 kg）。亚洲肌少症工作组2019年给出女性低于18 kg（男性低于28 kg）。{2}{3}"
+    },
+    {
+     "q": "肌少症有多常见？",
+     "a": "2022年一项纳入151项研究的荟萃分析发现，根据定义和切点不同，患病率在10%至27%之间；采用EWGSOP2时女性为2%，男性为11%。{4}"
+    },
+    {
+     "q": "患有肌少症的老年女性的抗阻训练试验发现了什么？",
+     "a": "2025年一项纳入12项试验、518名60岁及以上患有肌少症女性的荟萃分析发现，握力、步速、膝伸展力量、计时起立行走测试和起坐试验均有改善，骨骼肌质量指数无显著变化。{7}"
+    },
+    {
+     "q": "ICFSR 指南对治疗是怎么说的？",
+     "a": "指南作出强推荐，认为以抗阻为基础的训练可有效改善肌少症患者的肌肉力量、肌肉量和身体功能，并对补充蛋白质或富含蛋白质的饮食作出有条件推荐。{6}"
+    }
+   ],
+   "updated": "更新于2026年11月30日",
+   "credentialsNote": "ASCA Level 1（力量与体能）和 ACE（解剖学与生物力学）。这些是教练持有的资格证书，均不是医学或物理治疗资质。两家机构均不为本业务或本文背书。EWGSOP、AWGS、ICFSR、世卫组织以及本页引用的其他组织和期刊仅作为来源引用，不为 OnlineFitnessWorldwide 或本文背书。",
+   "labels": {
+    "home": "首页",
+    "blog": "博客",
+    "why": "为什么",
+    "how": "怎么做",
+    "dose": "训练量",
+    "sources": "参考来源",
+    "readIn": "其他语言版本",
+    "programs": "查看课程",
+    "whatsapp": "通过WhatsApp咨询",
+    "whatsappText": "你好 Susmit，我读了关于女性肌少症的文章，想预约咨询",
+    "skip": "跳到正文",
+    "crumb": "女性肌少症"
+   },
+   "authorLine": "作者：Susmit Jalan，Online Fitness Worldwide 力量与体能教练。"
+  },
+  "ja": {
+   "metaTitle": "女性のサルコペニア（加齢による筋肉の減少）：エビデンス",
+   "metaDescription": "50歳以上・60歳以上の女性のサルコペニア：EWGSOP2とAWGS 2019のカットオフ値、有病率、高齢女性のレジスタンストレーニング試験の報告。",
+   "h1": "女性のサルコペニア（加齢による筋肉の減少）：定義と研究が報告していること",
+   "dek": "欧州（EWGSOP2）とアジア（AWGS 2019）のワーキンググループによるサルコペニアの定義、女性のカットオフ値、有病率、サルコペニアのある高齢女性を対象としたレジスタンストレーニング試験が測定した内容。",
+   "intro": [
+    "このページでは、加齢に伴う筋力と筋肉量の低下であるサルコペニアについて名前を挙げた情報源が述べていること、そしてサルコペニアのある高齢女性を対象としたレジスタンストレーニング研究が測定した内容を報告します。情報源によって女性と男性の両方を含むものと女性のみを対象とするものがあるため、各結果の横に対象集団を記載しています。50歳以上・60歳以上の女性の筋力トレーニング、60歳以上全般、たんぱく質、握力については別のページがあります。",
+    "欧州高齢者サルコペニアワーキンググループ（EWGSOP2、Cruz-Jentoft ら、Age and Ageing、2019年）は次のように述べています：「サルコペニアは進行性かつ全身性の骨格筋疾患であり、転倒、骨折、身体障害、死亡などの有害な転帰の可能性の増加と関連する。」同グループは、筋力低下が検出された場合にサルコペニアの可能性が高いとし、筋肉量または筋肉の質の低下で診断が確定し、身体機能の低下も認められる場合に重度サルコペニアとみなすとしています。{2}"
+   ],
+   "sections": [
+    {
+     "heading": "女性のカットオフ値：EWGSOP2 と AWGS 2019",
+     "paras": [
+      "EWGSOP2 が示す女性のカットオフ値は次のとおりです：握力16 kg未満（男性27 kg未満）、椅子立ち上がりテスト5回で15秒超（男性も同じ）、四肢骨格筋量15 kg未満、または身長で補正して5.5 kg/m²未満（男性20 kg未満および7.0 kg/m²未満）。身体機能の低下については、歩行速度0.8 m/s以下、Short Physical Performance Battery（SPPB）8点以下、Timed Up and Go（TUG）20秒以上、または400 m歩行を完了できないか6分以上かかることを挙げています。同グループは、その推奨が欧州の集団に焦点を当てていること、歩行速度と筋力は身長に左右されるため、利用可能な場合は地域の基準集団を用いるべきであることを述べています。{2}",
+      "アジアサルコペニアワーキンググループの2019年改訂（Chen ら、Journal of the American Medical Directors Association、2020年）は、女性で握力18 kg未満（男性28 kg未満）を筋力低下と定義しています。身体機能低下の基準は、6 m歩行で1.0 m/s未満、SPPB 9点以下、または5回椅子立ち上がりテスト12秒以上です。女性の身長補正筋肉量のカットオフ値は、二重エネルギーX線吸収測定法で5.4 kg/m²未満、生体電気インピーダンス法で5.7 kg/m²未満です（男性はいずれも7.0 kg/m²未満）。スクリーニングには、女性で下腿周囲長33 cm未満（男性34 cm未満）、SARC-F 4点以上、またはSARC-CalF 11点以上を挙げ、プライマリケアや地域の場向けに「サルコペニアの可能性」（筋力低下のみ、または身体機能低下のみ）を導入しています。{3}"
+     ]
+    },
+    {
+     "heading": "サルコペニアはどのくらい多いか、筋肉はどのくらいの速さで失われるか",
+     "paras": [
+      "2022年のメタ解析（Petermann-Rocha ら、Journal of Cachexia, Sarcopenia and Muscle）は151件の研究（692,056人、平均年齢68.5歳）を対象としました。用いた定義とカットオフ値によって、サルコペニアの有病率は10%から27%の範囲でした（60歳以上でも同じ範囲、60歳未満では8%から36%）。重度サルコペニアは2%から9%でした。EWGSOP2を用いると有病率は女性より男性で高く（11%対2%）、International Working Group on Sarcopenia の定義を用いると女性で高くなりました（17%対12%）。著者らは、有病率は「用いた分類とカットオフ値によって大きく異なった」と述べています。{4}",
+      "2012年の定量的レビュー（Mitchell ら、Frontiers in Physiology）は、縦断研究によれば75歳時点で筋肉量は女性で年0.64%から0.70%、男性で年0.80%から0.98%減少し、筋力は女性で年2.5%から3%、男性で年3%から4%減少すると報告しています。同じ人で両方を測定した研究では、筋力は筋肉量の2倍から5倍の速さで低下しました。著者らは、筋力の低下は筋肉量の低下よりも障害と死亡の一貫したリスクであると述べています。{5}"
+     ]
+    },
+    {
+     "heading": "サルコペニアのある高齢女性のレジスタンストレーニング",
+     "paras": [
+      "12件のランダム化試験のメタ解析（Zhou ら、Frontiers in Public Health、2025年）は、サルコペニアのある60歳以上の女性518人（平均年齢72.4歳）を対象とし、中国（5試験）、日本（4試験）、スペイン、韓国、ブラジルの試験を含み、レジスタンストレーニングを通常ケア、健康教育、または介入なしと比較しました。レジスタンストレーニングにより握力（SMD 0.43、95% CI 0.11〜0.74）、歩行速度（SMD 0.37、0.09〜0.64）、膝伸展筋力（SMD 0.85、0.37〜1.33）、Timed Up and Go（SMD −0.68、−0.95〜−0.41）、30秒椅子立ち上がりテスト（SMD 0.52、0.19〜0.86）が改善しました。骨格筋指数には有意な変化はありませんでした（6研究、SMD 0.13、95% CI −0.13〜0.38）。エビデンスの確実性はすべての転帰で中程度と評価されました。3件の試験が有害事象を報告し、いずれも軽度と記載されています。{7}",
+      "含まれた試験の1つ（Liao ら、Scientific Reports、2018年）では、サルコペニア肥満のある台湾の女性56人（平均年齢67.3 ± 5.1歳）が、12週間のゴムバンドによるレジスタンストレーニング（週3回の監督付きセッション、主観的強度「ややきつい」）または運動なしに無作為に割り付けられました。対照群と比べて、総骨格筋量は3か月時点で0.70 kg多く（95% CI 0.12〜1.28）、9か月時点で0.72 kg多くなりました（95% CI 0.21〜1.23）。筋肉の質と身体能力の結果も同じ方向でした。{8}"
+     ]
+    }
+   ],
+   "listHeading": "サルコペニアのある高齢女性の研究で用いられた運動の種類",
+   "items": [
+    {
+     "name": "レジスタンストレーニングプログラム（12件のランダム化試験）",
+     "why": "サルコペニアのある60歳以上の女性を対象とした2025年のメタ解析で統合された介入。比較対象は通常ケア、健康教育、または介入なし。{7}"
+    },
+    {
+     "name": "ゴムバンドによるレジスタンストレーニング（Liao 2018）",
+     "why": "12週間、週3回の監督付きセッション：座位チェストプレス、座位ロー、座位ショルダープレス、続いて膝伸展、膝屈曲、股関節屈曲、股関節伸展。対象はサルコペニア肥満のある女性。{8}"
+    }
+   ],
+   "enoughHeading": "対象者と限界",
+   "enough": [
+    "EWGSOP2とAWGS 2019のカットオフ値は異なり、有病率のメタ解析では、サルコペニアに分類される人の割合が用いた定義とカットオフ値によって変わることが示されました。この解析には女性と男性が含まれています。{2}{3}{4}",
+    "Mitchell のレビューは女性と男性の研究を統合しており、年間の変化率は縦断研究における75歳の人を指します。{5}",
+    "Zhou のメタ解析はサルコペニアのある60歳以上の女性のみを対象とし、12試験で計518人でした。骨格筋指数に有意な変化は見られませんでした。Liao の試験はサルコペニア肥満のある女性56人を対象とし、サルコペニアの診断ではなく除脂肪量を測定しました。{7}{8}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "ICFSR ガイドラインと WHO 2020 の記述",
+     "paras": [
+      "サルコペニアに関する国際臨床実践ガイドライン（ICFSR、Dent ら、Journal of Nutrition, Health and Aging、2018年）は次のように述べています：「サルコペニアの患者では、レジスタンスを基本としたトレーニングの処方は、筋力、骨格筋量、身体機能の改善に有効でありうる」（強い推奨、エビデンスの確実性は中程度）。サルコペニアのある高齢者に対し、臨床医がたんぱく質補給またはたんぱく質の豊富な食事を検討することを条件付きで推奨し（確実性は低い）、ビタミンD補給や同化ホルモンについては推奨を示していません。{6}",
+      "WHO の2020年ガイドラインは成人について次のように述べています：「成人は、すべての主要な筋群を使う中強度以上の筋力向上活動も週2日以上行うべきである。これらは追加の健康効果をもたらす。」65歳以上の成人については次のように加えています：「週の身体活動の一部として、高齢者は機能的なバランスと筋力トレーニングを重視した多様な多要素の身体活動を中強度以上で週3日以上行うべきである。これは機能的能力を高め、転倒を予防するためである。」記述は女性と男性で同じです。{1}"
+     ]
+    }
+   ],
+   "safety": [
+    "ICFSR ガイドラインは次のように述べています：「65歳以上の高齢者は、毎年、または大きな健康上の出来事の後に、サルコペニアのスクリーニングを受けるべきである」、「サルコペニアのスクリーニングで陽性となった人は、疾患の存在を確認するためのさらなる評価に紹介されるべきである」（いずれも条件付き推奨）。{6}",
+    "WHO の2020年ガイドラインは次のように述べています：「慢性疾患のある成人は、個々のニーズ、能力、機能的制限・合併症、服薬、全体的な治療計画に適した活動の種類と量について、身体活動の専門家や医療専門家に相談することを望む場合がある。」{1}"
+   ],
+   "faq": [
+    {
+     "q": "サルコペニアとは何ですか？",
+     "a": "EWGSOP2 はサルコペニアを、転倒、骨折、身体障害、死亡の可能性の増加と関連する進行性かつ全身性の骨格筋疾患と定義しています。筋力低下で可能性が高いとされ、筋肉量または筋肉の質の低下で確定します。{2}"
+    },
+    {
+     "q": "女性ではどのくらいの握力が低いとされますか？",
+     "a": "EWGSOP2 は女性で16 kg未満（男性27 kg未満）としています。アジアサルコペニアワーキンググループ2019は女性で18 kg未満（男性28 kg未満）としています。{2}{3}"
+    },
+    {
+     "q": "サルコペニアはどのくらい多いですか？",
+     "a": "151件の研究を対象とした2022年のメタ解析では、定義とカットオフ値によって有病率は10%から27%でした。EWGSOP2では女性2%、男性11%でした。{4}"
+    },
+    {
+     "q": "サルコペニアのある高齢女性のレジスタンストレーニング試験では何がわかりましたか？",
+     "a": "サルコペニアのある60歳以上の女性518人、12試験を対象とした2025年のメタ解析では、握力、歩行速度、膝伸展筋力、Timed Up and Go、椅子立ち上がりテストが改善し、骨格筋指数には有意な変化はありませんでした。{7}"
+    },
+    {
+     "q": "ICFSR ガイドラインは治療について何と述べていますか？",
+     "a": "サルコペニアのある人でレジスタンスを基本としたトレーニングが筋力、筋肉量、身体機能の改善に有効でありうるとして強い推奨を示し、たんぱく質補給またはたんぱく質の豊富な食事については条件付き推奨を示しています。{6}"
+    }
+   ],
+   "updated": "2026年11月30日更新",
+   "credentialsNote": "ASCA Level 1（ストレングス＆コンディショニング）と ACE（解剖学とバイオメカニクス）。これらはコーチが保有する資格であり、いずれも医療資格や理学療法の資格ではありません。いずれの団体もこの事業やこの記事を推奨していません。EWGSOP、AWGS、ICFSR、WHO およびこのページで引用しているその他の組織や学術誌は情報源として引用しているだけであり、OnlineFitnessWorldwide やこの記事を推奨するものではありません。",
+   "labels": {
+    "home": "ホーム",
+    "blog": "ブログ",
+    "why": "なぜ",
+    "how": "やり方",
+    "dose": "回数・量",
+    "sources": "出典",
+    "readIn": "他の言語で読む",
+    "programs": "プログラムを見る",
+    "whatsapp": "WhatsAppで質問する",
+    "whatsappText": "こんにちは Susmit さん、女性のサルコペニアの記事を読みました。相談を予約したいです",
+    "skip": "本文へスキップ",
+    "crumb": "女性のサルコペニア"
+   },
+   "authorLine": "執筆：Susmit Jalan、Online Fitness Worldwide のストレングス＆コンディショニングコーチ。"
+  },
+  "gu": {
+   "metaTitle": "મહિલાઓમાં સાર્કોપેનિયા (ઉંમર સાથે સ્નાયુ ઘટાડો): પુરાવા",
+   "metaDescription": "50 અને 60 થી વધુ ઉંમરની મહિલાઓમાં સાર્કોપેનિયા: EWGSOP2 અને AWGS 2019 ની કટ-ઓફ, તે કેટલું સામાન્ય છે અને વૃદ્ધ મહિલાઓ પરના ટ્રાયલ શું જણાવે છે.",
+   "h1": "મહિલાઓમાં સાર્કોપેનિયા (ઉંમર સાથે સ્નાયુ ઘટાડો): વ્યાખ્યાઓ અને અભ્યાસો શું જણાવે છે",
+   "dek": "યુરોપિયન (EWGSOP2) અને એશિયન (AWGS 2019) કાર્યકારી જૂથો સાર્કોપેનિયાને કેવી રીતે વ્યાખ્યાયિત કરે છે, મહિલાઓ માટે કઈ કટ-ઓફ આપે છે, તે કેટલું સામાન્ય છે, અને સાર્કોપેનિયા ધરાવતી વૃદ્ધ મહિલાઓ પર રેઝિસ્ટન્સ ટ્રેનિંગના ટ્રાયલે શું માપ્યું.",
+   "intro": [
+    "આ પાનું જણાવે છે કે નામવાળા સ્રોતો સાર્કોપેનિયા, એટલે કે ઉંમર સાથે સ્નાયુઓની તાકાત અને દળમાં ઘટાડો, વિશે શું કહે છે, અને સાર્કોપેનિયા ધરાવતી વૃદ્ધ મહિલાઓ પર રેઝિસ્ટન્સ ટ્રેનિંગના અભ્યાસોએ શું માપ્યું. દરેક પરિણામની સાથે અભ્યાસ કરાયેલું જૂથ આપેલું છે, કારણ કે કેટલાક સ્રોતોમાં મહિલાઓ અને પુરુષો બંને છે અને કેટલાકમાં ફક્ત મહિલાઓ. 50 અને 60 થી વધુ ઉંમરની મહિલાઓ માટે સ્ટ્રેન્થ ટ્રેનિંગ, સામાન્ય રીતે 60 થી વધુ ઉંમર, પ્રોટીન અને ગ્રિપ સ્ટ્રેન્થ પર અલગ પાનાં છે.",
+    "યુરોપિયન વર્કિંગ ગ્રુપ ઓન સાર્કોપેનિયા ઇન ઓલ્ડર પીપલ (EWGSOP2, ક્રુઝ-જેન્ટોફ્ટ અને સહયોગીઓ, Age and Ageing, 2019) કહે છે: \"સાર્કોપેનિયા કંકાલ સ્નાયુઓનો એક પ્રગતિશીલ અને વ્યાપક વિકાર છે, જે પડી જવું, ફ્રેક્ચર, શારીરિક અક્ષમતા અને મૃત્યુ સહિતનાં પ્રતિકૂળ પરિણામોની વધેલી સંભાવના સાથે સંકળાયેલો છે.\" તે મુજબ ઓછી સ્નાયુ તાકાત જોવા મળે ત્યારે સાર્કોપેનિયા સંભવિત છે, ઓછી સ્નાયુ માત્રા અથવા ગુણવત્તાથી નિદાનની પુષ્ટિ થાય છે, અને ઓછું શારીરિક પ્રદર્શન પણ હોય ત્યારે સાર્કોપેનિયાને ગંભીર ગણવામાં આવે છે.{2}"
+   ],
+   "sections": [
+    {
+     "heading": "મહિલાઓ માટે કટ-ઓફ: EWGSOP2 અને AWGS 2019",
+     "paras": [
+      "EWGSOP2 મહિલાઓ માટે આ કટ-ઓફ આપે છે: ગ્રિપ સ્ટ્રેન્થ 16 kg થી ઓછી (પુરુષો 27 kg થી ઓછી); પાંચ વાર ખુરશી પરથી ઊઠવાનો ટેસ્ટ 15 સેકન્ડથી વધુ (પુરુષો માટે પણ એ જ); એપેન્ડિક્યુલર કંકાલ સ્નાયુ દળ 15 kg થી ઓછું, અથવા ઊંચાઈ મુજબ સમાયોજિત કરતાં 5.5 kg/m² થી ઓછું (પુરુષો 20 kg અને 7.0 kg/m² થી ઓછું). ઓછા શારીરિક પ્રદર્શન માટે તે 0.8 m/s કે તેથી ઓછી ચાલવાની ગતિ, Short Physical Performance Battery માં 8 કે ઓછા પોઇન્ટ, Timed Up and Go માં 20 સેકન્ડ કે વધુ, અથવા 400 m ચાલ પૂરી ન કરી શકવી કે તેમાં 6 મિનિટ કે વધુ લાગવી જણાવે છે. જૂથ કહે છે કે તેની ભલામણો યુરોપિયન વસ્તી પર કેન્દ્રિત છે અને ચાલવાની ગતિ તથા તાકાત કદ પર આધાર રાખે છે, તેથી ઉપલબ્ધ હોય ત્યારે પ્રાદેશિક ધોરણ વસ્તીનો ઉપયોગ કરવો જોઈએ.{2}",
+      "એશિયન વર્કિંગ ગ્રુપ ફોર સાર્કોપેનિયાનું 2019 અપડેટ (ચેન અને સહયોગીઓ, Journal of the American Medical Directors Association, 2020) મહિલાઓમાં 18 kg થી ઓછી ગ્રિપ સ્ટ્રેન્થ (પુરુષોમાં 28 kg થી ઓછી) ને ઓછી સ્નાયુ તાકાત ગણે છે. ઓછા શારીરિક પ્રદર્શનના તેના માપદંડ છે: 6 m ચાલ 1.0 m/s થી ધીમી, Short Physical Performance Battery માં 9 કે ઓછા પોઇન્ટ, અથવા પાંચ વાર ખુરશી પરથી ઊઠવાનો ટેસ્ટ 12 સેકન્ડ કે વધુ. મહિલાઓ માટે ઊંચાઈ-સમાયોજિત સ્નાયુ દળની કટ-ઓફ ડ્યુઅલ-એનર્જી એક્સ-રે એબ્સોર્પ્શિયોમેટ્રીથી 5.4 kg/m² થી ઓછી અને બાયોઇમ્પીડન્સથી 5.7 kg/m² થી ઓછી છે (પુરુષોમાં બંને માટે 7.0 kg/m² થી ઓછી). સ્ક્રીનિંગ માટે તે મહિલાઓમાં 33 cm થી ઓછો પિંડીનો ઘેરાવો (પુરુષોમાં 34 cm થી ઓછો), SARC-F સ્કોર 4 કે વધુ, અથવા SARC-CalF સ્કોર 11 કે વધુ જણાવે છે, અને પ્રાથમિક સંભાળ તથા સામુદાયિક સેટિંગ માટે \"સંભવિત સાર્કોપેનિયા\" (ફક્ત ઓછી સ્નાયુ તાકાત અથવા ફક્ત ઓછું શારીરિક પ્રદર્શન) ની શ્રેણી ઉમેરે છે.{3}"
+     ]
+    },
+    {
+     "heading": "સાર્કોપેનિયા કેટલું સામાન્ય છે, અને સ્નાયુ કેટલી ઝડપથી ઘટે છે",
+     "paras": [
+      "2022 ના એક મેટા-વિશ્લેષણ (પીટરમેન-રોચા અને સહયોગીઓ, Journal of Cachexia, Sarcopenia and Muscle) માં 151 અભ્યાસો (692,056 લોકો, સરેરાશ ઉંમર 68.5 વર્ષ) સામેલ હતા. વપરાયેલી વ્યાખ્યા અને કટ-ઓફના આધારે સાર્કોપેનિયાનો વ્યાપ 10% થી 27% વચ્ચે રહ્યો (60 વર્ષ અને તેથી વધુ ઉંમરના લોકોમાં પણ એ જ શ્રેણી, અને 60 થી ઓછી ઉંમરમાં 8% થી 36%); ગંભીર સાર્કોપેનિયા 2% થી 9% વચ્ચે રહ્યું. EWGSOP2 મુજબ વ્યાપ પુરુષોમાં મહિલાઓ કરતાં વધુ હતો (11% સામે 2%); International Working Group on Sarcopenia ની વ્યાખ્યા મુજબ તે મહિલાઓમાં વધુ હતો (17% સામે 12%). લેખકો કહે છે કે વ્યાપ \"વપરાયેલા વર્ગીકરણ અને કટ-ઓફ મુજબ નોંધપાત્ર રીતે બદલાયો\".{4}",
+      "2012 ની એક માત્રાત્મક સમીક્ષા (મિચેલ અને સહયોગીઓ, Frontiers in Physiology) જણાવે છે કે લાંબા ગાળાના અભ્યાસો મુજબ 75 વર્ષની ઉંમરે સ્નાયુ દળ મહિલાઓમાં દર વર્ષે 0.64% થી 0.70% અને પુરુષોમાં 0.80% થી 0.98% ઘટે છે, અને તાકાત મહિલાઓમાં દર વર્ષે 2.5% થી 3% અને પુરુષોમાં 3% થી 4% ઘટે છે. જે અભ્યાસોએ એક જ લોકોમાં બંને માપ્યાં, તેમાં તાકાત દળ કરતાં 2 થી 5 ગણી ઝડપથી ઘટી. લેખકો કહે છે કે તાકાતમાં ઘટાડો, સ્નાયુ દળમાં ઘટાડા કરતાં અક્ષમતા અને મૃત્યુનું વધુ સુસંગત જોખમ છે.{5}"
+     ]
+    },
+    {
+     "heading": "સાર્કોપેનિયા ધરાવતી વૃદ્ધ મહિલાઓમાં રેઝિસ્ટન્સ ટ્રેનિંગ",
+     "paras": [
+      "12 રેન્ડમાઇઝ્ડ ટ્રાયલના એક મેટા-વિશ્લેષણ (ઝોઉ અને સહયોગીઓ, Frontiers in Public Health, 2025) માં સાર્કોપેનિયા ધરાવતી 60 વર્ષ અને તેથી વધુ ઉંમરની 518 મહિલાઓ (સરેરાશ ઉંમર 72.4 વર્ષ) સામેલ હતી, જે ચીન (5 ટ્રાયલ), જાપાન (4), સ્પેન, કોરિયા અને બ્રાઝિલની હતી; તેમાં રેઝિસ્ટન્સ ટ્રેનિંગની સરખામણી સામાન્ય સંભાળ, આરોગ્ય શિક્ષણ અથવા કોઈ હસ્તક્ષેપ નહીં સાથે કરવામાં આવી. રેઝિસ્ટન્સ ટ્રેનિંગથી ગ્રિપ સ્ટ્રેન્થ (SMD 0.43, 95% CI 0.11 થી 0.74), ચાલવાની ગતિ (SMD 0.37, 0.09 થી 0.64), ઘૂંટણ લંબાવવાની તાકાત (SMD 0.85, 0.37 થી 1.33), Timed Up and Go (SMD −0.68, −0.95 થી −0.41) અને 30-સેકન્ડ ખુરશી ટેસ્ટ (SMD 0.52, 0.19 થી 0.86) માં સુધારો થયો. કંકાલ સ્નાયુ દળ સૂચકાંકમાં કોઈ નોંધપાત્ર ફેરફાર ન થયો (6 અભ્યાસો, SMD 0.13, 95% CI −0.13 થી 0.38). બધાં પરિણામો માટે પુરાવાની નિશ્ચિતતા મધ્યમ આંકવામાં આવી. ત્રણ ટ્રાયલે પ્રતિકૂળ ઘટનાઓ નોંધી, જે બધી હળવી ગણાવાઈ.{7}",
+      "સામેલ ટ્રાયલમાંના એક (લિયાઓ અને સહયોગીઓ, Scientific Reports, 2018) માં તાઇવાનની સાર્કોપેનિક સ્થૂળતા ધરાવતી 56 મહિલાઓ (સરેરાશ ઉંમર 67.3 ± 5.1 વર્ષ) ને રેન્ડમ રીતે 12 અઠવાડિયાંની ઇલાસ્ટિક બેન્ડ રેઝિસ્ટન્સ ટ્રેનિંગ (અઠવાડિયે 3 દેખરેખ હેઠળનાં સત્રો, \"થોડું મુશ્કેલ\" આંકેલા પ્રયાસે) અથવા કોઈ કસરત નહીં, માં વહેંચવામાં આવી. કંટ્રોલ જૂથની સરખામણીમાં કુલ કંકાલ સ્નાયુ દળ 3 મહિને 0.70 kg વધુ (95% CI 0.12 થી 1.28) અને 9 મહિને 0.72 kg વધુ (95% CI 0.21 થી 1.23) હતું; સ્નાયુ ગુણવત્તા અને શારીરિક ક્ષમતાનાં પરિણામો પણ એ જ દિશામાં હતાં.{8}"
+     ]
+    }
+   ],
+   "listHeading": "સાર્કોપેનિયા ધરાવતી વૃદ્ધ મહિલાઓના અભ્યાસોમાં વપરાયેલા કસરતના પ્રકારો",
+   "items": [
+    {
+     "name": "રેઝિસ્ટન્સ ટ્રેનિંગ કાર્યક્રમો (12 રેન્ડમાઇઝ્ડ ટ્રાયલ)",
+     "why": "સાર્કોપેનિયા ધરાવતી 60 વર્ષ અને તેથી વધુ ઉંમરની મહિલાઓ પરના 2025 ના મેટા-વિશ્લેષણમાં સામેલ હસ્તક્ષેપો, જેની સરખામણી સામાન્ય સંભાળ, આરોગ્ય શિક્ષણ અથવા કોઈ હસ્તક્ષેપ નહીં સાથે કરવામાં આવી.{7}"
+    },
+    {
+     "name": "ઇલાસ્ટિક બેન્ડ રેઝિસ્ટન્સ ટ્રેનિંગ (લિયાઓ 2018)",
+     "why": "12 અઠવાડિયાં, અઠવાડિયે 3 દેખરેખ હેઠળનાં સત્રો: બેસીને ચેસ્ટ પ્રેસ, બેસીને રો અને બેસીને શોલ્ડર પ્રેસ, પછી ની એક્સટેન્શન, ની ફ્લેક્શન, હિપ ફ્લેક્શન અને હિપ એક્સટેન્શન, સાર્કોપેનિક સ્થૂળતા ધરાવતી મહિલાઓમાં.{8}"
+    }
+   ],
+   "enoughHeading": "કોનો અભ્યાસ થયો અને મર્યાદાઓ",
+   "enough": [
+    "EWGSOP2 અને AWGS 2019 ની કટ-ઓફ અલગ છે, અને વ્યાપ અંગેના મેટા-વિશ્લેષણમાં જોવા મળ્યું કે સાર્કોપેનિયા ધરાવતા ગણાતા લોકોનું પ્રમાણ કઈ વ્યાખ્યા અને કટ-ઓફ વપરાઈ તેના પર આધાર રાખે છે; તેમાં મહિલાઓ અને પુરુષો બંને હતાં.{2}{3}{4}",
+    "મિચેલ સમીક્ષા મહિલાઓ અને પુરુષો બંનેના અભ્યાસોને જોડે છે; તેના વાર્ષિક દર લાંબા ગાળાના અભ્યાસોમાં 75 વર્ષના લોકોને લાગુ પડે છે.{5}",
+    "ઝોઉ મેટા-વિશ્લેષણમાં ફક્ત સાર્કોપેનિયા ધરાવતી 60 વર્ષ અને તેથી વધુ ઉંમરની મહિલાઓ હતી, 12 ટ્રાયલમાં કુલ 518 સહભાગીઓ; તેમાં કંકાલ સ્નાયુ દળ સૂચકાંકમાં કોઈ નોંધપાત્ર ફેરફાર ન મળ્યો. લિયાઓ ટ્રાયલમાં સાર્કોપેનિક સ્થૂળતા ધરાવતી 56 મહિલાઓ હતી અને તેણે લીન માસ માપ્યું, સાર્કોપેનિયાનું નિદાન નહીં.{7}{8}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "ICFSR માર્ગદર્શિકા અને WHO 2020 શું કહે છે",
+     "paras": [
+      "સાર્કોપેનિયા માટેની આંતરરાષ્ટ્રીય ક્લિનિકલ પ્રેક્ટિસ માર્ગદર્શિકા (ICFSR; ડેન્ટ અને સહયોગીઓ, Journal of Nutrition, Health and Aging, 2018) કહે છે: \"સાર્કોપેનિયા ધરાવતા દર્દીઓમાં રેઝિસ્ટન્સ-આધારિત ટ્રેનિંગનું પ્રિસ્ક્રિપ્શન સ્નાયુ તાકાત, કંકાલ સ્નાયુ દળ અને શારીરિક કાર્યક્ષમતા સુધારવામાં અસરકારક હોઈ શકે છે\" (મજબૂત ભલામણ, પુરાવાની મધ્યમ નિશ્ચિતતા). તે શરતી ભલામણ કરે છે કે ચિકિત્સકો સાર્કોપેનિયા ધરાવતા વૃદ્ધ વયસ્કો માટે પ્રોટીન સપ્લિમેન્ટ અથવા પ્રોટીન-સમૃદ્ધ આહાર પર વિચાર કરે (ઓછી નિશ્ચિતતા), અને વિટામિન D સપ્લિમેન્ટ કે એનાબોલિક હોર્મોન માટે કોઈ ભલામણ આપતી નથી.{6}",
+      "WHO 2020 માર્ગદર્શિકા વયસ્કો માટે કહે છે: \"વયસ્કોએ બધા મુખ્ય સ્નાયુ જૂથોને સામેલ કરતી મધ્યમ કે વધુ તીવ્રતાની સ્નાયુ-મજબૂતીની પ્રવૃત્તિઓ પણ અઠવાડિયે 2 કે વધુ દિવસ કરવી જોઈએ, કારણ કે તે વધારાના આરોગ્ય લાભ આપે છે.\" 65 વર્ષ અને તેથી વધુ ઉંમરના વયસ્કો માટે તે ઉમેરે છે: \"તેમની સાપ્તાહિક શારીરિક પ્રવૃત્તિના ભાગ રૂપે, વૃદ્ધ વયસ્કોએ વિવિધ બહુ-ઘટક શારીરિક પ્રવૃત્તિ કરવી જોઈએ જે કાર્યાત્મક સંતુલન અને મધ્યમ કે વધુ તીવ્રતાની સ્ટ્રેન્થ ટ્રેનિંગ પર ભાર મૂકે, અઠવાડિયે 3 કે વધુ દિવસ, જેથી કાર્યાત્મક ક્ષમતા વધે અને પડી જવાથી બચાવ થાય.\" આ શબ્દરચના મહિલાઓ અને પુરુષો માટે સમાન છે.{1}"
+     ]
+    }
+   ],
+   "safety": [
+    "ICFSR માર્ગદર્શિકા કહે છે: \"65 વર્ષ અને તેથી વધુ ઉંમરના વૃદ્ધ વયસ્કોનું સાર્કોપેનિયા માટે દર વર્ષે, અથવા કોઈ મોટી આરોગ્ય ઘટના પછી, સ્ક્રીનિંગ થવું જોઈએ\" અને \"સાર્કોપેનિયા માટે સ્ક્રીનિંગમાં પોઝિટિવ આવેલી વ્યક્તિઓને રોગની પુષ્ટિ માટે વધુ મૂલ્યાંકન માટે મોકલવી જોઈએ\" (બંને શરતી ભલામણો).{6}",
+    "WHO 2020 માર્ગદર્શિકા કહે છે: \"દીર્ઘકાલીન રોગો ધરાવતા વયસ્કો તેમની વ્યક્તિગત જરૂરિયાતો, ક્ષમતાઓ, કાર્યાત્મક મર્યાદાઓ/જટિલતાઓ, દવાઓ અને સમગ્ર સારવાર યોજના મુજબ યોગ્ય પ્રવૃત્તિના પ્રકાર અને માત્રા અંગે સલાહ માટે શારીરિક પ્રવૃત્તિ નિષ્ણાત અથવા આરોગ્ય વ્યાવસાયિકની સલાહ લેવા ઇચ્છી શકે છે.\"{1}"
+   ],
+   "faq": [
+    {
+     "q": "સાર્કોપેનિયા શું છે?",
+     "a": "EWGSOP2 સાર્કોપેનિયાને કંકાલ સ્નાયુઓનો એક પ્રગતિશીલ અને વ્યાપક વિકાર ગણાવે છે, જે પડી જવું, ફ્રેક્ચર, શારીરિક અક્ષમતા અને મૃત્યુની વધેલી સંભાવના સાથે સંકળાયેલો છે. ઓછી સ્નાયુ તાકાત તેને સંભવિત બનાવે છે; ઓછી સ્નાયુ માત્રા કે ગુણવત્તા તેની પુષ્ટિ કરે છે.{2}"
+    },
+    {
+     "q": "મહિલાઓ માટે કેટલી ગ્રિપ સ્ટ્રેન્થ ઓછી ગણાય છે?",
+     "a": "EWGSOP2 મહિલાઓ માટે 16 kg થી ઓછી (પુરુષો માટે 27 kg થી ઓછી) જણાવે છે. એશિયન વર્કિંગ ગ્રુપ ફોર સાર્કોપેનિયા 2019 મહિલાઓ માટે 18 kg થી ઓછી (પુરુષો માટે 28 kg થી ઓછી) જણાવે છે.{2}{3}"
+    },
+    {
+     "q": "સાર્કોપેનિયા કેટલું સામાન્ય છે?",
+     "a": "151 અભ્યાસોના 2022 ના એક મેટા-વિશ્લેષણમાં વ્યાખ્યા અને કટ-ઓફના આધારે વ્યાપ 10% થી 27% વચ્ચે મળ્યો; EWGSOP2 થી તે મહિલાઓમાં 2% અને પુરુષોમાં 11% હતો.{4}"
+    },
+    {
+     "q": "સાર્કોપેનિયા ધરાવતી વૃદ્ધ મહિલાઓ પર રેઝિસ્ટન્સ ટ્રેનિંગના ટ્રાયલમાં શું મળ્યું?",
+     "a": "સાર્કોપેનિયા ધરાવતી 60 વર્ષ અને તેથી વધુ ઉંમરની 518 મહિલાઓના 12 ટ્રાયલના 2025 ના મેટા-વિશ્લેષણમાં ગ્રિપ સ્ટ્રેન્થ, ચાલવાની ગતિ, ઘૂંટણ લંબાવવાની તાકાત, Timed Up and Go અને ખુરશી ટેસ્ટમાં સુધારો મળ્યો, અને કંકાલ સ્નાયુ દળ સૂચકાંકમાં કોઈ નોંધપાત્ર ફેરફાર નહીં.{7}"
+    },
+    {
+     "q": "ICFSR માર્ગદર્શિકા સારવાર વિશે શું કહે છે?",
+     "a": "તે મજબૂત ભલામણ આપે છે કે સાર્કોપેનિયા ધરાવતા લોકોમાં રેઝિસ્ટન્સ-આધારિત ટ્રેનિંગ સ્નાયુ તાકાત, સ્નાયુ દળ અને શારીરિક કાર્યક્ષમતા સુધારવામાં અસરકારક હોઈ શકે છે, અને પ્રોટીન સપ્લિમેન્ટ અથવા પ્રોટીન-સમૃદ્ધ આહાર માટે શરતી ભલામણ આપે છે.{6}"
+    }
+   ],
+   "updated": "અપડેટ 30 નવેમ્બર 2026",
+   "credentialsNote": "ASCA Level 1 (સ્ટ્રેન્થ અને કન્ડિશનિંગ) અને ACE (એનાટોમી અને બાયોમિકેનિક્સ). આ કોચ પાસેનાં પ્રમાણપત્રો છે; તેમાંથી કોઈ પણ તબીબી કે ફિઝિયોથેરાપી લાયકાત નથી. આમાંની કોઈ પણ સંસ્થા આ વ્યવસાય કે આ લેખને સમર્થન આપતી નથી. EWGSOP, AWGS, ICFSR, WHO અને આ પાના પર ટાંકેલી અન્ય સંસ્થાઓ અને જર્નલ્સ ફક્ત સ્રોત તરીકે ટાંકવામાં આવ્યાં છે અને OnlineFitnessWorldwide કે આ લેખને સમર્થન આપતાં નથી.",
+   "labels": {
+    "home": "હોમ",
+    "blog": "બ્લોગ",
+    "why": "શા માટે",
+    "how": "કેવી રીતે",
+    "dose": "ડોઝ",
+    "sources": "સ્રોતો",
+    "readIn": "આ ભાષામાં વાંચો",
+    "programs": "પ્રોગ્રામ જુઓ",
+    "whatsapp": "WhatsApp પર પૂછો",
+    "whatsappText": "નમસ્તે સુસ્મિત, મેં મહિલાઓમાં સાર્કોપેનિયા વિશેનો લેખ વાંચ્યો અને કન્સલ્ટેશન બુક કરવા માગું છું",
+    "skip": "સામગ્રી પર જાઓ",
+    "crumb": "મહિલાઓમાં સાર્કોપેનિયા"
+   },
+   "authorLine": "લેખક: સુસ્મિત જાલાન, Online Fitness Worldwide માં સ્ટ્રેન્થ અને કન્ડિશનિંગ કોચ."
+  }
+ },
+ "format": "evidence"
+}
