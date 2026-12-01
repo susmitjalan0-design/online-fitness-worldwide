@@ -1,0 +1,25 @@
+Online Fitness Worldwide – daily update, Tue 1 Dec 2026 (IST)
+
+Website (branch grokbot/blog-on-latest, never main)
+- Head is 5b105e8: https://github.com/susmitjalan0-design/online-fitness-worldwide/commit/5b105e8
+- Branch log: https://github.com/susmitjalan0-design/online-fitness-worldwide/commits/grokbot/blog-on-latest
+- Today: Batch 42, 6 commits (50ae70a to 5b105e8), all pushed. New post "Exercise in hot weather and fluid loss" in 7 languages (EN, AR, HI, ES, ZH, JA, GU), blog indexes, fat-loss Read next link, sitemap.
+- Deploys: none seen today, so no live preview link. The post goes live on the next production deploy.
+- Note: an unpushed local draft exists in the site working folder (post "best-exercises-after-a-long-break"); it is not committed yet.
+
+Outreach (Sydney)
+- 0 cold emails sent today. Gmail sent folder is empty for 1 Dec and sent_log.csv has no 1 Dec rows (last send 20 Oct). Outreach has lapsed and needs a restart (up to 8/day). This update does not count toward the cap.
+
+Other bots
+- No video work (paused until Susmit asks). No other bot activity recorded on the box today beyond the website batch.
+
+Pending
+- Restart cold outreach.
+- Native-speaker review of translations.
+- Coaching Standards sign-off on health-post claims.
+- Next production deploy; onlinefitness.com DNS (needs Susmit's nameserver change); booking form destination.
+- Keep topics aimed at women 50 and 60+, one blog a day.
+
+Backup
+- GitHub branch daily-backup: https://github.com/susmitjalan0-design/online-fitness-worldwide/tree/daily-backup
+- Zip attached: ofw-daily-backup-2026-12-01.zip (files changed in the last 2 days from the shared work folders, outreach logs, this update; no credentials).
