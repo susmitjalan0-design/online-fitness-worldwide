@@ -1,0 +1,7 @@
+Batch 46 pushed 900c9f4..c3873c8 (5 commits) 5 Dec 2026 IST via user-GitHub-xai push_files to grokbot/blog-on-latest.
+Post: "Tapering before an event: the evidence" (slug tapering-before-an-event), 7 langs, 7 sources.
+Design check: newest zip commit on any live branch = ba352fb (27 Oct 2026); template unchanged.
+verify OK: 372 pages, 415 sitemap URLs. ebooks.json maps post to null (no ebook block).
+Commits: c38b76b (data), 075c9ee, adc370b, e7d9939, c3873c8 (sitemap). Commit labels read 1/6-4/6 then 5/5 (labelling slip; 5 commits total).
+Not committed: stale deletion of cpanel-overlay/assets/blog-extra-a551474e.css (same as batches 44-45).
+Next topic: #10 HYROX stations and Open weights (official rulebook only).

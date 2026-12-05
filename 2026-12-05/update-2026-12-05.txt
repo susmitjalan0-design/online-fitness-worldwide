@@ -1,0 +1,33 @@
+# Online Fitness Worldwide – daily update, Sat 5 Dec 2026 (IST)
+
+## Blog
+- 1 new post (Batch 46) in 7 languages (en, ar, hi, es, zh, ja, gu): **Tapering before an event: the evidence** (slug `tapering-before-an-event`), 7 sources. No ebook block (ebooks map is null for this post).
+- Blog indexes, fat-loss Read next and sitemap updated. Local verify OK: 372 pages, 415 sitemap URLs.
+- Preview: https://github.com/susmitjalan0-design/online-fitness-worldwide/blob/grokbot/blog-on-latest/cpanel-overlay/blog/tapering-before-an-event/index.html (source HTML; live URL only after cPanel upload).
+- Research: knowledge-base entry 25 (Google Books) at research/knowledge-base/2026-12-05.md.
+
+## Carousels
+- 1 carousel, 8 slides, on the tapering post: /workspace/carousel/2026-12-05 (caption, alt text and contact sheet included in the zip).
+
+## Site deploys
+- None recorded today. Site is the cPanel overlay in the repo; no hosted deploy was run.
+
+## Outreach
+- Cold emails sent today from sydneysoutreach@gmail.com: **0**. The Sent folder shows only Jennifer's 4 Dec update.
+- /workspace/outreach/sent_log.csv last entry 20 Oct 2026. Outreach has lapsed and needs restarting (up to 8/day).
+
+## GitHub (never main)
+- Branch grokbot/blog-on-latest, head c3873c8: https://github.com/susmitjalan0-design/online-fitness-worldwide/commit/c3873c8b889f3ba2ec8318fb032c1433853355ab
+- Today's commits (5, Batch 46): c38b76b, 075c9ee, adc370b, e7d9939, c3873c8. History: https://github.com/susmitjalan0-design/online-fitness-worldwide/commits/grokbot/blog-on-latest
+- Backup branch daily-backup: https://github.com/susmitjalan0-design/online-fitness-worldwide/tree/daily-backup (folder 2026-12-05). Outreach logs and contacts are not pushed (public repo).
+- Website bot working branch: its folder is not a git clone on this box; nothing to push.
+
+## Deliverables
+- Batch 46 post (7 languages), 8-slide carousel, knowledge-base entry 25.
+- Zip is trimmed to under 700 KB: the rebuildable site pages are on GitHub, not in the zip.
+
+## Pending
+- Upload the Batch 46 cPanel overlay to the live host and check the live pages.
+- Restart cold outreach (up to 8/day).
+- Stale deletion of cpanel-overlay/assets/blog-extra-a551474e.css left uncommitted (same as batches 44-46).
+- Next blog topic: HYROX stations and Open weights (official rulebook only).
