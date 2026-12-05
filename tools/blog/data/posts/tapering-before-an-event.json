@@ -1,0 +1,962 @@
+{
+ "slug": "tapering-before-an-event",
+ "published": "2026-12-05",
+ "modified": "2026-12-05",
+ "about": "Tapering before an event: Bosquet 2007 meta-analysis of 27 studies in competitive athletes, Mujika and Padilla 2003 review, 2023 endurance meta-analysis, marathon training records of 158,117 runners including 32,163 women, a masters-runner taper abstract, training reduction and cessation in masters athletes including women, reduced resistance-training dose in adults aged 60 to 75",
+ "sources": [
+  {
+   "cite": "Bosquet L, Montpetit J, Arvisais D, Mujika I. Effects of tapering on performance: a meta-analysis. Med Sci Sports Exerc. 2007;39(8):1358–1365.",
+   "url": "https://doi.org/10.1249/mss.0b013e31806010e0"
+  },
+  {
+   "cite": "Mujika I, Padilla S. Scientific bases for precompetition tapering strategies. Med Sci Sports Exerc. 2003;35(7):1182–1187.",
+   "url": "https://doi.org/10.1249/01.MSS.0000074448.73931.11"
+  },
+  {
+   "cite": "Wang Z, Wang YT, Gao W, Zhong Y. Effects of tapering on performance in endurance athletes: a systematic review and meta-analysis. PLoS One. 2023;18(5):e0282838.",
+   "url": "https://doi.org/10.1371/journal.pone.0282838"
+  },
+  {
+   "cite": "Smyth B, Lawlor A. Longer disciplined tapers improve marathon performance for recreational runners. Front Sports Act Living. 2021;3:735220.",
+   "url": "https://doi.org/10.3389/fspor.2021.735220"
+  },
+  {
+   "cite": "Bullock G, Bowen RS, Nordhoff F, Knab AM. Two week taper not effective in improving 5k performance [conference abstract]. Med Sci Sports Exerc. 2015;47(5S):857.",
+   "url": "https://doi.org/10.1249/01.mss.0000479053.84473.44"
+  },
+  {
+   "cite": "Burtscher J, Strasser B, Burtscher M, Millet GP. The impact of training on the loss of cardiorespiratory fitness in aging masters endurance athletes. Int J Environ Res Public Health. 2022;19(17):11050.",
+   "url": "https://doi.org/10.3390/ijerph191711050"
+  },
+  {
+   "cite": "Bickel CS, Cross JM, Bamman MM. Exercise dosing to retain resistance training adaptations in young and older adults. Med Sci Sports Exerc. 2011;43(7):1177–1187.",
+   "url": "https://doi.org/10.1249/MSS.0b013e318207c15d"
+  }
+ ],
+ "seeAlso": [
+  "hyrox-training-plan-for-beginners",
+  "hybrid-strength-training",
+  "strength-training-for-women-over-50-and-60"
+ ],
+ "ctaMid": true,
+ "copy": {
+  "en": {
+   "metaTitle": "Tapering before an event: the evidence",
+   "metaDescription": "Tapering before an event: meta-analyses in competitive and endurance athletes, marathon data on 32,163 women, a masters taper trial and data on older adults.",
+   "h1": "Tapering before an event: what meta-analyses and trials report",
+   "dek": "What two meta-analyses, a review, marathon training records, a masters-runner trial and studies in older adults report on reducing training before competition.",
+   "intro": [
+    "This page reports what named sources found on tapering, the planned reduction of training before an event. Most of this evidence comes from trained, competitive athletes who were younger and mostly male: the 2023 endurance meta-analysis reports participants aged 17 to 32. The only taper trial in masters athletes found for this page is a conference abstract on runners with a mean age of 48.5. No taper study found for this page enrolled only women, or women aged 50 and over. The group studied is given beside each result.",
+    "Mujika and Padilla (Medicine & Science in Sports & Exercise, 2003) describe the taper as \"a progressive nonlinear reduction of the training load during a variable period of time\", intended to reduce the physiological and psychological stress of daily training and optimise sports performance.{2}"
+   ],
+   "sections": [
+    {
+     "heading": "The 2007 meta-analysis: 27 studies in competitive athletes",
+     "paras": [
+      "Bosquet and colleagues (Medicine & Science in Sports & Exercise, 2007) included 27 of 182 potential studies. Inclusion required competitive athletes, a tapering intervention with details of how the training load was decreased, and performance measured in actual competition or a field-based criterion test. Performance before and after the taper was compared as standardised mean differences.{1}",
+      "The largest overall effects were found for a taper lasting 2 weeks (overall effect 0.59 ± 0.33, P < 0.001) and for training volume decreased exponentially by 41–60% (0.72 ± 0.36, P < 0.001), without modification of training intensity (0.33 ± 0.14, P < 0.001) or training frequency (0.35 ± 0.17, P < 0.001). The authors conclude that a 2-week taper with training volume exponentially reduced by 41–60% \"seems to be the most efficient strategy to maximize performance gains\".{1}"
+     ]
+    },
+    {
+     "heading": "A 2003 review: volume, intensity, frequency and duration",
+     "paras": [
+      "Mujika and Padilla report that, in the studies they reviewed, the aim of minimising accumulated fatigue without compromising adaptations was best achieved by maintaining training intensity, reducing training volume by up to 60–90% and reducing training frequency by no more than 20%. They report taper durations ranging from 4 to more than 28 days, progressive nonlinear tapers giving more benefit than step tapers, and performance usually improving by about 3% (usual range 0.5–6.0%).{2}"
+     ]
+    },
+    {
+     "heading": "Endurance athletes: a 2023 meta-analysis",
+     "paras": [
+      "Wang and colleagues (PLoS One, 2023) included 14 studies with 174 athletes aged 17 to 32, mainly in middle-distance, long-distance and ultra-distance running and in cycling. Compared with before the taper, time-trial performance improved (standardised mean difference −0.45, P < 0.05; a negative value means a faster time) and time to exhaustion improved (SMD 1.28, P < 0.05). Maximal oxygen consumption and economy of movement did not change.{3}",
+      "In subgroup analyses, a taper combined with pre-taper overload training had a larger effect on time-trial performance than a conventional taper. Tapers that reduced training volume by 41–60%, kept intensity and frequency, lasted 7 days or less, 8–14 days or 15–21 days, and used a progressive or step pattern each improved time-trial performance significantly. The authors state that participants in the included studies were mostly male, with few female athletes.{3}"
+     ]
+    },
+    {
+     "heading": "Recreational marathon runners: training records of 158,117 runners",
+     "paras": [
+      "Smyth and Lawlor (Frontiers in Sports and Active Living, 2021) analysed Strava training records of 158,117 recreational runners (32,163 women and 125,954 men) who completed a marathon between 2014 and 2017. Tapers were defined from decreases in weekly distance over the final weeks. Strict 3-week tapers were associated with a median finish-time saving of 5 min 32.4 s (2.6%) compared with a minimal taper. 64% of runners used less disciplined (relaxed) 2-week or 3-week tapers.{4}",
+      "Women had a larger median percentage finish-time benefit than men for each taper type: 3.12% vs 2.14% for strict 2-week tapers and 3.19% vs 2.38% for strict 3-week tapers (P < 0.001); for strict 4-week tapers the difference (2.63% vs 2.34%) was not statistically significant (P = 0.158). The study is observational, the data were not validated for individual runners, and the summary statistics do not report runners' ages.{4}"
+     ]
+    },
+    {
+     "heading": "Masters runners: a two-week taper and a 5 km time trial",
+     "paras": [
+      "Bullock and colleagues (conference abstract, Medicine & Science in Sports & Exercise, 2015) studied 16 masters runners (mean age 48.5 ± 6.1 years) and 8 younger runners (25.7 ± 3.9 years). After four weeks of training of at least 65 km a week and a 5 km time trial, runners were randomly assigned to a control or a taper group; the taper group reduced its distance by 25% per week, a total volume reduction of 50%, for two weeks. The older runners had lower oxygen uptake and slower 5 km times. The authors report that no effect of tapering on 5 km time was apparent. The abstract does not report the runners' sex.{5}"
+     ]
+    }
+   ],
+   "listHeading": "Comparisons and what the cited studies found",
+   "items": [
+    {
+     "name": "2-week taper, competitive athletes (27 studies)",
+     "why": "Overall effect on performance 0.59 ± 0.33.{1}"
+    },
+    {
+     "name": "Training volume cut by 41–60%, competitive athletes",
+     "why": "Overall effect on performance 0.72 ± 0.36.{1}"
+    },
+    {
+     "name": "Taper vs before taper, endurance athletes aged 17 to 32",
+     "why": "Time trial SMD −0.45; time to exhaustion SMD 1.28; no change in maximal oxygen consumption.{3}"
+    },
+    {
+     "name": "Strict 3-week taper vs minimal taper, marathon runners",
+     "why": "Median finish-time saving 5 min 32.4 s (2.6%).{4}"
+    },
+    {
+     "name": "Women vs men, strict 2-week taper, marathon runners",
+     "why": "Median finish-time benefit 3.12% vs 2.14%.{4}"
+    },
+    {
+     "name": "50% volume taper vs control, masters runners (mean age 48.5)",
+     "why": "No effect on 5 km time apparent.{5}"
+    }
+   ],
+   "enoughHeading": "Who was studied and the limits",
+   "enough": [
+    "The 2007 meta-analysis included competitive athletes only.{1} The 2023 meta-analysis included 174 athletes aged 17 to 32, mostly men.{3} Neither reports results for women aged 50 and over.",
+    "The masters-runner study is a conference abstract, not a full peer-reviewed paper; it enrolled 16 masters runners with a mean age of 48.5 and does not report their sex.{5} The marathon study is observational: it reports associations between taper patterns and finish times in app-recorded training data, and does not test tapers by random assignment.{4}",
+    "The studies of reduced training in older people reported below did not test a taper before an event: one reviewed long-term and short-term changes in training in masters endurance athletes and others, the other tested reduced resistance-training doses over 32 weeks in adults aged 60 to 75.{6}{7}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "Reduced training versus stopping: masters athletes, including women",
+     "paras": [
+      "Burtscher and colleagues (International Journal of Environmental Research and Public Health, 2022) reviewed longitudinal studies of masters endurance athletes, which showed declines in maximal oxygen uptake (VO2max) of −5% to −46% per decade, closely related to changes in training volume. Changes in training volume explained 54% of the variance in VO2max decline in male and 39% in female masters athletes. In one study of women, a group of 10 (mean age 56 at follow-up) who reduced weekly running distance by 32% over 6 years had a 12% fall in VO2max (−20% per decade); a group of 6 (mean age 61) who increased weekly distance by 20% had a 7% fall (−12% per decade).{6}",
+      "For short-term training cessation of up to 12 weeks, in studies of young and older healthy people including non-athletes, the review reports an almost linear decrease in VO2max of up to about −20%; based on the few studies of women, no important sex difference could be derived. The authors state that \"considerable reductions in pre-competition training volume for 2–3 weeks (tapering) are known to not compromise VO2max and even improve performance\", and list as a limitation that female masters athletes were scarcely studied.{6}"
+     ]
+    },
+    {
+     "heading": "Reduced resistance-training dose in adults aged 60 to 75",
+     "paras": [
+      "Bickel and colleagues (Medicine & Science in Sports & Exercise, 2011) enrolled 70 adults, older (60 to 75 years) and younger (20 to 35 years). After 16 weeks of resistance training 3 days a week, participants were randomly assigned for 32 weeks to stop training or to continue at one-third or one-ninth of the previous dose. Both reduced doses preserved muscle fibre size gains in the younger group but not in the older group. Strength gained in the first phase was largely retained in both age groups, even with detraining, with only a slight reduction at the final time point. The authors conclude that older adults require a higher weekly loading dose than the young to maintain myofibre hypertrophy, and that gains in specific strength among older adults were well preserved.{7}"
+     ]
+    }
+   ],
+   "safety": [
+    "None of the seven sources on this page is a clinical or safety guideline. The outcomes they report are performance, aerobic capacity and muscle measures; none reports safety outcomes of tapering."
+   ],
+   "faq": [
+    {
+     "q": "What taper length and volume reduction did the 2007 meta-analysis find?",
+     "a": "In 27 studies of competitive athletes, the largest effects were for a 2-week taper (0.59 ± 0.33) and a 41–60% exponential reduction in training volume (0.72 ± 0.36), without changes in training intensity or frequency.{1}"
+    },
+    {
+     "q": "Were women included in the taper studies?",
+     "a": "The 2023 endurance meta-analysis states that participants were mostly male, with few female athletes.{3} The marathon records study included 32,163 women, who had a larger median finish-time benefit than men for strict 2-week and 3-week tapers.{4}"
+    },
+    {
+     "q": "Is there taper evidence in masters or older athletes?",
+     "a": "A 2015 conference abstract on 16 masters runners (mean age 48.5) reported no apparent effect of a two-week, 50% volume taper on 5 km time.{5} No taper study found for this page enrolled women aged 50 and over."
+    },
+    {
+     "q": "What happens to fitness when training stops rather than being reduced?",
+     "a": "A 2022 review reports an almost linear fall in VO2max of up to about 20% during up to 12 weeks of training cessation, in studies of young and older healthy people; it states that tapering for 2–3 weeks is known not to compromise VO2max.{6}"
+    }
+   ],
+   "updated": "Updated 5 December 2026",
+   "credentialsNote": "ASCA Level 1 (strength and conditioning) and ACE (anatomy and biomechanics). These are credentials held by the coach; neither is a medical or physiotherapy qualification. Neither body endorses this business or this article. The journals and authors cited on this page are cited only as sources and do not endorse OnlineFitnessWorldwide or this article.",
+   "labels": {
+    "home": "Home",
+    "blog": "Blog",
+    "why": "Why",
+    "how": "How",
+    "dose": "Dose",
+    "sources": "Sources",
+    "readIn": "Read this in",
+    "programs": "See the programs",
+    "whatsapp": "Ask on WhatsApp",
+    "whatsappText": "Hi Susmit, I read the article on tapering before an event and want to book a consultation",
+    "skip": "Skip to content",
+    "crumb": "Tapering before an event"
+   },
+   "authorLine": "By Susmit Jalan, strength and conditioning coach at Online Fitness Worldwide."
+  },
+  "ar": {
+   "metaTitle": "تخفيف التدريب (التيبرنغ) قبل المنافسة: الأدلة",
+   "metaDescription": "تخفيف التدريب قبل المنافسة: تحليلات تلوية لرياضيي المنافسة والتحمل، وبيانات ماراثون لـ32,163 امرأة، وتجربة على رياضيي الماسترز، وبيانات عن كبار السن.",
+   "h1": "تخفيف التدريب قبل المنافسة: ما تذكره التحليلات التلوية والتجارب",
+   "dek": "ما يذكره تحليلان تلويان ومراجعة وسجلات تدريب لعدّائي الماراثون وتجربة على عدّائي الماسترز ودراسات على كبار السن عن خفض التدريب قبل المنافسة.",
+   "intro": [
+    "تعرض هذه الصفحة ما وجدته مصادر مسمّاة عن تخفيف التدريب (التيبرنغ)، أي الخفض المخطط للتدريب قبل حدث ما. يأتي معظم هذه الأدلة من رياضيين مدرَّبين في المنافسة كانوا أصغر سنًا ومعظمهم من الرجال: يذكر التحليل التلوي لرياضات التحمل لعام 2023 أن أعمار المشاركين بين 17 و32 عامًا. التجربة الوحيدة عن تخفيف التدريب لدى رياضيي الماسترز التي وُجدت لهذه الصفحة هي ملخص مؤتمر عن عدّائين متوسط أعمارهم 48.5 عامًا. ولم تشمل أي دراسة عن تخفيف التدريب وُجدت لهذه الصفحة النساء وحدهن، أو النساء في سن 50 عامًا فأكثر. وتُذكر الفئة المدروسة بجانب كل نتيجة.",
+    "يصف موخيكا وباديا (Medicine & Science in Sports & Exercise، 2003) تخفيف التدريب بأنه «خفض تدريجي غير خطي لحمل التدريب خلال فترة زمنية متغيرة»، بهدف تقليل الإجهاد البدني والنفسي للتدريب اليومي وتحسين الأداء الرياضي إلى أقصى حد.{2}"
+   ],
+   "sections": [
+    {
+     "heading": "التحليل التلوي لعام 2007: 27 دراسة على رياضيي المنافسة",
+     "paras": [
+      "أدرج بوسكيه وزملاؤه (Medicine & Science in Sports & Exercise، 2007) 27 دراسة من أصل 182 دراسة محتملة. اشترط الإدراج أن يكون المشاركون رياضيين في المنافسة، وأن يكون هناك تدخل لتخفيف التدريب مع تفاصيل عن كيفية خفض حمل التدريب، وأن يُقاس الأداء في منافسة فعلية أو اختبار ميداني معياري. وقورن الأداء قبل التخفيف وبعده بصفته فروقًا معيارية في المتوسطات.{1}",
+      "وُجدت أكبر التأثيرات الإجمالية لتخفيف يستمر أسبوعين (التأثير الإجمالي 0.59 ± 0.33، P < 0.001) ولخفض حجم التدريب أُسيًّا بنسبة 41–60% (0.72 ± 0.36، P < 0.001)، دون تعديل شدة التدريب (0.33 ± 0.14، P < 0.001) أو تكراره (0.35 ± 0.17، P < 0.001). ويخلص المؤلفون إلى أن تخفيفًا لمدة أسبوعين يُخفض فيه حجم التدريب أُسيًّا بنسبة 41–60% «يبدو أنه الاستراتيجية الأكثر كفاءة لتعظيم مكاسب الأداء».{1}"
+     ]
+    },
+    {
+     "heading": "مراجعة عام 2003: الحجم والشدة والتكرار والمدة",
+     "paras": [
+      "يذكر موخيكا وباديا أنه في الدراسات التي راجعاها، تحقق هدف تقليل التعب المتراكم دون الإضرار بالتكيفات على أفضل وجه بالحفاظ على شدة التدريب، وخفض حجم التدريب بنسبة تصل إلى 60–90%، وخفض تكرار التدريب بما لا يزيد على 20%. ويذكران أن مدة التخفيف تراوحت بين 4 أيام وأكثر من 28 يومًا، وأن التخفيف التدريجي غير الخطي كان أكثر فائدة من التخفيف المتدرج على شكل درجات، وأن الأداء تحسّن عادة بنحو 3% (المدى المعتاد 0.5–6.0%).{2}"
+     ]
+    },
+    {
+     "heading": "رياضيو التحمل: تحليل تلوي لعام 2023",
+     "paras": [
+      "أدرج وانغ وزملاؤه (PLoS One، 2023) 14 دراسة شملت 174 رياضيًا تتراوح أعمارهم بين 17 و32 عامًا، معظمهم في الجري لمسافات متوسطة وطويلة وطويلة جدًا وفي ركوب الدراجات. مقارنة بما قبل التخفيف، تحسّن الأداء في سباق الزمن (الفرق المعياري في المتوسطات −0.45، P < 0.05؛ القيمة السالبة تعني زمنًا أسرع) وتحسّن زمن الوصول إلى الإنهاك (SMD 1.28، P < 0.05). ولم يتغير الحد الأقصى لاستهلاك الأكسجين ولا اقتصاد الحركة.{3}",
+      "في تحليلات المجموعات الفرعية، كان للتخفيف المقترن بتدريب زائد قبله تأثير أكبر في أداء سباق الزمن من التخفيف التقليدي. وحسّن كلٌّ من أنماط التخفيف التي خفضت حجم التدريب بنسبة 41–60% وحافظت على الشدة والتكرار، واستمرت 7 أيام أو أقل أو 8–14 يومًا أو 15–21 يومًا، واتبعت نمطًا تدريجيًا أو متدرجًا، أداءَ سباق الزمن تحسنًا دالًا. ويذكر المؤلفون أن المشاركين في الدراسات المدرجة كانوا في الغالب من الرجال، مع قلة من الرياضيات.{3}"
+     ]
+    },
+    {
+     "heading": "عدّاؤو الماراثون الهواة: سجلات تدريب 158,117 عدّاءً",
+     "paras": [
+      "حلّل سميث ولولر (Frontiers in Sports and Active Living، 2021) سجلات التدريب على Strava لـ158,117 عدّاءً هاويًا (32,163 امرأة و125,954 رجلًا) أكملوا ماراثونًا بين عامي 2014 و2017. وعُرِّف التخفيف من انخفاض المسافة الأسبوعية في الأسابيع الأخيرة. ارتبط التخفيف الصارم لمدة 3 أسابيع بتوفير وسيط في زمن الإنهاء قدره 5 دقائق و32.4 ثانية (2.6%) مقارنة بالتخفيف الأدنى. واتبع 64% من العدّائين تخفيفًا أقل انضباطًا (مرنًا) لمدة أسبوعين أو 3 أسابيع.{4}",
+      "حققت النساء فائدة مئوية وسيطة في زمن الإنهاء أكبر من الرجال في كل نوع من أنواع التخفيف: 3.12% مقابل 2.14% في التخفيف الصارم لمدة أسبوعين، و3.19% مقابل 2.38% في التخفيف الصارم لمدة 3 أسابيع (P < 0.001)؛ أما في التخفيف الصارم لمدة 4 أسابيع فلم يكن الفرق (2.63% مقابل 2.34%) دالًا إحصائيًا (P = 0.158). الدراسة رصدية، ولم يُتحقق من البيانات لكل عدّاء على حدة، ولا تذكر الإحصاءات الموجزة أعمار العدّائين.{4}"
+     ]
+    },
+    {
+     "heading": "عدّاؤو الماسترز: تخفيف لمدة أسبوعين وسباق زمن لمسافة 5 كم",
+     "paras": [
+      "درس بولوك وزملاؤه (ملخص مؤتمر، Medicine & Science in Sports & Exercise، 2015) 16 عدّاءً من فئة الماسترز (متوسط العمر 48.5 ± 6.1 عامًا) و8 عدّائين أصغر سنًا (25.7 ± 3.9 عامًا). بعد أربعة أسابيع من التدريب بما لا يقل عن 65 كم أسبوعيًا وسباق زمن لمسافة 5 كم، وُزّع العدّاؤون عشوائيًا على مجموعة ضابطة أو مجموعة تخفيف؛ خفّضت مجموعة التخفيف مسافتها بنسبة 25% كل أسبوع لمدة أسبوعين، أي خفضًا إجماليًا للحجم بنسبة 50%. وكان لدى العدّائين الأكبر سنًا استهلاك أكسجين أقل وأزمنة أبطأ في 5 كم. ويذكر المؤلفون أنه لم يظهر أي تأثير لتخفيف التدريب في زمن 5 كم. ولا يذكر الملخص جنس العدّائين.{5}"
+     ]
+    }
+   ],
+   "listHeading": "المقارنات وما وجدته الدراسات المذكورة",
+   "items": [
+    {
+     "name": "تخفيف لمدة أسبوعين، رياضيو المنافسة (27 دراسة)",
+     "why": "التأثير الإجمالي في الأداء 0.59 ± 0.33.{1}"
+    },
+    {
+     "name": "خفض حجم التدريب بنسبة 41–60%، رياضيو المنافسة",
+     "why": "التأثير الإجمالي في الأداء 0.72 ± 0.36.{1}"
+    },
+    {
+     "name": "بعد التخفيف مقابل قبله، رياضيو التحمل بعمر 17 إلى 32 عامًا",
+     "why": "سباق الزمن SMD −0.45؛ زمن الوصول إلى الإنهاك SMD 1.28؛ لا تغيّر في الحد الأقصى لاستهلاك الأكسجين.{3}"
+    },
+    {
+     "name": "تخفيف صارم لمدة 3 أسابيع مقابل تخفيف أدنى، عدّاؤو الماراثون",
+     "why": "توفير وسيط في زمن الإنهاء قدره 5 دقائق و32.4 ثانية (2.6%).{4}"
+    },
+    {
+     "name": "النساء مقابل الرجال، تخفيف صارم لمدة أسبوعين، عدّاؤو الماراثون",
+     "why": "فائدة وسيطة في زمن الإنهاء 3.12% مقابل 2.14%.{4}"
+    },
+    {
+     "name": "تخفيف الحجم بنسبة 50% مقابل المجموعة الضابطة، عدّاؤو الماسترز (متوسط العمر 48.5)",
+     "why": "لم يظهر تأثير في زمن 5 كم.{5}"
+    }
+   ],
+   "enoughHeading": "من شملتهم الدراسات والقيود",
+   "enough": [
+    "شمل التحليل التلوي لعام 2007 رياضيي المنافسة فقط.{1} وشمل التحليل التلوي لعام 2023 عدد 174 رياضيًا بعمر 17 إلى 32 عامًا، معظمهم من الرجال.{3} ولا يذكر أيٌّ منهما نتائج للنساء في سن 50 عامًا فأكثر.",
+    "دراسة عدّائي الماسترز ملخص مؤتمر وليست ورقة بحثية كاملة محكّمة؛ شملت 16 عدّاءً من فئة الماسترز متوسط أعمارهم 48.5 عامًا ولا تذكر جنسهم.{5} ودراسة الماراثون رصدية: تذكر ارتباطات بين أنماط التخفيف وأزمنة الإنهاء في بيانات تدريب مسجلة في تطبيق، ولا تختبر أنماط التخفيف بالتوزيع العشوائي.{4}",
+    "الدراستان المذكورتان أدناه عن خفض التدريب لدى كبار السن لم تختبرا تخفيف التدريب قبل حدث ما: إحداهما راجعت التغيرات طويلة المدى وقصيرة المدى في تدريب رياضيي التحمل من فئة الماسترز وغيرهم، والأخرى اختبرت جرعات مخفّضة من تدريب المقاومة لمدة 32 أسبوعًا لدى بالغين بعمر 60 إلى 75 عامًا.{6}{7}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "خفض التدريب مقابل التوقف عنه: رياضيو الماسترز، ومنهم النساء",
+     "paras": [
+      "راجع بورتشر وزملاؤه (International Journal of Environmental Research and Public Health، 2022) دراسات طولية على رياضيي التحمل من فئة الماسترز، أظهرت انخفاضًا في الحد الأقصى لامتصاص الأكسجين (VO2max) بين −5% و−46% لكل عقد، ارتبط ارتباطًا وثيقًا بتغيرات حجم التدريب. وفسّرت تغيرات حجم التدريب 54% من التباين في انخفاض VO2max لدى رياضيي الماسترز الرجال و39% لدى النساء. وفي إحدى الدراسات على النساء، انخفض VO2max بنسبة 12% (−20% لكل عقد) لدى مجموعة من 10 نساء (متوسط العمر 56 عامًا عند المتابعة) خفّضن مسافة الجري الأسبوعية بنسبة 32% على مدى 6 سنوات؛ وانخفض بنسبة 7% (−12% لكل عقد) لدى مجموعة من 6 نساء (متوسط العمر 61 عامًا) زدن المسافة الأسبوعية بنسبة 20%.{6}",
+      "أما التوقف القصير عن التدريب لمدة تصل إلى 12 أسبوعًا، في دراسات على أشخاص أصحاء شباب وكبار في السن من بينهم غير رياضيين، فتذكر المراجعة انخفاضًا شبه خطي في VO2max يصل إلى نحو −20%؛ واستنادًا إلى الدراسات القليلة على النساء لم يمكن استنتاج فرق مهم بين الجنسين. ويذكر المؤلفون أنه «من المعروف أن الخفض الكبير لحجم التدريب قبل المنافسة لمدة 2–3 أسابيع (تخفيف التدريب) لا يضر بـVO2max بل يحسّن الأداء»، ويذكرون من بين القيود أن رياضيات الماسترز لم يُدرسن إلا نادرًا.{6}"
+     ]
+    },
+    {
+     "heading": "جرعة مخفّضة من تدريب المقاومة لدى بالغين بعمر 60 إلى 75 عامًا",
+     "paras": [
+      "أدرج بيكل وزملاؤه (Medicine & Science in Sports & Exercise، 2011) 70 بالغًا، كبارًا في السن (60 إلى 75 عامًا) وشبابًا (20 إلى 35 عامًا). بعد 16 أسبوعًا من تدريب المقاومة 3 أيام أسبوعيًا، وُزّع المشاركون عشوائيًا لمدة 32 أسبوعًا على التوقف عن التدريب أو الاستمرار بثلث الجرعة السابقة أو بتُسعها. حافظت الجرعتان المخفضتان على زيادة حجم الألياف العضلية لدى مجموعة الشباب، لكن ليس لدى مجموعة كبار السن. واحتُفظ بمعظم القوة المكتسبة في المرحلة الأولى في الفئتين العمريتين، حتى مع التوقف عن التدريب، مع انخفاض طفيف فقط عند القياس الأخير. ويخلص المؤلفون إلى أن كبار السن يحتاجون إلى جرعة أسبوعية من الحمل أعلى من الشباب للحفاظ على تضخم الألياف العضلية، وأن مكاسب القوة النوعية لدى كبار السن حُفظت جيدًا.{7}"
+     ]
+    }
+   ],
+   "safety": [
+    "لا يُعد أيٌّ من المصادر السبعة في هذه الصفحة دليلًا إرشاديًا سريريًا أو دليلًا للسلامة. النتائج التي تذكرها هي مقاييس الأداء والقدرة الهوائية والعضلات؛ ولا يذكر أيٌّ منها نتائج تتعلق بسلامة تخفيف التدريب."
+   ],
+   "faq": [
+    {
+     "q": "ما مدة التخفيف ونسبة خفض الحجم اللتان وجدهما التحليل التلوي لعام 2007؟",
+     "a": "في 27 دراسة على رياضيي المنافسة، كانت أكبر التأثيرات لتخفيف مدته أسبوعان (0.59 ± 0.33) ولخفض أُسّي لحجم التدريب بنسبة 41–60% (0.72 ± 0.36)، دون تغيير الشدة أو التكرار.{1}"
+    },
+    {
+     "q": "هل شملت دراسات تخفيف التدريب النساء؟",
+     "a": "يذكر التحليل التلوي لرياضات التحمل لعام 2023 أن المشاركين كانوا في الغالب من الرجال، مع قلة من الرياضيات.{3} وشملت دراسة سجلات الماراثون 32,163 امرأة، حققن فائدة وسيطة في زمن الإنهاء أكبر من الرجال في التخفيف الصارم لمدة أسبوعين و3 أسابيع.{4}"
+    },
+    {
+     "q": "هل توجد أدلة على تخفيف التدريب لدى رياضيي الماسترز أو كبار السن؟",
+     "a": "ذكر ملخص مؤتمر عام 2015 على 16 عدّاءً من فئة الماسترز (متوسط العمر 48.5) أنه لم يظهر تأثير لتخفيف مدته أسبوعان بحجم أقل بنسبة 50% في زمن 5 كم.{5} ولم تشمل أي دراسة عن تخفيف التدريب وُجدت لهذه الصفحة نساءً في سن 50 عامًا فأكثر."
+    },
+    {
+     "q": "ماذا يحدث للياقة عند التوقف عن التدريب بدلًا من خفضه؟",
+     "a": "تذكر مراجعة عام 2022 انخفاضًا شبه خطي في VO2max يصل إلى نحو 20% خلال توقف عن التدريب يصل إلى 12 أسبوعًا، في دراسات على أشخاص أصحاء شباب وكبار في السن؛ وتذكر أنه من المعروف أن تخفيف التدريب لمدة 2–3 أسابيع لا يضر بـVO2max.{6}"
+    }
+   ],
+   "updated": "حدّث في 5 ديسمبر 2026",
+   "credentialsNote": "ASCA Level 1 (القوة واللياقة البدنية) وACE (التشريح والميكانيكا الحيوية). هذه شهادات يحملها المدرب، وليست أيٌّ منهما مؤهلًا طبيًا أو في العلاج الطبيعي. ولا تؤيد أيٌّ من الجهتين هذا النشاط أو هذا المقال. وتُذكر المجلات والمؤلفون المذكورون في هذه الصفحة بوصفهم مصادر فقط، ولا يؤيدون OnlineFitnessWorldwide أو هذا المقال.",
+   "labels": {
+    "home": "الرئيسية",
+    "blog": "المدونة",
+    "why": "لماذا",
+    "how": "كيف",
+    "dose": "الجرعة",
+    "sources": "المصادر",
+    "readIn": "اقرأ بلغة أخرى",
+    "programs": "اطّلع على البرامج",
+    "whatsapp": "اسأل عبر واتساب",
+    "whatsappText": "مرحبًا سوسميت، قرأت المقال عن تخفيف التدريب قبل المنافسة وأرغب في حجز استشارة",
+    "skip": "انتقل إلى المحتوى",
+    "crumb": "تخفيف التدريب قبل المنافسة"
+   },
+   "authorLine": "بقلم سوسميت جالان، مدرب القوة واللياقة البدنية في Online Fitness Worldwide."
+  },
+  "hi": {
+   "metaTitle": "प्रतियोगिता से पहले टेपरिंग: प्रमाण",
+   "metaDescription": "प्रतियोगिता से पहले टेपरिंग: प्रतिस्पर्धी और एंड्योरेंस एथलीटों पर मेटा-विश्लेषण, 32,163 महिलाओं का मैराथन डेटा, मास्टर्स ट्रायल और वृद्ध वयस्कों का डेटा।",
+   "h1": "प्रतियोगिता से पहले टेपरिंग: मेटा-विश्लेषण और ट्रायल क्या बताते हैं",
+   "dek": "प्रतियोगिता से पहले प्रशिक्षण घटाने पर दो मेटा-विश्लेषण, एक समीक्षा, मैराथन प्रशिक्षण रिकॉर्ड, मास्टर्स धावकों का एक ट्रायल और वृद्ध वयस्कों पर अध्ययन क्या बताते हैं।",
+   "intro": [
+    "यह पृष्ठ बताता है कि नामित स्रोतों ने टेपरिंग, यानी किसी इवेंट से पहले प्रशिक्षण में योजनाबद्ध कमी, के बारे में क्या पाया। इनमें से अधिकांश प्रमाण प्रशिक्षित, प्रतिस्पर्धी एथलीटों से हैं जो कम उम्र के और ज़्यादातर पुरुष थे: 2023 के एंड्योरेंस मेटा-विश्लेषण में प्रतिभागियों की उम्र 17 से 32 वर्ष बताई गई है। इस पृष्ठ के लिए मास्टर्स एथलीटों पर मिला एकमात्र टेपर ट्रायल एक कॉन्फ़्रेंस सार है, जिसमें धावकों की औसत आयु 48.5 वर्ष थी। इस पृष्ठ के लिए मिले किसी भी टेपर अध्ययन में केवल महिलाएँ, या 50 वर्ष और उससे अधिक उम्र की महिलाएँ, शामिल नहीं थीं। हर परिणाम के साथ अध्ययन किया गया समूह दिया गया है।",
+    "मुजिका और पाडिया (Medicine & Science in Sports & Exercise, 2003) टेपर को “एक परिवर्तनशील अवधि के दौरान प्रशिक्षण भार में क्रमिक, अरैखिक कमी” के रूप में वर्णित करते हैं, जिसका उद्देश्य दैनिक प्रशिक्षण के शारीरिक और मानसिक तनाव को घटाना और खेल प्रदर्शन को सर्वोत्तम बनाना है।{2}"
+   ],
+   "sections": [
+    {
+     "heading": "2007 का मेटा-विश्लेषण: प्रतिस्पर्धी एथलीटों पर 27 अध्ययन",
+     "paras": [
+      "बोस्के और सहयोगियों (Medicine & Science in Sports & Exercise, 2007) ने 182 संभावित अध्ययनों में से 27 को शामिल किया। शामिल होने के लिए प्रतिभागियों का प्रतिस्पर्धी एथलीट होना, प्रशिक्षण भार कैसे घटाया गया इसके विवरण के साथ टेपरिंग हस्तक्षेप, और वास्तविक प्रतियोगिता या मैदानी मानक परीक्षण में मापा गया प्रदर्शन आवश्यक था। टेपर से पहले और बाद के प्रदर्शन की तुलना मानकीकृत औसत अंतर के रूप में की गई।{1}",
+      "सबसे बड़े समग्र प्रभाव 2 सप्ताह के टेपर (समग्र प्रभाव 0.59 ± 0.33, P < 0.001) और प्रशिक्षण मात्रा में घातांकीय रूप से 41–60% की कमी (0.72 ± 0.36, P < 0.001) में मिले, बिना प्रशिक्षण तीव्रता (0.33 ± 0.14, P < 0.001) या प्रशिक्षण आवृत्ति (0.35 ± 0.17, P < 0.001) में बदलाव के। लेखकों का निष्कर्ष है कि प्रशिक्षण मात्रा में घातांकीय रूप से 41–60% की कमी वाला 2 सप्ताह का टेपर “प्रदर्शन लाभ को अधिकतम करने की सबसे कुशल रणनीति प्रतीत होता है”।{1}"
+     ]
+    },
+    {
+     "heading": "2003 की समीक्षा: मात्रा, तीव्रता, आवृत्ति और अवधि",
+     "paras": [
+      "मुजिका और पाडिया बताते हैं कि उनके द्वारा समीक्षित अध्ययनों में, अनुकूलन को नुकसान पहुँचाए बिना संचित थकान घटाने का लक्ष्य सबसे अच्छी तरह प्रशिक्षण तीव्रता बनाए रखकर, प्रशिक्षण मात्रा 60–90% तक घटाकर और प्रशिक्षण आवृत्ति 20% से अधिक न घटाकर हासिल हुआ। वे टेपर की अवधि 4 से 28 से अधिक दिनों तक, स्टेप टेपर की तुलना में क्रमिक अरैखिक टेपर से अधिक लाभ, और प्रदर्शन में आमतौर पर लगभग 3% (सामान्य सीमा 0.5–6.0%) सुधार बताते हैं।{2}"
+     ]
+    },
+    {
+     "heading": "एंड्योरेंस एथलीट: 2023 का मेटा-विश्लेषण",
+     "paras": [
+      "वांग और सहयोगियों (PLoS One, 2023) ने 14 अध्ययनों को शामिल किया जिनमें 17 से 32 वर्ष के 174 एथलीट थे, मुख्य रूप से मध्यम दूरी, लंबी दूरी और अल्ट्रा दूरी की दौड़ तथा साइक्लिंग में। टेपर से पहले की तुलना में टाइम-ट्रायल प्रदर्शन में सुधार हुआ (मानकीकृत औसत अंतर −0.45, P < 0.05; ऋणात्मक मान का अर्थ तेज़ समय है) और थकान तक के समय में सुधार हुआ (SMD 1.28, P < 0.05)। अधिकतम ऑक्सीजन खपत और गति की मितव्ययिता में कोई बदलाव नहीं हुआ।{3}",
+      "उपसमूह विश्लेषणों में, टेपर से पहले के ओवरलोड प्रशिक्षण के साथ जुड़े टेपर का टाइम-ट्रायल प्रदर्शन पर पारंपरिक टेपर से बड़ा प्रभाव था। जिन टेपरों ने प्रशिक्षण मात्रा 41–60% घटाई, तीव्रता और आवृत्ति बनाए रखी, 7 दिन या उससे कम, 8–14 दिन या 15–21 दिन चले, और क्रमिक या स्टेप पैटर्न अपनाया, उनमें से प्रत्येक ने टाइम-ट्रायल प्रदर्शन में महत्वपूर्ण सुधार किया। लेखक बताते हैं कि शामिल अध्ययनों के प्रतिभागी ज़्यादातर पुरुष थे और महिला एथलीट कम थीं।{3}"
+     ]
+    },
+    {
+     "heading": "मनोरंजक मैराथन धावक: 158,117 धावकों के प्रशिक्षण रिकॉर्ड",
+     "paras": [
+      "स्मिथ और लॉलर (Frontiers in Sports and Active Living, 2021) ने 2014 से 2017 के बीच मैराथन पूरी करने वाले 158,117 मनोरंजक धावकों (32,163 महिलाएँ और 125,954 पुरुष) के Strava प्रशिक्षण रिकॉर्ड का विश्लेषण किया। टेपर को अंतिम सप्ताहों में साप्ताहिक दूरी में कमी के आधार पर परिभाषित किया गया। सख़्त 3-सप्ताह के टेपर न्यूनतम टेपर की तुलना में फ़िनिश-टाइम में 5 मिनट 32.4 सेकंड (2.6%) की माध्य बचत से जुड़े थे। 64% धावकों ने कम अनुशासित (शिथिल) 2-सप्ताह या 3-सप्ताह के टेपर अपनाए।{4}",
+      "हर प्रकार के टेपर में महिलाओं को पुरुषों की तुलना में फ़िनिश-टाइम में प्रतिशत के रूप में अधिक माध्य लाभ मिला: सख़्त 2-सप्ताह के टेपर में 3.12% बनाम 2.14% और सख़्त 3-सप्ताह के टेपर में 3.19% बनाम 2.38% (P < 0.001); सख़्त 4-सप्ताह के टेपर में अंतर (2.63% बनाम 2.34%) सांख्यिकीय रूप से महत्वपूर्ण नहीं था (P = 0.158)। यह अध्ययन अवलोकनात्मक है, डेटा को व्यक्तिगत धावकों के लिए सत्यापित नहीं किया गया, और सारांश आँकड़ों में धावकों की आयु नहीं दी गई है।{4}"
+     ]
+    },
+    {
+     "heading": "मास्टर्स धावक: दो सप्ताह का टेपर और 5 किमी टाइम ट्रायल",
+     "paras": [
+      "बुलक और सहयोगियों (कॉन्फ़्रेंस सार, Medicine & Science in Sports & Exercise, 2015) ने 16 मास्टर्स धावकों (औसत आयु 48.5 ± 6.1 वर्ष) और 8 कम उम्र के धावकों (25.7 ± 3.9 वर्ष) का अध्ययन किया। कम से कम 65 किमी प्रति सप्ताह के चार सप्ताह के प्रशिक्षण और एक 5 किमी टाइम ट्रायल के बाद, धावकों को यादृच्छिक रूप से नियंत्रण या टेपर समूह में रखा गया; टेपर समूह ने दो सप्ताह तक अपनी दूरी हर सप्ताह 25% घटाई, यानी कुल 50% मात्रा कमी। अधिक उम्र के धावकों में ऑक्सीजन उपभोग कम और 5 किमी समय धीमा था। लेखक बताते हैं कि 5 किमी समय पर टेपरिंग का कोई प्रभाव दिखाई नहीं दिया। सार में धावकों का लिंग नहीं बताया गया है।{5}"
+     ]
+    }
+   ],
+   "listHeading": "तुलनाएँ और उद्धृत अध्ययनों के निष्कर्ष",
+   "items": [
+    {
+     "name": "2 सप्ताह का टेपर, प्रतिस्पर्धी एथलीट (27 अध्ययन)",
+     "why": "प्रदर्शन पर समग्र प्रभाव 0.59 ± 0.33।{1}"
+    },
+    {
+     "name": "प्रशिक्षण मात्रा में 41–60% कमी, प्रतिस्पर्धी एथलीट",
+     "why": "प्रदर्शन पर समग्र प्रभाव 0.72 ± 0.36।{1}"
+    },
+    {
+     "name": "टेपर बनाम टेपर से पहले, 17 से 32 वर्ष के एंड्योरेंस एथलीट",
+     "why": "टाइम ट्रायल SMD −0.45; थकान तक का समय SMD 1.28; अधिकतम ऑक्सीजन खपत में कोई बदलाव नहीं।{3}"
+    },
+    {
+     "name": "सख़्त 3-सप्ताह टेपर बनाम न्यूनतम टेपर, मैराथन धावक",
+     "why": "फ़िनिश-टाइम में माध्य बचत 5 मिनट 32.4 सेकंड (2.6%)।{4}"
+    },
+    {
+     "name": "महिलाएँ बनाम पुरुष, सख़्त 2-सप्ताह टेपर, मैराथन धावक",
+     "why": "फ़िनिश-टाइम में माध्य लाभ 3.12% बनाम 2.14%।{4}"
+    },
+    {
+     "name": "50% मात्रा टेपर बनाम नियंत्रण, मास्टर्स धावक (औसत आयु 48.5)",
+     "why": "5 किमी समय पर कोई प्रभाव दिखाई नहीं दिया।{5}"
+    }
+   ],
+   "enoughHeading": "किन पर अध्ययन हुआ और सीमाएँ",
+   "enough": [
+    "2007 के मेटा-विश्लेषण में केवल प्रतिस्पर्धी एथलीट शामिल थे।{1} 2023 के मेटा-विश्लेषण में 17 से 32 वर्ष के 174 एथलीट शामिल थे, जिनमें ज़्यादातर पुरुष थे।{3} दोनों में से कोई भी 50 वर्ष और उससे अधिक उम्र की महिलाओं के परिणाम नहीं बताता।",
+    "मास्टर्स धावकों का अध्ययन एक कॉन्फ़्रेंस सार है, पूर्ण सहकर्मी-समीक्षित शोधपत्र नहीं; इसमें 48.5 वर्ष औसत आयु के 16 मास्टर्स धावक शामिल थे और उनका लिंग नहीं बताया गया।{5} मैराथन अध्ययन अवलोकनात्मक है: यह ऐप में दर्ज प्रशिक्षण डेटा में टेपर पैटर्न और फ़िनिश समय के बीच संबंध बताता है, और यादृच्छिक आवंटन से टेपर का परीक्षण नहीं करता।{4}",
+    "नीचे दिए गए वृद्ध लोगों में कम प्रशिक्षण के अध्ययनों ने किसी इवेंट से पहले के टेपर का परीक्षण नहीं किया: एक ने मास्टर्स एंड्योरेंस एथलीटों और अन्य लोगों में प्रशिक्षण के दीर्घकालिक और अल्पकालिक बदलावों की समीक्षा की, दूसरे ने 60 से 75 वर्ष के वयस्कों में 32 सप्ताह तक रेज़िस्टेंस प्रशिक्षण की घटी हुई खुराक का परीक्षण किया।{6}{7}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "कम प्रशिक्षण बनाम प्रशिक्षण बंद करना: मास्टर्स एथलीट, महिलाओं सहित",
+     "paras": [
+      "बर्टशर और सहयोगियों (International Journal of Environmental Research and Public Health, 2022) ने मास्टर्स एंड्योरेंस एथलीटों के अनुदैर्ध्य अध्ययनों की समीक्षा की, जिनमें अधिकतम ऑक्सीजन ग्रहण (VO2max) में प्रति दशक −5% से −46% तक की गिरावट दिखी, जो प्रशिक्षण मात्रा में बदलाव से निकटता से जुड़ी थी। प्रशिक्षण मात्रा में बदलाव ने पुरुष मास्टर्स एथलीटों में VO2max गिरावट के 54% और महिलाओं में 39% विचरण की व्याख्या की। महिलाओं के एक अध्ययन में, 10 महिलाओं का एक समूह (फ़ॉलो-अप पर औसत आयु 56) जिसने 6 वर्षों में साप्ताहिक दौड़ दूरी 32% घटाई, उसके VO2max में 12% गिरावट (प्रति दशक −20%) हुई; 6 महिलाओं का एक समूह (औसत आयु 61) जिसने साप्ताहिक दूरी 20% बढ़ाई, उसमें 7% गिरावट (प्रति दशक −12%) हुई।{6}",
+      "12 सप्ताह तक के अल्पकालिक प्रशिक्षण विराम के लिए, युवा और वृद्ध स्वस्थ लोगों (गैर-एथलीटों सहित) के अध्ययनों में, समीक्षा VO2max में लगभग −20% तक की लगभग रैखिक कमी बताती है; महिलाओं पर कुछ ही अध्ययनों के आधार पर लिंगों के बीच कोई महत्वपूर्ण अंतर नहीं निकाला जा सका। लेखक कहते हैं कि “प्रतियोगिता से पहले 2–3 सप्ताह तक प्रशिक्षण मात्रा में उल्लेखनीय कमी (टेपरिंग) VO2max को नुकसान नहीं पहुँचाती और प्रदर्शन में सुधार भी करती है, यह ज्ञात है”, और एक सीमा के रूप में बताते हैं कि महिला मास्टर्स एथलीटों पर बहुत कम अध्ययन हुए हैं।{6}"
+     ]
+    },
+    {
+     "heading": "60 से 75 वर्ष के वयस्कों में रेज़िस्टेंस प्रशिक्षण की घटी हुई खुराक",
+     "paras": [
+      "बिकल और सहयोगियों (Medicine & Science in Sports & Exercise, 2011) ने 70 वयस्कों को शामिल किया, वृद्ध (60 से 75 वर्ष) और युवा (20 से 35 वर्ष)। सप्ताह में 3 दिन 16 सप्ताह के रेज़िस्टेंस प्रशिक्षण के बाद, प्रतिभागियों को 32 सप्ताह के लिए यादृच्छिक रूप से प्रशिक्षण बंद करने या पिछली खुराक के एक-तिहाई या एक-नौवें हिस्से पर जारी रखने के लिए रखा गया। दोनों घटी हुई खुराकों ने युवा समूह में मांसपेशी फ़ाइबर के आकार में हुई बढ़त को बनाए रखा, पर वृद्ध समूह में नहीं। पहले चरण में मिली ताकत दोनों आयु समूहों में, प्रशिक्षण बंद करने पर भी, काफ़ी हद तक बनी रही और केवल अंतिम माप पर थोड़ी कमी आई। लेखकों का निष्कर्ष है कि मायोफ़ाइबर हाइपरट्रॉफ़ी बनाए रखने के लिए वृद्ध वयस्कों को युवाओं से अधिक साप्ताहिक भार की आवश्यकता होती है, और वृद्ध वयस्कों में विशिष्ट ताकत के लाभ अच्छी तरह बने रहे।{7}"
+     ]
+    }
+   ],
+   "safety": [
+    "इस पृष्ठ के सात स्रोतों में से कोई भी क्लिनिकल या सुरक्षा दिशानिर्देश नहीं है। वे जो परिणाम बताते हैं वे प्रदर्शन, एरोबिक क्षमता और मांसपेशी माप हैं; कोई भी टेपरिंग के सुरक्षा परिणाम नहीं बताता।"
+   ],
+   "faq": [
+    {
+     "q": "2007 के मेटा-विश्लेषण में टेपर की कौन-सी अवधि और मात्रा कमी पाई गई?",
+     "a": "प्रतिस्पर्धी एथलीटों पर 27 अध्ययनों में, सबसे बड़े प्रभाव 2 सप्ताह के टेपर (0.59 ± 0.33) और प्रशिक्षण मात्रा में 41–60% घातांकीय कमी (0.72 ± 0.36) के थे, बिना तीव्रता या आवृत्ति में बदलाव के।{1}"
+    },
+    {
+     "q": "क्या टेपर अध्ययनों में महिलाएँ शामिल थीं?",
+     "a": "2023 का एंड्योरेंस मेटा-विश्लेषण बताता है कि प्रतिभागी ज़्यादातर पुरुष थे और महिला एथलीट कम थीं।{3} मैराथन रिकॉर्ड अध्ययन में 32,163 महिलाएँ शामिल थीं, जिन्हें सख़्त 2-सप्ताह और 3-सप्ताह के टेपर में पुरुषों से अधिक माध्य फ़िनिश-टाइम लाभ मिला।{4}"
+    },
+    {
+     "q": "क्या मास्टर्स या वृद्ध एथलीटों में टेपर के प्रमाण हैं?",
+     "a": "16 मास्टर्स धावकों (औसत आयु 48.5) पर 2015 के एक कॉन्फ़्रेंस सार में दो सप्ताह के 50% मात्रा वाले टेपर का 5 किमी समय पर कोई प्रभाव दिखाई नहीं दिया।{5} इस पृष्ठ के लिए मिले किसी भी टेपर अध्ययन में 50 वर्ष और उससे अधिक उम्र की महिलाएँ शामिल नहीं थीं।"
+    },
+    {
+     "q": "प्रशिक्षण घटाने के बजाय बंद करने पर फ़िटनेस का क्या होता है?",
+     "a": "2022 की एक समीक्षा युवा और वृद्ध स्वस्थ लोगों के अध्ययनों में 12 सप्ताह तक के प्रशिक्षण विराम के दौरान VO2max में लगभग 20% तक की लगभग रैखिक गिरावट बताती है; यह कहती है कि 2–3 सप्ताह की टेपरिंग VO2max को नुकसान नहीं पहुँचाती, यह ज्ञात है।{6}"
+    }
+   ],
+   "updated": "अपडेट 5 दिसंबर 2026",
+   "credentialsNote": "ASCA Level 1 (स्ट्रेंथ और कंडीशनिंग) और ACE (एनाटॉमी और बायोमैकेनिक्स)। ये कोच के पास मौजूद प्रमाणपत्र हैं; इनमें से कोई भी चिकित्सा या फ़िज़ियोथेरेपी योग्यता नहीं है। इनमें से कोई भी संस्था इस व्यवसाय या इस लेख का समर्थन नहीं करती। इस पृष्ठ पर उद्धृत पत्रिकाएँ और लेखक केवल स्रोत के रूप में उद्धृत हैं और OnlineFitnessWorldwide या इस लेख का समर्थन नहीं करते।",
+   "labels": {
+    "home": "होम",
+    "blog": "ब्लॉग",
+    "why": "क्यों",
+    "how": "कैसे",
+    "dose": "डोज़",
+    "sources": "स्रोत",
+    "readIn": "इसे इस भाषा में पढ़ें",
+    "programs": "प्रोग्राम देखें",
+    "whatsapp": "WhatsApp पर पूछें",
+    "whatsappText": "नमस्ते सुस्मित, मैंने प्रतियोगिता से पहले टेपरिंग पर लेख पढ़ा और मैं एक परामर्श बुक करना चाहता/चाहती हूँ",
+    "skip": "सामग्री पर जाएँ",
+    "crumb": "प्रतियोगिता से पहले टेपरिंग"
+   },
+   "authorLine": "लेखक: सुस्मित जालान, Online Fitness Worldwide में स्ट्रेंथ और कंडीशनिंग कोच।"
+  },
+  "es": {
+   "metaTitle": "Tapering antes de una competición: la evidencia",
+   "metaDescription": "Tapering antes de una prueba: metaanálisis en atletas competitivos y de resistencia, datos de maratón de 32.163 mujeres, un ensayo en máster y adultos mayores.",
+   "h1": "Tapering antes de una competición: lo que informan metaanálisis y ensayos",
+   "dek": "Lo que informan dos metaanálisis, una revisión, registros de entrenamiento de maratón, un ensayo en corredores máster y estudios en adultos mayores sobre reducir el entrenamiento antes de competir.",
+   "intro": [
+    "Esta página recoge lo que hallaron fuentes concretas sobre el tapering, la reducción planificada del entrenamiento antes de una prueba. La mayor parte de esta evidencia procede de atletas entrenados y competitivos, más jóvenes y en su mayoría hombres: el metaanálisis de 2023 en deportes de resistencia informa participantes de 17 a 32 años. El único ensayo de tapering en atletas máster encontrado para esta página es un resumen de congreso con corredores de una edad media de 48,5 años. Ningún estudio de tapering encontrado para esta página incluyó solo mujeres, ni mujeres de 50 años o más. Junto a cada resultado se indica el grupo estudiado.",
+    "Mujika y Padilla (Medicine & Science in Sports & Exercise, 2003) describen el tapering como «una reducción progresiva no lineal de la carga de entrenamiento durante un periodo de tiempo variable», con el fin de reducir el estrés fisiológico y psicológico del entrenamiento diario y optimizar el rendimiento deportivo.{2}"
+   ],
+   "sections": [
+    {
+     "heading": "El metaanálisis de 2007: 27 estudios en atletas competitivos",
+     "paras": [
+      "Bosquet y colaboradores (Medicine & Science in Sports & Exercise, 2007) incluyeron 27 de 182 estudios posibles. Se exigía que los participantes fueran atletas competitivos, que hubiera una intervención de tapering con detalles de cómo se redujo la carga de entrenamiento y que el rendimiento se midiera en competición real o en una prueba de campo. El rendimiento antes y después del tapering se comparó como diferencias de medias estandarizadas.{1}",
+      "Los mayores efectos globales se hallaron con un tapering de 2 semanas (efecto global 0,59 ± 0,33; P < 0,001) y con un volumen de entrenamiento reducido de forma exponencial en un 41–60% (0,72 ± 0,36; P < 0,001), sin modificar la intensidad (0,33 ± 0,14; P < 0,001) ni la frecuencia de entrenamiento (0,35 ± 0,17; P < 0,001). Los autores concluyen que un tapering de 2 semanas con el volumen reducido exponencialmente en un 41–60% «parece ser la estrategia más eficiente para maximizar las mejoras de rendimiento».{1}"
+     ]
+    },
+    {
+     "heading": "Una revisión de 2003: volumen, intensidad, frecuencia y duración",
+     "paras": [
+      "Mujika y Padilla informan que, en los estudios revisados, el objetivo de reducir la fatiga acumulada sin comprometer las adaptaciones se lograba mejor manteniendo la intensidad, reduciendo el volumen hasta un 60–90% y reduciendo la frecuencia no más de un 20%. Informan duraciones de 4 a más de 28 días, mayor beneficio de los tapering progresivos no lineales que de los escalonados, y una mejora habitual del rendimiento de alrededor del 3% (rango habitual 0,5–6,0%).{2}"
+     ]
+    },
+    {
+     "heading": "Atletas de resistencia: un metaanálisis de 2023",
+     "paras": [
+      "Wang y colaboradores (PLoS One, 2023) incluyeron 14 estudios con 174 atletas de 17 a 32 años, sobre todo de carreras de media distancia, larga distancia y ultradistancia y de ciclismo. Frente a antes del tapering, mejoró el rendimiento en contrarreloj (diferencia de medias estandarizada −0,45; P < 0,05; un valor negativo indica un tiempo más rápido) y el tiempo hasta el agotamiento (DME 1,28; P < 0,05). El consumo máximo de oxígeno y la economía de movimiento no cambiaron.{3}",
+      "En los análisis por subgrupos, un tapering combinado con sobrecarga previa tuvo un efecto mayor en la contrarreloj que un tapering convencional. Los tapering que redujeron el volumen un 41–60%, mantuvieron intensidad y frecuencia, duraron 7 días o menos, 8–14 días o 15–21 días y siguieron un patrón progresivo o escalonado mejoraron cada uno de forma significativa la contrarreloj. Los autores señalan que los participantes de los estudios incluidos eran en su mayoría hombres, con pocas atletas mujeres.{3}"
+     ]
+    },
+    {
+     "heading": "Corredores populares de maratón: registros de 158.117 corredores",
+     "paras": [
+      "Smyth y Lawlor (Frontiers in Sports and Active Living, 2021) analizaron registros de entrenamiento de Strava de 158.117 corredores populares (32.163 mujeres y 125.954 hombres) que terminaron un maratón entre 2014 y 2017. Los tapering se definieron por descensos de la distancia semanal en las últimas semanas. Los tapering estrictos de 3 semanas se asociaron con un ahorro mediano en el tiempo final de 5 min 32,4 s (2,6%) frente a un tapering mínimo. El 64% de los corredores usó tapering menos disciplinados (relajados) de 2 o 3 semanas.{4}",
+      "Las mujeres obtuvieron un beneficio porcentual mediano en el tiempo final mayor que los hombres en cada tipo de tapering: 3,12% frente a 2,14% en los estrictos de 2 semanas y 3,19% frente a 2,38% en los estrictos de 3 semanas (P < 0,001); en los estrictos de 4 semanas la diferencia (2,63% frente a 2,34%) no fue estadísticamente significativa (P = 0,158). El estudio es observacional, los datos no se validaron para cada corredor y las estadísticas resumen no informan la edad de los corredores.{4}"
+     ]
+    },
+    {
+     "heading": "Corredores máster: un tapering de dos semanas y una contrarreloj de 5 km",
+     "paras": [
+      "Bullock y colaboradores (resumen de congreso, Medicine & Science in Sports & Exercise, 2015) estudiaron a 16 corredores máster (edad media 48,5 ± 6,1 años) y 8 corredores más jóvenes (25,7 ± 3,9 años). Tras cuatro semanas de entrenamiento de al menos 65 km semanales y una contrarreloj de 5 km, se asignaron al azar a un grupo control o a un grupo de tapering; este redujo su distancia un 25% por semana, una reducción total de volumen del 50%, durante dos semanas. Los corredores mayores tuvieron un consumo de oxígeno más bajo y tiempos de 5 km más lentos. Los autores informan que no se apreció ningún efecto del tapering en el tiempo de 5 km. El resumen no indica el sexo de los corredores.{5}"
+     ]
+    }
+   ],
+   "listHeading": "Comparaciones y lo que hallaron los estudios citados",
+   "items": [
+    {
+     "name": "Tapering de 2 semanas, atletas competitivos (27 estudios)",
+     "why": "Efecto global en el rendimiento 0,59 ± 0,33.{1}"
+    },
+    {
+     "name": "Volumen reducido un 41–60%, atletas competitivos",
+     "why": "Efecto global en el rendimiento 0,72 ± 0,36.{1}"
+    },
+    {
+     "name": "Tapering frente a antes del tapering, atletas de resistencia de 17 a 32 años",
+     "why": "Contrarreloj DME −0,45; tiempo hasta el agotamiento DME 1,28; sin cambio en el consumo máximo de oxígeno.{3}"
+    },
+    {
+     "name": "Tapering estricto de 3 semanas frente a mínimo, maratonianos",
+     "why": "Ahorro mediano en el tiempo final de 5 min 32,4 s (2,6%).{4}"
+    },
+    {
+     "name": "Mujeres frente a hombres, tapering estricto de 2 semanas, maratonianos",
+     "why": "Beneficio mediano en el tiempo final 3,12% frente a 2,14%.{4}"
+    },
+    {
+     "name": "Tapering del 50% del volumen frente a control, corredores máster (edad media 48,5)",
+     "why": "No se apreció efecto en el tiempo de 5 km.{5}"
+    }
+   ],
+   "enoughHeading": "A quién se estudió y los límites",
+   "enough": [
+    "El metaanálisis de 2007 incluyó solo atletas competitivos.{1} El metaanálisis de 2023 incluyó 174 atletas de 17 a 32 años, en su mayoría hombres.{3} Ninguno informa resultados para mujeres de 50 años o más.",
+    "El estudio en corredores máster es un resumen de congreso, no un artículo completo revisado por pares; incluyó 16 corredores máster con una edad media de 48,5 años y no indica su sexo.{5} El estudio de maratón es observacional: informa asociaciones entre patrones de tapering y tiempos finales en datos de entrenamiento registrados en una aplicación, y no prueba los tapering mediante asignación aleatoria.{4}",
+    "Los estudios sobre entrenamiento reducido en personas mayores que se recogen a continuación no probaron un tapering antes de una prueba: uno revisó cambios a largo y corto plazo en el entrenamiento de atletas máster de resistencia y otros, y el otro probó dosis reducidas de entrenamiento de fuerza durante 32 semanas en adultos de 60 a 75 años.{6}{7}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "Entrenamiento reducido frente a dejar de entrenar: atletas máster, incluidas mujeres",
+     "paras": [
+      "Burtscher y colaboradores (International Journal of Environmental Research and Public Health, 2022) revisaron estudios longitudinales en atletas máster de resistencia, que mostraron descensos del consumo máximo de oxígeno (VO2max) de −5% a −46% por década, estrechamente relacionados con los cambios en el volumen de entrenamiento. Los cambios de volumen explicaron el 54% de la varianza del descenso del VO2max en los atletas máster hombres y el 39% en las mujeres. En un estudio con mujeres, un grupo de 10 (edad media de 56 años al seguimiento) que redujo su distancia semanal de carrera un 32% en 6 años tuvo una caída del VO2max del 12% (−20% por década); un grupo de 6 (edad media de 61 años) que aumentó su distancia semanal un 20% tuvo una caída del 7% (−12% por década).{6}",
+      "Para el cese del entrenamiento a corto plazo, de hasta 12 semanas, en estudios con personas sanas jóvenes y mayores, incluidas no deportistas, la revisión informa un descenso casi lineal del VO2max de hasta alrededor del −20%; con los pocos estudios en mujeres no pudo derivarse una diferencia importante entre sexos. Los autores afirman que «se sabe que reducciones considerables del volumen de entrenamiento antes de la competición durante 2–3 semanas (tapering) no comprometen el VO2max e incluso mejoran el rendimiento», y señalan como limitación que las atletas máster mujeres apenas se han estudiado.{6}"
+     ]
+    },
+    {
+     "heading": "Dosis reducida de entrenamiento de fuerza en adultos de 60 a 75 años",
+     "paras": [
+      "Bickel y colaboradores (Medicine & Science in Sports & Exercise, 2011) incluyeron a 70 adultos, mayores (60 a 75 años) y jóvenes (20 a 35 años). Tras 16 semanas de entrenamiento de fuerza 3 días por semana, se asignaron al azar durante 32 semanas a dejar de entrenar o a continuar con un tercio o un noveno de la dosis anterior. Ambas dosis reducidas conservaron el aumento del tamaño de las fibras musculares en el grupo joven, pero no en el mayor. La fuerza ganada en la primera fase se conservó en gran parte en ambos grupos de edad, incluso al dejar de entrenar, con solo una ligera reducción en la última medición. Los autores concluyen que los adultos mayores necesitan una dosis semanal de carga mayor que los jóvenes para mantener la hipertrofia de las miofibras, y que las mejoras de fuerza específica en los adultos mayores se conservaron bien.{7}"
+     ]
+    }
+   ],
+   "safety": [
+    "Ninguna de las siete fuentes de esta página es una guía clínica ni de seguridad. Los resultados que informan son de rendimiento, capacidad aeróbica y medidas musculares; ninguna informa resultados de seguridad del tapering."
+   ],
+   "faq": [
+    {
+     "q": "¿Qué duración y qué reducción de volumen halló el metaanálisis de 2007?",
+     "a": "En 27 estudios con atletas competitivos, los mayores efectos correspondieron a un tapering de 2 semanas (0,59 ± 0,33) y a una reducción exponencial del volumen del 41–60% (0,72 ± 0,36), sin cambios en la intensidad ni en la frecuencia.{1}"
+    },
+    {
+     "q": "¿Se incluyó a mujeres en los estudios de tapering?",
+     "a": "El metaanálisis de 2023 en deportes de resistencia señala que los participantes eran en su mayoría hombres, con pocas atletas mujeres.{3} El estudio de registros de maratón incluyó a 32.163 mujeres, que tuvieron un beneficio mediano en el tiempo final mayor que los hombres con tapering estrictos de 2 y 3 semanas.{4}"
+    },
+    {
+     "q": "¿Hay evidencia sobre tapering en atletas máster o mayores?",
+     "a": "Un resumen de congreso de 2015 con 16 corredores máster (edad media 48,5) no apreció efecto de un tapering de dos semanas con un 50% menos de volumen en el tiempo de 5 km.{5} Ningún estudio de tapering encontrado para esta página incluyó a mujeres de 50 años o más."
+    },
+    {
+     "q": "¿Qué ocurre con la forma física cuando se deja de entrenar en lugar de reducir el entrenamiento?",
+     "a": "Una revisión de 2022 informa una caída casi lineal del VO2max de hasta alrededor del 20% durante hasta 12 semanas sin entrenar, en estudios con personas sanas jóvenes y mayores; afirma que se sabe que un tapering de 2–3 semanas no compromete el VO2max.{6}"
+    }
+   ],
+   "updated": "Actualizado el 5 de diciembre de 2026",
+   "credentialsNote": "ASCA Level 1 (fuerza y acondicionamiento) y ACE (anatomía y biomecánica). Son credenciales del entrenador; ninguna es una titulación médica ni de fisioterapia. Ninguno de los dos organismos respalda este negocio ni este artículo. Las revistas y los autores citados en esta página se citan solo como fuentes y no respaldan a OnlineFitnessWorldwide ni este artículo.",
+   "labels": {
+    "home": "Inicio",
+    "blog": "Blog",
+    "why": "Por qué",
+    "how": "Cómo",
+    "dose": "Dosis",
+    "sources": "Fuentes",
+    "readIn": "Leer en",
+    "programs": "Ver los programas",
+    "whatsapp": "Pregunta por WhatsApp",
+    "whatsappText": "Hola Susmit, he leído el artículo sobre el tapering antes de una competición y quiero reservar una consulta",
+    "skip": "Saltar al contenido",
+    "crumb": "Tapering antes de una competición"
+   },
+   "authorLine": "Por Susmit Jalan, entrenador de fuerza y acondicionamiento en Online Fitness Worldwide."
+  },
+  "zh": {
+   "metaTitle": "赛前减量训练（tapering）：研究证据",
+   "metaDescription": "赛前减量训练：竞技与耐力运动员的荟萃分析、含32,163名女性的马拉松数据、一项大师级跑者试验及老年人研究数据。",
+   "h1": "赛前减量训练：荟萃分析与试验的报告",
+   "dek": "两项荟萃分析、一篇综述、马拉松训练记录、一项大师级跑者试验以及老年人研究，关于赛前减少训练量的报告。",
+   "intro": [
+    "本页报告具名来源关于减量训练（tapering，即赛前有计划地减少训练）的发现。这些证据大多来自受过训练的竞技运动员，他们较年轻且以男性为主：2023年的耐力运动荟萃分析报告的参与者年龄为17至32岁。本页找到的唯一一项大师级运动员减量试验是一篇会议摘要，跑者平均年龄48.5岁。本页找到的减量研究中，没有一项只纳入女性，或纳入50岁及以上的女性。每项结果旁均注明研究人群。",
+    "Mujika 和 Padilla（Medicine & Science in Sports & Exercise，2003）将减量描述为“在一段长短不一的时间内对训练负荷进行渐进的非线性减少”，目的是减轻日常训练带来的生理和心理压力，并使运动表现达到最佳。{2}"
+   ],
+   "sections": [
+    {
+     "heading": "2007年荟萃分析：27项竞技运动员研究",
+     "paras": [
+      "Bosquet 等人（Medicine & Science in Sports & Exercise，2007）从182项潜在研究中纳入27项。纳入条件为：参与者是竞技运动员；有减量干预并详细说明训练负荷如何降低；表现在真实比赛或场地标准测试中测量。减量前后的表现以标准化均值差进行比较。{1}",
+      "最大的总体效应出现在持续2周的减量（总体效应0.59 ± 0.33，P < 0.001）和训练量呈指数式减少41–60%（0.72 ± 0.36，P < 0.001），且不改变训练强度（0.33 ± 0.14，P < 0.001）或训练频率（0.35 ± 0.17，P < 0.001）。作者的结论是，训练量呈指数式减少41–60%的2周减量“似乎是使表现提升最大化的最有效策略”。{1}"
+     ]
+    },
+    {
+     "heading": "2003年综述：训练量、强度、频率与持续时间",
+     "paras": [
+      "Mujika 和 Padilla 报告，在其综述的研究中，在不损害适应的前提下减轻累积疲劳的目标，最好通过保持训练强度、将训练量减少多达60–90%、训练频率减少不超过20%来实现。他们报告减量持续时间从4天到超过28天不等，渐进非线性减量比阶梯式减量获益更多，表现通常提高约3%（常见范围0.5–6.0%）。{2}"
+     ]
+    },
+    {
+     "heading": "耐力运动员：2023年荟萃分析",
+     "paras": [
+      "Wang 等人（PLoS One，2023）纳入14项研究，共174名17至32岁的运动员，主要为中长跑、长跑、超长距离跑及自行车项目。与减量前相比，计时赛表现提高（标准化均值差 −0.45，P < 0.05；负值表示用时更短），力竭时间延长（SMD 1.28，P < 0.05）。最大摄氧量和运动经济性没有变化。{3}",
+      "亚组分析中，结合减量前超负荷训练的减量对计时赛表现的效应大于常规减量。训练量减少41–60%、保持强度和频率、持续7天或以内、8–14天或15–21天、采用渐进式或阶梯式的减量，均显著提高了计时赛表现。作者指出，纳入研究的参与者以男性运动员为主，女性运动员很少。{3}"
+     ]
+    },
+    {
+     "heading": "业余马拉松跑者：158,117名跑者的训练记录",
+     "paras": [
+      "Smyth 和 Lawlor（Frontiers in Sports and Active Living，2021）分析了2014至2017年间完成马拉松的158,117名业余跑者（女性32,163名，男性125,954名）的 Strava 训练记录。减量按最后几周每周跑量的下降来界定。与最小减量相比，严格的3周减量与完赛时间中位数缩短5分32.4秒（2.6%）相关。64%的跑者采用较不严格（宽松）的2周或3周减量。{4}",
+      "在每种减量类型中，女性完赛时间的中位百分比获益均大于男性：严格2周减量为3.12%对2.14%，严格3周减量为3.19%对2.38%（P < 0.001）；严格4周减量的差异（2.63%对2.34%）无统计学意义（P = 0.158）。该研究为观察性研究，数据未针对个体跑者进行验证，汇总统计也未报告跑者年龄。{4}"
+     ]
+    },
+    {
+     "heading": "大师级跑者：两周减量与5公里计时赛",
+     "paras": [
+      "Bullock 等人（会议摘要，Medicine & Science in Sports & Exercise，2015）研究了16名大师级跑者（平均年龄48.5 ± 6.1岁）和8名较年轻跑者（25.7 ± 3.9岁）。在每周至少65公里、为期四周的训练和一次5公里计时赛后，跑者被随机分入对照组或减量组；减量组在两周内每周减少25%的跑量，总训练量共减少50%。年长跑者的摄氧量较低，5公里用时较长。作者报告未见减量对5公里用时的影响。摘要未报告跑者性别。{5}"
+     ]
+    }
+   ],
+   "listHeading": "比较内容与所引研究的发现",
+   "items": [
+    {
+     "name": "2周减量，竞技运动员（27项研究）",
+     "why": "对表现的总体效应0.59 ± 0.33。{1}"
+    },
+    {
+     "name": "训练量减少41–60%，竞技运动员",
+     "why": "对表现的总体效应0.72 ± 0.36。{1}"
+    },
+    {
+     "name": "减量后与减量前对比，17至32岁耐力运动员",
+     "why": "计时赛 SMD −0.45；力竭时间 SMD 1.28；最大摄氧量无变化。{3}"
+    },
+    {
+     "name": "严格3周减量与最小减量对比，马拉松跑者",
+     "why": "完赛时间中位数缩短5分32.4秒（2.6%）。{4}"
+    },
+    {
+     "name": "女性与男性对比，严格2周减量，马拉松跑者",
+     "why": "完赛时间中位获益3.12%对2.14%。{4}"
+    },
+    {
+     "name": "训练量减少50%的减量与对照对比，大师级跑者（平均48.5岁）",
+     "why": "未见对5公里用时的影响。{5}"
+    }
+   ],
+   "enoughHeading": "研究对象与局限",
+   "enough": [
+    "2007年荟萃分析只纳入竞技运动员。{1} 2023年荟萃分析纳入174名17至32岁的运动员，以男性为主。{3} 两者均未报告50岁及以上女性的结果。",
+    "大师级跑者研究是一篇会议摘要，而非完整的同行评审论文；该研究纳入16名平均年龄48.5岁的大师级跑者，未报告其性别。{5} 马拉松研究为观察性研究：它报告应用程序记录的训练数据中减量模式与完赛时间之间的关联，并未通过随机分配检验减量。{4}",
+    "下文关于老年人减少训练的研究并未检验赛前减量：一项综述了大师级耐力运动员及其他人群训练的长期和短期变化，另一项在60至75岁成年人中检验了为期32周的抗阻训练减量剂量。{6}{7}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "减少训练与停止训练：大师级运动员，包括女性",
+     "paras": [
+      "Burtscher 等人（International Journal of Environmental Research and Public Health，2022）综述了大师级耐力运动员的纵向研究，这些研究显示最大摄氧量（VO2max）每十年下降 −5% 至 −46%，且与训练量的变化密切相关。训练量变化可解释男性大师级运动员 VO2max 下降方差的54%，女性的39%。在一项女性研究中，一组10人（随访时平均56岁）在6年间每周跑量减少32%，VO2max 下降12%（每十年 −20%）；另一组6人（平均61岁）每周跑量增加20%，下降7%（每十年 −12%）。{6}",
+      "对于长达12周的短期停训，在包括非运动员在内的年轻和年长健康人群研究中，该综述报告 VO2max 近乎线性下降，最多约 −20%；基于为数不多的女性研究，未能得出重要的性别差异。作者指出，“已知赛前2–3周大幅减少训练量（减量）不会损害 VO2max，甚至能提高表现”，并将女性大师级运动员研究很少列为局限之一。{6}"
+     ]
+    },
+    {
+     "heading": "60至75岁成年人的抗阻训练减量剂量",
+     "paras": [
+      "Bickel 等人（Medicine & Science in Sports & Exercise，2011）纳入70名成年人，分为年长组（60至75岁）和年轻组（20至35岁）。在每周3天、为期16周的抗阻训练后，参与者被随机分配，在32周内停止训练，或以先前剂量的三分之一或九分之一继续训练。两种减量剂量都保住了年轻组肌纤维增大的成果，但年长组没有。第一阶段获得的力量在两个年龄组中大多得以保持，即使停训也是如此，仅在最后一次测量时略有下降。作者的结论是，年长者维持肌纤维肥大所需的每周负荷剂量高于年轻人，而年长者的比肌力增益保持良好。{7}"
+     ]
+    }
+   ],
+   "safety": [
+    "本页的七个来源都不是临床或安全指南。它们报告的结果是运动表现、有氧能力和肌肉指标；没有一个报告减量训练的安全性结果。"
+   ],
+   "faq": [
+    {
+     "q": "2007年荟萃分析发现了怎样的减量时长和训练量减少幅度？",
+     "a": "在27项竞技运动员研究中，效应最大的是2周减量（0.59 ± 0.33）和训练量呈指数式减少41–60%（0.72 ± 0.36），且不改变强度或频率。{1}"
+    },
+    {
+     "q": "减量研究纳入女性了吗？",
+     "a": "2023年耐力运动荟萃分析指出，参与者以男性为主，女性运动员很少。{3} 马拉松记录研究纳入了32,163名女性，她们在严格2周和3周减量中的完赛时间中位获益大于男性。{4}"
+    },
+    {
+     "q": "有大师级或年长运动员的减量证据吗？",
+     "a": "2015年一篇关于16名大师级跑者（平均48.5岁）的会议摘要报告，两周、训练量减少50%的减量对5公里用时未见影响。{5} 本页找到的减量研究中没有一项纳入50岁及以上女性。"
+    },
+    {
+     "q": "停止训练而不是减少训练时，体能会怎样？",
+     "a": "2022年的一篇综述报告，在年轻和年长健康人群的研究中，停训长达12周期间 VO2max 近乎线性下降，最多约20%；该综述指出，已知2–3周的减量不会损害 VO2max。{6}"
+    }
+   ],
+   "updated": "更新于2026年12月5日",
+   "credentialsNote": "ASCA Level 1（力量与体能）和 ACE（解剖学与生物力学）。这些是教练持有的资格证书，均不是医学或物理治疗资质。两家机构均不为本业务或本文背书。本页引用的期刊和作者仅作为来源引用，不为 OnlineFitnessWorldwide 或本文背书。",
+   "labels": {
+    "home": "首页",
+    "blog": "博客",
+    "why": "为什么",
+    "how": "怎么做",
+    "dose": "训练量",
+    "sources": "参考来源",
+    "readIn": "其他语言版本",
+    "programs": "查看课程",
+    "whatsapp": "通过WhatsApp咨询",
+    "whatsappText": "你好 Susmit，我读了关于赛前减量训练的文章，想预约一次咨询",
+    "skip": "跳到正文",
+    "crumb": "赛前减量训练"
+   },
+   "authorLine": "作者：Susmit Jalan，Online Fitness Worldwide 力量与体能教练。"
+  },
+  "ja": {
+   "metaTitle": "試合前のテーパリング：エビデンス",
+   "metaDescription": "試合前のテーパリング：競技・持久系アスリートのメタ分析、女性32,163人を含むマラソンデータ、マスターズ試験、高齢者の研究データ。",
+   "h1": "試合前のテーパリング：メタ分析と試験の報告",
+   "dek": "試合前に練習を減らすことについて、2件のメタ分析、1件のレビュー、マラソンの練習記録、マスターズランナーの試験、高齢者の研究が報告していること。",
+   "intro": [
+    "このページでは、テーパリング（大会前に計画的に練習量を減らすこと）について、名前を挙げた情報源が見いだしたことを報告します。このエビデンスの大部分は、トレーニングを積んだ競技アスリート、それも比較的若く大半が男性の人々から得られています。2023年の持久系メタ分析が報告する参加者の年齢は17〜32歳です。このページのために見つかったマスターズアスリートのテーパリング試験は、平均年齢48.5歳のランナーを対象とした学会抄録1件だけです。このページのために見つかったテーパリング研究で、女性のみ、または50歳以上の女性を対象としたものはありませんでした。各結果の横に研究対象を記しています。",
+    "Mujika と Padilla（Medicine & Science in Sports & Exercise、2003年）は、テーパーを「一定でない期間にわたる、トレーニング負荷の漸進的かつ非線形な削減」と説明しており、その目的は日々のトレーニングによる生理的・心理的ストレスを減らし、競技パフォーマンスを最適化することだとしています。{2}"
+   ],
+   "sections": [
+    {
+     "heading": "2007年のメタ分析：競技アスリートの27研究",
+     "paras": [
+      "Bosquet らは（Medicine & Science in Sports & Exercise、2007年）、候補となった182研究のうち27研究を採用しました。採用条件は、参加者が競技アスリートであること、トレーニング負荷の減らし方の詳細が示されたテーパリング介入があること、実際の試合またはフィールドでの基準テストでパフォーマンスを測定していることでした。テーパー前後のパフォーマンスは標準化平均差として比較されました。{1}",
+      "最も大きな全体効果が見られたのは、2週間のテーパー（全体効果0.59 ± 0.33、P < 0.001）と、トレーニング量を指数関数的に41〜60%減らした場合（0.72 ± 0.36、P < 0.001）で、トレーニング強度（0.33 ± 0.14、P < 0.001）や頻度（0.35 ± 0.17、P < 0.001）は変えていませんでした。著者らは、トレーニング量を指数関数的に41〜60%減らす2週間のテーパーが「パフォーマンス向上を最大化する最も効率的な戦略と思われる」と結論しています。{1}"
+     ]
+    },
+    {
+     "heading": "2003年のレビュー：量、強度、頻度、期間",
+     "paras": [
+      "Mujika と Padilla は、レビューした研究では、適応を損なわずに蓄積疲労を最小限にするという目的は、トレーニング強度を維持し、トレーニング量を最大60〜90%減らし、頻度の削減を20%以内にとどめることで最もよく達成されたと報告しています。テーパー期間は4日から28日超まで幅があり、段階的（ステップ）テーパーよりも漸進的な非線形テーパーの方が効果が大きく、パフォーマンスは通常約3%（通常の範囲0.5〜6.0%）向上したと報告しています。{2}"
+     ]
+    },
+    {
+     "heading": "持久系アスリート：2023年のメタ分析",
+     "paras": [
+      "Wang らは（PLoS One、2023年）、17〜32歳のアスリート174人を含む14研究を採用しました。種目は主に中距離・長距離・超長距離の走種目と自転車でした。テーパー前と比べて、タイムトライアルのパフォーマンスが向上し（標準化平均差 −0.45、P < 0.05。負の値はタイムが速いことを意味します）、疲労困憊までの時間も延びました（SMD 1.28、P < 0.05）。最大酸素摂取量と運動の経済性は変化しませんでした。{3}",
+      "サブグループ解析では、テーパー前のオーバーロードトレーニングと組み合わせたテーパーの方が、通常のテーパーよりタイムトライアルへの効果が大きくなりました。トレーニング量を41〜60%減らし、強度と頻度を維持し、期間が7日以内、8〜14日、15〜21日のいずれかで、漸進型またはステップ型のテーパーは、それぞれタイムトライアルのパフォーマンスを有意に向上させました。著者らは、採用研究の参加者は大半が男性で、女性アスリートは少なかったと述べています。{3}"
+     ]
+    },
+    {
+     "heading": "市民マラソンランナー：158,117人の練習記録",
+     "paras": [
+      "Smyth と Lawlor は（Frontiers in Sports and Active Living、2021年）、2014〜2017年にマラソンを完走した市民ランナー158,117人（女性32,163人、男性125,954人）の Strava の練習記録を分析しました。テーパーは最後の数週間の週間走行距離の減少から定義されました。厳格な3週間テーパーは、最小限のテーパーと比べてゴールタイムの中央値で5分32.4秒（2.6%）の短縮と関連していました。ランナーの64%は、それほど厳格でない（緩い）2週間または3週間のテーパーをとっていました。{4}",
+      "どのテーパーの型でも、女性は男性よりゴールタイムの短縮率の中央値が大きくなりました。厳格な2週間テーパーで3.12%対2.14%、厳格な3週間テーパーで3.19%対2.38%（P < 0.001）でした。厳格な4週間テーパーでの差（2.63%対2.34%）は統計的に有意ではありませんでした（P = 0.158）。この研究は観察研究で、データは個々のランナーについて検証されておらず、要約統計にはランナーの年齢が記載されていません。{4}"
+     ]
+    },
+    {
+     "heading": "マスターズランナー：2週間のテーパーと5 kmタイムトライアル",
+     "paras": [
+      "Bullock らは（学会抄録、Medicine & Science in Sports & Exercise、2015年）、マスターズランナー16人（平均年齢48.5 ± 6.1歳）と若いランナー8人（25.7 ± 3.9歳）を調べました。週65 km以上の練習を4週間行い、5 kmタイムトライアルを実施した後、ランナーは対照群かテーパー群に無作為に割り付けられました。テーパー群は2週間、走行距離を毎週25%ずつ減らし、合計で50%の量を減らしました。年長のランナーは酸素摂取量が低く、5 kmのタイムが遅いという結果でした。著者らは、5 kmのタイムにテーパリングの効果は認められなかったと報告しています。抄録にはランナーの性別が記載されていません。{5}"
+     ]
+    }
+   ],
+   "listHeading": "比較内容と引用した研究の結果",
+   "items": [
+    {
+     "name": "2週間のテーパー、競技アスリート（27研究）",
+     "why": "パフォーマンスへの全体効果0.59 ± 0.33。{1}"
+    },
+    {
+     "name": "トレーニング量を41〜60%削減、競技アスリート",
+     "why": "パフォーマンスへの全体効果0.72 ± 0.36。{1}"
+    },
+    {
+     "name": "テーパー後とテーパー前の比較、17〜32歳の持久系アスリート",
+     "why": "タイムトライアル SMD −0.45、疲労困憊までの時間 SMD 1.28、最大酸素摂取量は変化なし。{3}"
+    },
+    {
+     "name": "厳格な3週間テーパーと最小限のテーパーの比較、マラソンランナー",
+     "why": "ゴールタイムの中央値で5分32.4秒（2.6%）短縮。{4}"
+    },
+    {
+     "name": "女性と男性の比較、厳格な2週間テーパー、マラソンランナー",
+     "why": "ゴールタイム短縮率の中央値3.12%対2.14%。{4}"
+    },
+    {
+     "name": "量を50%減らすテーパーと対照の比較、マスターズランナー（平均48.5歳）",
+     "why": "5 kmのタイムへの効果は認められず。{5}"
+    }
+   ],
+   "enoughHeading": "研究対象と限界",
+   "enough": [
+    "2007年のメタ分析の対象は競技アスリートのみです。{1} 2023年のメタ分析の対象は17〜32歳のアスリート174人で、大半が男性でした。{3} どちらも50歳以上の女性についての結果は報告していません。",
+    "マスターズランナーの研究は学会抄録であり、査読を経た完全な論文ではありません。平均年齢48.5歳のマスターズランナー16人を対象とし、性別は記載されていません。{5} マラソン研究は観察研究で、アプリに記録された練習データにおけるテーパーの型とゴールタイムの関連を報告するもので、無作為割り付けによってテーパーを検証したものではありません。{4}",
+    "以下で紹介する高齢者の練習削減に関する研究は、大会前のテーパーを検証したものではありません。1件はマスターズ持久系アスリートなどにおける長期・短期の練習変化をレビューしたもの、もう1件は60〜75歳の成人で32週間にわたり減らしたレジスタンストレーニング量を検証したものです。{6}{7}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "練習を減らす場合とやめる場合：女性を含むマスターズアスリート",
+     "paras": [
+      "Burtscher らは（International Journal of Environmental Research and Public Health、2022年）、マスターズ持久系アスリートの縦断研究をレビューしました。これらの研究では最大酸素摂取量（VO2max）が10年あたり −5%〜−46% 低下し、その低下はトレーニング量の変化と密接に関連していました。トレーニング量の変化は、男性マスターズアスリートのVO2max低下の分散の54%、女性の39%を説明しました。女性を対象としたある研究では、6年間で週間走行距離を32%減らした10人のグループ（追跡時の平均年齢56歳）はVO2maxが12%低下し（10年あたり −20%）、週間距離を20%増やした6人のグループ（平均年齢61歳）は7%の低下（10年あたり −12%）でした。{6}",
+      "最長12週間の短期的なトレーニング中止については、非アスリートを含む若年および高齢の健康な人を対象とした研究で、VO2maxが最大約 −20% までほぼ直線的に低下したと報告しています。女性を対象とした研究は少なく、重要な性差は導き出せませんでした。著者らは「試合前の2〜3週間にトレーニング量を大きく減らすこと（テーパリング）は、VO2maxを損なわず、むしろパフォーマンスを向上させることが知られている」と述べ、限界として女性マスターズアスリートがほとんど研究されていないことを挙げています。{6}"
+     ]
+    },
+    {
+     "heading": "60〜75歳の成人におけるレジスタンストレーニング量の削減",
+     "paras": [
+      "Bickel らは（Medicine & Science in Sports & Exercise、2011年）、高齢（60〜75歳）と若年（20〜35歳）の成人70人を対象としました。週3日・16週間のレジスタンストレーニングの後、参加者は32週間、トレーニングをやめる群か、以前の量の3分の1または9分の1で続ける群に無作為に割り付けられました。どちらの削減量でも、若年群では筋線維サイズの増加が維持されましたが、高齢群では維持されませんでした。第1期に得た筋力は、トレーニングをやめた場合でも両年齢群で大部分が保たれ、最終測定時にわずかに低下しただけでした。著者らは、高齢者が筋線維肥大を維持するには若年者より多い週あたりの負荷量が必要であり、高齢者の比筋力の向上はよく保たれたと結論しています。{7}"
+     ]
+    }
+   ],
+   "safety": [
+    "このページの7つの情報源はいずれも臨床ガイドラインや安全ガイドラインではありません。報告されている結果はパフォーマンス、有酸素能力、筋の指標であり、テーパリングの安全性に関する結果を報告しているものはありません。"
+   ],
+   "faq": [
+    {
+     "q": "2007年のメタ分析では、どのくらいの期間と量の削減が見いだされましたか？",
+     "a": "競技アスリートの27研究で、最も大きな効果は2週間のテーパー（0.59 ± 0.33）と、トレーニング量を指数関数的に41〜60%減らした場合（0.72 ± 0.36）で、強度と頻度は変えていませんでした。{1}"
+    },
+    {
+     "q": "テーパリングの研究に女性は含まれていましたか？",
+     "a": "2023年の持久系メタ分析は、参加者は大半が男性で、女性アスリートは少なかったと述べています。{3} マラソン記録の研究には女性32,163人が含まれ、厳格な2週間・3週間テーパーでは男性よりゴールタイム短縮率の中央値が大きくなりました。{4}"
+    },
+    {
+     "q": "マスターズや高齢のアスリートでのテーパリングのエビデンスはありますか？",
+     "a": "マスターズランナー16人（平均48.5歳）を対象とした2015年の学会抄録では、量を50%減らす2週間のテーパーによる5 kmタイムへの効果は認められませんでした。{5} このページのために見つかったテーパリング研究で、50歳以上の女性を対象としたものはありませんでした。"
+    },
+    {
+     "q": "練習を減らすのではなくやめた場合、体力はどうなりますか？",
+     "a": "2022年のレビューは、若年および高齢の健康な人の研究で、最長12週間のトレーニング中止の間にVO2maxが最大約20%までほぼ直線的に低下したと報告し、2〜3週間のテーパリングはVO2maxを損なわないことが知られていると述べています。{6}"
+    }
+   ],
+   "updated": "2026年12月5日更新",
+   "credentialsNote": "ASCA Level 1（ストレングス＆コンディショニング）と ACE（解剖学とバイオメカニクス）。これらはコーチが保有する資格であり、いずれも医療資格や理学療法の資格ではありません。いずれの団体もこの事業やこの記事を推奨していません。このページで引用している学術誌と著者は情報源として引用しているだけであり、OnlineFitnessWorldwide やこの記事を推奨するものではありません。",
+   "labels": {
+    "home": "ホーム",
+    "blog": "ブログ",
+    "why": "なぜ",
+    "how": "やり方",
+    "dose": "回数・量",
+    "sources": "出典",
+    "readIn": "他の言語で読む",
+    "programs": "プログラムを見る",
+    "whatsapp": "WhatsAppで質問する",
+    "whatsappText": "こんにちは Susmit さん、試合前のテーパリングについての記事を読み、相談を予約したいです",
+    "skip": "本文へスキップ",
+    "crumb": "試合前のテーパリング"
+   },
+   "authorLine": "執筆：Susmit Jalan、Online Fitness Worldwide のストレングス＆コンディショニングコーチ。"
+  },
+  "gu": {
+   "metaTitle": "સ્પર્ધા પહેલાં ટેપરિંગ: પુરાવા",
+   "metaDescription": "સ્પર્ધા પહેલાં ટેપરિંગ: સ્પર્ધાત્મક અને એન્ડ્યુરન્સ ખેલાડીઓ પર મેટા-વિશ્લેષણ, 32,163 મહિલાઓનો મેરેથોન ડેટા, માસ્ટર્સ ટ્રાયલ અને વૃદ્ધ વયસ્કોનો ડેટા.",
+   "h1": "સ્પર્ધા પહેલાં ટેપરિંગ: મેટા-વિશ્લેષણ અને ટ્રાયલ શું જણાવે છે",
+   "dek": "સ્પર્ધા પહેલાં તાલીમ ઘટાડવા વિશે બે મેટા-વિશ્લેષણ, એક સમીક્ષા, મેરેથોન તાલીમ રેકોર્ડ, માસ્ટર્સ દોડવીરોનો એક ટ્રાયલ અને વૃદ્ધ વયસ્કો પરના અભ્યાસો શું જણાવે છે.",
+   "intro": [
+    "આ પાનું જણાવે છે કે નામવાળા સ્રોતોએ ટેપરિંગ, એટલે કે કોઈ ઇવેન્ટ પહેલાં તાલીમમાં આયોજિત ઘટાડા, વિશે શું શોધ્યું. આમાંના મોટા ભાગના પુરાવા તાલીમ પામેલા, સ્પર્ધાત્મક ખેલાડીઓ પરથી છે જેઓ નાની ઉંમરના અને મોટે ભાગે પુરુષો હતા: 2023ના એન્ડ્યુરન્સ મેટા-વિશ્લેષણમાં ભાગ લેનારાઓની ઉંમર 17 થી 32 વર્ષ જણાવાઈ છે. આ પાના માટે માસ્ટર્સ ખેલાડીઓ પર મળેલો એકમાત્ર ટેપર ટ્રાયલ એક કૉન્ફરન્સ સાર છે, જેમાં દોડવીરોની સરેરાશ ઉંમર 48.5 વર્ષ હતી. આ પાના માટે મળેલા કોઈ પણ ટેપર અભ્યાસમાં ફક્ત મહિલાઓ, અથવા 50 વર્ષ અને તેથી વધુ ઉંમરની મહિલાઓ, સામેલ ન હતી. દરેક પરિણામની સાથે અભ્યાસ કરાયેલું જૂથ આપેલું છે.",
+    "મુજિકા અને પાડિયા (Medicine & Science in Sports & Exercise, 2003) ટેપરને “બદલાતા સમયગાળા દરમિયાન તાલીમ ભારમાં ક્રમિક, બિનરેખીય ઘટાડો” તરીકે વર્ણવે છે, જેનો હેતુ રોજની તાલીમનો શારીરિક અને માનસિક તણાવ ઘટાડવાનો અને રમત પ્રદર્શનને શ્રેષ્ઠ બનાવવાનો છે.{2}"
+   ],
+   "sections": [
+    {
+     "heading": "2007નું મેટા-વિશ્લેષણ: સ્પર્ધાત્મક ખેલાડીઓ પર 27 અભ્યાસો",
+     "paras": [
+      "બોસ્કે અને સહયોગીઓએ (Medicine & Science in Sports & Exercise, 2007) 182 સંભવિત અભ્યાસોમાંથી 27ને સામેલ કર્યા. સામેલ થવા માટે ભાગ લેનારાઓ સ્પર્ધાત્મક ખેલાડીઓ હોવા, તાલીમ ભાર કેવી રીતે ઘટાડાયો તેની વિગતો સાથે ટેપરિંગ હસ્તક્ષેપ, અને વાસ્તવિક સ્પર્ધા કે મેદાની માપદંડ પરીક્ષણમાં માપેલું પ્રદર્શન જરૂરી હતું. ટેપર પહેલાં અને પછીના પ્રદર્શનની સરખામણી પ્રમાણિત સરેરાશ તફાવત તરીકે કરાઈ.{1}",
+      "સૌથી મોટી એકંદર અસરો 2 અઠવાડિયાના ટેપર (એકંદર અસર 0.59 ± 0.33, P < 0.001) અને તાલીમ પ્રમાણમાં ઘાતાંકીય રીતે 41–60% ઘટાડા (0.72 ± 0.36, P < 0.001) માં મળી, તાલીમની તીવ્રતા (0.33 ± 0.14, P < 0.001) કે તાલીમની આવૃત્તિ (0.35 ± 0.17, P < 0.001) માં ફેરફાર વિના. લેખકોનો નિષ્કર્ષ છે કે તાલીમ પ્રમાણમાં ઘાતાંકીય રીતે 41–60% ઘટાડાવાળો 2 અઠવાડિયાનો ટેપર “પ્રદર્શન લાભ મહત્તમ કરવાની સૌથી કાર્યક્ષમ વ્યૂહરચના લાગે છે”.{1}"
+     ]
+    },
+    {
+     "heading": "2003ની સમીક્ષા: પ્રમાણ, તીવ્રતા, આવૃત્તિ અને સમયગાળો",
+     "paras": [
+      "મુજિકા અને પાડિયા જણાવે છે કે તેમણે સમીક્ષા કરેલા અભ્યાસોમાં, અનુકૂલનને નુકસાન કર્યા વિના સંચિત થાક ઘટાડવાનો હેતુ સૌથી સારી રીતે તાલીમની તીવ્રતા જાળવીને, તાલીમ પ્રમાણ 60–90% સુધી ઘટાડીને અને તાલીમની આવૃત્તિ 20% થી વધુ ન ઘટાડીને સિદ્ધ થયો. તેઓ ટેપરનો સમયગાળો 4 થી 28 થી વધુ દિવસ, સ્ટેપ ટેપર કરતાં ક્રમિક બિનરેખીય ટેપરથી વધુ લાભ, અને પ્રદર્શનમાં સામાન્ય રીતે આશરે 3% (સામાન્ય શ્રેણી 0.5–6.0%) સુધારો જણાવે છે.{2}"
+     ]
+    },
+    {
+     "heading": "એન્ડ્યુરન્સ ખેલાડીઓ: 2023નું મેટા-વિશ્લેષણ",
+     "paras": [
+      "વાંગ અને સહયોગીઓએ (PLoS One, 2023) 14 અભ્યાસો સામેલ કર્યા જેમાં 17 થી 32 વર્ષના 174 ખેલાડીઓ હતા, મુખ્યત્વે મધ્યમ અંતર, લાંબા અંતર અને અલ્ટ્રા અંતરની દોડ તથા સાઇક્લિંગમાં. ટેપર પહેલાંની સરખામણીમાં ટાઇમ-ટ્રાયલ પ્રદર્શન સુધર્યું (પ્રમાણિત સરેરાશ તફાવત −0.45, P < 0.05; ઋણ મૂલ્યનો અર્થ ઝડપી સમય છે) અને થાક સુધીનો સમય સુધર્યો (SMD 1.28, P < 0.05). મહત્તમ ઑક્સિજન વપરાશ અને ગતિની કરકસરમાં ફેરફાર થયો નહીં.{3}",
+      "ઉપજૂથ વિશ્લેષણોમાં, ટેપર પહેલાંની ઓવરલોડ તાલીમ સાથે જોડાયેલા ટેપરની ટાઇમ-ટ્રાયલ પ્રદર્શન પર પરંપરાગત ટેપર કરતાં મોટી અસર હતી. જે ટેપરોએ તાલીમ પ્રમાણ 41–60% ઘટાડ્યું, તીવ્રતા અને આવૃત્તિ જાળવી, 7 દિવસ કે તેથી ઓછા, 8–14 દિવસ કે 15–21 દિવસ ચાલ્યા, અને ક્રમિક કે સ્ટેપ પેટર્ન અપનાવી, તેમાંના દરેકે ટાઇમ-ટ્રાયલ પ્રદર્શનમાં નોંધપાત્ર સુધારો કર્યો. લેખકો જણાવે છે કે સામેલ અભ્યાસોમાં ભાગ લેનારાઓ મોટે ભાગે પુરુષો હતા, અને મહિલા ખેલાડીઓ ઓછી હતી.{3}"
+     ]
+    },
+    {
+     "heading": "મનોરંજક મેરેથોન દોડવીરો: 158,117 દોડવીરોના તાલીમ રેકોર્ડ",
+     "paras": [
+      "સ્મિથ અને લૉલરે (Frontiers in Sports and Active Living, 2021) 2014 થી 2017 વચ્ચે મેરેથોન પૂરી કરનારા 158,117 મનોરંજક દોડવીરો (32,163 મહિલાઓ અને 125,954 પુરુષો) ના Strava તાલીમ રેકોર્ડનું વિશ્લેષણ કર્યું. ટેપરને છેલ્લાં અઠવાડિયાંમાં સાપ્તાહિક અંતરમાં ઘટાડાના આધારે વ્યાખ્યાયિત કરાયો. કડક 3-અઠવાડિયાના ટેપર ન્યૂનતમ ટેપરની સરખામણીમાં ફિનિશ-ટાઇમમાં 5 મિનિટ 32.4 સેકન્ડ (2.6%) ની મધ્યક બચત સાથે સંકળાયેલા હતા. 64% દોડવીરોએ ઓછા શિસ્તબદ્ધ (શિથિલ) 2-અઠવાડિયા કે 3-અઠવાડિયાના ટેપર અપનાવ્યા.{4}",
+      "દરેક પ્રકારના ટેપરમાં મહિલાઓને પુરુષો કરતાં ફિનિશ-ટાઇમમાં ટકાવારી રૂપે વધુ મધ્યક લાભ મળ્યો: કડક 2-અઠવાડિયાના ટેપરમાં 3.12% સામે 2.14% અને કડક 3-અઠવાડિયાના ટેપરમાં 3.19% સામે 2.38% (P < 0.001); કડક 4-અઠવાડિયાના ટેપરમાં તફાવત (2.63% સામે 2.34%) આંકડાકીય રીતે નોંધપાત્ર ન હતો (P = 0.158). આ અભ્યાસ અવલોકનાત્મક છે, ડેટા વ્યક્તિગત દોડવીરો માટે ચકાસાયો ન હતો, અને સારાંશ આંકડાઓમાં દોડવીરોની ઉંમર આપેલી નથી.{4}"
+     ]
+    },
+    {
+     "heading": "માસ્ટર્સ દોડવીરો: બે અઠવાડિયાનો ટેપર અને 5 કિમી ટાઇમ ટ્રાયલ",
+     "paras": [
+      "બુલક અને સહયોગીઓએ (કૉન્ફરન્સ સાર, Medicine & Science in Sports & Exercise, 2015) 16 માસ્ટર્સ દોડવીરો (સરેરાશ ઉંમર 48.5 ± 6.1 વર્ષ) અને 8 નાની ઉંમરના દોડવીરો (25.7 ± 3.9 વર્ષ) નો અભ્યાસ કર્યો. અઠવાડિયે ઓછામાં ઓછા 65 કિમીની ચાર અઠવાડિયાની તાલીમ અને એક 5 કિમી ટાઇમ ટ્રાયલ પછી, દોડવીરોને યાદૃચ્છિક રીતે નિયંત્રણ કે ટેપર જૂથમાં મૂકાયા; ટેપર જૂથે બે અઠવાડિયા સુધી પોતાનું અંતર દર અઠવાડિયે 25% ઘટાડ્યું, એટલે કે કુલ 50% પ્રમાણ ઘટાડો. મોટી ઉંમરના દોડવીરોમાં ઑક્સિજન વપરાશ ઓછો અને 5 કિમી સમય ધીમો હતો. લેખકો જણાવે છે કે 5 કિમી સમય પર ટેપરિંગની કોઈ અસર દેખાઈ નહીં. સારમાં દોડવીરોનું લિંગ જણાવાયું નથી.{5}"
+     ]
+    }
+   ],
+   "listHeading": "તુલનાઓ અને ટાંકેલા અભ્યાસોનાં તારણો",
+   "items": [
+    {
+     "name": "2 અઠવાડિયાનો ટેપર, સ્પર્ધાત્મક ખેલાડીઓ (27 અભ્યાસો)",
+     "why": "પ્રદર્શન પર એકંદર અસર 0.59 ± 0.33.{1}"
+    },
+    {
+     "name": "તાલીમ પ્રમાણમાં 41–60% ઘટાડો, સ્પર્ધાત્મક ખેલાડીઓ",
+     "why": "પ્રદર્શન પર એકંદર અસર 0.72 ± 0.36.{1}"
+    },
+    {
+     "name": "ટેપર સામે ટેપર પહેલાં, 17 થી 32 વર્ષના એન્ડ્યુરન્સ ખેલાડીઓ",
+     "why": "ટાઇમ ટ્રાયલ SMD −0.45; થાક સુધીનો સમય SMD 1.28; મહત્તમ ઑક્સિજન વપરાશમાં ફેરફાર નહીં.{3}"
+    },
+    {
+     "name": "કડક 3-અઠવાડિયાનો ટેપર સામે ન્યૂનતમ ટેપર, મેરેથોન દોડવીરો",
+     "why": "ફિનિશ-ટાઇમમાં મધ્યક બચત 5 મિનિટ 32.4 સેકન્ડ (2.6%).{4}"
+    },
+    {
+     "name": "મહિલાઓ સામે પુરુષો, કડક 2-અઠવાડિયાનો ટેપર, મેરેથોન દોડવીરો",
+     "why": "ફિનિશ-ટાઇમમાં મધ્યક લાભ 3.12% સામે 2.14%.{4}"
+    },
+    {
+     "name": "50% પ્રમાણ ટેપર સામે નિયંત્રણ, માસ્ટર્સ દોડવીરો (સરેરાશ ઉંમર 48.5)",
+     "why": "5 કિમી સમય પર કોઈ અસર દેખાઈ નહીં.{5}"
+    }
+   ],
+   "enoughHeading": "કોના પર અભ્યાસ થયો અને મર્યાદાઓ",
+   "enough": [
+    "2007ના મેટા-વિશ્લેષણમાં ફક્ત સ્પર્ધાત્મક ખેલાડીઓ સામેલ હતા.{1} 2023ના મેટા-વિશ્લેષણમાં 17 થી 32 વર્ષના 174 ખેલાડીઓ સામેલ હતા, મોટે ભાગે પુરુષો.{3} બેમાંથી કોઈ પણ 50 વર્ષ અને તેથી વધુ ઉંમરની મહિલાઓ માટેનાં પરિણામો જણાવતું નથી.",
+    "માસ્ટર્સ દોડવીરોનો અભ્યાસ એક કૉન્ફરન્સ સાર છે, સંપૂર્ણ સમકક્ષ-સમીક્ષિત લેખ નથી; તેમાં 48.5 વર્ષની સરેરાશ ઉંમરના 16 માસ્ટર્સ દોડવીરો સામેલ હતા અને તેમનું લિંગ જણાવાયું નથી.{5} મેરેથોન અભ્યાસ અવલોકનાત્મક છે: તે ઍપમાં નોંધાયેલા તાલીમ ડેટામાં ટેપર પેટર્ન અને ફિનિશ સમય વચ્ચેના સંબંધ જણાવે છે, અને યાદૃચ્છિક ફાળવણીથી ટેપરનું પરીક્ષણ કરતો નથી.{4}",
+    "નીચે આપેલા વૃદ્ધ લોકોમાં ઓછી તાલીમના અભ્યાસોએ કોઈ ઇવેન્ટ પહેલાંના ટેપરનું પરીક્ષણ કર્યું નથી: એકે માસ્ટર્સ એન્ડ્યુરન્સ ખેલાડીઓ અને અન્ય લોકોમાં તાલીમના લાંબા ગાળાના અને ટૂંકા ગાળાના ફેરફારોની સમીક્ષા કરી, બીજાએ 60 થી 75 વર્ષના વયસ્કોમાં 32 અઠવાડિયા સુધી રેઝિસ્ટન્સ તાલીમના ઘટાડેલા ડોઝનું પરીક્ષણ કર્યું.{6}{7}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "ઓછી તાલીમ સામે તાલીમ બંધ કરવી: માસ્ટર્સ ખેલાડીઓ, મહિલાઓ સહિત",
+     "paras": [
+      "બર્ટશર અને સહયોગીઓએ (International Journal of Environmental Research and Public Health, 2022) માસ્ટર્સ એન્ડ્યુરન્સ ખેલાડીઓના લાંબા ગાળાના અભ્યાસોની સમીક્ષા કરી, જેમાં મહત્તમ ઑક્સિજન ગ્રહણ (VO2max) માં દાયકા દીઠ −5% થી −46% ઘટાડો દેખાયો, જે તાલીમ પ્રમાણના ફેરફારો સાથે નજીકથી સંકળાયેલો હતો. તાલીમ પ્રમાણના ફેરફારોએ પુરુષ માસ્ટર્સ ખેલાડીઓમાં VO2max ઘટાડાના 54% અને મહિલાઓમાં 39% વિચરણની સમજૂતી આપી. મહિલાઓના એક અભ્યાસમાં, 10 મહિલાઓનું એક જૂથ (ફૉલો-અપ વખતે સરેરાશ ઉંમર 56) જેણે 6 વર્ષમાં સાપ્તાહિક દોડ અંતર 32% ઘટાડ્યું, તેના VO2max માં 12% ઘટાડો (દાયકા દીઠ −20%) થયો; 6 મહિલાઓનું એક જૂથ (સરેરાશ ઉંમર 61) જેણે સાપ્તાહિક અંતર 20% વધાર્યું, તેમાં 7% ઘટાડો (દાયકા દીઠ −12%) થયો.{6}",
+      "12 અઠવાડિયા સુધીના ટૂંકા ગાળાના તાલીમ વિરામ માટે, યુવાન અને વૃદ્ધ સ્વસ્થ લોકો (બિન-ખેલાડીઓ સહિત) ના અભ્યાસોમાં, સમીક્ષા VO2max માં આશરે −20% સુધીનો લગભગ રેખીય ઘટાડો જણાવે છે; મહિલાઓ પરના થોડા જ અભ્યાસોના આધારે લિંગો વચ્ચે કોઈ મહત્ત્વનો તફાવત તારવી શકાયો નહીં. લેખકો કહે છે કે “સ્પર્ધા પહેલાં 2–3 અઠવાડિયા સુધી તાલીમ પ્રમાણમાં નોંધપાત્ર ઘટાડો (ટેપરિંગ) VO2max ને નુકસાન કરતો નથી અને પ્રદર્શન પણ સુધારે છે, તે જાણીતું છે”, અને મર્યાદા તરીકે જણાવે છે કે મહિલા માસ્ટર્સ ખેલાડીઓ પર બહુ ઓછા અભ્યાસ થયા છે.{6}"
+     ]
+    },
+    {
+     "heading": "60 થી 75 વર્ષના વયસ્કોમાં રેઝિસ્ટન્સ તાલીમનો ઘટાડેલો ડોઝ",
+     "paras": [
+      "બિકલ અને સહયોગીઓએ (Medicine & Science in Sports & Exercise, 2011) 70 વયસ્કોને સામેલ કર્યા, વૃદ્ધ (60 થી 75 વર્ષ) અને યુવાન (20 થી 35 વર્ષ). અઠવાડિયે 3 દિવસ 16 અઠવાડિયાની રેઝિસ્ટન્સ તાલીમ પછી, ભાગ લેનારાઓને 32 અઠવાડિયા માટે યાદૃચ્છિક રીતે તાલીમ બંધ કરવા અથવા અગાઉના ડોઝના એક-તૃતીયાંશ કે એક-નવમાંશ ભાગ પર ચાલુ રાખવા મૂકાયા. બંને ઘટાડેલા ડોઝે યુવાન જૂથમાં સ્નાયુ ફાઇબરના કદમાં થયેલો વધારો જાળવ્યો, પણ વૃદ્ધ જૂથમાં નહીં. પ્રથમ તબક્કામાં મળેલી તાકાત બંને વય જૂથોમાં, તાલીમ બંધ કરવા છતાં, મોટા ભાગે જળવાઈ રહી અને ફક્ત છેલ્લા માપન વખતે થોડો ઘટાડો થયો. લેખકોનો નિષ્કર્ષ છે કે માયોફાઇબર હાઇપરટ્રોફી જાળવવા માટે વૃદ્ધ વયસ્કોને યુવાનો કરતાં વધુ સાપ્તાહિક ભારની જરૂર પડે છે, અને વૃદ્ધ વયસ્કોમાં વિશિષ્ટ તાકાતના લાભ સારી રીતે જળવાયા.{7}"
+     ]
+    }
+   ],
+   "safety": [
+    "આ પાનાના સાત સ્રોતોમાંથી કોઈ પણ ક્લિનિકલ કે સલામતી માર્ગદર્શિકા નથી. તેઓ જે પરિણામો જણાવે છે તે પ્રદર્શન, એરોબિક ક્ષમતા અને સ્નાયુ માપ છે; કોઈ પણ ટેપરિંગનાં સલામતી પરિણામો જણાવતું નથી."
+   ],
+   "faq": [
+    {
+     "q": "2007ના મેટા-વિશ્લેષણમાં ટેપરનો કયો સમયગાળો અને કેટલો પ્રમાણ ઘટાડો જોવા મળ્યો?",
+     "a": "સ્પર્ધાત્મક ખેલાડીઓ પરના 27 અભ્યાસોમાં, સૌથી મોટી અસરો 2 અઠવાડિયાના ટેપર (0.59 ± 0.33) અને તાલીમ પ્રમાણમાં 41–60% ઘાતાંકીય ઘટાડા (0.72 ± 0.36) ની હતી, તીવ્રતા કે આવૃત્તિમાં ફેરફાર વિના.{1}"
+    },
+    {
+     "q": "શું ટેપર અભ્યાસોમાં મહિલાઓ સામેલ હતી?",
+     "a": "2023નું એન્ડ્યુરન્સ મેટા-વિશ્લેષણ જણાવે છે કે ભાગ લેનારાઓ મોટે ભાગે પુરુષો હતા, અને મહિલા ખેલાડીઓ ઓછી હતી.{3} મેરેથોન રેકોર્ડ અભ્યાસમાં 32,163 મહિલાઓ સામેલ હતી, જેમને કડક 2-અઠવાડિયા અને 3-અઠવાડિયાના ટેપરમાં પુરુષો કરતાં વધુ મધ્યક ફિનિશ-ટાઇમ લાભ મળ્યો.{4}"
+    },
+    {
+     "q": "શું માસ્ટર્સ કે વૃદ્ધ ખેલાડીઓમાં ટેપરના પુરાવા છે?",
+     "a": "16 માસ્ટર્સ દોડવીરો (સરેરાશ ઉંમર 48.5) પરના 2015ના એક કૉન્ફરન્સ સારમાં બે અઠવાડિયાના 50% પ્રમાણવાળા ટેપરની 5 કિમી સમય પર કોઈ અસર દેખાઈ નહીં.{5} આ પાના માટે મળેલા કોઈ પણ ટેપર અભ્યાસમાં 50 વર્ષ અને તેથી વધુ ઉંમરની મહિલાઓ સામેલ ન હતી."
+    },
+    {
+     "q": "તાલીમ ઘટાડવાને બદલે બંધ કરવાથી ફિટનેસનું શું થાય છે?",
+     "a": "2022ની એક સમીક્ષા યુવાન અને વૃદ્ધ સ્વસ્થ લોકોના અભ્યાસોમાં 12 અઠવાડિયા સુધીના તાલીમ વિરામ દરમિયાન VO2max માં આશરે 20% સુધીનો લગભગ રેખીય ઘટાડો જણાવે છે; તે કહે છે કે 2–3 અઠવાડિયાનું ટેપરિંગ VO2max ને નુકસાન કરતું નથી, તે જાણીતું છે.{6}"
+    }
+   ],
+   "updated": "અપડેટ 5 ડિસેમ્બર 2026",
+   "credentialsNote": "ASCA Level 1 (સ્ટ્રેન્થ અને કન્ડિશનિંગ) અને ACE (એનાટોમી અને બાયોમિકેનિક્સ). આ કોચ પાસેનાં પ્રમાણપત્રો છે; તેમાંથી કોઈ પણ તબીબી કે ફિઝિયોથેરાપી લાયકાત નથી. આમાંની કોઈ પણ સંસ્થા આ વ્યવસાય કે આ લેખને સમર્થન આપતી નથી. આ પાના પર ટાંકેલાં જર્નલ્સ અને લેખકો ફક્ત સ્રોત તરીકે ટાંકવામાં આવ્યાં છે અને OnlineFitnessWorldwide કે આ લેખને સમર્થન આપતાં નથી.",
+   "labels": {
+    "home": "હોમ",
+    "blog": "બ્લોગ",
+    "why": "શા માટે",
+    "how": "કેવી રીતે",
+    "dose": "ડોઝ",
+    "sources": "સ્રોતો",
+    "readIn": "આ ભાષામાં વાંચો",
+    "programs": "પ્રોગ્રામ જુઓ",
+    "whatsapp": "WhatsApp પર પૂછો",
+    "whatsappText": "નમસ્તે સુસ્મિત, મેં સ્પર્ધા પહેલાં ટેપરિંગ વિશેનો લેખ વાંચ્યો અને હું કન્સલ્ટેશન બુક કરવા માગું છું",
+    "skip": "સામગ્રી પર જાઓ",
+    "crumb": "સ્પર્ધા પહેલાં ટેપરિંગ"
+   },
+   "authorLine": "લેખક: સુસ્મિત જાલાન, Online Fitness Worldwide માં સ્ટ્રેન્થ અને કન્ડિશનિંગ કોચ."
+  }
+ },
+ "format": "evidence"
+}
