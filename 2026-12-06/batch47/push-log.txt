@@ -1,0 +1,8 @@
+Batch 47 pushed c3873c8..cd4d7e3 (5 commits) 6 Dec 2026 IST via user-GitHub-xai push_files to grokbot/blog-on-latest.
+Post: "Strength training in pregnancy: the evidence" (slug strength-training-in-pregnancy), 7 langs, 6 sources.
+Topic #10 HYROX stations/Open weights skipped: what-is-hyrox already lists stations, Open/Pro weights by division, age groups (16-24 to 85-89, 60+ Open-only for WC), penalties from 2026/27 rulebook.
+Design check: newest zip commit on any live branch = ba352fb (27 Oct 2026); template unchanged.
+verify OK: 379 pages, 422 sitemap URLs. ebooks.json maps post to null.
+Commits: 584f04a, 2886884, 4fa8403, 3569592, cd4d7e3.
+Not committed: stale deletion of cpanel-overlay/assets/blog-extra-a551474e.css.
+Next topic: #12 Menstrual cycle phase and training.
