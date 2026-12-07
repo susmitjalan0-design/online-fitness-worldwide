@@ -1,0 +1,5 @@
+Batch 48 pushed cd4d7e3..736e9d9 (5 commits) 7 Dec 2026 IST via user-GitHub-xai push_files.
+Post: "Menstrual cycle phase and training: the evidence" (slug menstrual-cycle-phase-and-training), 7 langs, 7 sources.
+Design check: newest zip commit = ba352fb (27 Oct); template unchanged.
+verify OK: 386 pages, 429 URLs. ebooks map null. Kissow 2022 dropped (narrative review, not SR/MA).
+Next topic: #13 in the routine queue (queue text not on the box).

@@ -1,0 +1,32 @@
+# Online Fitness Worldwide – daily update, Mon 7 Dec 2026 (IST)
+
+## Blog
+- 1 new post (Batch 48) in 7 languages (en, ar, hi, es, zh, ja, gu): Menstrual cycle phase and training: the evidence (slug menstrual-cycle-phase-and-training), 7 sources. No ebook block (ebooks map is null for this post).
+- Blog indexes and sitemap updated. Local verify OK: 386 pages, 429 sitemap URLs. Design unchanged (29 Oct black/white/blue template).
+- Preview: https://github.com/susmitjalan0-design/online-fitness-worldwide/blob/grokbot/blog-on-latest/cpanel-overlay/blog/menstrual-cycle-phase-and-training/index.html (source HTML; live URL only after cPanel upload).
+- Research: knowledge-base entry 27 (Google Books) at research/knowledge-base/2026-12-07.md. 10 new books, incl. The Strength Training Bible for Seniors (Karl Knopf), Strength Training for Seniors (Paige Waehner), Exercise for Aging Adults (Sullivan & Pomidor), Work Better Together (Jen Fisher & Anh Nguyen Phillips). No new bot needed today.
+
+## Carousels
+- 1 carousel, 8 slides, on the menstrual cycle post: /workspace/carousel/2026-12-07 (caption, alt text and post data in the zip; PNGs stay on the box).
+
+## Site deploys
+- None recorded today. The site is the cPanel overlay in the repo.
+
+## Outreach
+- Cold emails sent today from sydneysoutreach@gmail.com: 0 (Sent folder has only last night's update to Jennifer).
+- /workspace/outreach/sent_log.csv: no entry for today; last entry 20 Oct 2026. Outreach is still on hold, waiting on the group size from Susmit before Sydney restarts (up to 8/day).
+
+## GitHub (never main)
+- Branch grokbot/blog-on-latest, head 736e9d9: https://github.com/susmitjalan0-design/online-fitness-worldwide/commit/736e9d9
+- Today's commits (5, Batch 48): 3c60eb2, 999f28c, 6507528, af16889, 736e9d9. History: https://github.com/susmitjalan0-design/online-fitness-worldwide/commits/grokbot/blog-on-latest
+- Backup branch daily-backup, folder 2026-12-07: https://github.com/susmitjalan0-design/online-fitness-worldwide/tree/daily-backup/2026-12-07. Outreach logs, contacts and credentials are not pushed (public repo).
+- Website bot (onlinefitnessworldwide.com folder) is not a git clone on this box; nothing to push.
+
+## Deliverables
+- Batch 48 post (7 languages), 8-slide carousel, knowledge-base entry 27.
+- Zip (text files only): ofw-daily-backup-2026-12-07.zip. Rebuildable site pages are on GitHub, not in the zip.
+
+## Pending
+- Upload the Batch 47 and 48 cPanel overlay to the live host and check the live pages.
+- Restart cold outreach once Susmit gives the group size.
+- The 5 Dec update is still waiting for Susmit's yes before it goes to Jennifer.
