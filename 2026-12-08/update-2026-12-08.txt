@@ -1,0 +1,33 @@
+# Online Fitness Worldwide – daily update, Tue 8 Dec 2026 (IST)
+
+## Blog
+- 1 new post (Batch 49) in 7 languages (en, ar, hi, es, zh, ja, gu): Nordic walking for women over 50: the evidence (slug nordic-walking-for-women-over-50), 8 sources. No ebook block (ebooks map is null for this post).
+- Blog indexes, fat-loss Read next and sitemap updated. Local verify OK: 393 pages, 436 sitemap URLs. Design unchanged (29 Oct black/white/blue template).
+- Preview: https://github.com/susmitjalan0-design/online-fitness-worldwide/blob/grokbot/blog-on-latest/cpanel-overlay/blog/nordic-walking-for-women-over-50/index.html (source HTML; live URL only after cPanel upload).
+- Research: knowledge-base entry 28 (Google Books) at research/knowledge-base/2026-12-08.md. 9 new books, incl. Stretching to Stay Young (Jessica Matthews), Falls in Older People (Lord et al.), Developing the Core (NSCA, 2nd ed.), Predictable Prospecting (Tyler & Donovan). No new bot needed today.
+
+## Carousels
+- 1 carousel, 8 slides, on the Nordic walking post: /workspace/carousel/2026-12-08 (caption, alt text and post data in the zip; PNGs stay on the box).
+
+## Site deploys
+- None recorded today. The site is the cPanel overlay in the repo.
+
+## Outreach
+- Cold emails sent today from sydneysoutreach@gmail.com: 0 (Sent folder shows only the 6 and 7 Dec updates to Jennifer).
+- /workspace/outreach/sent_log.csv: no entry for today; last entry 20 Oct 2026. Outreach is still on hold, waiting on the group size from Susmit before Sydney restarts (up to 8/day).
+
+## GitHub (never main)
+- Branch grokbot/blog-on-latest, head a5f05f4: https://github.com/susmitjalan0-design/online-fitness-worldwide/commit/a5f05f4
+- Today's commits (5, Batch 49): d49e79b, 2eb99e7, 973af41, 5218dca, a5f05f4. History: https://github.com/susmitjalan0-design/online-fitness-worldwide/commits/grokbot/blog-on-latest
+- Backup branch daily-backup, folder 2026-12-08: https://github.com/susmitjalan0-design/online-fitness-worldwide/tree/daily-backup/2026-12-08 (commit BACKUP_SHA). Outreach logs, contacts and credentials are not pushed (public repo).
+- Website bot (onlinefitnessworldwide.com folder) is not a git clone on this box; no other branch changed today, so nothing to push.
+- Stale local deletion of cpanel-overlay/assets/blog-extra-a551474e.css left unpushed (same as earlier batches).
+
+## Deliverables
+- Batch 49 post (7 languages), 8-slide carousel, knowledge-base entry 28.
+- Zip (text files only): ofw-daily-backup-2026-12-08.zip. Rebuildable site pages are on GitHub, not in the zip.
+
+## Pending
+- Upload the Batch 47, 48 and 49 cPanel overlay to the live host and check the live pages.
+- Restart cold outreach once Susmit gives the group size.
+- The 5 Dec update is still waiting for Susmit's yes before it goes to Jennifer.

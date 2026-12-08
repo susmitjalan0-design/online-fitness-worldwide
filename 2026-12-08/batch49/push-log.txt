@@ -1,0 +1,4 @@
+Batch 49 pushed 736e9d9..a5f05f4 (5 commits) 8 Dec 2026 IST via user-GitHub-xai push_files.
+Post: "Nordic walking for women over 50: the evidence" (slug nordic-walking-for-women-over-50), 7 langs, 8 sources.
+Design check: newest zip commit = ba352fb (27 Oct); template unchanged.
+verify OK: 393 pages, 436 URLs. ebooks map null. Unused blog-extra-a551474e.css deletion not pushed.
