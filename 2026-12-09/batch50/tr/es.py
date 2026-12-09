@@ -1,0 +1,55 @@
+P = {
+ "metaTitle": "Ejercicio en piscina para mujeres mayores de 60: la evidencia",
+ "metaDescription": "Ejercicio acuático en mujeres mayores y posmenopáusicas: qué hallaron revisiones y ensayos sobre dolor articular, equilibrio, caídas, densidad ósea y tensión.",
+ "h1": "Ejercicio en piscina para mujeres mayores de 60: qué informan revisiones y ensayos",
+ "dek": "Qué hallaron una revisión Cochrane, otras revisiones sistemáticas y ensayos aleatorizados sobre el ejercicio acuático en personas mayores y mujeres posmenopáusicas, y cómo se comparó con no hacer ejercicio y con el ejercicio en tierra.",
+ "intro": [
+  "Esta página informa de lo que hallaron revisiones y ensayos publicados sobre el ejercicio acuático, es decir, ejercicio de pie o en movimiento en una piscina, normalmente con la cabeza fuera del agua. Cuatro fuentes incluyeron solo mujeres posmenopáusicas, algunas de ellas de cincuenta y tantos años; las demás incluyeron hombres y mujeres mayores juntos. Junto a cada resultado se indica el grupo estudiado.{3}{4}{5}{7}",
+  "Las fuentes comparan el ejercicio acuático con no hacer ejercicio y con el ejercicio en tierra, en dolor articular, equilibrio, caídas, densidad ósea, presión arterial y condición física.{1}{2}{3}{6}{8}"
+ ],
+ "sections": [
+  {"heading": "Artrosis de rodilla y cadera", "paras": [
+   "Bartels y colaboradores (Cochrane Database of Systematic Reviews, 2016) incluyeron 13 ensayos con 1.190 participantes con artrosis de rodilla o cadera. La mayoría eran mujeres (75 %), con una edad media de 68 años; la duración media del programa fue de 12 semanas. Frente al control, el ejercicio acuático produjo una pequeña mejora a corto plazo del dolor (diferencia de medias estandarizada −0,31; 12 ensayos, 1.076 participantes) y de la discapacidad (−0,32; 12 ensayos, 1.059 participantes), y un efecto pequeño en la calidad de vida (−0,25; 10 ensayos, 971 participantes).{1}",
+   "Los autores expresan estos efectos como una puntuación 5 puntos menor en dolor y discapacidad y 7 puntos mayor en calidad de vida que en el grupo control, en escalas de 0 a 100. Califican la evidencia como de calidad moderada y no comunican eventos adversos graves relacionados con el ejercicio acuático en los ensayos incluidos.{1}"
+  ]},
+  {"heading": "Equilibrio y caídas", "paras": [
+   "Kim y colaboradores (BMC Geriatrics, 2020) revisaron ensayos aleatorizados en adultos de 65 años o más que compararon el ejercicio acuático con el ejercicio en tierra; 11 ensayos cumplieron los criterios y 10 entraron en el metaanálisis. Los grupos acuáticos y de tierra mejoraron el equilibrio dinámico en grado comparable (diferencias de medias estandarizadas −0,24 en equilibrio estable, −0,21 en equilibrio proactivo y −0,24 en baterías de pruebas de equilibrio, ninguna estadísticamente significativa). Esta revisión incluyó hombres y mujeres mayores juntos.{2}",
+   "Moreira y colaboradores (Menopause, 2013) asignaron al azar a 108 mujeres posmenopáusicas con una edad media de 58,8 años a 24 semanas de un programa acuático de alta intensidad (HydrOS, 64 mujeres) o a un grupo control sedentario (44 mujeres); ambos grupos recibieron calcio y vitamina D. En el grupo acuático, el número medio de caídas bajó de 2,00 a 0,29 y el número de mujeres que se cayeron disminuyó un 44 %; en el grupo control las caídas no cambiaron. La flexibilidad, el equilibrio sobre una pierna, el Timed Up-and-Go, la fuerza de prensión y la fuerza de espalda, cadera y rodilla mejoraron en el grupo acuático, entre un 7,7 % y un 26,6 %. El grupo control también mejoró en flexibilidad, equilibrio, Timed Up-and-Go y fuerza de los flexores de cadera, lo que los autores relacionan con el suplemento de vitamina D.{4}"
+  ]},
+  {"heading": "Densidad ósea", "paras": [
+   "Simas y colaboradores (Open Access Journal of Sports Medicine, 2017) incluyeron 11 estudios con 629 participantes, todas mujeres posmenopáusicas. Frente a grupos control sedentarios, el ejercicio en el agua mostró mayores cambios en la densidad mineral ósea de la columna lumbar (diferencia de medias 0,03 g/cm²) y del cuello femoral (0,04 g/cm²). Frente al ejercicio en tierra, el cambio en la columna lumbar favoreció al ejercicio en tierra (−0,04 g/cm²), y la diferencia en el cuello femoral no fue significativa (−0,03 g/cm²). Los autores concluyen que el ejercicio en el agua puede beneficiar la salud ósea de las mujeres posmenopáusicas, con menos beneficio que el ejercicio en tierra.{3}",
+   "Murtezani y colaboradores (Ortopedia Traumatologia Rehabilitacja, 2014) asignaron al azar a 58 mujeres posmenopáusicas de 50 a 70 años con osteoporosis a 10 meses de ejercicio en tierra o ejercicio acuático. La fuerza muscular, la flexibilidad, el tiempo de marcha, el dolor y la densidad ósea de la columna lumbar mejoraron significativamente más con el ejercicio en tierra; el equilibrio no difirió entre los grupos.{5}"
+  ]},
+  {"heading": "Presión arterial, condición física y fuerza", "paras": [
+   "Reichert y colaboradores (Sports Medicine, 2018) agruparon estudios de entrenamiento acuático en posición vertical en adultos y personas mayores sin enfermedad cardiovascular distinta de la hipertensión. Frente a no entrenar, el entrenamiento acuático redujo la presión sistólica (tamaño del efecto −1,47) y la diastólica (−0,92). La reducción sistólica fue significativa solo en personas con hipertensión. La reducción sistólica fue similar a la del entrenamiento en tierra; la reducción diastólica en personas con hipertensión fue menor que con el entrenamiento en tierra. La revisión no se limitó a mujeres.{6}",
+   "Andrade y colaboradores (Journal of Aging and Physical Activity, 2026) incluyeron 15 estudios de ejercicio aeróbico en el agua en personas mayores. Frente a grupos control, mejoró la capacidad cardiorrespiratoria (diferencia de medias 5,18 ml/kg/min), la fuerza muscular (3,03 kg) y la agilidad y el equilibrio dinámico (diferencia de medias estandarizada 0,63); el efecto en el equilibrio apareció solo en ensayos no aleatorizados. Las mejoras de la capacidad cardiorrespiratoria fueron similares a las del ejercicio aeróbico en tierra (diferencia de medias 3,23 ml/kg/min, no significativa).{8}",
+   "Binkley y Rudd (Journal of Physical Activity and Health, 2019) revisaron 15 estudios aleatorizados y cuasialeatorizados de ejercicio acuático con la cabeza fuera del agua en mujeres posmenopáusicas sanas de 50 a 70 años. Informan mejoras en la fuerza del tren superior e inferior, la flexibilidad, los movimientos funcionales (incluidos equilibrio y caídas), la densidad ósea y la calidad de vida; los resultados en medidas corporales, grasa corporal y variables bioquímicas y hormonales no fueron concluyentes. Señalan una variación considerable en los programas y las pruebas utilizadas.{7}"
+  ]}
+ ],
+ "listHeading": "Comparaciones y lo que hallaron las fuentes citadas",
+ "items": [
+  {"name": "Ejercicio acuático frente a control, artrosis de rodilla o cadera (13 ensayos, 75 % mujeres, edad media 68)", "why": "Pequeñas mejoras a corto plazo: dolor −0,31, discapacidad −0,32, calidad de vida −0,25 (diferencias de medias estandarizadas).{1}"},
+  {"name": "Ejercicio acuático frente a ejercicio en tierra, adultos de 65 años o más (10 ensayos agrupados)", "why": "Mejoras comparables del equilibrio dinámico, sin diferencia significativa entre grupos.{2}"},
+  {"name": "Programa acuático de alta intensidad frente a control, mujeres posmenopáusicas, edad media 58,8 (108 mujeres)", "why": "Caídas medias de 2,00 a 0,29 en 24 semanas; 44 % menos mujeres que se cayeron.{4}"},
+  {"name": "Ejercicio en el agua frente a control sedentario, mujeres posmenopáusicas (11 estudios, 629 mujeres)", "why": "Densidad ósea +0,03 g/cm² en la columna lumbar y +0,04 g/cm² en el cuello femoral.{3}"},
+  {"name": "Ejercicio acuático frente a ejercicio en tierra, mujeres de 50 a 70 años con osteoporosis (58 mujeres, 10 meses)", "why": "Fuerza, flexibilidad, tiempo de marcha, dolor y densidad ósea lumbar mejoraron más en tierra; equilibrio similar.{5}"},
+  {"name": "Entrenamiento acuático vertical frente a no entrenar, adultos y personas mayores", "why": "Tamaños del efecto −1,47 en la presión sistólica y −0,92 en la diastólica; el efecto sistólico fue significativo solo con hipertensión.{6}"}
+ ],
+ "enoughHeading": "A quién se estudió y los límites",
+ "enough": [
+  "Cuatro fuentes citadas incluyeron solo mujeres posmenopáusicas: una revisión de mujeres de 50 a 70 años, un ensayo con una edad media de 58,8, un ensayo de mujeres de 50 a 70 años con osteoporosis y una revisión ósea de mujeres posmenopáusicas.{3}{4}{5}{7} Las mujeres mayores de 60 son solo una parte de estos grupos. La revisión sobre artrosis tuvo un 75 % de mujeres con una edad media de 68 años; las revisiones sobre equilibrio, presión arterial y condición física incluyeron hombres y mujeres mayores juntos.{1}{2}{6}{8}",
+  "Los programas difirieron en duración, intensidad y contenido. Los efectos en la artrosis son a corto plazo, y Binkley y Rudd señalan una variación considerable entre intervenciones y evaluaciones.{1}{7} El resultado sobre caídas procede de un solo ensayo de 108 mujeres en el que ambos grupos tomaron calcio y vitamina D.{4}",
+  "Cuando se comparó directamente el ejercicio en el agua con el ejercicio en tierra para la densidad ósea, el resultado en la columna lumbar favoreció al ejercicio en tierra.{3}{5}"
+ ],
+ "sectionsAfter": [],
+ "safety": [
+  "Ninguna de las ocho fuentes de esta página es una guía clínica o de seguridad. La revisión Cochrane no comunica eventos adversos graves relacionados con el ejercicio acuático en sus ensayos incluidos.{1} Moreira y colaboradores describen su programa como «una forma segura y eficaz de mejorar la función física y reducir las caídas en mujeres posmenopáusicas».{4} La revisión sobre presión arterial excluyó a personas con enfermedad cardiovascular distinta de la hipertensión.{6}"
+ ],
+ "faq": [
+  {"q": "¿Ayudó el ejercicio en piscina en la artrosis de rodilla o cadera?", "a": "Una revisión Cochrane de 13 ensayos (75 % mujeres, edad media 68) halló pequeñas mejoras a corto plazo en dolor, discapacidad y calidad de vida frente al control, unos 5 puntos en una escala de 0 a 100 para dolor y discapacidad.{1}"},
+  {"q": "¿Fue el ejercicio en piscina tan eficaz como el ejercicio en tierra para la densidad ósea?", "a": "En mujeres posmenopáusicas, el ejercicio en el agua mostró mejores cambios en la columna lumbar y el cuello femoral que no hacer ejercicio, pero el ejercicio en tierra produjo un cambio mayor en la columna lumbar.{3}{5}"},
+  {"q": "¿Cambió el ejercicio en piscina el equilibrio o las caídas?", "a": "En adultos de 65 años o más, el ejercicio acuático y en tierra mejoraron el equilibrio dinámico en grado comparable. En un ensayo de 108 mujeres posmenopáusicas, el número medio de caídas pasó de 2,00 a 0,29 tras 24 semanas.{2}{4}"}
+ ],
+ "crumb": "Ejercicio en piscina para mujeres mayores de 60",
+ "whatsappText": "Hola Susmit, leí el artículo sobre ejercicio en piscina para mujeres mayores de 60 y quiero reservar una consulta"
+}
