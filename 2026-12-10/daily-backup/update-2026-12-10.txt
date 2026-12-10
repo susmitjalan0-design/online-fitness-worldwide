@@ -1,0 +1,33 @@
+# Online Fitness Worldwide – daily update, Thu 10 Dec 2026 (IST)
+
+## Blog
+- 1 new post (Batch 51) in 7 languages (en, ar, hi, es, zh, ja, gu): Chair exercise and chair stretches for women over 60: the evidence (slug chair-exercise-for-women-over-60), 8 sources. No ebook block (ebooks map is null for this post).
+- Blog indexes, fat-loss Read next and sitemap updated. Local verify OK: 407 pages, 450 sitemap URLs. Design unchanged (29 Oct black/white/blue template).
+- Preview: https://github.com/susmitjalan0-design/online-fitness-worldwide/blob/grokbot/blog-on-latest/cpanel-overlay/blog/chair-exercise-for-women-over-60/index.html (source HTML; live URL only after cPanel upload).
+- Research: knowledge-base entry 30 (Google Books, 11 books) at research/knowledge-base/2026-12-10.md. No new bot needed today.
+
+## Carousels
+- 1 carousel, 9 slides, on the chair exercise post: /workspace/carousel/2026-12-10 (caption, alt text and post text in the zip; PNGs stay on the box).
+
+## Site deploys
+- None recorded today. The site is the cPanel overlay in the repo.
+
+## Outreach
+- Cold emails sent today from sydneysoutreach@gmail.com: 0 (Sent folder has nothing today).
+- /workspace/outreach/sent_log.csv: no entry for today; last entry 20 Oct 2026. Outreach is still on hold, waiting on the group size from Susmit before Sydney restarts (up to 8/day).
+
+## GitHub (never main)
+- Branch grokbot/blog-on-latest, head beebe6e: https://github.com/susmitjalan0-design/online-fitness-worldwide/commit/beebe6e
+- Today's commits (5, Batch 51): 31825d5, 1a99148, ab1818f, 40ecfd4, beebe6e. History: https://github.com/susmitjalan0-design/online-fitness-worldwide/commits/grokbot/blog-on-latest
+- Backup branch daily-backup, folder 2026-12-10: https://github.com/susmitjalan0-design/online-fitness-worldwide/tree/daily-backup/2026-12-10. Outreach logs, contacts and credentials are not pushed (public repo).
+- Website bot folder is not a git clone on this box; nothing else to push.
+- Stale local deletion of cpanel-overlay/assets/blog-extra-a551474e.css left unpushed (same as earlier batches).
+
+## Deliverables
+- Batch 51 post (7 languages), 9-slide carousel, knowledge-base entry 30.
+- Zip (text files only): ofw-daily-backup-2026-12-10.zip. Rebuildable site pages are on GitHub, not in the zip.
+
+## Pending
+- Upload the Batch 47 to 51 cPanel overlay to the live host and check the live pages.
+- Restart cold outreach once Susmit gives the group size.
+- The 5 Dec update is still waiting on Susmit's yes before it goes to Jennifer.
