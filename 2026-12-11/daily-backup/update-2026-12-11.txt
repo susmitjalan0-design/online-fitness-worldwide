@@ -1,0 +1,33 @@
+# Online Fitness Worldwide – daily update, Fri 11 Dec 2026 (IST)
+
+## Blog
+- 1 new post (Batch 52) in 7 languages (en, ar, hi, es, zh, ja, gu): Strength training for pickleball players over 50: the evidence (slug strength-training-for-pickleball-players-over-50), 8 sources. No ebook block (ebooks map is null for this post).
+- Blog indexes, fat-loss Read next and sitemap updated. Local verify OK: 414 pages, 457 sitemap URLs. Design unchanged (29 Oct black/white/blue template).
+- Preview: https://github.com/susmitjalan0-design/online-fitness-worldwide/blob/grokbot/blog-on-latest/cpanel-overlay/blog/strength-training-for-pickleball-players-over-50/index.html (source HTML; live URL only after cPanel upload).
+- Research: knowledge-base entry 31 (Google Books, 14 books) at research/knowledge-base/2026-12-11.md. No new bot needed today.
+
+## Carousels
+- 1 carousel, 10 slides, on the pickleball post: /workspace/carousel/2026-12-11 (caption, alt text and post text in the zip; PNGs stay on the box).
+
+## Site deploys
+- None recorded today. The site is the cPanel overlay in the repo. Live site last modified 5 Dec 2026; today's post is not on the live host yet.
+
+## Outreach
+- Cold emails sent today from sydneysoutreach@gmail.com: 0 (Sent folder has nothing today).
+- /workspace/outreach/sent_log.csv: no entry for today; last entry 20 Oct 2026. Outreach is still on hold, waiting on the group size from Susmit before Sydney restarts (up to 8/day).
+
+## GitHub (never main)
+- Branch grokbot/blog-on-latest, head 36e1e26: https://github.com/susmitjalan0-design/online-fitness-worldwide/commit/36e1e26
+- Today's commits (5, Batch 52): 2bcd40e, 7a54883, 3fcdb81, 7818ac9, 36e1e26. History: https://github.com/susmitjalan0-design/online-fitness-worldwide/commits/grokbot/blog-on-latest
+- Backup branch daily-backup, folder 2026-12-11: https://github.com/susmitjalan0-design/online-fitness-worldwide/tree/daily-backup/2026-12-11 (commit BACKUP_COMMIT). Outreach logs, contacts and credentials are not pushed (public repo).
+- Website bot folder is not a git clone on this box; nothing else to push.
+- Stale local deletion of cpanel-overlay/assets/blog-extra-a551474e.css left unpushed (same as earlier batches).
+
+## Deliverables
+- Batch 52 post (7 languages), 10-slide carousel, knowledge-base entry 31.
+- Zip (text files only): ofw-daily-backup-2026-12-11.zip. Rebuildable site pages are on GitHub, not in the zip.
+
+## Pending
+- Upload the Batch 47 to 52 cPanel overlay to the live host and check the live pages.
+- Restart cold outreach once Susmit gives the group size.
+- The 5 Dec update is still waiting on Susmit's yes before it goes to Jennifer.

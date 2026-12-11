@@ -1,0 +1,58 @@
+P = {
+ "metaTitle": "Strength training for pickleball players over 50: the evidence",
+ "metaDescription": "Pickleball and strength training in women over 50 and 60: what trials and US injury data report on intensity, balance, falls, fractures and bone.",
+ "h1": "Strength training for pickleball players over 50: what trials and injury data report",
+ "dek": "What studies of older pickleball players, US emergency department data, a Cochrane review of exercise for falls and a resistance training trial in postmenopausal women found, and what the WHO 2020 guidelines state.",
+ "intro": [
+  "No trial found for this page tested a strength training programme in pickleball players. This page therefore reports two kinds of evidence side by side: studies of pickleball itself in adults over 50 and 60, including injury data, and studies of strength, balance and resistance training in older adults and postmenopausal women who were not selected as pickleball players.{2}{3}{4}{5}{6}{7}{8}",
+  "One pickleball trial and the resistance training trial enrolled only women; the other studies enrolled men and women together. The group studied is given beside each result. The last section quotes the WHO 2020 guidelines.{1}{3}{8}"
+ ],
+ "sections": [
+  {"heading": "How hard is pickleball for older players?", "paras": [
+   "Webber and colleagues (Journal of Aging and Physical Activity, 2023) fitted heart rate watches and accelerometers to 22 singles and 31 doubles recreational players with a mean age of 62.1 years; the abstract does not give the share of women. Mean heart rate was 111.6 beats per minute in singles and 111.5 in doubles, 70.3% and 71.2% of predicted maximum. Over 70% of playing time in both formats fell in moderate to vigorous heart rate zones. By accelerometer, 80.5% of singles time and 50.4% of doubles time was moderate intensity. Singles players took more steps per hour than doubles players (3,322 vs 2,791). The authors describe both formats as moderate- to vigorous-intensity activity.{2}"
+  ]},
+  {"heading": "Trials of pickleball programmes in older adults", "paras": [
+   "Sheikhbahaie and colleagues (Journal of Aging and Physical Activity, 2026) randomised 36 women aged 60 to 75 (mean 65.5) to supervised pickleball three times a week for 8 weeks (20 women) or their routine activities (16 women). The pickleball group improved on the Mini Balance Evaluation Systems Test by 28.48% (effect size d = 2.74), with gains in stride length (+5.40%), stride velocity (+13.13%) and cadence (+7.19%), shorter double-support time (−23.80%) and higher social capital scores (+12.59%). The control group showed a decline in balance and gait.{3}",
+   "Zeng and colleagues (International Journal of Nursing Studies, 2026) randomised 72 community-dwelling pre-frail older adults (median age 67) to 8 weeks of supervised pickleball or their usual lifestyle; the abstract does not give the share of women. After 8 weeks, 42% of the pickleball group had moved from pre-frailty to non-frailty, compared with 8% of the control group. The pickleball group improved more on the 30-second chair stand (β = 4.89), 30-second arm curl (β = 3.70), back scratch test (β = 3.27) and 6-minute walk distance (β = 31.10), and on physical and mental quality-of-life scores, with less sedentary time.{4}"
+  ]},
+  {"heading": "Injuries and fractures in older players: US emergency department data", "paras": [
+   "Ghattas and colleagues (Orthopaedic Journal of Sports Medicine, 2024) analysed 397 pickleball-related fractures recorded in the US National Electronic Injury Surveillance System (NEISS) from 2002 to 2022, a weighted estimate of about 5,400 fractures a year and a 90-fold increase over the period. Of those with fractures, 87% were aged over 60 and 69% were women; 66% of fractures were in the upper limb, most often the radius (30% of upper-limb fractures), and 92% were caused by falls. Men had 2.3 times the odds of hospital admission after a fracture, and age over 60 had 2.27 times the odds.{5}",
+   "Lee and colleagues (Arthroscopy, Sports Medicine, and Rehabilitation, 2025) analysed 1,714 NEISS pickleball injuries from 2004 to 2023 (national estimate 99,816). Across all ages, 49.9% resulted from impact with the floor and 14.2% from an exertional cardiovascular event. Among players aged 60 or older, 32.8% of injuries were fractures, 56.1% were caused by impact with the floor, 13.0% involved the wrist and 16.2% were exertional chest pain; each was the highest proportion of any age group.{6}"
+  ]},
+  {"heading": "Strength, balance and resistance training in older adults and postmenopausal women", "paras": [
+   "Sherrington and colleagues (Cochrane, 2019) reviewed 108 randomised trials of exercise for preventing falls in 23,407 community-dwelling people aged 60 or over (mean age 76, 77% women). Compared with control, exercise of all types reduced the rate of falls by 23% (rate ratio 0.77; high-certainty evidence). Balance and functional exercises reduced the rate of falls by 24% (rate ratio 0.76; high certainty), and programmes with multiple types of exercise, most commonly balance and functional exercises plus resistance exercises, probably reduced it by 34% (rate ratio 0.66; moderate certainty). Exercise may reduce the number of people with one or more fall-related fractures (risk ratio 0.73; low certainty). The authors were uncertain of the effect of programmes that were primarily resistance training.{7}",
+   "Watson and colleagues (Journal of Bone and Mineral Research, 2018; the LIFTMOR trial) randomised 101 postmenopausal women aged 65 on average with low bone mass to 8 months of supervised high-intensity resistance and impact training, twice a week for 30 minutes (5 sets of 5 repetitions above 85% of one-repetition maximum), or a home-based low-intensity programme. Lumbar spine bone mineral density changed by +2.9% in the training group and −1.2% in the control group, and femoral neck density by +0.3% and −1.9%. The training group also did better on height and on all functional performance measures. Compliance was 92% and 85%, and one adverse event was reported (a minor lower back spasm).{8}"
+  ]}
+ ],
+ "listHeading": "Comparisons and what the cited sources found",
+ "items": [
+  {"name": "Singles and doubles pickleball, recreational players with a mean age of 62 (53 players)", "why": "Mean heart rate about 70% of predicted maximum; over 70% of playing time in moderate to vigorous heart rate zones.{2}"},
+  {"name": "Pickleball three times a week vs routine activities, women aged 60 to 75 (36 women, 8 weeks)", "why": "Mini-BESTest balance score +28.48% and stride velocity +13.13% in the pickleball group; balance and gait declined in the control group.{3}"},
+  {"name": "Pickleball vs usual lifestyle, pre-frail older adults with a median age of 67 (72 randomised, 8 weeks)", "why": "42% vs 8% moved from pre-frailty to non-frailty; greater gains in chair stand, arm curl and 6-minute walk.{4}"},
+  {"name": "Pickleball-related fractures in US emergency departments, 2002 to 2022 (397 recorded)", "why": "87% of patients over 60 and 69% women; 66% upper-limb fractures; 92% caused by falls.{5}"},
+  {"name": "Pickleball injuries by age group in US emergency departments, 2004 to 2023 (1,714 recorded)", "why": "Players aged 60+ had the highest proportions of fractures (32.8%), floor-impact injuries (56.1%) and exertional chest pain (16.2%).{6}"},
+  {"name": "Exercise vs control, community-dwelling adults aged 60+ (108 trials, 77% women)", "why": "Rate of falls −24% with balance and functional exercise and −34% with multiple types including resistance exercise; primarily resistance training uncertain.{7}"},
+  {"name": "High-intensity resistance and impact training vs low-intensity home exercise, postmenopausal women with low bone mass (101 women, 8 months)", "why": "Lumbar spine bone density +2.9% vs −1.2%; better on all functional performance measures; one minor adverse event.{8}"}
+ ],
+ "enoughHeading": "Who was studied and the limits",
+ "enough": [
+  "None of the studies tested strength training in pickleball players, and none followed pickleball players to see whether strength training changed their injury or fracture rates. The falls review and the LIFTMOR trial studied people who were not selected for playing pickleball.{7}{8}",
+  "The two pickleball trials were small, lasted 8 weeks and compared pickleball with no new exercise; the trial in women had 36 participants, and the pre-frailty trial's abstract does not give the share of women.{3}{4} The emergency department studies count injuries treated in US hospitals; they cannot give an injury rate per player or per hour of play.{5}{6} The Cochrane review rated most trials at unclear or high risk of bias for one or more items, and its participants averaged 76 years, older than women in their fifties and sixties.{7} LIFTMOR enrolled otherwise healthy women screened for conditions and medications that affect bone, under close supervision.{8}"
+ ],
+ "sectionsAfter": [
+  {"heading": "What the WHO 2020 guidelines state", "paras": [
+   "For all adults, the WHO 2020 guidelines state 150 to 300 minutes of moderate-intensity, or 75 to 150 minutes of vigorous-intensity, aerobic physical activity a week, or an equivalent combination, and: \"Adults should also do muscle-strengthening activities at moderate or greater intensity that involve all major muscle groups on 2 or more days a week, as these provide additional health benefits.\"{1}",
+   "For older adults (aged 65 and older) they add: \"As part of their weekly physical activity, older adults should do varied multicomponent physical activity that emphasises functional balance and strength training at moderate or greater intensity on 3 or more days a week, to enhance functional capacity and to prevent falls.\" The guidelines give, as an example of a multicomponent programme, walking (aerobic activity), lifting weights (muscle strengthening) and balance training.{1}"
+  ]}
+ ],
+ "safety": [
+  "The WHO 2020 guidelines state: \"Pre-exercise medical clearance is generally unnecessary for individuals without contraindications prior to beginning light-intensity or moderate-intensity physical activity not exceeding the demands of brisk walking or everyday living.\" Webber and colleagues measured pickleball at moderate to vigorous intensity, and Lee and colleagues recorded exertional chest pain as 16.2% of emergency department injuries in players aged 60 or older.{1}{2}{6} The LIFTMOR authors report that their high-intensity programme \"induced no adverse events under highly supervised conditions\" in otherwise healthy postmenopausal women with low bone mass.{8}"
+ ],
+ "faq": [
+  {"q": "Is pickleball moderate or vigorous exercise for older adults?", "a": "In 53 recreational players with a mean age of 62, over 70% of singles and doubles playing time was in moderate to vigorous heart rate zones, with mean heart rate about 70% of predicted maximum.{2}"},
+  {"q": "Who gets pickleball fractures?", "a": "In US emergency department data from 2002 to 2022, 87% of people with pickleball-related fractures were over 60 and 69% were women; most fractures were in the upper limb and 92% were caused by falls.{5}"},
+  {"q": "Has strength training been tested in pickleball players?", "a": "Not in the studies cited here. Evidence on strength and balance training comes from trials in older adults and postmenopausal women not selected as pickleball players, including a Cochrane falls review and the LIFTMOR trial.{7}{8}"}
+ ],
+ "crumb": "Strength training for pickleball over 50",
+ "whatsappText": "Hi Susmit, I read the article on strength training for pickleball players over 50 and want to book a consultation"
+}
