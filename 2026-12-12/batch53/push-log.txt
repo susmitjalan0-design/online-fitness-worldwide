@@ -1,0 +1,4 @@
+Batch 53 pushed 36e1e26..f036dcf (5 commits) 12 Dec 2026 IST via user-GitHub-xai push_files.
+Post: "Starting strength training at 60 or later: the evidence" (slug starting-strength-training-at-60-or-later), 7 langs, 8 sources.
+Design check: newest zip commit = ba352fb (27 Oct); template unchanged.
+verify OK: 421 pages, 464 URLs. ebooks map null. Unused blog-extra-a551474e.css deletion not pushed.

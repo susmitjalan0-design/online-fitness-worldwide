@@ -1,0 +1,32 @@
+# Online Fitness Worldwide – daily update, Sat 12 Dec 2026 (IST)
+
+## Blog
+- 1 new post (Batch 53) in 7 languages (en, ar, hi, es, zh, ja, gu): Starting strength training at 60 or later: the evidence (slug starting-strength-training-at-60-or-later), 8 sources. No ebook block (ebooks map is null for this post).
+- Blog indexes, fat-loss Read next and sitemap updated. Local verify OK: 421 pages, 464 sitemap URLs. Design unchanged (29 Oct black/white/blue template).
+- Preview: https://github.com/susmitjalan0-design/online-fitness-worldwide/blob/grokbot/blog-on-latest/cpanel-overlay/blog/starting-strength-training-at-60-or-later/index.html (source HTML; live URL only after cPanel upload).
+- Research: knowledge-base entry 32 (Google Books, 13 books) at research/knowledge-base/2026-12-12.md. No new bot needed today.
+
+## Carousels
+- 1 carousel, 9 slides, on the new post: /workspace/carousel/2026-12-12 (caption, alt text and post text in the zip; PNGs stay on the box).
+
+## Other deliverables
+- 3 client-education notes updated (how RPE/RIR effort ratings work, how to film a lift for review, what to do when you miss a session) and the first-14-days onboarding plan: /workspace/retention. Drafts only, Susmit reviews.
+
+## Site deploys
+- None recorded today. The site is the cPanel overlay in the repo; today's post is not on the live host yet.
+
+## Outreach
+- Cold emails sent today from sydneysoutreach@gmail.com: 0 (no entry for today in /workspace/outreach/sent_log.csv; last entry 20 Oct 2026).
+- Outreach is still on hold, waiting on the group size from Susmit before Sydney restarts (up to 8/day).
+
+## GitHub (never main)
+- Branch grokbot/blog-on-latest, head f036dcf: https://github.com/susmitjalan0-design/online-fitness-worldwide/commit/f036dcf
+- Today's commits (5, Batch 53): a7531c0, 0ba9b78, 1fe29e6, 9e93559, f036dcf. History: https://github.com/susmitjalan0-design/online-fitness-worldwide/commits/grokbot/blog-on-latest
+- Backup branch daily-backup, folder 2026-12-12: https://github.com/susmitjalan0-design/online-fitness-worldwide/tree/daily-backup/2026-12-12. Outreach logs, contacts and credentials are not pushed (public repo).
+- Website bot folder is not a git clone on this box; nothing else to push.
+- Stale local deletion of cpanel-overlay/assets/blog-extra-a551474e.css left unpushed (same as earlier batches).
+
+## Pending
+- Upload the Batch 47 to 53 cPanel overlay to the live host and check the live pages.
+- Restart cold outreach once Susmit gives the group size.
+- The 5 Dec update is still waiting on Susmit's yes before it goes to Jennifer.
