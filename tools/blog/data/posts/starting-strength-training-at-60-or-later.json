@@ -1,0 +1,855 @@
+{
+ "slug": "starting-strength-training-at-60-or-later",
+ "published": "2026-12-12",
+ "modified": "2026-12-12",
+ "about": "Starting resistance training at 60 or later: meta-analyses of strength (Peterson 2010; 47 studies, 1,079 adults aged 50+) and lean body mass (Peterson 2011; 49 studies, 1,328 adults aged 50+), a meta-analysis of 25 randomised trials in healthy adults with a mean age of 65+ (Borde 2015), a trial comparing strength gains and detraining in men and women aged 20 to 30 and 65 to 75 (Lemmer 2000), trials in adults aged 85 to 97 (Fiatarone 1990, Kryger 2007), the NSCA position statement on resistance training for older adults (Fragala 2019) and the WHO 2020 guidelines",
+ "sources": [
+  {
+   "cite": "Bull FC, Al-Ansari SS, Biddle S, et al. World Health Organization 2020 guidelines on physical activity and sedentary behaviour. Br J Sports Med. 2020;54(24):1451–1462.",
+   "url": "https://doi.org/10.1136/bjsports-2020-102955"
+  },
+  {
+   "cite": "Peterson MD, Rhea MR, Sen A, Gordon PM. Resistance exercise for muscular strength in older adults: a meta-analysis. Ageing Res Rev. 2010;9(3):226–237.",
+   "url": "https://doi.org/10.1016/j.arr.2010.03.004"
+  },
+  {
+   "cite": "Peterson MD, Sen A, Gordon PM. Influence of resistance exercise on lean body mass in aging adults: a meta-analysis. Med Sci Sports Exerc. 2011;43(2):249–258.",
+   "url": "https://doi.org/10.1249/MSS.0b013e3181eb6265"
+  },
+  {
+   "cite": "Borde R, Hortobágyi T, Granacher U. Dose-response relationships of resistance training in healthy old adults: a systematic review and meta-analysis. Sports Med. 2015;45(12):1693–1720.",
+   "url": "https://doi.org/10.1007/s40279-015-0385-9"
+  },
+  {
+   "cite": "Lemmer JT, Hurlbut DE, Martel GF, et al. Age and gender responses to strength training and detraining. Med Sci Sports Exerc. 2000;32(8):1505–1512.",
+   "url": "https://doi.org/10.1097/00005768-200008000-00021"
+  },
+  {
+   "cite": "Fiatarone MA, Marks EC, Ryan ND, Meredith CN, Lipsitz LA, Evans WJ. High-intensity strength training in nonagenarians: effects on skeletal muscle. JAMA. 1990;263(22):3029–3034.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2342214/"
+  },
+  {
+   "cite": "Kryger AI, Andersen JL. Resistance training in the oldest old: consequences for muscle strength, fiber types, fiber size, and MHC isoforms. Scand J Med Sci Sports. 2007;17(4):422–430.",
+   "url": "https://doi.org/10.1111/j.1600-0838.2006.00575.x"
+  },
+  {
+   "cite": "Fragala MS, Cadore EL, Dorgo S, et al. Resistance training for older adults: position statement from the National Strength and Conditioning Association. J Strength Cond Res. 2019;33(8):2019–2052.",
+   "url": "https://doi.org/10.1519/JSC.0000000000003230"
+  }
+ ],
+ "seeAlso": [
+  "strength-training-for-women-over-50-and-60",
+  "best-strength-exercises-for-over-60s",
+  "sarcopenia-in-women-and-resistance-training",
+  "chair-exercise-for-women-over-60"
+ ],
+ "ctaMid": true,
+ "copy": {
+  "en": {
+   "metaTitle": "Starting strength training at 60 or later: the evidence",
+   "metaDescription": "Too late to start strength training at 60? What meta-analyses and trials in adults aged 50 to 97, an NSCA statement and WHO 2020 report. Sources cited.",
+   "h1": "Starting strength training at 60 or later: what the studies report",
+   "dek": "What meta-analyses of adults aged 50 and older, trials in people aged 65 to 97, an age comparison of strength gains and an NSCA position statement found, and what the WHO 2020 guidelines state.",
+   "intro": [
+    "This page collects studies that measured what happened when older adults took part in resistance training programmes: two meta-analyses of adults aged 50 and older, a meta-analysis of trials with a mean age of 65 or older, a trial comparing people aged 20 to 30 with people aged 65 to 75, and two small trials in people aged 85 to 97.{2}{3}{4}{5}{6}{7}",
+    "The studies enrolled men and women together; none was limited to women. The group studied is given beside each result. The last sections quote the National Strength and Conditioning Association (NSCA) position statement and the WHO 2020 guidelines.{1}{8}"
+   ],
+   "sections": [
+    {
+     "heading": "Meta-analyses of adults aged 50 and older",
+     "paras": [
+      "Peterson and colleagues (Ageing Research Reviews, 2010) pooled 47 studies with 1,079 participants aged 50 or older. Resistance exercise had a positive effect on all four strength tests analysed, with average gains of 29% on the leg press, 24% on the chest press, 33% on knee extension and 25% on the lat pull; absolute increases ranged from 9.8 to 31.6 kg. Higher-intensity training was associated with greater improvement, and results varied between studies.{2}",
+      "In a second meta-analysis (Medicine and Science in Sports and Exercise, 2011), Peterson, Sen and Gordon pooled 49 studies with 1,328 men and women aged 50 or older. The weighted average gain in lean body mass was 1.1 kg (95% confidence interval 0.9 to 1.2 kg). Higher-volume programmes were associated with larger gains, and older participants gained less (β = −0.03). The authors wrote that their findings \"suggest that RE participation earlier in life may provide superior effectiveness.\"{3}",
+      "Borde, Hortobágyi and Granacher (Sports Medicine, 2015) analysed 25 randomised controlled trials in healthy adults with a mean age of 65 or older. Compared with control groups, resistance training had a large effect on muscle strength (standardised mean difference 1.57; 25 studies) and a small effect on muscle size (0.42; 9 studies). The largest strength effects were seen with training periods of 50 to 53 weeks (2.34) and intensities of 70 to 79% of one-repetition maximum (1.89). The authors note poor overall study quality (mean PEDro score 4.6) and large heterogeneity (I² = 80%).{4}"
+     ]
+    },
+    {
+     "heading": "Younger and older beginners compared",
+     "paras": [
+      "Lemmer and colleagues (Medicine and Science in Sports and Exercise, 2000) gave 18 young (aged 20 to 30) and 23 older (aged 65 to 75) men and women 9 weeks of knee extension strength training on one leg, three days a week, followed by 31 weeks without training. One-repetition maximum strength rose 34% in the young group and 28% in the older group, a significantly larger gain in the young. Strength gains and losses did not differ significantly between men and women in either age group.{5}",
+      "After 31 weeks without training, strength fell by 8% in the young group and by 14% in the older group. The abstract states that strength stayed above baseline after 31 weeks in young men, young women and older men; older women are not in that list.{5}"
+     ]
+    },
+    {
+     "heading": "Trials in people aged 85 to 97",
+     "paras": [
+      "Fiatarone and colleagues (JAMA, 1990) studied 10 frail nursing-home residents aged 90 ± 1 years in 8 weeks of high-intensity resistance training. In the 9 who completed it, strength rose by an average of 174% (± 31%), mid-thigh muscle area by 9.0% and tandem gait speed by 48%. The authors report these gains in residents \"up to 96 years of age\". The study had no control group.{6}",
+      "Kryger and Andersen (Scandinavian Journal of Medicine and Science in Sports, 2007) gave 11 adults aged 85 to 97 12 weeks of heavy resistance training at 80% of one-repetition maximum, with 12 people as a control group. Isometric knee extensor strength rose 37%, isokinetic knee strength 41 to 47% and lean quadriceps cross-sectional area 9.8%; type 2 muscle fibres grew by 22%.{7}"
+     ]
+    }
+   ],
+   "listHeading": "Comparisons and what the cited sources found",
+   "items": [
+    {
+     "name": "Resistance exercise in adults aged 50 and older (47 studies, 1,079 participants)",
+     "why": "Average strength gains of 24 to 33% across leg press, chest press, knee extension and lat pull; higher intensity associated with greater gains.{2}"
+    },
+    {
+     "name": "Resistance exercise and lean body mass, adults aged 50 and older (49 studies, 1,328 participants)",
+     "why": "Lean body mass +1.1 kg on average; older participants gained less.{3}"
+    },
+    {
+     "name": "Resistance training vs control, healthy adults with a mean age of 65+ (25 randomised trials)",
+     "why": "Large effect on strength (SMD 1.57), small effect on muscle size (SMD 0.42); low average study quality.{4}"
+    },
+    {
+     "name": "Same 9-week programme, ages 20 to 30 vs 65 to 75 (41 men and women)",
+     "why": "Strength +34% in the young vs +28% in the older group; no significant difference between men and women.{5}"
+    },
+    {
+     "name": "High-intensity resistance training, frail nursing-home residents aged 90 ± 1 (10 people, 8 weeks, no control group)",
+     "why": "Strength +174% on average and tandem gait speed +48% in the 9 who completed.{6}"
+    },
+    {
+     "name": "Heavy resistance training vs control, adults aged 85 to 97 (23 people, 12 weeks)",
+     "why": "Isometric knee extensor strength +37% and quadriceps cross-sectional area +9.8%.{7}"
+    }
+   ],
+   "enoughHeading": "Who was studied and the limits",
+   "enough": [
+    "No study cited here enrolled only women or reported results for women aged 60 and older separately, apart from the Lemmer trial's comparison of men and women. The two trials in people aged 85 to 97 had 10 and 11 participants in training, and the Fiatarone study had no control group.{5}{6}{7}",
+    "Both Peterson meta-analyses allowed non-randomised studies and found large differences between studies; Borde and colleagues rated average study quality as poor.{2}{3}{4} The meta-analyses report average effects across groups, not results for any one person, and the Lemmer trial trained a single exercise on one leg.{5}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "What the NSCA position statement says",
+     "paras": [
+      "The National Strength and Conditioning Association's 2019 position statement on resistance training for older adults (Fragala and colleagues) states that \"current research has demonstrated that countering muscle disuse through resistance training is a powerful intervention to combat the loss of muscle strength and muscle mass, physiological vulnerability, and their debilitating consequences on physical functioning, mobility, independence, chronic disease management, psychological well-being, quality of life, and healthy life expectancy.\" It covers program design, physiological adaptations, functional benefits, and frailty, sarcopenia and other chronic conditions.{8}"
+     ]
+    },
+    {
+     "heading": "What the WHO 2020 guidelines state",
+     "paras": [
+      "The WHO 2020 guidelines state for adults: \"Adults should also do muscle-strengthening activities at moderate or greater intensity that involve all major muscle groups on 2 or more days a week, as these provide additional health benefits.\" For older adults (aged 65 and older) they add multicomponent activity that emphasises functional balance and strength training on 3 or more days a week, to enhance functional capacity and to prevent falls.{1}",
+      "The guidelines also state: \"For all populations, doing some physical activity is better than doing none,\" and that physical activity can begin with small amounts and be increased gradually in frequency, intensity and duration over time.{1}"
+     ]
+    }
+   ],
+   "safety": [
+    "The WHO 2020 guidelines state: \"Pre-exercise medical clearance is generally unnecessary for individuals without contraindications prior to beginning light-intensity or moderate-intensity physical activity not exceeding the demands of brisk walking or everyday living.\"{1} The trials in people aged 85 to 97 used high-intensity and heavy training in supervised settings.{6}{7} The NSCA statement includes a section on frailty, sarcopenia and other chronic conditions.{8}"
+   ],
+   "faq": [
+    {
+     "q": "Is it too late to start strength training at 60?",
+     "a": "In meta-analyses of adults aged 50 and older, resistance exercise increased strength by 24 to 33% on average and lean body mass by 1.1 kg; trials in people aged 85 to 97 also reported strength gains.{2}{3}{6}{7}"
+    },
+    {
+     "q": "Do older beginners gain as much as younger ones?",
+     "a": "In one trial, strength rose 28% in people aged 65 to 75 and 34% in people aged 20 to 30; in a meta-analysis, older participants gained less lean body mass.{3}{5}"
+    },
+    {
+     "q": "Were women over 60 studied?",
+     "a": "The studies included women, but none reported results for women over 60 alone; one trial found no significant difference in strength gains between men and women aged 65 to 75.{5}"
+    }
+   ],
+   "updated": "Updated 12 December 2026",
+   "credentialsNote": "ASCA Level 1 (strength and conditioning) and ACE (anatomy and biomechanics). These are credentials held by the coach; neither is a medical or physiotherapy qualification. Neither body endorses this business or this article. The journals, authors and organisations cited on this page are cited only as sources and do not endorse OnlineFitnessWorldwide or this article.",
+   "labels": {
+    "home": "Home",
+    "blog": "Blog",
+    "why": "Why",
+    "how": "How",
+    "dose": "Dose",
+    "sources": "Sources",
+    "readIn": "Read this in",
+    "programs": "See the programs",
+    "whatsapp": "Ask on WhatsApp",
+    "whatsappText": "Hi Susmit, I read the article on starting strength training at 60 or later and want to book a consultation",
+    "skip": "Skip to content",
+    "crumb": "Starting strength training at 60 or later"
+   },
+   "authorLine": "By Susmit Jalan, strength and conditioning coach at Online Fitness Worldwide."
+  },
+  "ar": {
+   "metaTitle": "بدء تمارين القوة في سن 60 أو بعدها: الأدلة",
+   "metaDescription": "هل فات أوان بدء تمارين القوة في سن 60؟ ما تذكره تحليلات وتجارب على بالغين من 50 إلى 97 عامًا وبيان NSCA وإرشادات الصحة العالمية 2020. مع المصادر.",
+   "h1": "بدء تمارين القوة في سن 60 أو بعدها: ما تذكره الدراسات",
+   "dek": "ما وجدته تحليلات تلوية لبالغين في سن 50 فأكثر، وتجارب على أشخاص من 65 إلى 97 عامًا، ومقارنة لمكاسب القوة حسب العمر، وبيان موقف من NSCA، وما تنص عليه إرشادات منظمة الصحة العالمية لعام 2020.",
+   "intro": [
+    "تجمع هذه الصفحة دراسات قاست ما حدث عندما شارك كبار السن في برامج تمارين المقاومة: تحليلان تلويان لبالغين في سن 50 فأكثر، وتحليل تلوي لتجارب متوسط أعمار المشاركين فيها 65 عامًا فأكثر، وتجربة قارنت أشخاصًا من 20 إلى 30 عامًا بأشخاص من 65 إلى 75 عامًا، وتجربتان صغيرتان على أشخاص من 85 إلى 97 عامًا.{2}{3}{4}{5}{6}{7}",
+    "شملت الدراسات رجالًا ونساءً معًا، ولم تقتصر أي منها على النساء. تُذكر الفئة المدروسة بجانب كل نتيجة. وتقتبس الأقسام الأخيرة بيان موقف الرابطة الوطنية للقوة والتكييف (NSCA) وإرشادات منظمة الصحة العالمية لعام 2020.{1}{8}"
+   ],
+   "sections": [
+    {
+     "heading": "تحليلات تلوية لبالغين في سن 50 فأكثر",
+     "paras": [
+      "جمع Peterson وزملاؤه (Ageing Research Reviews، 2010) بيانات 47 دراسة شملت 1,079 مشاركًا في سن 50 فأكثر. كان لتمارين المقاومة أثر إيجابي في اختبارات القوة الأربعة التي حُللت، بمتوسط زيادة 29% في دفع الساقين و24% في دفع الصدر و33% في مد الركبة و25% في السحب العلوي، وتراوحت الزيادة المطلقة بين 9.8 و31.6 كغ. ارتبط التدريب الأعلى شدة بتحسن أكبر، وتفاوتت النتائج بين الدراسات.{2}",
+      "وفي تحليل تلوي ثانٍ (Medicine and Science in Sports and Exercise، 2011) جمع Peterson وSen وGordon بيانات 49 دراسة شملت 1,328 رجلًا وامرأة في سن 50 فأكثر. بلغ متوسط الزيادة الموزون في الكتلة الخالية من الدهون 1.1 كغ (فاصل ثقة 95%: 0.9 إلى 1.2 كغ). ارتبطت البرامج الأعلى حجمًا بزيادات أكبر، وكانت زيادة المشاركين الأكبر سنًا أقل (β = −0.03). وكتب المؤلفون أن نتائجهم تشير إلى أن المشاركة في تمارين المقاومة في سن أبكر قد تكون أكثر فاعلية.{3}",
+      "حلل Borde وHortobágyi وGranacher (Sports Medicine، 2015) 25 تجربة عشوائية محكومة على بالغين أصحاء متوسط أعمارهم 65 عامًا فأكثر. مقارنة بالمجموعات الضابطة، كان لتمارين المقاومة أثر كبير في قوة العضلات (فرق المتوسطات المعياري 1.57؛ 25 دراسة) وأثر صغير في حجم العضلات (0.42؛ 9 دراسات). ظهرت أكبر آثار القوة مع فترات تدريب من 50 إلى 53 أسبوعًا (2.34) وشدة من 70 إلى 79% من أقصى تكرار واحد (1.89). ويشير المؤلفون إلى ضعف الجودة العامة للدراسات (متوسط درجة PEDro 4.6) وتباين كبير (I² = 80%).{4}"
+     ]
+    },
+    {
+     "heading": "مقارنة المبتدئين الأصغر والأكبر سنًا",
+     "paras": [
+      "أعطى Lemmer وزملاؤه (Medicine and Science in Sports and Exercise، 2000) 18 رجلًا وامرأة من الشباب (20 إلى 30 عامًا) و23 من الأكبر سنًا (65 إلى 75 عامًا) 9 أسابيع من تمارين قوة مد الركبة بساق واحدة، ثلاثة أيام أسبوعيًا، تلتها 31 أسبوعًا دون تدريب. ارتفعت قوة أقصى تكرار واحد 34% لدى الشباب و28% لدى الأكبر سنًا، وكانت زيادة الشباب أكبر بفارق دال. ولم تختلف مكاسب القوة وخسائرها اختلافًا دالًا بين الرجال والنساء في أي من الفئتين العمريتين.{5}",
+      "بعد 31 أسبوعًا دون تدريب، انخفضت القوة 8% لدى الشباب و14% لدى الأكبر سنًا. ويذكر الملخص أن القوة بقيت فوق خط الأساس بعد 31 أسبوعًا لدى الشباب من الرجال والنساء والرجال الأكبر سنًا؛ ولم تُذكر النساء الأكبر سنًا في هذه القائمة.{5}"
+     ]
+    },
+    {
+     "heading": "تجارب على أشخاص من 85 إلى 97 عامًا",
+     "paras": [
+      "درس Fiatarone وزملاؤه (JAMA، 1990) 10 من نزلاء دور الرعاية الواهنين بعمر 90 ± 1 عامًا خلال 8 أسابيع من تمارين المقاومة عالية الشدة. لدى التسعة الذين أكملوا البرنامج، ارتفعت القوة بمتوسط 174% (± 31%) ومساحة عضلات منتصف الفخذ 9.0% وسرعة المشي الترادفي 48%. ويذكر المؤلفون هذه المكاسب لدى نزلاء حتى سن 96 عامًا. ولم يكن للدراسة مجموعة ضابطة.{6}",
+      "أعطى Kryger وAndersen (Scandinavian Journal of Medicine and Science in Sports، 2007) 11 بالغًا من 85 إلى 97 عامًا 12 أسبوعًا من تمارين المقاومة الثقيلة بنسبة 80% من أقصى تكرار واحد، مع 12 شخصًا مجموعةً ضابطة. ارتفعت القوة الثابتة لعضلات مد الركبة 37% والقوة متساوية السرعة للركبة من 41 إلى 47% ومساحة المقطع العرضي الخالية من الدهون للعضلة رباعية الرؤوس 9.8%، ونمت ألياف العضلات من النوع 2 بنسبة 22%.{7}"
+     ]
+    }
+   ],
+   "listHeading": "المقارنات وما وجدته المصادر المذكورة",
+   "items": [
+    {
+     "name": "تمارين المقاومة لدى بالغين في سن 50 فأكثر (47 دراسة، 1,079 مشاركًا)",
+     "why": "متوسط زيادة القوة من 24 إلى 33% في دفع الساقين ودفع الصدر ومد الركبة والسحب العلوي؛ ارتبطت الشدة الأعلى بمكاسب أكبر.{2}"
+    },
+    {
+     "name": "تمارين المقاومة والكتلة الخالية من الدهون، بالغون في سن 50 فأكثر (49 دراسة، 1,328 مشاركًا)",
+     "why": "زيادة متوسطها 1.1 كغ في الكتلة الخالية من الدهون؛ كانت زيادة الأكبر سنًا أقل.{3}"
+    },
+    {
+     "name": "تمارين المقاومة مقابل المجموعة الضابطة، بالغون أصحاء متوسط أعمارهم 65+ (25 تجربة عشوائية)",
+     "why": "أثر كبير في القوة (SMD 1.57) وأثر صغير في حجم العضلات (SMD 0.42)؛ جودة متوسطة منخفضة للدراسات.{4}"
+    },
+    {
+     "name": "البرنامج نفسه لمدة 9 أسابيع، من 20 إلى 30 عامًا مقابل من 65 إلى 75 عامًا (41 رجلًا وامرأة)",
+     "why": "القوة +34% لدى الشباب مقابل +28% لدى الأكبر سنًا؛ لا فرق دال بين الرجال والنساء.{5}"
+    },
+    {
+     "name": "تمارين مقاومة عالية الشدة، نزلاء دور رعاية واهنون بعمر 90 ± 1 (10 أشخاص، 8 أسابيع، دون مجموعة ضابطة)",
+     "why": "القوة +174% في المتوسط وسرعة المشي الترادفي +48% لدى التسعة الذين أكملوا.{6}"
+    },
+    {
+     "name": "تمارين مقاومة ثقيلة مقابل المجموعة الضابطة، بالغون من 85 إلى 97 عامًا (23 شخصًا، 12 أسبوعًا)",
+     "why": "القوة الثابتة لعضلات مد الركبة +37% ومساحة مقطع العضلة رباعية الرؤوس +9.8%.{7}"
+    }
+   ],
+   "enoughHeading": "من شملتهم الدراسات وحدودها",
+   "enough": [
+    "لم تقتصر أي دراسة مذكورة هنا على النساء ولم تذكر نتائج النساء في سن 60 فأكثر منفصلة، باستثناء مقارنة الرجال بالنساء في تجربة Lemmer. وكان في التجربتين على أشخاص من 85 إلى 97 عامًا 10 و11 متدربًا، ولم تكن لدراسة Fiatarone مجموعة ضابطة.{5}{6}{7}",
+    "سمح تحليلا Peterson التلويان بإدراج دراسات غير عشوائية ووجدا فروقًا كبيرة بين الدراسات، وقيّم Borde وزملاؤه متوسط جودة الدراسات بأنه ضعيف.{2}{3}{4} تذكر التحليلات التلوية متوسط الآثار لدى المجموعات لا نتائج شخص بعينه، ودرّبت تجربة Lemmer تمرينًا واحدًا بساق واحدة.{5}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "ما يقوله بيان موقف NSCA",
+     "paras": [
+      "يذكر بيان موقف الرابطة الوطنية للقوة والتكييف لعام 2019 بشأن تمارين المقاومة لكبار السن (Fragala وزملاؤه) أن الأبحاث الحالية أظهرت أن مواجهة قلة استخدام العضلات بتمارين المقاومة تدخّل قوي لمكافحة فقدان قوة العضلات وكتلتها والهشاشة الفسيولوجية وعواقبها على الأداء البدني والحركة والاستقلالية وإدارة الأمراض المزمنة والصحة النفسية وجودة الحياة ومتوسط العمر الصحي المتوقع. ويتناول البيان تصميم البرامج والتكيفات الفسيولوجية والفوائد الوظيفية والوهن وضمور العضلات (الساركوبينيا) والأمراض المزمنة الأخرى.{8}"
+     ]
+    },
+    {
+     "heading": "ما تنص عليه إرشادات منظمة الصحة العالمية لعام 2020",
+     "paras": [
+      "تنص إرشادات منظمة الصحة العالمية لعام 2020 على أن البالغين ينبغي أن يمارسوا أيضًا أنشطة تقوية العضلات بشدة معتدلة أو أعلى تشمل جميع المجموعات العضلية الرئيسية يومين أو أكثر في الأسبوع، لأنها توفر فوائد صحية إضافية. وتضيف لكبار السن (65 عامًا فأكثر) نشاطًا متعدد المكونات يركز على التوازن الوظيفي وتمارين القوة 3 أيام أو أكثر في الأسبوع، لتعزيز القدرة الوظيفية والوقاية من السقوط.{1}",
+      "وتنص الإرشادات أيضًا على أن ممارسة بعض النشاط البدني أفضل من عدم ممارسته لجميع الفئات، وأن النشاط البدني يمكن أن يبدأ بكميات صغيرة ويُزاد تدريجيًا في التكرار والشدة والمدة بمرور الوقت.{1}"
+     ]
+    }
+   ],
+   "safety": [
+    "تنص إرشادات منظمة الصحة العالمية لعام 2020 على أن الإذن الطبي قبل التمرين غير ضروري عمومًا للأفراد الذين لا توجد لديهم موانع قبل بدء نشاط بدني خفيف أو معتدل الشدة لا يتجاوز متطلبات المشي السريع أو الحياة اليومية.{1} واستخدمت التجارب على أشخاص من 85 إلى 97 عامًا تدريبًا عالي الشدة وثقيلًا في بيئات خاضعة للإشراف.{6}{7} ويتضمن بيان NSCA قسمًا عن الوهن وضمور العضلات والأمراض المزمنة الأخرى.{8}"
+   ],
+   "faq": [
+    {
+     "q": "هل فات أوان بدء تمارين القوة في سن 60؟",
+     "a": "في تحليلات تلوية لبالغين في سن 50 فأكثر، زادت تمارين المقاومة القوة بمتوسط 24 إلى 33% والكتلة الخالية من الدهون 1.1 كغ، كما ذكرت تجارب على أشخاص من 85 إلى 97 عامًا مكاسب في القوة.{2}{3}{6}{7}"
+    },
+    {
+     "q": "هل يكسب المبتدئون الأكبر سنًا بقدر الأصغر سنًا؟",
+     "a": "في إحدى التجارب ارتفعت القوة 28% لدى أشخاص من 65 إلى 75 عامًا و34% لدى أشخاص من 20 إلى 30 عامًا، وفي تحليل تلوي كانت زيادة الكتلة الخالية من الدهون أقل لدى الأكبر سنًا.{3}{5}"
+    },
+    {
+     "q": "هل دُرست النساء فوق 60 عامًا؟",
+     "a": "شملت الدراسات نساءً، لكن لم تذكر أي منها نتائج النساء فوق 60 عامًا وحدهن؛ ووجدت تجربة واحدة عدم وجود فرق دال في مكاسب القوة بين الرجال والنساء من 65 إلى 75 عامًا.{5}"
+    }
+   ],
+   "updated": "حدّث في 12 ديسمبر 2026",
+   "credentialsNote": "ASCA Level 1 (القوة واللياقة البدنية) وACE (التشريح والميكانيكا الحيوية). هذه شهادات يحملها المدرب، وليست أيٌّ منهما مؤهلًا طبيًا أو في العلاج الطبيعي. ولا تؤيد أيٌّ من الجهتين هذا النشاط أو هذا المقال. وتُذكر المجلات والمؤلفون والمنظمات المذكورة في هذه الصفحة بوصفها مصادر فقط، ولا تؤيد OnlineFitnessWorldwide أو هذا المقال.",
+   "labels": {
+    "home": "الرئيسية",
+    "blog": "المدونة",
+    "why": "لماذا",
+    "how": "كيف",
+    "dose": "الجرعة",
+    "sources": "المصادر",
+    "readIn": "اقرأ بلغة أخرى",
+    "programs": "اطّلع على البرامج",
+    "whatsapp": "اسأل عبر واتساب",
+    "whatsappText": "مرحبًا Susmit، قرأت المقال عن بدء تمارين القوة في سن 60 أو بعدها وأرغب في حجز استشارة",
+    "skip": "انتقل إلى المحتوى",
+    "crumb": "بدء تمارين القوة في سن 60 أو بعدها"
+   },
+   "authorLine": "بقلم سوسميت جالان، مدرب القوة واللياقة البدنية في Online Fitness Worldwide."
+  },
+  "hi": {
+   "metaTitle": "60 या उसके बाद स्ट्रेंथ ट्रेनिंग शुरू करना: प्रमाण",
+   "metaDescription": "क्या 60 में स्ट्रेंथ ट्रेनिंग शुरू करना देर है? 50 से 97 वर्ष के वयस्कों पर मेटा-विश्लेषण और ट्रायल, NSCA वक्तव्य और WHO 2020 क्या बताते हैं। स्रोत सहित।",
+   "h1": "60 या उसके बाद स्ट्रेंथ ट्रेनिंग शुरू करना: अध्ययन क्या बताते हैं",
+   "dek": "50 वर्ष और अधिक के वयस्कों पर मेटा-विश्लेषण, 65 से 97 वर्ष के लोगों पर ट्रायल, उम्र के अनुसार ताकत में बढ़त की तुलना और NSCA के पोज़िशन स्टेटमेंट ने क्या पाया, और WHO 2020 दिशानिर्देश क्या कहते हैं।",
+   "intro": [
+    "यह पेज उन अध्ययनों को एक साथ रखता है जिन्होंने मापा कि बुज़ुर्ग वयस्कों के रेज़िस्टेंस ट्रेनिंग कार्यक्रमों में भाग लेने पर क्या हुआ: 50 वर्ष और अधिक के वयस्कों पर दो मेटा-विश्लेषण, 65 वर्ष या अधिक औसत उम्र वाले ट्रायलों का एक मेटा-विश्लेषण, 20 से 30 वर्ष और 65 से 75 वर्ष के लोगों की तुलना करने वाला एक ट्रायल, और 85 से 97 वर्ष के लोगों पर दो छोटे ट्रायल।{2}{3}{4}{5}{6}{7}",
+    "इन अध्ययनों में पुरुष और महिलाएँ साथ शामिल थे; कोई भी केवल महिलाओं तक सीमित नहीं था। हर परिणाम के साथ अध्ययन किया गया समूह दिया गया है। आख़िरी हिस्से नेशनल स्ट्रेंथ एंड कंडीशनिंग एसोसिएशन (NSCA) के पोज़िशन स्टेटमेंट और WHO 2020 दिशानिर्देशों को उद्धृत करते हैं।{1}{8}"
+   ],
+   "sections": [
+    {
+     "heading": "50 वर्ष और अधिक के वयस्कों पर मेटा-विश्लेषण",
+     "paras": [
+      "Peterson और सहयोगियों (Ageing Research Reviews, 2010) ने 50 वर्ष या अधिक के 1,079 प्रतिभागियों वाले 47 अध्ययनों को मिलाया। रेज़िस्टेंस व्यायाम का विश्लेषित चारों ताकत परीक्षणों पर सकारात्मक प्रभाव रहा, औसत बढ़त लेग प्रेस में 29%, चेस्ट प्रेस में 24%, नी एक्सटेंशन में 33% और लैट पुल में 25% रही; निरपेक्ष बढ़त 9.8 से 31.6 kg रही। अधिक तीव्रता वाली ट्रेनिंग अधिक सुधार से जुड़ी थी, और परिणाम अध्ययनों के बीच भिन्न रहे।{2}",
+      "दूसरे मेटा-विश्लेषण (Medicine and Science in Sports and Exercise, 2011) में Peterson, Sen और Gordon ने 50 वर्ष या अधिक के 1,328 पुरुषों और महिलाओं वाले 49 अध्ययनों को मिलाया। लीन बॉडी मास में भारित औसत बढ़त 1.1 kg रही (95% विश्वास अंतराल 0.9 से 1.2 kg)। अधिक वॉल्यूम वाले कार्यक्रम बड़ी बढ़त से जुड़े थे, और अधिक उम्र के प्रतिभागियों की बढ़त कम रही (β = −0.03)। लेखकों ने लिखा कि उनके निष्कर्ष संकेत देते हैं कि जीवन में पहले रेज़िस्टेंस व्यायाम में भाग लेना अधिक प्रभावी हो सकता है।{3}",
+      "Borde, Hortobágyi और Granacher (Sports Medicine, 2015) ने 65 वर्ष या अधिक औसत उम्र वाले स्वस्थ वयस्कों पर 25 रैंडमाइज़्ड कंट्रोल्ड ट्रायलों का विश्लेषण किया। कंट्रोल समूहों की तुलना में रेज़िस्टेंस ट्रेनिंग का मांसपेशियों की ताकत पर बड़ा प्रभाव (स्टैंडर्डाइज़्ड मीन डिफ़रेंस 1.57; 25 अध्ययन) और मांसपेशियों के आकार पर छोटा प्रभाव (0.42; 9 अध्ययन) रहा। ताकत पर सबसे बड़े प्रभाव 50 से 53 सप्ताह की ट्रेनिंग अवधि (2.34) और वन-रेपिटिशन मैक्सिमम के 70 से 79% की तीव्रता (1.89) के साथ दिखे। लेखक अध्ययनों की कुल गुणवत्ता कमज़ोर (औसत PEDro स्कोर 4.6) और भिन्नता अधिक (I² = 80%) बताते हैं।{4}"
+     ]
+    },
+    {
+     "heading": "कम उम्र और अधिक उम्र के शुरुआती लोगों की तुलना",
+     "paras": [
+      "Lemmer और सहयोगियों (Medicine and Science in Sports and Exercise, 2000) ने 18 युवा (20 से 30 वर्ष) और 23 अधिक उम्र के (65 से 75 वर्ष) पुरुषों और महिलाओं को 9 सप्ताह तक एक पैर से नी एक्सटेंशन स्ट्रेंथ ट्रेनिंग, सप्ताह में तीन दिन, कराई, जिसके बाद 31 सप्ताह ट्रेनिंग नहीं हुई। वन-रेपिटिशन मैक्सिमम ताकत युवा समूह में 34% और अधिक उम्र वाले समूह में 28% बढ़ी, युवाओं में बढ़त सांख्यिकीय रूप से अधिक रही। किसी भी आयु समूह में ताकत की बढ़त और गिरावट में पुरुषों और महिलाओं के बीच सार्थक अंतर नहीं था।{5}",
+      "31 सप्ताह बिना ट्रेनिंग के बाद ताकत युवा समूह में 8% और अधिक उम्र वाले समूह में 14% घटी। सार में लिखा है कि 31 सप्ताह बाद युवा पुरुषों, युवा महिलाओं और अधिक उम्र के पुरुषों में ताकत शुरुआती स्तर से ऊपर रही; अधिक उम्र की महिलाएँ उस सूची में नहीं हैं।{5}"
+     ]
+    },
+    {
+     "heading": "85 से 97 वर्ष के लोगों पर ट्रायल",
+     "paras": [
+      "Fiatarone और सहयोगियों (JAMA, 1990) ने 90 ± 1 वर्ष के 10 कमज़ोर नर्सिंग-होम निवासियों पर 8 सप्ताह की उच्च-तीव्रता रेज़िस्टेंस ट्रेनिंग का अध्ययन किया। इसे पूरा करने वाले 9 लोगों में ताकत औसतन 174% (± 31%), जांघ के मध्य भाग की मांसपेशी का क्षेत्र 9.0% और टैंडम चाल की गति 48% बढ़ी। लेखक ये बढ़त 96 वर्ष तक के निवासियों में बताते हैं। अध्ययन में कोई कंट्रोल समूह नहीं था।{6}",
+      "Kryger और Andersen (Scandinavian Journal of Medicine and Science in Sports, 2007) ने 85 से 97 वर्ष के 11 वयस्कों को वन-रेपिटिशन मैक्सिमम के 80% पर 12 सप्ताह की भारी रेज़िस्टेंस ट्रेनिंग कराई, और 12 लोग कंट्रोल समूह में रहे। आइसोमेट्रिक नी एक्सटेंसर ताकत 37%, आइसोकाइनेटिक घुटने की ताकत 41 से 47% और क्वाड्रिसेप्स का लीन क्रॉस-सेक्शनल क्षेत्र 9.8% बढ़ा; टाइप 2 मांसपेशी तंतु 22% बड़े हुए।{7}"
+     ]
+    }
+   ],
+   "listHeading": "तुलनाएँ और उद्धृत स्रोतों के निष्कर्ष",
+   "items": [
+    {
+     "name": "50 वर्ष और अधिक के वयस्कों में रेज़िस्टेंस व्यायाम (47 अध्ययन, 1,079 प्रतिभागी)",
+     "why": "लेग प्रेस, चेस्ट प्रेस, नी एक्सटेंशन और लैट पुल में ताकत की औसत बढ़त 24 से 33%; अधिक तीव्रता अधिक बढ़त से जुड़ी।{2}"
+    },
+    {
+     "name": "रेज़िस्टेंस व्यायाम और लीन बॉडी मास, 50 वर्ष और अधिक के वयस्क (49 अध्ययन, 1,328 प्रतिभागी)",
+     "why": "लीन बॉडी मास में औसतन +1.1 kg; अधिक उम्र के प्रतिभागियों की बढ़त कम।{3}"
+    },
+    {
+     "name": "रेज़िस्टेंस ट्रेनिंग बनाम कंट्रोल, 65+ औसत उम्र के स्वस्थ वयस्क (25 रैंडमाइज़्ड ट्रायल)",
+     "why": "ताकत पर बड़ा प्रभाव (SMD 1.57), मांसपेशियों के आकार पर छोटा प्रभाव (SMD 0.42); अध्ययनों की औसत गुणवत्ता कम।{4}"
+    },
+    {
+     "name": "वही 9-सप्ताह कार्यक्रम, 20 से 30 वर्ष बनाम 65 से 75 वर्ष (41 पुरुष और महिलाएँ)",
+     "why": "ताकत युवाओं में +34% बनाम अधिक उम्र वालों में +28%; पुरुषों और महिलाओं में सार्थक अंतर नहीं।{5}"
+    },
+    {
+     "name": "उच्च-तीव्रता रेज़िस्टेंस ट्रेनिंग, 90 ± 1 वर्ष के कमज़ोर नर्सिंग-होम निवासी (10 लोग, 8 सप्ताह, कंट्रोल समूह नहीं)",
+     "why": "पूरा करने वाले 9 लोगों में ताकत औसतन +174% और टैंडम चाल गति +48%।{6}"
+    },
+    {
+     "name": "भारी रेज़िस्टेंस ट्रेनिंग बनाम कंट्रोल, 85 से 97 वर्ष के वयस्क (23 लोग, 12 सप्ताह)",
+     "why": "आइसोमेट्रिक नी एक्सटेंसर ताकत +37% और क्वाड्रिसेप्स क्रॉस-सेक्शनल क्षेत्र +9.8%।{7}"
+    }
+   ],
+   "enoughHeading": "किसका अध्ययन हुआ और सीमाएँ",
+   "enough": [
+    "यहाँ उद्धृत किसी अध्ययन में केवल महिलाएँ नहीं थीं और किसी ने 60 वर्ष और अधिक की महिलाओं के परिणाम अलग से नहीं बताए, सिवाय Lemmer ट्रायल में पुरुषों और महिलाओं की तुलना के। 85 से 97 वर्ष के लोगों पर दोनों ट्रायलों में ट्रेनिंग करने वाले 10 और 11 प्रतिभागी थे, और Fiatarone अध्ययन में कंट्रोल समूह नहीं था।{5}{6}{7}",
+    "Peterson के दोनों मेटा-विश्लेषणों ने नॉन-रैंडमाइज़्ड अध्ययनों को शामिल करने की अनुमति दी और अध्ययनों के बीच बड़े अंतर पाए; Borde और सहयोगियों ने अध्ययनों की औसत गुणवत्ता को कमज़ोर आँका।{2}{3}{4} मेटा-विश्लेषण समूहों के औसत प्रभाव बताते हैं, किसी एक व्यक्ति के परिणाम नहीं, और Lemmer ट्रायल में एक पैर से केवल एक व्यायाम की ट्रेनिंग हुई।{5}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "NSCA का पोज़िशन स्टेटमेंट क्या कहता है",
+     "paras": [
+      "बुज़ुर्ग वयस्कों के लिए रेज़िस्टेंस ट्रेनिंग पर नेशनल स्ट्रेंथ एंड कंडीशनिंग एसोसिएशन का 2019 का पोज़िशन स्टेटमेंट (Fragala और सहयोगी) कहता है कि वर्तमान शोध ने दिखाया है कि रेज़िस्टेंस ट्रेनिंग से मांसपेशियों के कम उपयोग का मुक़ाबला करना मांसपेशियों की ताकत और मात्रा के नुकसान, शारीरिक कमज़ोरी, और शारीरिक कार्यक्षमता, गतिशीलता, स्वतंत्रता, दीर्घकालिक रोग प्रबंधन, मानसिक कल्याण, जीवन की गुणवत्ता और स्वस्थ जीवन प्रत्याशा पर उनके दुष्परिणामों से लड़ने का एक प्रभावी हस्तक्षेप है। यह प्रोग्राम डिज़ाइन, शारीरिक अनुकूलन, कार्यात्मक लाभ, और फ्रेल्टी, सारकोपेनिया व अन्य दीर्घकालिक स्थितियों को शामिल करता है।{8}"
+     ]
+    },
+    {
+     "heading": "WHO 2020 दिशानिर्देश क्या कहते हैं",
+     "paras": [
+      "WHO 2020 दिशानिर्देश वयस्कों के लिए कहते हैं कि उन्हें सभी प्रमुख मांसपेशी समूहों को शामिल करने वाली मध्यम या अधिक तीव्रता की मांसपेशी-मज़बूती गतिविधियाँ सप्ताह में 2 या अधिक दिन भी करनी चाहिए, क्योंकि इनसे अतिरिक्त स्वास्थ्य लाभ मिलते हैं। बुज़ुर्ग वयस्कों (65 वर्ष और अधिक) के लिए वे सप्ताह में 3 या अधिक दिन कार्यात्मक संतुलन और स्ट्रेंथ ट्रेनिंग पर ज़ोर देने वाली बहु-घटक गतिविधि जोड़ते हैं, ताकि कार्यात्मक क्षमता बढ़े और गिरने से बचाव हो।{1}",
+      "दिशानिर्देश यह भी कहते हैं कि सभी आबादियों के लिए कुछ शारीरिक गतिविधि करना कुछ न करने से बेहतर है, और शारीरिक गतिविधि कम मात्रा से शुरू होकर समय के साथ आवृत्ति, तीव्रता और अवधि में धीरे-धीरे बढ़ाई जा सकती है।{1}"
+     ]
+    }
+   ],
+   "safety": [
+    "WHO 2020 दिशानिर्देश कहते हैं कि जिन लोगों में कोई निषेध (contraindication) नहीं है, उनके लिए तेज़ चलने या रोज़मर्रा के जीवन की माँग से अधिक न होने वाली हल्की या मध्यम तीव्रता की शारीरिक गतिविधि शुरू करने से पहले व्यायाम-पूर्व चिकित्सीय अनुमति आम तौर पर आवश्यक नहीं है।{1} 85 से 97 वर्ष के लोगों पर हुए ट्रायलों में उच्च-तीव्रता और भारी ट्रेनिंग निगरानी वाले माहौल में हुई।{6}{7} NSCA स्टेटमेंट में फ्रेल्टी, सारकोपेनिया और अन्य दीर्घकालिक स्थितियों पर एक खंड है।{8}"
+   ],
+   "faq": [
+    {
+     "q": "क्या 60 में स्ट्रेंथ ट्रेनिंग शुरू करना बहुत देर है?",
+     "a": "50 वर्ष और अधिक के वयस्कों पर मेटा-विश्लेषणों में रेज़िस्टेंस व्यायाम से ताकत औसतन 24 से 33% और लीन बॉडी मास 1.1 kg बढ़ा; 85 से 97 वर्ष के लोगों पर ट्रायलों में भी ताकत में बढ़त दर्ज हुई।{2}{3}{6}{7}"
+    },
+    {
+     "q": "क्या अधिक उम्र के शुरुआती लोग युवाओं जितनी बढ़त पाते हैं?",
+     "a": "एक ट्रायल में ताकत 65 से 75 वर्ष के लोगों में 28% और 20 से 30 वर्ष के लोगों में 34% बढ़ी; एक मेटा-विश्लेषण में अधिक उम्र के प्रतिभागियों का लीन बॉडी मास कम बढ़ा।{3}{5}"
+    },
+    {
+     "q": "क्या 60 से अधिक उम्र की महिलाओं का अध्ययन हुआ?",
+     "a": "अध्ययनों में महिलाएँ शामिल थीं, पर किसी ने केवल 60 से अधिक उम्र की महिलाओं के परिणाम नहीं बताए; एक ट्रायल में 65 से 75 वर्ष के पुरुषों और महिलाओं की ताकत की बढ़त में सार्थक अंतर नहीं मिला।{5}"
+    }
+   ],
+   "updated": "अपडेट 12 दिसंबर 2026",
+   "credentialsNote": "ASCA Level 1 (स्ट्रेंथ और कंडीशनिंग) और ACE (एनाटॉमी और बायोमैकेनिक्स)। ये कोच के पास मौजूद प्रमाणपत्र हैं; इनमें से कोई भी चिकित्सा या फ़िज़ियोथेरेपी योग्यता नहीं है। इनमें से कोई भी संस्था इस व्यवसाय या इस लेख का समर्थन नहीं करती। इस पृष्ठ पर उद्धृत पत्रिकाएँ, लेखक और संगठन केवल स्रोत के रूप में उद्धृत हैं और OnlineFitnessWorldwide या इस लेख का समर्थन नहीं करते।",
+   "labels": {
+    "home": "होम",
+    "blog": "ब्लॉग",
+    "why": "क्यों",
+    "how": "कैसे",
+    "dose": "डोज़",
+    "sources": "स्रोत",
+    "readIn": "इसे इस भाषा में पढ़ें",
+    "programs": "प्रोग्राम देखें",
+    "whatsapp": "WhatsApp पर पूछें",
+    "whatsappText": "नमस्ते Susmit, मैंने 60 या उसके बाद स्ट्रेंथ ट्रेनिंग शुरू करने वाला लेख पढ़ा और परामर्श बुक करना चाहता/चाहती हूँ",
+    "skip": "सामग्री पर जाएँ",
+    "crumb": "60 या उसके बाद स्ट्रेंथ ट्रेनिंग शुरू करना"
+   },
+   "authorLine": "लेखक: सुस्मित जालान, Online Fitness Worldwide में स्ट्रेंथ और कंडीशनिंग कोच।"
+  },
+  "es": {
+   "metaTitle": "Empezar el entrenamiento de fuerza a los 60 o más: la evidencia",
+   "metaDescription": "¿Es tarde para empezar con la fuerza a los 60? Lo que informan metaanálisis y ensayos en adultos de 50 a 97 años, la NSCA y la OMS 2020. Fuentes citadas.",
+   "h1": "Empezar el entrenamiento de fuerza a los 60 o más: lo que informan los estudios",
+   "dek": "Lo que hallaron metaanálisis en adultos de 50 años o más, ensayos en personas de 65 a 97 años, una comparación de ganancias de fuerza por edad y una declaración de posición de la NSCA, y lo que establecen las directrices de la OMS de 2020.",
+   "intro": [
+    "Esta página reúne estudios que midieron lo que ocurrió cuando adultos mayores participaron en programas de entrenamiento de resistencia: dos metaanálisis en adultos de 50 años o más, un metaanálisis de ensayos con una edad media de 65 años o más, un ensayo que comparó personas de 20 a 30 años con personas de 65 a 75, y dos ensayos pequeños en personas de 85 a 97 años.{2}{3}{4}{5}{6}{7}",
+    "Los estudios incluyeron a hombres y mujeres juntos; ninguno se limitó a mujeres. Junto a cada resultado se indica el grupo estudiado. Las últimas secciones citan la declaración de posición de la National Strength and Conditioning Association (NSCA) y las directrices de la OMS de 2020.{1}{8}"
+   ],
+   "sections": [
+    {
+     "heading": "Metaanálisis en adultos de 50 años o más",
+     "paras": [
+      "Peterson y colaboradores (Ageing Research Reviews, 2010) agruparon 47 estudios con 1.079 participantes de 50 años o más. El ejercicio de resistencia tuvo un efecto positivo en las cuatro pruebas de fuerza analizadas, con ganancias medias del 29% en prensa de piernas, 24% en press de pecho, 33% en extensión de rodilla y 25% en jalón dorsal; los aumentos absolutos fueron de 9,8 a 31,6 kg. El entrenamiento de mayor intensidad se asoció con una mejora mayor, y los resultados variaron entre estudios.{2}",
+      "En un segundo metaanálisis (Medicine and Science in Sports and Exercise, 2011), Peterson, Sen y Gordon agruparon 49 estudios con 1.328 hombres y mujeres de 50 años o más. La ganancia media ponderada de masa magra fue de 1,1 kg (intervalo de confianza del 95%: 0,9 a 1,2 kg). Los programas de mayor volumen se asociaron con ganancias mayores, y los participantes de más edad ganaron menos (β = −0,03). Los autores escribieron que sus hallazgos sugieren que participar en ejercicio de resistencia antes en la vida puede ofrecer una eficacia superior.{3}",
+      "Borde, Hortobágyi y Granacher (Sports Medicine, 2015) analizaron 25 ensayos controlados aleatorizados en adultos sanos con una edad media de 65 años o más. Frente a los grupos control, el entrenamiento de resistencia tuvo un efecto grande sobre la fuerza muscular (diferencia de medias estandarizada 1,57; 25 estudios) y un efecto pequeño sobre el tamaño muscular (0,42; 9 estudios). Los mayores efectos sobre la fuerza se observaron con periodos de entrenamiento de 50 a 53 semanas (2,34) e intensidades del 70 al 79% de una repetición máxima (1,89). Los autores señalan una calidad global baja de los estudios (puntuación PEDro media 4,6) y una heterogeneidad grande (I² = 80%).{4}"
+     ]
+    },
+    {
+     "heading": "Principiantes jóvenes y mayores comparados",
+     "paras": [
+      "Lemmer y colaboradores (Medicine and Science in Sports and Exercise, 2000) aplicaron a 18 hombres y mujeres jóvenes (20 a 30 años) y 23 mayores (65 a 75 años) 9 semanas de entrenamiento de fuerza de extensión de rodilla con una pierna, tres días por semana, seguidas de 31 semanas sin entrenamiento. La fuerza de una repetición máxima aumentó un 34% en el grupo joven y un 28% en el grupo mayor, una ganancia significativamente mayor en los jóvenes. Las ganancias y pérdidas de fuerza no difirieron significativamente entre hombres y mujeres en ningún grupo de edad.{5}",
+      "Tras 31 semanas sin entrenamiento, la fuerza bajó un 8% en el grupo joven y un 14% en el grupo mayor. El resumen indica que la fuerza siguió por encima del valor inicial a las 31 semanas en hombres jóvenes, mujeres jóvenes y hombres mayores; las mujeres mayores no figuran en esa lista.{5}"
+     ]
+    },
+    {
+     "heading": "Ensayos en personas de 85 a 97 años",
+     "paras": [
+      "Fiatarone y colaboradores (JAMA, 1990) estudiaron a 10 residentes frágiles de residencias de 90 ± 1 años durante 8 semanas de entrenamiento de resistencia de alta intensidad. En los 9 que lo completaron, la fuerza aumentó de media un 174% (± 31%), el área muscular del muslo un 9,0% y la velocidad de marcha en tándem un 48%. Los autores informan estas ganancias en residentes de hasta 96 años. El estudio no tuvo grupo control.{6}",
+      "Kryger y Andersen (Scandinavian Journal of Medicine and Science in Sports, 2007) aplicaron a 11 adultos de 85 a 97 años 12 semanas de entrenamiento de resistencia pesado al 80% de una repetición máxima, con 12 personas como grupo control. La fuerza isométrica de los extensores de rodilla aumentó un 37%, la fuerza isocinética de rodilla de un 41 a un 47% y el área transversal magra del cuádriceps un 9,8%; las fibras musculares de tipo 2 crecieron un 22%.{7}"
+     ]
+    }
+   ],
+   "listHeading": "Comparaciones y lo que hallaron las fuentes citadas",
+   "items": [
+    {
+     "name": "Ejercicio de resistencia en adultos de 50 años o más (47 estudios, 1.079 participantes)",
+     "why": "Ganancias medias de fuerza del 24 al 33% en prensa de piernas, press de pecho, extensión de rodilla y jalón dorsal; mayor intensidad asociada con mayores ganancias.{2}"
+    },
+    {
+     "name": "Ejercicio de resistencia y masa magra, adultos de 50 años o más (49 estudios, 1.328 participantes)",
+     "why": "Masa magra +1,1 kg de media; los participantes de más edad ganaron menos.{3}"
+    },
+    {
+     "name": "Entrenamiento de resistencia frente a control, adultos sanos con edad media de 65+ (25 ensayos aleatorizados)",
+     "why": "Efecto grande sobre la fuerza (DME 1,57), efecto pequeño sobre el tamaño muscular (DME 0,42); calidad media de los estudios baja.{4}"
+    },
+    {
+     "name": "Mismo programa de 9 semanas, 20 a 30 años frente a 65 a 75 (41 hombres y mujeres)",
+     "why": "Fuerza +34% en jóvenes frente a +28% en mayores; sin diferencia significativa entre hombres y mujeres.{5}"
+    },
+    {
+     "name": "Entrenamiento de resistencia de alta intensidad, residentes frágiles de 90 ± 1 años (10 personas, 8 semanas, sin grupo control)",
+     "why": "Fuerza +174% de media y velocidad de marcha en tándem +48% en los 9 que completaron.{6}"
+    },
+    {
+     "name": "Entrenamiento de resistencia pesado frente a control, adultos de 85 a 97 años (23 personas, 12 semanas)",
+     "why": "Fuerza isométrica de extensores de rodilla +37% y área transversal del cuádriceps +9,8%.{7}"
+    }
+   ],
+   "enoughHeading": "Quién fue estudiado y los límites",
+   "enough": [
+    "Ningún estudio citado aquí incluyó solo mujeres ni informó por separado los resultados de mujeres de 60 años o más, salvo la comparación entre hombres y mujeres del ensayo de Lemmer. Los dos ensayos en personas de 85 a 97 años tuvieron 10 y 11 participantes entrenando, y el estudio de Fiatarone no tuvo grupo control.{5}{6}{7}",
+    "Ambos metaanálisis de Peterson admitieron estudios no aleatorizados y hallaron grandes diferencias entre estudios; Borde y colaboradores calificaron como baja la calidad media de los estudios.{2}{3}{4} Los metaanálisis informan efectos medios de grupos, no resultados de una persona concreta, y el ensayo de Lemmer entrenó un solo ejercicio con una pierna.{5}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "Lo que dice la declaración de posición de la NSCA",
+     "paras": [
+      "La declaración de posición de 2019 de la National Strength and Conditioning Association sobre el entrenamiento de resistencia en adultos mayores (Fragala y colaboradores) afirma que la investigación actual ha demostrado que contrarrestar el desuso muscular mediante el entrenamiento de resistencia es una intervención potente para combatir la pérdida de fuerza y masa muscular, la vulnerabilidad fisiológica y sus consecuencias sobre la función física, la movilidad, la independencia, el manejo de enfermedades crónicas, el bienestar psicológico, la calidad de vida y la esperanza de vida saludable. Abarca el diseño de programas, las adaptaciones fisiológicas, los beneficios funcionales y la fragilidad, la sarcopenia y otras enfermedades crónicas.{8}"
+     ]
+    },
+    {
+     "heading": "Lo que establecen las directrices de la OMS de 2020",
+     "paras": [
+      "Las directrices de la OMS de 2020 establecen para adultos que deberían realizar también actividades de fortalecimiento muscular de intensidad moderada o mayor que trabajen todos los grandes grupos musculares 2 o más días a la semana, ya que aportan beneficios adicionales para la salud. Para los adultos mayores (65 años o más) añaden actividad multicomponente que enfatice el equilibrio funcional y el entrenamiento de fuerza 3 o más días a la semana, para mejorar la capacidad funcional y prevenir caídas.{1}",
+      "Las directrices también establecen que, para todas las poblaciones, hacer algo de actividad física es mejor que no hacer nada, y que la actividad física puede comenzar con pequeñas cantidades e incrementarse gradualmente en frecuencia, intensidad y duración con el tiempo.{1}"
+     ]
+    }
+   ],
+   "safety": [
+    "Las directrices de la OMS de 2020 establecen que la autorización médica previa al ejercicio generalmente no es necesaria para personas sin contraindicaciones antes de comenzar una actividad física de intensidad ligera o moderada que no supere las exigencias de caminar a paso ligero o de la vida diaria.{1} Los ensayos en personas de 85 a 97 años usaron entrenamiento de alta intensidad y pesado en entornos supervisados.{6}{7} La declaración de la NSCA incluye una sección sobre fragilidad, sarcopenia y otras enfermedades crónicas.{8}"
+   ],
+   "faq": [
+    {
+     "q": "¿Es demasiado tarde para empezar con el entrenamiento de fuerza a los 60?",
+     "a": "En metaanálisis de adultos de 50 años o más, el ejercicio de resistencia aumentó la fuerza de media un 24 a 33% y la masa magra 1,1 kg; ensayos en personas de 85 a 97 años también informaron ganancias de fuerza.{2}{3}{6}{7}"
+    },
+    {
+     "q": "¿Ganan los principiantes mayores tanto como los jóvenes?",
+     "a": "En un ensayo, la fuerza aumentó un 28% en personas de 65 a 75 años y un 34% en personas de 20 a 30; en un metaanálisis, los participantes de más edad ganaron menos masa magra.{3}{5}"
+    },
+    {
+     "q": "¿Se estudió a mujeres mayores de 60?",
+     "a": "Los estudios incluyeron mujeres, pero ninguno informó resultados solo de mujeres mayores de 60; un ensayo no halló diferencia significativa en las ganancias de fuerza entre hombres y mujeres de 65 a 75 años.{5}"
+    }
+   ],
+   "updated": "Actualizado el 12 de diciembre de 2026",
+   "credentialsNote": "ASCA Level 1 (fuerza y acondicionamiento) y ACE (anatomía y biomecánica). Son credenciales del entrenador; ninguna es una titulación médica ni de fisioterapia. Ninguno de los dos organismos respalda este negocio ni este artículo. Las revistas, los autores y las organizaciones citados en esta página se citan solo como fuentes y no respaldan a OnlineFitnessWorldwide ni este artículo.",
+   "labels": {
+    "home": "Inicio",
+    "blog": "Blog",
+    "why": "Por qué",
+    "how": "Cómo",
+    "dose": "Dosis",
+    "sources": "Fuentes",
+    "readIn": "Leer en",
+    "programs": "Ver los programas",
+    "whatsapp": "Pregunta por WhatsApp",
+    "whatsappText": "Hola Susmit, leí el artículo sobre empezar el entrenamiento de fuerza a los 60 o más y quiero reservar una consulta",
+    "skip": "Saltar al contenido",
+    "crumb": "Empezar la fuerza a los 60 o más"
+   },
+   "authorLine": "Por Susmit Jalan, entrenador de fuerza y acondicionamiento en Online Fitness Worldwide."
+  },
+  "zh": {
+   "metaTitle": "60岁或更晚开始力量训练：证据",
+   "metaDescription": "60岁开始力量训练太晚了吗？针对50至97岁成年人的荟萃分析和试验、NSCA立场声明及世卫组织2020年指南的报告。附来源。",
+   "h1": "60岁或更晚开始力量训练：研究报告了什么",
+   "dek": "针对50岁及以上成年人的荟萃分析、65至97岁人群的试验、按年龄比较力量增长的研究和NSCA立场声明的发现，以及世卫组织2020年指南的表述。",
+   "intro": [
+    "本页汇集了测量老年人参加抗阻训练项目后变化的研究：两项针对50岁及以上成年人的荟萃分析、一项平均年龄65岁及以上试验的荟萃分析、一项比较20至30岁与65至75岁人群的试验，以及两项针对85至97岁人群的小型试验。{2}{3}{4}{5}{6}{7}",
+    "这些研究同时纳入男性和女性，没有一项仅限女性。每项结果旁注明了研究人群。最后几节引用美国国家体能协会（NSCA）的立场声明和世卫组织2020年指南。{1}{8}"
+   ],
+   "sections": [
+    {
+     "heading": "针对50岁及以上成年人的荟萃分析",
+     "paras": [
+      "Peterson等人（Ageing Research Reviews，2010年）汇总了47项研究、1,079名50岁及以上的参与者。抗阻运动对所分析的四项力量测试均有正向作用，平均增幅为腿举29%、胸推24%、伸膝33%、高位下拉25%；绝对增幅为9.8至31.6公斤。强度较高的训练与更大的改善相关，各研究结果存在差异。{2}",
+      "在第二项荟萃分析中（Medicine and Science in Sports and Exercise，2011年），Peterson、Sen和Gordon汇总了49项研究、1,328名50岁及以上的男性和女性。去脂体重的加权平均增加为1.1公斤（95%置信区间0.9至1.2公斤）。训练量较大的项目与更大的增幅相关，年龄较大的参与者增幅较小（β = −0.03）。作者写道，研究结果提示更早开始参与抗阻运动可能效果更佳。{3}",
+      "Borde、Hortobágyi和Granacher（Sports Medicine，2015年）分析了25项针对平均年龄65岁及以上健康成年人的随机对照试验。与对照组相比，抗阻训练对肌肉力量有大效应（标准化均数差1.57；25项研究），对肌肉体积有小效应（0.42；9项研究）。力量效应最大的情形是训练期50至53周（2.34）和强度为一次最大重复的70%至79%（1.89）。作者指出研究整体质量较差（PEDro平均分4.6），异质性大（I² = 80%）。{4}"
+     ]
+    },
+    {
+     "heading": "年轻与年长初学者的比较",
+     "paras": [
+      "Lemmer等人（Medicine and Science in Sports and Exercise，2000年）让18名年轻（20至30岁）和23名年长（65至75岁）的男性和女性进行9周单腿伸膝力量训练，每周3天，随后31周停训。一次最大重复力量在年轻组增加34%，在年长组增加28%，年轻组增幅显著更大。两个年龄组中男女之间的力量增长和下降均无显著差异。{5}",
+      "停训31周后，年轻组力量下降8%，年长组下降14%。摘要指出，31周后年轻男性、年轻女性和年长男性的力量仍高于基线；年长女性不在此列。{5}"
+     ]
+    },
+    {
+     "heading": "针对85至97岁人群的试验",
+     "paras": [
+      "Fiatarone等人（JAMA，1990年）研究了10名年龄90 ± 1岁的体弱养老院居民，进行8周高强度抗阻训练。在完成训练的9人中，力量平均增加174%（± 31%），大腿中段肌肉面积增加9.0%，串联步态速度提高48%。作者报告这些增长出现在最高96岁的居民中。该研究没有对照组。{6}",
+      "Kryger和Andersen（Scandinavian Journal of Medicine and Science in Sports，2007年）让11名85至97岁的成年人进行12周、强度为一次最大重复80%的大重量抗阻训练，另有12人作为对照组。等长伸膝力量增加37%，等速膝关节力量增加41%至47%，股四头肌去脂横截面积增加9.8%；2型肌纤维增大22%。{7}"
+     ]
+    }
+   ],
+   "listHeading": "比较及所引来源的发现",
+   "items": [
+    {
+     "name": "50岁及以上成年人的抗阻运动（47项研究，1,079名参与者）",
+     "why": "腿举、胸推、伸膝和高位下拉的平均力量增幅为24%至33%；强度越高增幅越大。{2}"
+    },
+    {
+     "name": "抗阻运动与去脂体重，50岁及以上成年人（49项研究，1,328名参与者）",
+     "why": "去脂体重平均增加1.1公斤；年龄较大者增幅较小。{3}"
+    },
+    {
+     "name": "抗阻训练对比对照组，平均年龄65岁以上的健康成年人（25项随机试验）",
+     "why": "对力量有大效应（SMD 1.57），对肌肉体积有小效应（SMD 0.42）；研究平均质量偏低。{4}"
+    },
+    {
+     "name": "相同的9周项目，20至30岁对比65至75岁（41名男性和女性）",
+     "why": "力量增幅年轻组34%、年长组28%；男女之间无显著差异。{5}"
+    },
+    {
+     "name": "高强度抗阻训练，90 ± 1岁体弱养老院居民（10人，8周，无对照组）",
+     "why": "完成训练的9人力量平均增加174%，串联步态速度提高48%。{6}"
+    },
+    {
+     "name": "大重量抗阻训练对比对照组，85至97岁成年人（23人，12周）",
+     "why": "等长伸膝力量增加37%，股四头肌横截面积增加9.8%。{7}"
+    }
+   ],
+   "enoughHeading": "研究对象与局限",
+   "enough": [
+    "除Lemmer试验对男女的比较外，本页所引研究均未仅纳入女性，也未单独报告60岁及以上女性的结果。两项85至97岁人群的试验分别只有10名和11名受训者，Fiatarone研究没有对照组。{5}{6}{7}",
+    "两项Peterson荟萃分析都允许纳入非随机研究，且发现研究间差异很大；Borde等人评定研究平均质量较差。{2}{3}{4} 荟萃分析报告的是群体平均效应，而非某一个人的结果；Lemmer试验只训练了单腿的一个动作。{5}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "NSCA立场声明的内容",
+     "paras": [
+      "美国国家体能协会2019年关于老年人抗阻训练的立场声明（Fragala等人）指出，现有研究表明，通过抗阻训练对抗肌肉废用，是对抗肌肉力量和肌肉量流失、生理脆弱性及其对身体功能、活动能力、独立性、慢性病管理、心理健康、生活质量和健康预期寿命的不良后果的有力干预。声明涵盖项目设计、生理适应、功能获益，以及衰弱、肌少症和其他慢性病。{8}"
+     ]
+    },
+    {
+     "heading": "世卫组织2020年指南的表述",
+     "paras": [
+      "世卫组织2020年指南指出，成年人还应进行中等或更高强度、涉及所有主要肌群的肌肉强化活动，每周2天或以上，因为这些活动可带来额外的健康益处。对于老年人（65岁及以上），指南还增加了每周3天或以上、强调功能性平衡和力量训练的多成分身体活动，以增强功能能力并预防跌倒。{1}",
+      "指南还指出，对所有人群而言，做一些身体活动胜过不做；身体活动可以从少量开始，并随时间逐步增加频率、强度和持续时间。{1}"
+     ]
+    }
+   ],
+   "safety": [
+    "世卫组织2020年指南指出，对于没有禁忌症的人，在开始不超过快走或日常生活强度的轻度或中等强度身体活动之前，一般无需进行运动前医学评估。{1} 85至97岁人群的试验是在有监督的环境中进行高强度和大重量训练。{6}{7} NSCA声明包含关于衰弱、肌少症和其他慢性病的章节。{8}"
+   ],
+   "faq": [
+    {
+     "q": "60岁开始力量训练太晚了吗？",
+     "a": "在针对50岁及以上成年人的荟萃分析中，抗阻运动使力量平均增加24%至33%，去脂体重增加1.1公斤；针对85至97岁人群的试验也报告了力量增长。{2}{3}{6}{7}"
+    },
+    {
+     "q": "年长初学者的增长和年轻人一样多吗？",
+     "a": "在一项试验中，65至75岁人群力量增加28%，20至30岁人群增加34%；在一项荟萃分析中，年龄较大者去脂体重增幅较小。{3}{5}"
+    },
+    {
+     "q": "研究过60岁以上女性吗？",
+     "a": "这些研究纳入了女性，但没有一项单独报告60岁以上女性的结果；一项试验发现65至75岁男女之间的力量增长无显著差异。{5}"
+    }
+   ],
+   "updated": "更新于2026年12月12日",
+   "credentialsNote": "ASCA Level 1（力量与体能）和 ACE（解剖学与生物力学）。这些是教练持有的资格证书，均不是医学或物理治疗资质。两家机构均不为本业务或本文背书。本页引用的期刊、作者和机构仅作为来源引用，不为 OnlineFitnessWorldwide 或本文背书。",
+   "labels": {
+    "home": "首页",
+    "blog": "博客",
+    "why": "为什么",
+    "how": "怎么做",
+    "dose": "训练量",
+    "sources": "参考来源",
+    "readIn": "其他语言版本",
+    "programs": "查看课程",
+    "whatsapp": "通过WhatsApp咨询",
+    "whatsappText": "你好Susmit，我读了关于60岁或更晚开始力量训练的文章，想预约咨询",
+    "skip": "跳到正文",
+    "crumb": "60岁或更晚开始力量训练"
+   },
+   "authorLine": "作者：Susmit Jalan，Online Fitness Worldwide 力量与体能教练。"
+  },
+  "ja": {
+   "metaTitle": "60歳以降に筋力トレーニングを始める：エビデンス",
+   "metaDescription": "60歳から筋力トレーニングを始めるのは遅い？50〜97歳を対象としたメタ分析と試験、NSCAの声明、WHO 2020年ガイドラインの報告。出典つき。",
+   "h1": "60歳以降に筋力トレーニングを始める：研究が報告していること",
+   "dek": "50歳以上の成人を対象としたメタ分析、65〜97歳を対象とした試験、年齢による筋力向上の比較、NSCAのポジションステートメントが示したこと、そしてWHO 2020年ガイドラインの記載。",
+   "intro": [
+    "このページは、高齢者がレジスタンストレーニングのプログラムに参加したときの変化を測定した研究をまとめたものです。50歳以上の成人を対象とした2件のメタ分析、平均年齢65歳以上の試験のメタ分析、20〜30歳と65〜75歳を比較した試験、85〜97歳を対象とした2件の小規模試験です。{2}{3}{4}{5}{6}{7}",
+    "これらの研究は男女をともに対象としており、女性のみに限った研究はありません。各結果の横に対象者を記しています。最後の節では、全米ストレングス＆コンディショニング協会（NSCA）のポジションステートメントとWHO 2020年ガイドラインを引用します。{1}{8}"
+   ],
+   "sections": [
+    {
+     "heading": "50歳以上の成人を対象としたメタ分析",
+     "paras": [
+      "Petersonら（Ageing Research Reviews、2010年）は、50歳以上の参加者1,079人を含む47件の研究を統合しました。レジスタンス運動は分析した4つの筋力テストすべてで良い効果を示し、平均の向上はレッグプレス29%、チェストプレス24%、膝伸展33%、ラットプル25%で、絶対値の増加は9.8〜31.6 kgでした。高強度のトレーニングほど大きな改善と関連し、結果は研究間でばらつきがありました。{2}",
+      "2件目のメタ分析（Medicine and Science in Sports and Exercise、2011年）で、Peterson、Sen、Gordonは50歳以上の男女1,328人を含む49件の研究を統合しました。除脂肪量の加重平均の増加は1.1 kg（95%信頼区間0.9〜1.2 kg）でした。量の多いプログラムほど増加が大きく、年齢の高い参加者ほど増加は小さくなりました（β = −0.03）。著者らは、より若い時期にレジスタンス運動に参加するほうが効果が高い可能性を示唆すると述べています。{3}",
+      "Borde、Hortobágyi、Granacher（Sports Medicine、2015年）は、平均年齢65歳以上の健康な成人を対象とした25件のランダム化比較試験を分析しました。対照群と比べ、レジスタンストレーニングは筋力に大きな効果（標準化平均差1.57、25件）、筋の大きさに小さな効果（0.42、9件）を示しました。筋力への効果が最も大きかったのは、トレーニング期間50〜53週（2.34）と、最大挙上重量の70〜79%の強度（1.89）でした。著者らは、研究全体の質が低いこと（PEDro平均4.6点）と異質性が大きいこと（I² = 80%）を指摘しています。{4}"
+     ]
+    },
+    {
+     "heading": "若い初心者と高齢の初心者の比較",
+     "paras": [
+      "Lemmerら（Medicine and Science in Sports and Exercise、2000年）は、若年（20〜30歳）の男女18人と高齢（65〜75歳）の男女23人に、片脚の膝伸展筋力トレーニングを週3日・9週間行い、その後31週間トレーニングを中止しました。最大挙上重量は若年群で34%、高齢群で28%増加し、若年群の増加が有意に大きくなりました。どちらの年齢群でも、筋力の増加と低下に男女の有意差はありませんでした。{5}",
+      "31週間の中止後、筋力は若年群で8%、高齢群で14%低下しました。抄録には、31週後も若年男性、若年女性、高齢男性では筋力が開始時を上回っていたと記されており、高齢女性はその中に含まれていません。{5}"
+     ]
+    },
+    {
+     "heading": "85〜97歳を対象とした試験",
+     "paras": [
+      "Fiataroneら（JAMA、1990年）は、90 ± 1歳の虚弱な介護施設入居者10人に8週間の高強度レジスタンストレーニングを行いました。完了した9人では、筋力が平均174%（± 31%）、大腿中部の筋面積が9.0%、継ぎ足歩行の速度が48%向上しました。著者らは、これらの向上が96歳までの入居者でみられたと報告しています。この研究には対照群がありませんでした。{6}",
+      "KrygerとAndersen（Scandinavian Journal of Medicine and Science in Sports、2007年）は、85〜97歳の成人11人に最大挙上重量の80%で12週間の高負荷レジスタンストレーニングを行い、12人を対照群としました。等尺性膝伸展筋力は37%、等速性膝筋力は41〜47%、大腿四頭筋の除脂肪断面積は9.8%増加し、タイプ2筋線維は22%肥大しました。{7}"
+     ]
+    }
+   ],
+   "listHeading": "比較と引用した情報源が示したこと",
+   "items": [
+    {
+     "name": "50歳以上の成人のレジスタンス運動（47件の研究、参加者1,079人）",
+     "why": "レッグプレス、チェストプレス、膝伸展、ラットプルで平均24〜33%の筋力向上。強度が高いほど向上が大きい。{2}"
+    },
+    {
+     "name": "レジスタンス運動と除脂肪量、50歳以上の成人（49件の研究、参加者1,328人）",
+     "why": "除脂肪量は平均1.1 kg増加。年齢の高い参加者ほど増加は小さい。{3}"
+    },
+    {
+     "name": "レジスタンストレーニング対対照群、平均年齢65歳以上の健康な成人（25件のランダム化試験）",
+     "why": "筋力に大きな効果（SMD 1.57）、筋の大きさに小さな効果（SMD 0.42）。研究の平均的な質は低い。{4}"
+    },
+    {
+     "name": "同じ9週間のプログラム、20〜30歳対65〜75歳（男女41人）",
+     "why": "筋力は若年群34%、高齢群28%向上。男女の有意差なし。{5}"
+    },
+    {
+     "name": "高強度レジスタンストレーニング、90 ± 1歳の虚弱な介護施設入居者（10人、8週間、対照群なし）",
+     "why": "完了した9人で筋力が平均174%、継ぎ足歩行速度が48%向上。{6}"
+    },
+    {
+     "name": "高負荷レジスタンストレーニング対対照群、85〜97歳の成人（23人、12週間）",
+     "why": "等尺性膝伸展筋力が37%、大腿四頭筋断面積が9.8%増加。{7}"
+    }
+   ],
+   "enoughHeading": "対象者と限界",
+   "enough": [
+    "ここで引用した研究に、女性のみを対象としたものや60歳以上の女性の結果を別に報告したものはなく、例外はLemmer試験の男女比較だけです。85〜97歳を対象とした2件の試験のトレーニング参加者は10人と11人で、Fiatarone研究には対照群がありませんでした。{5}{6}{7}",
+    "Petersonの2件のメタ分析はいずれも非ランダム化研究を含めることを認めており、研究間の差が大きいことを示しました。Bordeらは研究の平均的な質を低いと評価しています。{2}{3}{4} メタ分析が報告するのは集団の平均的な効果であり、個人の結果ではありません。またLemmer試験は片脚の1種目のみをトレーニングしました。{5}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "NSCAのポジションステートメントの内容",
+     "paras": [
+      "全米ストレングス＆コンディショニング協会による2019年の高齢者のレジスタンストレーニングに関するポジションステートメント（Fragalaら）は、現在の研究により、レジスタンストレーニングで筋の不使用に対抗することが、筋力と筋量の喪失、生理的な脆弱性、そしてそれらが身体機能、移動能力、自立、慢性疾患の管理、心理的な幸福、生活の質、健康寿命に及ぼす悪影響に対抗する強力な介入であることが示されていると述べています。プログラムデザイン、生理的適応、機能的な利益、そしてフレイル、サルコペニア、その他の慢性疾患を扱っています。{8}"
+     ]
+    },
+    {
+     "heading": "WHO 2020年ガイドラインの記載",
+     "paras": [
+      "WHO 2020年ガイドラインは、成人について、すべての主要な筋群を使う中等度以上の強度の筋力強化活動を週2日以上行うべきであり、それにより健康上の追加の利益が得られると記しています。高齢者（65歳以上）については、機能的なバランスと筋力トレーニングを重視した多要素の身体活動を週3日以上行い、機能的能力を高め転倒を予防することを加えています。{1}",
+      "ガイドラインはまた、すべての集団にとって、少しでも身体活動をすることは何もしないよりよいこと、そして身体活動は少量から始め、時間をかけて頻度、強度、時間を徐々に増やせることを記しています。{1}"
+     ]
+    }
+   ],
+   "safety": [
+    "WHO 2020年ガイドラインは、禁忌のない人が、早歩きや日常生活の負荷を超えない軽度または中等度の身体活動を始める前に、運動前の医学的許可は一般に不要であると記しています。{1} 85〜97歳を対象とした試験は、監督下の環境で高強度・高負荷のトレーニングを行いました。{6}{7} NSCAの声明には、フレイル、サルコペニア、その他の慢性疾患に関する節があります。{8}"
+   ],
+   "faq": [
+    {
+     "q": "60歳から筋力トレーニングを始めるのは遅すぎますか？",
+     "a": "50歳以上の成人を対象としたメタ分析では、レジスタンス運動により筋力が平均24〜33%、除脂肪量が1.1 kg増加しました。85〜97歳を対象とした試験でも筋力の向上が報告されています。{2}{3}{6}{7}"
+    },
+    {
+     "q": "高齢の初心者は若い人と同じくらい向上しますか？",
+     "a": "ある試験では、筋力の向上は65〜75歳で28%、20〜30歳で34%でした。あるメタ分析では、年齢の高い参加者ほど除脂肪量の増加が小さくなりました。{3}{5}"
+    },
+    {
+     "q": "60歳以上の女性は研究されていますか？",
+     "a": "研究には女性が含まれていますが、60歳以上の女性のみの結果を報告したものはありません。ある試験では、65〜75歳の男女で筋力の向上に有意差はありませんでした。{5}"
+    }
+   ],
+   "updated": "2026年12月12日更新",
+   "credentialsNote": "ASCA Level 1（ストレングス＆コンディショニング）と ACE（解剖学とバイオメカニクス）。これらはコーチが保有する資格であり、いずれも医療資格や理学療法の資格ではありません。いずれの団体もこの事業やこの記事を推奨していません。このページで引用している学術誌、著者、団体は情報源として引用しているだけであり、OnlineFitnessWorldwide やこの記事を推奨するものではありません。",
+   "labels": {
+    "home": "ホーム",
+    "blog": "ブログ",
+    "why": "なぜ",
+    "how": "やり方",
+    "dose": "回数・量",
+    "sources": "出典",
+    "readIn": "他の言語で読む",
+    "programs": "プログラムを見る",
+    "whatsapp": "WhatsAppで質問する",
+    "whatsappText": "こんにちはSusmitさん、60歳以降に筋力トレーニングを始める記事を読みました。相談を予約したいです",
+    "skip": "本文へスキップ",
+    "crumb": "60歳以降に筋力トレーニングを始める"
+   },
+   "authorLine": "執筆：Susmit Jalan、Online Fitness Worldwide のストレングス＆コンディショニングコーチ。"
+  },
+  "gu": {
+   "metaTitle": "60 કે પછી સ્ટ્રેન્થ ટ્રેનિંગ શરૂ કરવી: પુરાવા",
+   "metaDescription": "શું 60 વર્ષે સ્ટ્રેન્થ ટ્રેનિંગ શરૂ કરવી મોડું છે? 50 થી 97 વર્ષના વયસ્કો પર મેટા-વિશ્લેષણ અને ટ્રાયલ, NSCA નિવેદન અને WHO 2020 શું કહે છે. સ્ત્રોતો સાથે.",
+   "h1": "60 કે પછી સ્ટ્રેન્થ ટ્રેનિંગ શરૂ કરવી: અભ્યાસો શું જણાવે છે",
+   "dek": "50 વર્ષ અને વધુના વયસ્કો પર મેટા-વિશ્લેષણ, 65 થી 97 વર્ષના લોકો પર ટ્રાયલ, ઉંમર પ્રમાણે તાકાતના વધારાની તુલના અને NSCA ના પોઝિશન સ્ટેટમેન્ટે શું શોધ્યું, અને WHO 2020 માર્ગદર્શિકા શું કહે છે.",
+   "intro": [
+    "આ પેજ એવા અભ્યાસો એકઠા કરે છે જેમણે માપ્યું કે વૃદ્ધ વયસ્કોએ રેઝિસ્ટન્સ ટ્રેનિંગ કાર્યક્રમોમાં ભાગ લીધો ત્યારે શું થયું: 50 વર્ષ અને વધુના વયસ્કો પર બે મેટા-વિશ્લેષણ, 65 કે વધુ સરેરાશ ઉંમરવાળા ટ્રાયલોનું એક મેટા-વિશ્લેષણ, 20 થી 30 વર્ષ અને 65 થી 75 વર્ષના લોકોની તુલના કરતો એક ટ્રાયલ, અને 85 થી 97 વર્ષના લોકો પર બે નાના ટ્રાયલ.{2}{3}{4}{5}{6}{7}",
+    "આ અભ્યાસોમાં પુરુષો અને સ્ત્રીઓ સાથે સામેલ હતાં; કોઈ પણ ફક્ત સ્ત્રીઓ સુધી મર્યાદિત ન હતો. દરેક પરિણામ સાથે અભ્યાસ થયેલો જૂથ આપેલો છે. છેલ્લા વિભાગો નેશનલ સ્ટ્રેન્થ એન્ડ કન્ડિશનિંગ એસોસિએશન (NSCA) ના પોઝિશન સ્ટેટમેન્ટ અને WHO 2020 માર્ગદર્શિકાને ટાંકે છે.{1}{8}"
+   ],
+   "sections": [
+    {
+     "heading": "50 વર્ષ અને વધુના વયસ્કો પર મેટા-વિશ્લેષણ",
+     "paras": [
+      "Peterson અને સહકર્મીઓ (Ageing Research Reviews, 2010) એ 50 કે વધુ વર્ષના 1,079 સહભાગીઓ ધરાવતા 47 અભ્યાસો ભેગા કર્યા. રેઝિસ્ટન્સ કસરતની વિશ્લેષિત ચારેય તાકાત કસોટીઓ પર સકારાત્મક અસર રહી, સરેરાશ વધારો લેગ પ્રેસમાં 29%, ચેસ્ટ પ્રેસમાં 24%, ની એક્સટેન્શનમાં 33% અને લૅટ પુલમાં 25% રહ્યો; નિરપેક્ષ વધારો 9.8 થી 31.6 kg રહ્યો. વધુ તીવ્રતાવાળી ટ્રેનિંગ વધુ સુધારા સાથે જોડાયેલી હતી, અને પરિણામો અભ્યાસો વચ્ચે જુદાં હતાં.{2}",
+      "બીજા મેટા-વિશ્લેષણ (Medicine and Science in Sports and Exercise, 2011) માં Peterson, Sen અને Gordon એ 50 કે વધુ વર્ષના 1,328 પુરુષો અને સ્ત્રીઓ ધરાવતા 49 અભ્યાસો ભેગા કર્યા. લીન બૉડી માસમાં ભારિત સરેરાશ વધારો 1.1 kg રહ્યો (95% વિશ્વાસ અંતરાલ 0.9 થી 1.2 kg). વધુ વૉલ્યુમવાળા કાર્યક્રમો મોટા વધારા સાથે જોડાયેલા હતા, અને વધુ ઉંમરના સહભાગીઓનો વધારો ઓછો રહ્યો (β = −0.03). લેખકોએ લખ્યું કે તેમનાં તારણો સૂચવે છે કે જીવનમાં વહેલા રેઝિસ્ટન્સ કસરતમાં ભાગ લેવો વધુ અસરકારક હોઈ શકે.{3}",
+      "Borde, Hortobágyi અને Granacher (Sports Medicine, 2015) એ 65 કે વધુ સરેરાશ ઉંમરવાળા સ્વસ્થ વયસ્કો પર 25 રેન્ડમાઇઝ્ડ કન્ટ્રોલ્ડ ટ્રાયલોનું વિશ્લેષણ કર્યું. કન્ટ્રોલ જૂથોની તુલનામાં રેઝિસ્ટન્સ ટ્રેનિંગની સ્નાયુ તાકાત પર મોટી અસર (સ્ટાન્ડર્ડાઇઝ્ડ મીન ડિફરન્સ 1.57; 25 અભ્યાસ) અને સ્નાયુના કદ પર નાની અસર (0.42; 9 અભ્યાસ) રહી. તાકાત પર સૌથી મોટી અસર 50 થી 53 અઠવાડિયાની ટ્રેનિંગ અવધિ (2.34) અને વન-રેપિટિશન મૅક્સિમમના 70 થી 79% તીવ્રતા (1.89) સાથે જોવા મળી. લેખકો અભ્યાસોની એકંદર ગુણવત્તા નબળી (સરેરાશ PEDro સ્કોર 4.6) અને ભિન્નતા મોટી (I² = 80%) હોવાનું નોંધે છે.{4}"
+     ]
+    },
+    {
+     "heading": "ઓછી ઉંમર અને વધુ ઉંમરના શરૂઆત કરનારાઓની તુલના",
+     "paras": [
+      "Lemmer અને સહકર્મીઓ (Medicine and Science in Sports and Exercise, 2000) એ 18 યુવાન (20 થી 30 વર્ષ) અને 23 વધુ ઉંમરના (65 થી 75 વર્ષ) પુરુષો અને સ્ત્રીઓને 9 અઠવાડિયાં એક પગથી ની એક્સટેન્શન સ્ટ્રેન્થ ટ્રેનિંગ, અઠવાડિયામાં ત્રણ દિવસ, કરાવી, પછી 31 અઠવાડિયાં ટ્રેનિંગ બંધ રહી. વન-રેપિટિશન મૅક્સિમમ તાકાત યુવાન જૂથમાં 34% અને વધુ ઉંમરના જૂથમાં 28% વધી, યુવાનોમાં વધારો નોંધપાત્ર રીતે વધુ રહ્યો. કોઈ પણ વય જૂથમાં તાકાતના વધારા અને ઘટાડામાં પુરુષો અને સ્ત્રીઓ વચ્ચે નોંધપાત્ર તફાવત ન હતો.{5}",
+      "31 અઠવાડિયાં ટ્રેનિંગ વિના રહ્યા પછી તાકાત યુવાન જૂથમાં 8% અને વધુ ઉંમરના જૂથમાં 14% ઘટી. સારાંશમાં લખ્યું છે કે 31 અઠવાડિયાં પછી યુવાન પુરુષો, યુવાન સ્ત્રીઓ અને વધુ ઉંમરના પુરુષોમાં તાકાત શરૂઆતના સ્તરથી ઉપર રહી; વધુ ઉંમરની સ્ત્રીઓ એ યાદીમાં નથી.{5}"
+     ]
+    },
+    {
+     "heading": "85 થી 97 વર્ષના લોકો પર ટ્રાયલ",
+     "paras": [
+      "Fiatarone અને સહકર્મીઓ (JAMA, 1990) એ 90 ± 1 વર્ષના 10 નબળા નર્સિંગ-હોમ નિવાસીઓ પર 8 અઠવાડિયાંની ઉચ્ચ-તીવ્રતા રેઝિસ્ટન્સ ટ્રેનિંગનો અભ્યાસ કર્યો. તે પૂરી કરનારા 9 લોકોમાં તાકાત સરેરાશ 174% (± 31%), જાંઘના મધ્ય ભાગના સ્નાયુનો વિસ્તાર 9.0% અને ટૅન્ડમ ચાલની ઝડપ 48% વધી. લેખકો આ વધારો 96 વર્ષ સુધીના નિવાસીઓમાં નોંધે છે. અભ્યાસમાં કોઈ કન્ટ્રોલ જૂથ ન હતું.{6}",
+      "Kryger અને Andersen (Scandinavian Journal of Medicine and Science in Sports, 2007) એ 85 થી 97 વર્ષના 11 વયસ્કોને વન-રેપિટિશન મૅક્સિમમના 80% પર 12 અઠવાડિયાંની ભારે રેઝિસ્ટન્સ ટ્રેનિંગ કરાવી, અને 12 લોકો કન્ટ્રોલ જૂથમાં રહ્યા. આઇસોમેટ્રિક ની એક્સટેન્સર તાકાત 37%, આઇસોકાઇનેટિક ઘૂંટણની તાકાત 41 થી 47% અને ક્વાડ્રિસેપ્સનો લીન ક્રૉસ-સેક્શનલ વિસ્તાર 9.8% વધ્યો; ટાઇપ 2 સ્નાયુ તંતુઓ 22% મોટા થયા.{7}"
+     ]
+    }
+   ],
+   "listHeading": "તુલનાઓ અને ટાંકેલા સ્ત્રોતોના તારણો",
+   "items": [
+    {
+     "name": "50 વર્ષ અને વધુના વયસ્કોમાં રેઝિસ્ટન્સ કસરત (47 અભ્યાસ, 1,079 સહભાગી)",
+     "why": "લેગ પ્રેસ, ચેસ્ટ પ્રેસ, ની એક્સટેન્શન અને લૅટ પુલમાં તાકાતનો સરેરાશ વધારો 24 થી 33%; વધુ તીવ્રતા વધુ વધારા સાથે જોડાયેલી.{2}"
+    },
+    {
+     "name": "રેઝિસ્ટન્સ કસરત અને લીન બૉડી માસ, 50 વર્ષ અને વધુના વયસ્કો (49 અભ્યાસ, 1,328 સહભાગી)",
+     "why": "લીન બૉડી માસમાં સરેરાશ +1.1 kg; વધુ ઉંમરના સહભાગીઓનો વધારો ઓછો.{3}"
+    },
+    {
+     "name": "રેઝિસ્ટન્સ ટ્રેનિંગ વિરુદ્ધ કન્ટ્રોલ, 65+ સરેરાશ ઉંમરના સ્વસ્થ વયસ્કો (25 રેન્ડમાઇઝ્ડ ટ્રાયલ)",
+     "why": "તાકાત પર મોટી અસર (SMD 1.57), સ્નાયુના કદ પર નાની અસર (SMD 0.42); અભ્યાસોની સરેરાશ ગુણવત્તા ઓછી.{4}"
+    },
+    {
+     "name": "એ જ 9-અઠવાડિયાનો કાર્યક્રમ, 20 થી 30 વર્ષ વિરુદ્ધ 65 થી 75 વર્ષ (41 પુરુષો અને સ્ત્રીઓ)",
+     "why": "તાકાત યુવાનોમાં +34% વિરુદ્ધ વધુ ઉંમરનામાં +28%; પુરુષો અને સ્ત્રીઓ વચ્ચે નોંધપાત્ર તફાવત નહીં.{5}"
+    },
+    {
+     "name": "ઉચ્ચ-તીવ્રતા રેઝિસ્ટન્સ ટ્રેનિંગ, 90 ± 1 વર્ષના નબળા નર્સિંગ-હોમ નિવાસીઓ (10 લોકો, 8 અઠવાડિયાં, કન્ટ્રોલ જૂથ નહીં)",
+     "why": "પૂરી કરનારા 9 લોકોમાં તાકાત સરેરાશ +174% અને ટૅન્ડમ ચાલની ઝડપ +48%.{6}"
+    },
+    {
+     "name": "ભારે રેઝિસ્ટન્સ ટ્રેનિંગ વિરુદ્ધ કન્ટ્રોલ, 85 થી 97 વર્ષના વયસ્કો (23 લોકો, 12 અઠવાડિયાં)",
+     "why": "આઇસોમેટ્રિક ની એક્સટેન્સર તાકાત +37% અને ક્વાડ્રિસેપ્સ ક્રૉસ-સેક્શનલ વિસ્તાર +9.8%.{7}"
+    }
+   ],
+   "enoughHeading": "કોનો અભ્યાસ થયો અને મર્યાદાઓ",
+   "enough": [
+    "અહીં ટાંકેલા કોઈ અભ્યાસમાં ફક્ત સ્ત્રીઓ ન હતી અને કોઈએ 60 વર્ષ અને વધુની સ્ત્રીઓનાં પરિણામો અલગથી જણાવ્યાં નથી, સિવાય કે Lemmer ટ્રાયલમાં પુરુષો અને સ્ત્રીઓની તુલના. 85 થી 97 વર્ષના લોકો પરના બંને ટ્રાયલમાં ટ્રેનિંગ કરનારા 10 અને 11 સહભાગી હતા, અને Fiatarone અભ્યાસમાં કન્ટ્રોલ જૂથ ન હતું.{5}{6}{7}",
+    "Peterson નાં બંને મેટા-વિશ્લેષણોએ નૉન-રેન્ડમાઇઝ્ડ અભ્યાસો સામેલ કરવાની છૂટ આપી અને અભ્યાસો વચ્ચે મોટા તફાવત જોયા; Borde અને સહકર્મીઓએ અભ્યાસોની સરેરાશ ગુણવત્તા નબળી ગણી.{2}{3}{4} મેટા-વિશ્લેષણો જૂથોની સરેરાશ અસર જણાવે છે, કોઈ એક વ્યક્તિનાં પરિણામો નહીં, અને Lemmer ટ્રાયલમાં એક પગથી ફક્ત એક કસરતની ટ્રેનિંગ થઈ.{5}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "NSCA નું પોઝિશન સ્ટેટમેન્ટ શું કહે છે",
+     "paras": [
+      "વૃદ્ધ વયસ્કો માટે રેઝિસ્ટન્સ ટ્રેનિંગ પર નેશનલ સ્ટ્રેન્થ એન્ડ કન્ડિશનિંગ એસોસિએશનનું 2019 નું પોઝિશન સ્ટેટમેન્ટ (Fragala અને સહકર્મીઓ) કહે છે કે વર્તમાન સંશોધને દર્શાવ્યું છે કે રેઝિસ્ટન્સ ટ્રેનિંગ દ્વારા સ્નાયુઓના ઓછા ઉપયોગનો સામનો કરવો એ સ્નાયુની તાકાત અને જથ્થાના નુકસાન, શારીરિક નબળાઈ, અને શારીરિક કાર્યક્ષમતા, હલનચલન, સ્વતંત્રતા, લાંબા ગાળાના રોગોના સંચાલન, માનસિક સુખાકારી, જીવનની ગુણવત્તા અને સ્વસ્થ આયુષ્ય પર તેનાં દુષ્પરિણામો સામે લડવાનો એક શક્તિશાળી ઉપાય છે. તે પ્રોગ્રામ ડિઝાઇન, શારીરિક અનુકૂલન, કાર્યાત્મક લાભો, અને ફ્રેઇલ્ટી, સારકોપેનિયા અને અન્ય લાંબા ગાળાની સ્થિતિઓને આવરી લે છે.{8}"
+     ]
+    },
+    {
+     "heading": "WHO 2020 માર્ગદર્શિકા શું કહે છે",
+     "paras": [
+      "WHO 2020 માર્ગદર્શિકા વયસ્કો માટે કહે છે કે તેમણે બધા મુખ્ય સ્નાયુ જૂથોને સામેલ કરતી મધ્યમ કે વધુ તીવ્રતાની સ્નાયુ-મજબૂતી પ્રવૃત્તિઓ અઠવાડિયામાં 2 કે વધુ દિવસ પણ કરવી જોઈએ, કારણ કે તેનાથી વધારાના આરોગ્ય લાભ મળે છે. વૃદ્ધ વયસ્કો (65 વર્ષ અને વધુ) માટે તે અઠવાડિયામાં 3 કે વધુ દિવસ કાર્યાત્મક સંતુલન અને સ્ટ્રેન્થ ટ્રેનિંગ પર ભાર મૂકતી બહુ-ઘટક પ્રવૃત્તિ ઉમેરે છે, જેથી કાર્યાત્મક ક્ષમતા વધે અને પડી જવાથી બચાવ થાય.{1}",
+      "માર્ગદર્શિકા એ પણ કહે છે કે બધી વસ્તીઓ માટે થોડી શારીરિક પ્રવૃત્તિ કરવી કંઈ ન કરવા કરતાં સારી છે, અને શારીરિક પ્રવૃત્તિ ઓછી માત્રાથી શરૂ થઈને સમય સાથે આવર્તન, તીવ્રતા અને અવધિમાં ધીમે ધીમે વધારી શકાય છે.{1}"
+     ]
+    }
+   ],
+   "safety": [
+    "WHO 2020 માર્ગદર્શિકા કહે છે કે જેમને કોઈ પ્રતિબંધક સ્થિતિ (contraindication) નથી, તેમના માટે ઝડપી ચાલવા કે રોજિંદા જીવનની માંગથી વધુ ન હોય તેવી હળવી કે મધ્યમ તીવ્રતાની શારીરિક પ્રવૃત્તિ શરૂ કરતાં પહેલાં કસરત-પૂર્વ તબીબી મંજૂરી સામાન્ય રીતે જરૂરી નથી.{1} 85 થી 97 વર્ષના લોકો પરના ટ્રાયલોમાં ઉચ્ચ-તીવ્રતા અને ભારે ટ્રેનિંગ દેખરેખ હેઠળના વાતાવરણમાં થઈ.{6}{7} NSCA સ્ટેટમેન્ટમાં ફ્રેઇલ્ટી, સારકોપેનિયા અને અન્ય લાંબા ગાળાની સ્થિતિઓ પર એક વિભાગ છે.{8}"
+   ],
+   "faq": [
+    {
+     "q": "શું 60 વર્ષે સ્ટ્રેન્થ ટ્રેનિંગ શરૂ કરવી બહુ મોડું છે?",
+     "a": "50 વર્ષ અને વધુના વયસ્કો પરનાં મેટા-વિશ્લેષણોમાં રેઝિસ્ટન્સ કસરતથી તાકાત સરેરાશ 24 થી 33% અને લીન બૉડી માસ 1.1 kg વધ્યું; 85 થી 97 વર્ષના લોકો પરના ટ્રાયલોમાં પણ તાકાતમાં વધારો નોંધાયો.{2}{3}{6}{7}"
+    },
+    {
+     "q": "શું વધુ ઉંમરના શરૂઆત કરનારાઓ યુવાનો જેટલો વધારો મેળવે છે?",
+     "a": "એક ટ્રાયલમાં તાકાત 65 થી 75 વર્ષના લોકોમાં 28% અને 20 થી 30 વર્ષના લોકોમાં 34% વધી; એક મેટા-વિશ્લેષણમાં વધુ ઉંમરના સહભાગીઓનું લીન બૉડી માસ ઓછું વધ્યું.{3}{5}"
+    },
+    {
+     "q": "શું 60 થી વધુ ઉંમરની સ્ત્રીઓનો અભ્યાસ થયો છે?",
+     "a": "અભ્યાસોમાં સ્ત્રીઓ સામેલ હતી, પરંતુ કોઈએ ફક્ત 60 થી વધુ ઉંમરની સ્ત્રીઓનાં પરિણામો જણાવ્યાં નથી; એક ટ્રાયલમાં 65 થી 75 વર્ષના પુરુષો અને સ્ત્રીઓના તાકાતના વધારામાં નોંધપાત્ર તફાવત મળ્યો નથી.{5}"
+    }
+   ],
+   "updated": "અપડેટ 12 ડિસેમ્બર 2026",
+   "credentialsNote": "ASCA Level 1 (સ્ટ્રેન્થ અને કન્ડિશનિંગ) અને ACE (એનાટોમી અને બાયોમિકેનિક્સ). આ કોચ પાસેનાં પ્રમાણપત્રો છે; તેમાંથી કોઈ પણ તબીબી કે ફિઝિયોથેરાપી લાયકાત નથી. આમાંની કોઈ પણ સંસ્થા આ વ્યવસાય કે આ લેખને સમર્થન આપતી નથી. આ પાના પર ટાંકેલાં જર્નલ્સ, લેખકો અને સંસ્થાઓ ફક્ત સ્રોત તરીકે ટાંકવામાં આવ્યાં છે અને OnlineFitnessWorldwide કે આ લેખને સમર્થન આપતાં નથી.",
+   "labels": {
+    "home": "હોમ",
+    "blog": "બ્લોગ",
+    "why": "શા માટે",
+    "how": "કેવી રીતે",
+    "dose": "ડોઝ",
+    "sources": "સ્રોતો",
+    "readIn": "આ ભાષામાં વાંચો",
+    "programs": "પ્રોગ્રામ જુઓ",
+    "whatsapp": "WhatsApp પર પૂછો",
+    "whatsappText": "નમસ્તે Susmit, મેં 60 કે પછી સ્ટ્રેન્થ ટ્રેનિંગ શરૂ કરવા વિશેનો લેખ વાંચ્યો અને કન્સલ્ટેશન બુક કરવા માંગું છું",
+    "skip": "સામગ્રી પર જાઓ",
+    "crumb": "60 કે પછી સ્ટ્રેન્થ ટ્રેનિંગ શરૂ કરવી"
+   },
+   "authorLine": "લેખક: સુસ્મિત જાલાન, Online Fitness Worldwide માં સ્ટ્રેન્થ અને કન્ડિશનિંગ કોચ."
+  }
+ },
+ "format": "evidence"
+}
