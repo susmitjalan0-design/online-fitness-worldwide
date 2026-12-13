@@ -1,0 +1,855 @@
+{
+ "slug": "sticking-with-exercise-after-50",
+ "published": "2026-12-13",
+ "modified": "2026-12-13",
+ "about": "Sticking with exercise after 50 (adherence to exercise programmes in older adults): a systematic review of completion and attendance rates (Picorelli 2014), participation in 99 community falls-prevention trials in adults aged 60+ (Nyman and Victor 2012), adherence to home (Simek 2012; 23 trials) and group (McPhate 2013; 18 trials) falls-prevention exercise, a study of 193 people aged 60 to 100 (90.7% women) in community exercise classes in England (Hawley-Hague 2014), a review of interventions to improve adherence (Room 2017), an umbrella review of 55 reviews of adherence factors (Collado-Mateo 2021) and the WHO 2020 guidelines",
+ "sources": [
+  {
+   "cite": "Bull FC, Al-Ansari SS, Biddle S, et al. World Health Organization 2020 guidelines on physical activity and sedentary behaviour. Br J Sports Med. 2020;54(24):1451–1462.",
+   "url": "https://doi.org/10.1136/bjsports-2020-102955"
+  },
+  {
+   "cite": "Picorelli AM, Pereira LS, Pereira DS, Felício D, Sherrington C. Adherence to exercise programs for older people is influenced by program characteristics and personal factors: a systematic review. J Physiother. 2014;60(3):151–156.",
+   "url": "https://doi.org/10.1016/j.jphys.2014.06.012"
+  },
+  {
+   "cite": "Nyman SR, Victor CR. Older people's participation in and engagement with falls prevention interventions in community settings: an augment to the Cochrane systematic review. Age Ageing. 2012;41(1):16–23.",
+   "url": "https://doi.org/10.1093/ageing/afr103"
+  },
+  {
+   "cite": "Simek EM, McPhate L, Haines TP. Adherence to and efficacy of home exercise programs to prevent falls: a systematic review and meta-analysis of the impact of exercise program characteristics. Prev Med. 2012;55(4):262–275.",
+   "url": "https://doi.org/10.1016/j.ypmed.2012.07.007"
+  },
+  {
+   "cite": "McPhate L, Simek EM, Haines TP. Program-related factors are associated with adherence to group exercise interventions for the prevention of falls: a systematic review. J Physiother. 2013;59(2):81–92.",
+   "url": "https://doi.org/10.1016/S1836-9553(13)70160-7"
+  },
+  {
+   "cite": "Hawley-Hague H, Horne M, Campbell M, Demack S, Skelton DA, Todd C. Multiple levels of influence on older adults' attendance and adherence to community exercise classes. Gerontologist. 2014;54(4):599–610.",
+   "url": "https://doi.org/10.1093/geront/gnt075"
+  },
+  {
+   "cite": "Room J, Hannink E, Dawes H, Barker K. What interventions are used to improve exercise adherence in older people and what behavioural techniques are they based on? A systematic review. BMJ Open. 2017;7(12):e019221.",
+   "url": "https://doi.org/10.1136/bmjopen-2017-019221"
+  },
+  {
+   "cite": "Collado-Mateo D, Lavín-Pérez AM, Peñacoba C, et al. Key factors associated with adherence to physical exercise in patients with chronic diseases and older adults: an umbrella review. Int J Environ Res Public Health. 2021;18(4):2023.",
+   "url": "https://doi.org/10.3390/ijerph18042023"
+  }
+ ],
+ "seeAlso": [
+  "group-vs-individual-exercise",
+  "best-exercises-for-balance-and-fall-prevention",
+  "starting-strength-training-at-60-or-later",
+  "strength-training-for-women-over-50-and-60"
+ ],
+ "ctaMid": true,
+ "copy": {
+  "en": {
+   "metaTitle": "Sticking with exercise after 50: the evidence",
+   "metaDescription": "How many older adults keep up exercise programmes? Adherence rates and linked factors from systematic reviews and a class study, plus WHO 2020. Sources cited.",
+   "h1": "Sticking with exercise after 50: what the studies report",
+   "dek": "Adherence rates and the factors linked with them in systematic reviews of exercise programmes for older adults, a study of community classes where 9 in 10 participants were women, and what the WHO 2020 guidelines state.",
+   "intro": [
+    "Adherence is the extent to which people keep taking part in an exercise programme. This page collects systematic reviews that measured it in older adults: completion and attendance rates in prospective studies, attendance at group and home falls-prevention programmes, participation across 99 falls-prevention trials, and reviews of factors and interventions linked with adherence.{2}{3}{4}{5}{7}{8}",
+    "Most of these reviews enrolled men and women together and did not report results for women separately; one cited study of community exercise classes in England was 90.7% women. The group studied is given beside each result. The last section quotes the WHO 2020 guidelines.{1}{6}"
+   ],
+   "sections": [
+    {
+     "heading": "How often older adults keep going",
+     "paras": [
+      "Picorelli and colleagues (Journal of Physiotherapy, 2014) reviewed nine prospective studies whose main aim was to assess adherence to exercise programmes in older people. The proportion of participants who completed a programme ranged from 65 to 86% (four studies), the proportion of available sessions attended from 58 to 77% (five studies), and home exercise sessions completed from 1.5 to 3 per week (two studies). Adherence rates were generally higher in supervised programmes.{2}",
+      "Nyman and Victor (Age and Ageing, 2012) analysed participation in the 99 community falls-prevention trials of a Cochrane review, in adults aged 60 and older. The median recruitment rate was 70.7% and median attrition at 12 months, including deaths, was 10.9%. Adherence was 70% or higher for walking and class-based exercise and 52% for individually targeted exercise. Using median rates, the authors estimated that \"at 12 months, on average half of community-dwelling older people are likely to be adhering to falls prevention interventions in clinical trials.\"{3}"
+     ]
+    },
+    {
+     "heading": "Home programmes and group programmes for falls prevention",
+     "paras": [
+      "Simek, McPhate and Haines (Preventive Medicine, 2012) pooled 23 randomised trials of home exercise programmes to prevent falls in older adults. The pooled proportion of participants who were fully adherent to the prescribed dose was 21% (95% confidence interval 15 to 29%; range 0 to 68%). Full adherence was higher in programmes with balance or walking exercise, moderate home-visit support, physiotherapist-led delivery and no flexibility training. Neither full nor partial adherence was associated with how well the programmes prevented falls.{4}",
+      "McPhate, Simek and Haines (Journal of Physiotherapy, 2013) analysed 18 trials of group exercise for falls prevention in adults aged 60 and older. The pooled proportion of sessions attended was 0.74 (95% confidence interval 0.67 to 0.80). Attendance was lower in programmes lasting 20 weeks or more, with two or fewer sessions a week, or with a flexibility component. No significant relationship was found between adherence and falls-prevention efficacy.{5}"
+     ]
+    },
+    {
+     "heading": "Factors linked with adherence",
+     "paras": [
+      "In the Picorelli review, the personal factors associated with better adherence were higher socioeconomic status, living alone, fewer health conditions, better self-rated health, taking fewer medications, better physical abilities, better cognitive ability and fewer depressive symptoms.{2}",
+      "Hawley-Hague and colleagues (The Gerontologist, 2014) followed 193 participants aged 60 to 100 (mean 76.1 years; 90.7% women) in 26 community exercise classes run by 16 instructors in England. Over 6 months participants attended a mean of 14.76 classes, and 17 (8.8%) dropped out. Housing, education, mental well-being, group cohesion and attitudes predicted attendance at 3 and 6 months; instructors' age, gender, experience, motivational training and personality were also associated with attendance. Participants who had attended for less than 6 months at the start were less likely to still be attending at 6 months (odds ratio 0.20).{6}",
+      "Collado-Mateo and colleagues (International Journal of Environmental Research and Public Health, 2021) reviewed 55 reviews of adherence in people with chronic diseases and older adults. Fourteen factors were identified by at least ten reviews, including programme characteristics, supervision, social support, enjoyment, integration into daily living, monitoring of progress, self-efficacy and goal setting. Thirty-six of the 55 reviews found health status or previous habits to be relevant in predicting adherence.{8}"
+     ]
+    },
+    {
+     "heading": "Interventions tested to improve adherence",
+     "paras": [
+      "Room and colleagues (BMJ Open, 2017) reviewed 11 randomised trials of interventions to improve exercise adherence in populations with a mean age of 65 or older; risk of bias was moderate to high. Four studies reported a positive adherence outcome, and three of those interventions were in the feedback and monitoring category. The authors concluded that these interventions \"showed positive outcomes, although there is insufficient evidence to recommend their use currently.\"{7}"
+     ]
+    }
+   ],
+   "listHeading": "Comparisons and what the cited sources found",
+   "items": [
+    {
+     "name": "Completion and attendance in prospective adherence studies, older people (9 studies)",
+     "why": "Completion 65 to 86%; sessions attended 58 to 77%; generally higher in supervised programmes.{2}"
+    },
+    {
+     "name": "Participation in community falls-prevention trials, adults aged 60+ (99 trials)",
+     "why": "Adherence 70% or higher for walking and class-based exercise, 52% for individually targeted exercise; an estimated half adhering at 12 months.{3}"
+    },
+    {
+     "name": "Home exercise programmes for falls prevention, older adults (23 trials)",
+     "why": "21% fully adherent to the prescribed dose; adherence not associated with falls-prevention efficacy.{4}"
+    },
+    {
+     "name": "Group exercise for falls prevention, adults aged 60+ (18 trials)",
+     "why": "74% of sessions attended; lower with 20+ weeks, two or fewer sessions a week or a flexibility component.{5}"
+    },
+    {
+     "name": "Community exercise classes in England, 193 people aged 60 to 100 (90.7% women)",
+     "why": "8.8% dropped out over 6 months; participant and instructor factors both associated with attendance.{6}"
+    },
+    {
+     "name": "Interventions to improve adherence, mean age 65+ (11 trials)",
+     "why": "4 reported a positive adherence outcome, 3 of them feedback and monitoring; moderate to high risk of bias.{7}"
+    }
+   ],
+   "enoughHeading": "Who was studied and the limits",
+   "enough": [
+    "Only the Hawley-Hague study reported that most participants were women; the reviews do not report adherence for women aged 50 or 60 and older separately, and several were limited to falls-prevention programmes or included people with chronic diseases.{3}{4}{5}{6}{8}",
+    "Studies defined and measured adherence in different ways (completion, sessions attended, home sessions per week, full or partial dose), so the rates are not directly comparable.{2}{4} Many results come from clinical trials; Nyman and Victor's estimate refers to trial participants, and Room and colleagues rated risk of bias as moderate to high.{3}{7}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "What the WHO 2020 guidelines state",
+     "paras": [
+      "The WHO 2020 guidelines state for older adults: \"As part of their weekly physical activity, older adults should do varied multicomponent physical activity that emphasises functional balance and strength training at moderate or greater intensity on 3 or more days a week, to enhance functional capacity and to prevent falls.\"{1}",
+      "They also state: \"For all populations, doing some physical activity is better than doing none,\" and that physical activity can begin with small amounts and be increased gradually in frequency, intensity and duration over time.{1}"
+     ]
+    }
+   ],
+   "safety": [
+    "The WHO 2020 guidelines state: \"Pre-exercise medical clearance is generally unnecessary for individuals without contraindications prior to beginning light-intensity or moderate-intensity physical activity not exceeding the demands of brisk walking or everyday living.\" They also state: \"Those who develop new symptoms when increasing their levels of activity should consult a healthcare provider.\"{1}"
+   ],
+   "faq": [
+    {
+     "q": "How many older adults keep up an exercise programme?",
+     "a": "In one review, 65 to 86% completed programmes and 58 to 77% of sessions were attended; across 99 falls-prevention trials, an estimated half of participants were adhering at 12 months.{2}{3}"
+    },
+    {
+     "q": "Is adherence different for home and group programmes?",
+     "a": "In falls-prevention trials, 21% of participants were fully adherent to home programmes, and 74% of sessions were attended in group programmes; the two reviews measured adherence differently.{4}{5}"
+    },
+    {
+     "q": "Were women over 50 studied?",
+     "a": "One study of community classes in England was 90.7% women aged 60 to 100; the reviews included women but did not report results for them separately.{6}"
+    }
+   ],
+   "updated": "Updated 13 December 2026",
+   "credentialsNote": "ASCA Level 1 (strength and conditioning) and ACE (anatomy and biomechanics). These are credentials held by the coach; neither is a medical or physiotherapy qualification. Neither body endorses this business or this article. The journals, authors and organisations cited on this page are cited only as sources and do not endorse OnlineFitnessWorldwide or this article.",
+   "labels": {
+    "home": "Home",
+    "blog": "Blog",
+    "why": "Why",
+    "how": "How",
+    "dose": "Dose",
+    "sources": "Sources",
+    "readIn": "Read this in",
+    "programs": "See the programs",
+    "whatsapp": "Ask on WhatsApp",
+    "whatsappText": "Hi Susmit, I read the article on sticking with exercise after 50 and want to book a consultation",
+    "skip": "Skip to content",
+    "crumb": "Sticking with exercise after 50"
+   },
+   "authorLine": "By Susmit Jalan, strength and conditioning coach at Online Fitness Worldwide."
+  },
+  "ar": {
+   "metaTitle": "الاستمرار في ممارسة الرياضة بعد الخمسين: الأدلة",
+   "metaDescription": "كم من كبار السن يواصلون برامج التمارين؟ معدلات الالتزام والعوامل المرتبطة بها من مراجعات منهجية ودراسة صفوف جماعية وإرشادات منظمة الصحة العالمية 2020.",
+   "h1": "الاستمرار في ممارسة الرياضة بعد الخمسين: ما تذكره الدراسات",
+   "dek": "معدلات الالتزام والعوامل المرتبطة بها في مراجعات منهجية لبرامج التمارين لكبار السن، ودراسة لصفوف تمارين مجتمعية كانت 9 من كل 10 مشاركين فيها من النساء، وما تنص عليه إرشادات منظمة الصحة العالمية لعام 2020.",
+   "intro": [
+    "الالتزام هو مدى استمرار الأشخاص في المشاركة في برنامج تمارين. تجمع هذه الصفحة مراجعات منهجية قاسته لدى كبار السن: معدلات إكمال البرامج والحضور في دراسات استباقية، والحضور في برامج جماعية ومنزلية للوقاية من السقوط، والمشاركة في 99 تجربة للوقاية من السقوط، ومراجعات للعوامل والتدخلات المرتبطة بالالتزام.{2}{3}{4}{5}{7}{8}",
+    "شملت معظم هذه المراجعات الرجال والنساء معًا ولم تعرض نتائج النساء منفصلة؛ وكانت نسبة النساء 90.7% في إحدى الدراسات المذكورة عن صفوف تمارين مجتمعية في إنجلترا. تُذكر الفئة المدروسة بجانب كل نتيجة. ويقتبس القسم الأخير إرشادات منظمة الصحة العالمية لعام 2020.{1}{6}"
+   ],
+   "sections": [
+    {
+     "heading": "كم مرة يواصل كبار السن التمارين",
+     "paras": [
+      "راجع Picorelli وزملاؤه (Journal of Physiotherapy، 2014) تسع دراسات استباقية كان هدفها الرئيسي تقييم الالتزام ببرامج التمارين لدى كبار السن. تراوحت نسبة المشاركين الذين أكملوا البرنامج بين 65 و86% (أربع دراسات)، ونسبة الجلسات المتاحة التي حُضرت بين 58 و77% (خمس دراسات)، وعدد جلسات التمارين المنزلية المكتملة بين 1.5 و3 أسبوعيًا (دراستان). وكانت معدلات الالتزام أعلى عمومًا في البرامج الخاضعة للإشراف.{2}",
+      "حلّل Nyman وVictor (Age and Ageing، 2012) المشاركة في 99 تجربة مجتمعية للوقاية من السقوط ضمن مراجعة كوكرين، لدى بالغين في سن 60 فأكثر. بلغ وسيط معدل التجنيد 70.7%، ووسيط الانسحاب عند 12 شهرًا بما في ذلك الوفيات 10.9%. وكان الالتزام 70% أو أكثر للمشي والتمارين في الصفوف، و52% للتمارين الموجهة فرديًا. وباستخدام المعدلات الوسيطة، قدّر الباحثان أنه بعد 12 شهرًا يُرجَّح أن نصف كبار السن المقيمين في المجتمع في المتوسط يلتزمون بتدخلات الوقاية من السقوط في التجارب السريرية.{3}"
+     ]
+    },
+    {
+     "heading": "البرامج المنزلية والجماعية للوقاية من السقوط",
+     "paras": [
+      "جمع Simek وMcPhate وHaines (Preventive Medicine، 2012) نتائج 23 تجربة عشوائية لبرامج تمارين منزلية للوقاية من السقوط لدى كبار السن. بلغت النسبة المجمّعة للمشاركين الملتزمين التزامًا كاملًا بالجرعة الموصوفة 21% (فاصل ثقة 95%: من 15 إلى 29%؛ المدى من 0 إلى 68%). وكان الالتزام الكامل أعلى في البرامج التي تضمنت تمارين التوازن أو المشي، ودعمًا متوسطًا بالزيارات المنزلية، وتنفيذًا بقيادة أخصائي علاج طبيعي، ولم تتضمن تمارين المرونة. ولم يرتبط الالتزام الكامل ولا الجزئي بمدى فعالية البرامج في الوقاية من السقوط.{4}",
+      "حلّل McPhate وSimek وHaines (Journal of Physiotherapy، 2013) نتائج 18 تجربة للتمارين الجماعية للوقاية من السقوط لدى بالغين في سن 60 فأكثر. بلغت النسبة المجمّعة للجلسات التي حُضرت 0.74 (فاصل ثقة 95%: من 0.67 إلى 0.80). وكان الحضور أقل في البرامج التي استمرت 20 أسبوعًا أو أكثر، أو تضمنت جلستين أو أقل أسبوعيًا، أو احتوت على مكوّن للمرونة. ولم توجد علاقة دالة بين الالتزام وفعالية الوقاية من السقوط.{5}"
+     ]
+    },
+    {
+     "heading": "العوامل المرتبطة بالالتزام",
+     "paras": [
+      "في مراجعة Picorelli، كانت العوامل الشخصية المرتبطة بالتزام أفضل هي: مستوى اجتماعي واقتصادي أعلى، والعيش وحيدًا، وعدد أقل من الحالات الصحية، وتقييم ذاتي أفضل للصحة، وتناول أدوية أقل، وقدرات بدنية أفضل، وقدرة معرفية أفضل، وأعراض اكتئاب أقل.{2}",
+      "تابع Hawley-Hague وزملاؤه (The Gerontologist، 2014) 193 مشاركًا تتراوح أعمارهم بين 60 و100 عام (المتوسط 76.1 عامًا؛ 90.7% نساء) في 26 صفًا مجتمعيًا للتمارين يقدّمها 16 مدربًا في إنجلترا. خلال 6 أشهر حضر المشاركون في المتوسط 14.76 صفًا، وانسحب 17 منهم (8.8%). وتنبأت ظروف السكن والتعليم والصحة النفسية وتماسك المجموعة والمواقف بالحضور عند 3 و6 أشهر؛ كما ارتبطت أعمار المدربين وجنسهم وخبرتهم وتدريبهم التحفيزي وشخصيتهم بالحضور. وكان من حضروا أقل من 6 أشهر عند بدء الدراسة أقل احتمالًا للاستمرار في الحضور عند 6 أشهر (نسبة الأرجحية 0.20).{6}",
+      "راجع Collado-Mateo وزملاؤه (International Journal of Environmental Research and Public Health، 2021) 55 مراجعة عن الالتزام لدى المصابين بأمراض مزمنة وكبار السن. حددت عشر مراجعات على الأقل أربعة عشر عاملًا، منها خصائص البرنامج والإشراف والدعم الاجتماعي والاستمتاع والاندماج في الحياة اليومية ومتابعة التقدم والكفاءة الذاتية وتحديد الأهداف. ووجدت ست وثلاثون من المراجعات الـ55 أن الحالة الصحية أو العادات السابقة عوامل مهمة في التنبؤ بالالتزام.{8}"
+     ]
+    },
+    {
+     "heading": "تدخلات اختُبرت لتحسين الالتزام",
+     "paras": [
+      "راجع Room وزملاؤه (BMJ Open، 2017) 11 تجربة عشوائية لتدخلات تهدف إلى تحسين الالتزام بالتمارين لدى فئات متوسط أعمارها 65 عامًا فأكثر؛ وكان خطر التحيز متوسطًا إلى مرتفع. أفادت أربع دراسات بنتيجة إيجابية في الالتزام، وكانت ثلاثة من هذه التدخلات ضمن فئة التغذية الراجعة والمتابعة. وخلص الباحثون إلى أن هذه التدخلات أظهرت نتائج إيجابية، رغم أن الأدلة الحالية غير كافية للتوصية باستخدامها.{7}"
+     ]
+    }
+   ],
+   "listHeading": "المقارنات وما وجدته المصادر المذكورة",
+   "items": [
+    {
+     "name": "إكمال البرامج والحضور في دراسات استباقية عن الالتزام، كبار السن (9 دراسات)",
+     "why": "الإكمال من 65 إلى 86%؛ الجلسات المحضورة من 58 إلى 77%؛ أعلى عمومًا في البرامج الخاضعة للإشراف.{2}"
+    },
+    {
+     "name": "المشاركة في تجارب مجتمعية للوقاية من السقوط، بالغون في سن 60 فأكثر (99 تجربة)",
+     "why": "الالتزام 70% أو أكثر للمشي والتمارين في الصفوف، و52% للتمارين الموجهة فرديًا؛ يُقدَّر أن النصف ملتزم عند 12 شهرًا.{3}"
+    },
+    {
+     "name": "برامج تمارين منزلية للوقاية من السقوط، كبار السن (23 تجربة)",
+     "why": "21% ملتزمون التزامًا كاملًا بالجرعة الموصوفة؛ لم يرتبط الالتزام بفعالية الوقاية من السقوط.{4}"
+    },
+    {
+     "name": "تمارين جماعية للوقاية من السقوط، بالغون في سن 60 فأكثر (18 تجربة)",
+     "why": "حضور 74% من الجلسات؛ أقل مع 20 أسبوعًا أو أكثر، أو جلستين أو أقل أسبوعيًا، أو مكوّن للمرونة.{5}"
+    },
+    {
+     "name": "صفوف تمارين مجتمعية في إنجلترا، 193 شخصًا بين 60 و100 عام (90.7% نساء)",
+     "why": "انسحب 8.8% خلال 6 أشهر؛ ارتبطت عوامل المشاركين والمدربين معًا بالحضور.{6}"
+    },
+    {
+     "name": "تدخلات لتحسين الالتزام، متوسط العمر 65 فأكثر (11 تجربة)",
+     "why": "أفادت 4 بنتيجة إيجابية، 3 منها للتغذية الراجعة والمتابعة؛ خطر تحيز متوسط إلى مرتفع.{7}"
+    }
+   ],
+   "enoughHeading": "من شملتهم الدراسات وحدودها",
+   "enough": [
+    "دراسة Hawley-Hague وحدها أفادت بأن معظم المشاركين من النساء؛ ولا تعرض المراجعات الالتزام لدى النساء في سن 50 أو 60 فأكثر بشكل منفصل، واقتصر عدد منها على برامج الوقاية من السقوط أو شمل مصابين بأمراض مزمنة.{3}{4}{5}{6}{8}",
+    "عرّفت الدراسات الالتزام وقاسته بطرق مختلفة (إكمال البرنامج، والجلسات المحضورة، والجلسات المنزلية أسبوعيًا، والجرعة الكاملة أو الجزئية)، لذا لا يمكن مقارنة المعدلات مباشرة.{2}{4} وتأتي نتائج كثيرة من تجارب سريرية؛ ويشير تقدير Nyman وVictor إلى المشاركين في التجارب، وقيّم Room وزملاؤه خطر التحيز بأنه متوسط إلى مرتفع.{3}{7}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "ما تنص عليه إرشادات منظمة الصحة العالمية لعام 2020",
+     "paras": [
+      "تنص إرشادات منظمة الصحة العالمية لعام 2020 لكبار السن على أنه ينبغي لهم، ضمن نشاطهم البدني الأسبوعي، ممارسة نشاط بدني متنوع متعدد المكونات يركز على التوازن الوظيفي وتمارين القوة بشدة متوسطة أو أعلى، في 3 أيام أو أكثر أسبوعيًا، لتعزيز القدرة الوظيفية والوقاية من السقوط.{1}",
+      "وتنص أيضًا على أن ممارسة بعض النشاط البدني أفضل من عدم ممارسة أي نشاط لجميع الفئات، وأنه ينبغي للأفراد البدء بكميات صغيرة من النشاط البدني وزيادة تكراره وشدته ومدته تدريجيًا بمرور الوقت.{1}"
+     ]
+    }
+   ],
+   "safety": [
+    "تنص إرشادات منظمة الصحة العالمية لعام 2020 على أن التصريح الطبي قبل التمارين غير ضروري عمومًا للأفراد الذين ليست لديهم موانع قبل البدء بنشاط بدني خفيف أو متوسط الشدة لا يتجاوز متطلبات المشي السريع أو الحياة اليومية. وتنص أيضًا على أن من تظهر عليهم أعراض جديدة عند زيادة مستويات نشاطهم ينبغي أن يستشيروا مقدّم رعاية صحية.{1}"
+   ],
+   "faq": [
+    {
+     "q": "كم من كبار السن يواصلون برنامج التمارين؟",
+     "a": "في إحدى المراجعات، أكمل 65 إلى 86% البرامج وحُضرت 58 إلى 77% من الجلسات؛ وفي 99 تجربة للوقاية من السقوط، يُقدَّر أن نصف المشاركين كانوا ملتزمين عند 12 شهرًا.{2}{3}"
+    },
+    {
+     "q": "هل يختلف الالتزام بين البرامج المنزلية والجماعية؟",
+     "a": "في تجارب الوقاية من السقوط، التزم 21% من المشاركين التزامًا كاملًا بالبرامج المنزلية، وحُضرت 74% من جلسات البرامج الجماعية؛ وقاست المراجعتان الالتزام بطريقتين مختلفتين.{4}{5}"
+    },
+    {
+     "q": "هل دُرست النساء فوق الخمسين؟",
+     "a": "كانت نسبة النساء 90.7% في دراسة لصفوف مجتمعية في إنجلترا، بأعمار بين 60 و100 عام؛ وشملت المراجعات نساء لكنها لم تعرض نتائجهن منفصلة.{6}"
+    }
+   ],
+   "updated": "حدّث في 13 ديسمبر 2026",
+   "credentialsNote": "ASCA Level 1 (القوة واللياقة البدنية) وACE (التشريح والميكانيكا الحيوية). هذه شهادات يحملها المدرب، وليست أيٌّ منهما مؤهلًا طبيًا أو في العلاج الطبيعي. ولا تؤيد أيٌّ من الجهتين هذا النشاط أو هذا المقال. وتُذكر المجلات والمؤلفون والمنظمات المذكورة في هذه الصفحة بوصفها مصادر فقط، ولا تؤيد OnlineFitnessWorldwide أو هذا المقال.",
+   "labels": {
+    "home": "الرئيسية",
+    "blog": "المدونة",
+    "why": "لماذا",
+    "how": "كيف",
+    "dose": "الجرعة",
+    "sources": "المصادر",
+    "readIn": "اقرأ بلغة أخرى",
+    "programs": "اطّلع على البرامج",
+    "whatsapp": "اسأل عبر واتساب",
+    "whatsappText": "مرحبًا Susmit، قرأت المقال عن الاستمرار في ممارسة الرياضة بعد الخمسين وأرغب في حجز استشارة",
+    "skip": "انتقل إلى المحتوى",
+    "crumb": "الاستمرار في ممارسة الرياضة بعد الخمسين"
+   },
+   "authorLine": "بقلم سوسميت جالان، مدرب القوة واللياقة البدنية في Online Fitness Worldwide."
+  },
+  "hi": {
+   "metaTitle": "50 के बाद व्यायाम जारी रखना: प्रमाण",
+   "metaDescription": "कितने वृद्ध वयस्क व्यायाम कार्यक्रम जारी रखते हैं? सिस्टमैटिक रिव्यू और एक क्लास अध्ययन से पालन दरें और जुड़े कारक, साथ में WHO 2020। स्रोत सहित।",
+   "h1": "50 के बाद व्यायाम जारी रखना: अध्ययन क्या बताते हैं",
+   "dek": "वृद्ध वयस्कों के व्यायाम कार्यक्रमों के सिस्टमैटिक रिव्यू में पालन (adherence) की दरें और उनसे जुड़े कारक, सामुदायिक कक्षाओं का एक अध्ययन जिसमें 10 में से 9 प्रतिभागी महिलाएँ थीं, और WHO 2020 दिशानिर्देश क्या कहते हैं।",
+   "intro": [
+    "पालन (adherence) का अर्थ है कि लोग किसी व्यायाम कार्यक्रम में किस हद तक भाग लेते रहते हैं। यह पेज उन सिस्टमैटिक रिव्यू को एक साथ रखता है जिन्होंने वृद्ध वयस्कों में इसे मापा: प्रॉस्पेक्टिव अध्ययनों में कार्यक्रम पूरा करने और उपस्थिति की दरें, गिरने से बचाव के समूह और घरेलू कार्यक्रमों में उपस्थिति, गिरने से बचाव के 99 ट्रायल में भागीदारी, और पालन से जुड़े कारकों व हस्तक्षेपों के रिव्यू।{2}{3}{4}{5}{7}{8}",
+    "इनमें से अधिकांश रिव्यू में पुरुष और महिलाएँ साथ थे और महिलाओं के परिणाम अलग से नहीं बताए गए; इंग्लैंड की सामुदायिक व्यायाम कक्षाओं के एक उद्धृत अध्ययन में 90.7% महिलाएँ थीं। हर परिणाम के साथ अध्ययन किया गया समूह दिया गया है। अंतिम खंड WHO 2020 दिशानिर्देशों को उद्धृत करता है।{1}{6}"
+   ],
+   "sections": [
+    {
+     "heading": "वृद्ध वयस्क कितनी बार जारी रखते हैं",
+     "paras": [
+      "Picorelli और सहयोगियों (Journal of Physiotherapy, 2014) ने ऐसे नौ प्रॉस्पेक्टिव अध्ययनों की समीक्षा की जिनका मुख्य उद्देश्य वृद्ध लोगों में व्यायाम कार्यक्रमों के पालन का आकलन था। कार्यक्रम पूरा करने वाले प्रतिभागियों का अनुपात 65 से 86% (चार अध्ययन), उपलब्ध सत्रों में उपस्थिति 58 से 77% (पाँच अध्ययन), और पूरे किए गए घरेलू व्यायाम सत्र प्रति सप्ताह 1.5 से 3 (दो अध्ययन) रहे। पर्यवेक्षित कार्यक्रमों में पालन दरें सामान्यतः अधिक थीं।{2}",
+      "Nyman और Victor (Age and Ageing, 2012) ने एक Cochrane रिव्यू के 99 सामुदायिक गिरने-से-बचाव ट्रायल में 60 वर्ष और उससे अधिक आयु के वयस्कों की भागीदारी का विश्लेषण किया। भर्ती की माध्यिका दर 70.7% और 12 महीने पर, मृत्यु सहित, छोड़ने की माध्यिका दर 10.9% थी। पैदल चलने और कक्षा-आधारित व्यायाम के लिए पालन 70% या अधिक, और व्यक्तिगत रूप से लक्षित व्यायाम के लिए 52% था। माध्यिका दरों के आधार पर लेखकों का अनुमान था कि 12 महीने पर, औसतन समुदाय में रहने वाले आधे वृद्ध लोग क्लिनिकल ट्रायल में गिरने-से-बचाव हस्तक्षेपों का पालन कर रहे होंगे।{3}"
+     ]
+    },
+    {
+     "heading": "गिरने से बचाव के घरेलू और समूह कार्यक्रम",
+     "paras": [
+      "Simek, McPhate और Haines (Preventive Medicine, 2012) ने वृद्ध वयस्कों में गिरने से बचाव के घरेलू व्यायाम कार्यक्रमों के 23 रैंडमाइज़्ड ट्रायल को मिलाया। निर्धारित खुराक का पूरा पालन करने वाले प्रतिभागियों का संयुक्त अनुपात 21% था (95% कॉन्फ़िडेंस इंटरवल 15 से 29%; रेंज 0 से 68%)। पूरा पालन उन कार्यक्रमों में अधिक था जिनमें संतुलन या पैदल चलने के व्यायाम, मध्यम घरेलू विज़िट सहायता, फ़िज़ियोथेरेपिस्ट के नेतृत्व में संचालन था और लचीलेपन का प्रशिक्षण नहीं था। न पूरा और न आंशिक पालन, कार्यक्रमों की गिरने से बचाव की प्रभावशीलता से जुड़ा पाया गया।{4}",
+      "McPhate, Simek और Haines (Journal of Physiotherapy, 2013) ने 60 वर्ष और उससे अधिक आयु के वयस्कों में गिरने से बचाव के समूह व्यायाम के 18 ट्रायल का विश्लेषण किया। उपस्थित सत्रों का संयुक्त अनुपात 0.74 था (95% कॉन्फ़िडेंस इंटरवल 0.67 से 0.80)। 20 सप्ताह या उससे लंबे, सप्ताह में दो या कम सत्र वाले, या लचीलेपन के घटक वाले कार्यक्रमों में उपस्थिति कम थी। पालन और गिरने से बचाव की प्रभावशीलता के बीच कोई सार्थक संबंध नहीं मिला।{5}"
+     ]
+    },
+    {
+     "heading": "पालन से जुड़े कारक",
+     "paras": [
+      "Picorelli रिव्यू में बेहतर पालन से जुड़े व्यक्तिगत कारक थे: उच्च सामाजिक-आर्थिक स्थिति, अकेले रहना, कम स्वास्थ्य समस्याएँ, बेहतर स्व-आकलित स्वास्थ्य, कम दवाएँ लेना, बेहतर शारीरिक क्षमता, बेहतर संज्ञानात्मक क्षमता और कम अवसाद के लक्षण।{2}",
+      "Hawley-Hague और सहयोगियों (The Gerontologist, 2014) ने इंग्लैंड में 16 प्रशिक्षकों द्वारा चलाई जाने वाली 26 सामुदायिक व्यायाम कक्षाओं में 60 से 100 वर्ष के 193 प्रतिभागियों (औसत आयु 76.1 वर्ष; 90.7% महिलाएँ) का अनुसरण किया। 6 महीनों में प्रतिभागियों ने औसतन 14.76 कक्षाओं में भाग लिया और 17 (8.8%) ने छोड़ दिया। आवास, शिक्षा, मानसिक कल्याण, समूह एकजुटता और दृष्टिकोण ने 3 और 6 महीने पर उपस्थिति का पूर्वानुमान दिया; प्रशिक्षकों की आयु, लिंग, अनुभव, प्रेरक प्रशिक्षण और व्यक्तित्व भी उपस्थिति से जुड़े थे। जो प्रतिभागी शुरुआत में 6 महीने से कम समय से आ रहे थे, उनके 6 महीने पर भी आते रहने की संभावना कम थी (ऑड्स रेशियो 0.20)।{6}",
+      "Collado-Mateo और सहयोगियों (International Journal of Environmental Research and Public Health, 2021) ने दीर्घकालिक रोगों वाले लोगों और वृद्ध वयस्कों में पालन पर 55 रिव्यू की समीक्षा की। कम से कम दस रिव्यू ने चौदह कारकों की पहचान की, जिनमें कार्यक्रम की विशेषताएँ, पर्यवेक्षण, सामाजिक समर्थन, आनंद, दैनिक जीवन में समावेश, प्रगति की निगरानी, स्व-प्रभावकारिता और लक्ष्य निर्धारण शामिल हैं। 55 में से 36 रिव्यू ने स्वास्थ्य स्थिति या पिछली आदतों को पालन के पूर्वानुमान के लिए प्रासंगिक पाया।{8}"
+     ]
+    },
+    {
+     "heading": "पालन सुधारने के लिए परखे गए हस्तक्षेप",
+     "paras": [
+      "Room और सहयोगियों (BMJ Open, 2017) ने 65 वर्ष या उससे अधिक औसत आयु वाली आबादी में व्यायाम पालन सुधारने के हस्तक्षेपों के 11 रैंडमाइज़्ड ट्रायल की समीक्षा की; पक्षपात का जोखिम मध्यम से उच्च था। चार अध्ययनों ने पालन में सकारात्मक परिणाम बताया, और इनमें से तीन हस्तक्षेप फ़ीडबैक और निगरानी श्रेणी के थे। लेखकों का निष्कर्ष था कि इन हस्तक्षेपों ने सकारात्मक परिणाम दिखाए, हालाँकि वर्तमान में इनके उपयोग की सिफ़ारिश के लिए प्रमाण अपर्याप्त हैं।{7}"
+     ]
+    }
+   ],
+   "listHeading": "तुलनाएँ और उद्धृत स्रोतों के निष्कर्ष",
+   "items": [
+    {
+     "name": "प्रॉस्पेक्टिव पालन अध्ययनों में कार्यक्रम पूरा करना और उपस्थिति, वृद्ध लोग (9 अध्ययन)",
+     "why": "पूरा करना 65 से 86%; उपस्थित सत्र 58 से 77%; पर्यवेक्षित कार्यक्रमों में सामान्यतः अधिक।{2}"
+    },
+    {
+     "name": "सामुदायिक गिरने-से-बचाव ट्रायल में भागीदारी, 60+ वयस्क (99 ट्रायल)",
+     "why": "पैदल चलने और कक्षा-आधारित व्यायाम में पालन 70% या अधिक, व्यक्तिगत लक्षित व्यायाम में 52%; 12 महीने पर अनुमानित आधे पालन कर रहे थे।{3}"
+    },
+    {
+     "name": "गिरने से बचाव के घरेलू व्यायाम कार्यक्रम, वृद्ध वयस्क (23 ट्रायल)",
+     "why": "21% ने निर्धारित खुराक का पूरा पालन किया; पालन गिरने से बचाव की प्रभावशीलता से जुड़ा नहीं था।{4}"
+    },
+    {
+     "name": "गिरने से बचाव के लिए समूह व्यायाम, 60+ वयस्क (18 ट्रायल)",
+     "why": "74% सत्रों में उपस्थिति; 20+ सप्ताह, सप्ताह में दो या कम सत्र, या लचीलेपन के घटक के साथ कम।{5}"
+    },
+    {
+     "name": "इंग्लैंड में सामुदायिक व्यायाम कक्षाएँ, 60 से 100 वर्ष के 193 लोग (90.7% महिलाएँ)",
+     "why": "6 महीनों में 8.8% ने छोड़ा; प्रतिभागी और प्रशिक्षक दोनों के कारक उपस्थिति से जुड़े।{6}"
+    },
+    {
+     "name": "पालन सुधारने के हस्तक्षेप, औसत आयु 65+ (11 ट्रायल)",
+     "why": "4 ने सकारात्मक परिणाम बताया, इनमें 3 फ़ीडबैक और निगरानी के; पक्षपात का जोखिम मध्यम से उच्च।{7}"
+    }
+   ],
+   "enoughHeading": "किसका अध्ययन हुआ और सीमाएँ",
+   "enough": [
+    "केवल Hawley-Hague अध्ययन ने बताया कि अधिकांश प्रतिभागी महिलाएँ थीं; रिव्यू 50 या 60 वर्ष और उससे अधिक की महिलाओं का पालन अलग से नहीं बताते, और कई केवल गिरने-से-बचाव कार्यक्रमों तक सीमित थे या उनमें दीर्घकालिक रोगों वाले लोग शामिल थे।{3}{4}{5}{6}{8}",
+    "अध्ययनों ने पालन को अलग-अलग तरीकों से परिभाषित और मापा (कार्यक्रम पूरा करना, उपस्थित सत्र, प्रति सप्ताह घरेलू सत्र, पूरी या आंशिक खुराक), इसलिए दरों की सीधी तुलना नहीं की जा सकती।{2}{4} कई परिणाम क्लिनिकल ट्रायल से हैं; Nyman और Victor का अनुमान ट्रायल प्रतिभागियों के बारे में है, और Room और सहयोगियों ने पक्षपात का जोखिम मध्यम से उच्च आँका।{3}{7}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "WHO 2020 दिशानिर्देश क्या कहते हैं",
+     "paras": [
+      "WHO 2020 दिशानिर्देश वृद्ध वयस्कों के लिए कहते हैं कि अपनी साप्ताहिक शारीरिक गतिविधि के हिस्से के रूप में उन्हें विविध बहु-घटक शारीरिक गतिविधि करनी चाहिए जिसमें कार्यात्मक संतुलन और मध्यम या अधिक तीव्रता के स्ट्रेंथ प्रशिक्षण पर ज़ोर हो, सप्ताह में 3 या अधिक दिन, ताकि कार्यात्मक क्षमता बढ़े और गिरने से बचाव हो।{1}",
+      "वे यह भी कहते हैं कि सभी आबादियों के लिए कुछ शारीरिक गतिविधि करना कुछ न करने से बेहतर है, और व्यक्तियों को थोड़ी मात्रा में शारीरिक गतिविधि से शुरू करके समय के साथ उसकी आवृत्ति, तीव्रता और अवधि धीरे-धीरे बढ़ानी चाहिए।{1}"
+     ]
+    }
+   ],
+   "safety": [
+    "WHO 2020 दिशानिर्देश कहते हैं कि बिना किसी प्रतिकूल स्थिति (contraindication) वाले व्यक्तियों के लिए, तेज़ चलने या रोज़मर्रा के जीवन की माँगों से अधिक न होने वाली हल्की या मध्यम तीव्रता की शारीरिक गतिविधि शुरू करने से पहले व्यायाम-पूर्व चिकित्सा अनुमति आमतौर पर आवश्यक नहीं है। वे यह भी कहते हैं कि जिन लोगों में गतिविधि बढ़ाने पर नए लक्षण उभरें, उन्हें किसी स्वास्थ्य सेवा प्रदाता से परामर्श करना चाहिए।{1}"
+   ],
+   "faq": [
+    {
+     "q": "कितने वृद्ध वयस्क व्यायाम कार्यक्रम जारी रखते हैं?",
+     "a": "एक रिव्यू में 65 से 86% ने कार्यक्रम पूरे किए और 58 से 77% सत्रों में उपस्थिति रही; गिरने से बचाव के 99 ट्रायल में अनुमानतः आधे प्रतिभागी 12 महीने पर पालन कर रहे थे।{2}{3}"
+    },
+    {
+     "q": "क्या घरेलू और समूह कार्यक्रमों में पालन अलग होता है?",
+     "a": "गिरने से बचाव के ट्रायल में 21% प्रतिभागियों ने घरेलू कार्यक्रमों का पूरा पालन किया, और समूह कार्यक्रमों में 74% सत्रों में उपस्थिति रही; दोनों रिव्यू ने पालन को अलग तरीके से मापा।{4}{5}"
+    },
+    {
+     "q": "क्या 50 से अधिक उम्र की महिलाओं का अध्ययन हुआ?",
+     "a": "इंग्लैंड की सामुदायिक कक्षाओं के एक अध्ययन में 60 से 100 वर्ष के प्रतिभागियों में 90.7% महिलाएँ थीं; रिव्यू में महिलाएँ शामिल थीं पर उनके परिणाम अलग से नहीं बताए गए।{6}"
+    }
+   ],
+   "updated": "अपडेट 13 दिसंबर 2026",
+   "credentialsNote": "ASCA Level 1 (स्ट्रेंथ और कंडीशनिंग) और ACE (एनाटॉमी और बायोमैकेनिक्स)। ये कोच के पास मौजूद प्रमाणपत्र हैं; इनमें से कोई भी चिकित्सा या फ़िज़ियोथेरेपी योग्यता नहीं है। इनमें से कोई भी संस्था इस व्यवसाय या इस लेख का समर्थन नहीं करती। इस पृष्ठ पर उद्धृत पत्रिकाएँ, लेखक और संगठन केवल स्रोत के रूप में उद्धृत हैं और OnlineFitnessWorldwide या इस लेख का समर्थन नहीं करते।",
+   "labels": {
+    "home": "होम",
+    "blog": "ब्लॉग",
+    "why": "क्यों",
+    "how": "कैसे",
+    "dose": "डोज़",
+    "sources": "स्रोत",
+    "readIn": "इसे इस भाषा में पढ़ें",
+    "programs": "प्रोग्राम देखें",
+    "whatsapp": "WhatsApp पर पूछें",
+    "whatsappText": "नमस्ते Susmit, मैंने 50 के बाद व्यायाम जारी रखने वाला लेख पढ़ा और परामर्श बुक करना चाहता/चाहती हूँ",
+    "skip": "सामग्री पर जाएँ",
+    "crumb": "50 के बाद व्यायाम जारी रखना"
+   },
+   "authorLine": "लेखक: सुस्मित जालान, Online Fitness Worldwide में स्ट्रेंथ और कंडीशनिंग कोच।"
+  },
+  "es": {
+   "metaTitle": "Mantener el ejercicio después de los 50: la evidencia",
+   "metaDescription": "¿Cuántos adultos mayores siguen un programa de ejercicio? Tasas de adherencia y factores asociados según revisiones sistemáticas y la OMS 2020. Con fuentes.",
+   "h1": "Mantener el ejercicio después de los 50: lo que informan los estudios",
+   "dek": "Tasas de adherencia y factores asociados en revisiones sistemáticas de programas de ejercicio para adultos mayores, un estudio de clases comunitarias donde 9 de cada 10 participantes eran mujeres y lo que establecen las directrices de la OMS de 2020.",
+   "intro": [
+    "La adherencia es el grado en que las personas siguen participando en un programa de ejercicio. Esta página reúne revisiones sistemáticas que la midieron en adultos mayores: tasas de finalización y asistencia en estudios prospectivos, asistencia a programas grupales y domiciliarios de prevención de caídas, participación en 99 ensayos de prevención de caídas y revisiones de los factores e intervenciones asociados con la adherencia.{2}{3}{4}{5}{7}{8}",
+    "La mayoría de estas revisiones incluyeron hombres y mujeres juntos y no informaron resultados por separado para las mujeres; un estudio citado de clases comunitarias de ejercicio en Inglaterra tenía un 90,7% de mujeres. Junto a cada resultado se indica el grupo estudiado. La última sección cita las directrices de la OMS de 2020.{1}{6}"
+   ],
+   "sections": [
+    {
+     "heading": "Con qué frecuencia los adultos mayores continúan",
+     "paras": [
+      "Picorelli y colaboradores (Journal of Physiotherapy, 2014) revisaron nueve estudios prospectivos cuyo objetivo principal era evaluar la adherencia a programas de ejercicio en personas mayores. La proporción de participantes que completaron un programa osciló entre el 65 y el 86% (cuatro estudios), la proporción de sesiones disponibles a las que asistieron entre el 58 y el 77% (cinco estudios) y las sesiones de ejercicio en casa completadas entre 1,5 y 3 por semana (dos estudios). Las tasas de adherencia fueron en general más altas en los programas supervisados.{2}",
+      "Nyman y Victor (Age and Ageing, 2012) analizaron la participación en los 99 ensayos comunitarios de prevención de caídas de una revisión Cochrane, en adultos de 60 años o más. La mediana de la tasa de reclutamiento fue del 70,7% y la mediana del abandono a los 12 meses, incluidas las muertes, del 10,9%. La adherencia fue del 70% o más para caminar y para el ejercicio en clases, y del 52% para el ejercicio individualizado. Con las tasas medianas, los autores estimaron que, a los 12 meses, en promedio la mitad de las personas mayores que viven en la comunidad probablemente se adhieren a las intervenciones de prevención de caídas en los ensayos clínicos.{3}"
+     ]
+    },
+    {
+     "heading": "Programas domiciliarios y grupales para prevenir caídas",
+     "paras": [
+      "Simek, McPhate y Haines (Preventive Medicine, 2012) agruparon 23 ensayos aleatorizados de programas de ejercicio en casa para prevenir caídas en adultos mayores. La proporción combinada de participantes con adherencia completa a la dosis prescrita fue del 21% (intervalo de confianza del 95%: 15 a 29%; rango 0 a 68%). La adherencia completa fue mayor en los programas con ejercicios de equilibrio o caminata, apoyo moderado con visitas domiciliarias, dirección por fisioterapeutas y sin entrenamiento de flexibilidad. Ni la adherencia completa ni la parcial se asociaron con la eficacia de los programas para prevenir caídas.{4}",
+      "McPhate, Simek y Haines (Journal of Physiotherapy, 2013) analizaron 18 ensayos de ejercicio grupal para prevenir caídas en adultos de 60 años o más. La proporción combinada de sesiones a las que se asistió fue de 0,74 (intervalo de confianza del 95%: 0,67 a 0,80). La asistencia fue menor en programas de 20 semanas o más, con dos sesiones o menos por semana o con un componente de flexibilidad. No se encontró una relación significativa entre la adherencia y la eficacia en la prevención de caídas.{5}"
+     ]
+    },
+    {
+     "heading": "Factores asociados con la adherencia",
+     "paras": [
+      "En la revisión de Picorelli, los factores personales asociados con una mejor adherencia fueron un nivel socioeconómico más alto, vivir solo, menos enfermedades, mejor salud autopercibida, tomar menos medicamentos, mejores capacidades físicas, mejor capacidad cognitiva y menos síntomas depresivos.{2}",
+      "Hawley-Hague y colaboradores (The Gerontologist, 2014) siguieron a 193 participantes de 60 a 100 años (media de 76,1 años; 90,7% mujeres) en 26 clases comunitarias de ejercicio impartidas por 16 instructores en Inglaterra. En 6 meses los participantes asistieron a una media de 14,76 clases y 17 (8,8%) abandonaron. La vivienda, la educación, el bienestar mental, la cohesión del grupo y las actitudes predijeron la asistencia a los 3 y 6 meses; la edad, el género, la experiencia, la formación motivacional y la personalidad de los instructores también se asociaron con la asistencia. Quienes llevaban menos de 6 meses asistiendo al inicio tenían menos probabilidades de seguir asistiendo a los 6 meses (odds ratio 0,20).{6}",
+      "Collado-Mateo y colaboradores (International Journal of Environmental Research and Public Health, 2021) revisaron 55 revisiones sobre la adherencia en personas con enfermedades crónicas y adultos mayores. Al menos diez revisiones identificaron catorce factores, entre ellos las características del programa, la supervisión, el apoyo social, el disfrute, la integración en la vida diaria, el seguimiento del progreso, la autoeficacia y el establecimiento de objetivos. Treinta y seis de las 55 revisiones consideraron relevantes el estado de salud o los hábitos previos para predecir la adherencia.{8}"
+     ]
+    },
+    {
+     "heading": "Intervenciones probadas para mejorar la adherencia",
+     "paras": [
+      "Room y colaboradores (BMJ Open, 2017) revisaron 11 ensayos aleatorizados de intervenciones para mejorar la adherencia al ejercicio en poblaciones con una edad media de 65 años o más; el riesgo de sesgo fue de moderado a alto. Cuatro estudios informaron un resultado positivo en la adherencia, y tres de esas intervenciones pertenecían a la categoría de retroalimentación y seguimiento. Los autores concluyeron que estas intervenciones mostraron resultados positivos, aunque la evidencia es actualmente insuficiente para recomendar su uso.{7}"
+     ]
+    }
+   ],
+   "listHeading": "Comparaciones y lo que encontraron las fuentes citadas",
+   "items": [
+    {
+     "name": "Finalización y asistencia en estudios prospectivos de adherencia, personas mayores (9 estudios)",
+     "why": "Finalización del 65 al 86%; sesiones asistidas del 58 al 77%; en general más altas en programas supervisados.{2}"
+    },
+    {
+     "name": "Participación en ensayos comunitarios de prevención de caídas, adultos de 60+ (99 ensayos)",
+     "why": "Adherencia del 70% o más para caminar y ejercicio en clases, 52% para ejercicio individualizado; se estima que la mitad se adhiere a los 12 meses.{3}"
+    },
+    {
+     "name": "Programas de ejercicio en casa para prevenir caídas, adultos mayores (23 ensayos)",
+     "why": "21% con adherencia completa a la dosis prescrita; la adherencia no se asoció con la eficacia en la prevención de caídas.{4}"
+    },
+    {
+     "name": "Ejercicio grupal para prevenir caídas, adultos de 60+ (18 ensayos)",
+     "why": "74% de sesiones asistidas; menor con 20 semanas o más, dos sesiones o menos por semana o un componente de flexibilidad.{5}"
+    },
+    {
+     "name": "Clases comunitarias de ejercicio en Inglaterra, 193 personas de 60 a 100 años (90,7% mujeres)",
+     "why": "8,8% abandonó en 6 meses; factores de los participantes y de los instructores se asociaron con la asistencia.{6}"
+    },
+    {
+     "name": "Intervenciones para mejorar la adherencia, edad media 65+ (11 ensayos)",
+     "why": "4 informaron un resultado positivo, 3 de ellas de retroalimentación y seguimiento; riesgo de sesgo de moderado a alto.{7}"
+    }
+   ],
+   "enoughHeading": "A quién se estudió y los límites",
+   "enough": [
+    "Solo el estudio de Hawley-Hague informó que la mayoría de los participantes eran mujeres; las revisiones no informan la adherencia de las mujeres de 50 o 60 años o más por separado, y varias se limitaron a programas de prevención de caídas o incluyeron personas con enfermedades crónicas.{3}{4}{5}{6}{8}",
+    "Los estudios definieron y midieron la adherencia de distintas maneras (finalización, sesiones asistidas, sesiones en casa por semana, dosis completa o parcial), por lo que las tasas no son directamente comparables.{2}{4} Muchos resultados proceden de ensayos clínicos; la estimación de Nyman y Victor se refiere a participantes de ensayos, y Room y colaboradores calificaron el riesgo de sesgo de moderado a alto.{3}{7}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "Lo que establecen las directrices de la OMS de 2020",
+     "paras": [
+      "Las directrices de la OMS de 2020 establecen para las personas mayores que, como parte de su actividad física semanal, deberían realizar actividades físicas multicomponente variadas que den prioridad al equilibrio funcional y a un entrenamiento de fuerza de intensidad moderada o mayor, 3 o más días a la semana, para mejorar su capacidad funcional y prevenir caídas.{1}",
+      "También establecen que, para todas las poblaciones, hacer algo de actividad física es mejor que no hacer nada, y que las personas deberían empezar con pequeñas cantidades de actividad física e ir aumentando gradualmente su frecuencia, intensidad y duración.{1}"
+     ]
+    }
+   ],
+   "safety": [
+    "Las directrices de la OMS de 2020 establecen que la autorización médica previa al ejercicio generalmente no es necesaria para personas sin contraindicaciones antes de comenzar actividad física de intensidad ligera o moderada que no supere las exigencias de caminar a paso ligero o de la vida diaria. También establecen que quienes presenten síntomas nuevos al aumentar su nivel de actividad deberían consultar a un profesional de la salud.{1}"
+   ],
+   "faq": [
+    {
+     "q": "¿Cuántos adultos mayores mantienen un programa de ejercicio?",
+     "a": "En una revisión, entre el 65 y el 86% completó los programas y se asistió al 58 a 77% de las sesiones; en 99 ensayos de prevención de caídas, se estima que la mitad de los participantes se adhería a los 12 meses.{2}{3}"
+    },
+    {
+     "q": "¿Es diferente la adherencia en programas en casa y en grupo?",
+     "a": "En ensayos de prevención de caídas, el 21% de los participantes tuvo adherencia completa a los programas en casa y se asistió al 74% de las sesiones de los programas grupales; las dos revisiones midieron la adherencia de forma distinta.{4}{5}"
+    },
+    {
+     "q": "¿Se estudió a mujeres de más de 50 años?",
+     "a": "Un estudio de clases comunitarias en Inglaterra tenía un 90,7% de mujeres de 60 a 100 años; las revisiones incluyeron mujeres, pero no informaron sus resultados por separado.{6}"
+    }
+   ],
+   "updated": "Actualizado el 13 de diciembre de 2026",
+   "credentialsNote": "ASCA Level 1 (fuerza y acondicionamiento) y ACE (anatomía y biomecánica). Son credenciales del entrenador; ninguna es una titulación médica ni de fisioterapia. Ninguno de los dos organismos respalda este negocio ni este artículo. Las revistas, los autores y las organizaciones citados en esta página se citan solo como fuentes y no respaldan a OnlineFitnessWorldwide ni este artículo.",
+   "labels": {
+    "home": "Inicio",
+    "blog": "Blog",
+    "why": "Por qué",
+    "how": "Cómo",
+    "dose": "Dosis",
+    "sources": "Fuentes",
+    "readIn": "Leer en",
+    "programs": "Ver los programas",
+    "whatsapp": "Pregunta por WhatsApp",
+    "whatsappText": "Hola Susmit, leí el artículo sobre mantener el ejercicio después de los 50 y quiero reservar una consulta",
+    "skip": "Saltar al contenido",
+    "crumb": "Mantener el ejercicio después de los 50"
+   },
+   "authorLine": "Por Susmit Jalan, entrenador de fuerza y acondicionamiento en Online Fitness Worldwide."
+  },
+  "zh": {
+   "metaTitle": "50岁后坚持锻炼：证据",
+   "metaDescription": "有多少老年人能坚持运动计划？系统综述和一项社区课程研究报告的依从率及相关因素，以及世卫组织2020年指南。附来源。",
+   "h1": "50岁后坚持锻炼：研究报告了什么",
+   "dek": "老年人运动计划系统综述中的依从率及其相关因素，一项十分之九参与者为女性的社区课程研究，以及世卫组织2020年指南的表述。",
+   "intro": [
+    "依从性是指人们持续参与运动计划的程度。本页汇集了在老年人中测量依从性的系统综述：前瞻性研究中的完成率和出勤率、团体和居家防跌倒计划的出勤情况、99项防跌倒试验的参与情况，以及关于依从性相关因素和干预措施的综述。{2}{3}{4}{5}{7}{8}",
+    "这些综述大多同时纳入男性和女性，没有单独报告女性的结果；所引的一项英格兰社区运动课程研究中女性占90.7%。每项结果旁注明了研究对象。最后一节引用世卫组织2020年指南。{1}{6}"
+   ],
+   "sections": [
+    {
+     "heading": "老年人坚持下去的比例",
+     "paras": [
+      "Picorelli等人（Journal of Physiotherapy，2014年）综述了九项以评估老年人运动计划依从性为主要目的的前瞻性研究。完成计划的参与者比例为65%至86%（四项研究），可参加课次的出勤比例为58%至77%（五项研究），完成的居家锻炼次数为每周1.5至3次（两项研究）。有监督的计划依从率总体较高。{2}",
+      "Nyman和Victor（Age and Ageing，2012年）分析了一项Cochrane综述所含99项社区防跌倒试验中60岁及以上成年人的参与情况。招募率中位数为70.7%，12个月时的流失率中位数（含死亡）为10.9%。步行和课堂式运动的依从率为70%或更高，个体化针对性运动为52%。根据中位数比率，作者估计12个月时，在临床试验中平均约有一半社区居住老年人可能仍在坚持防跌倒干预。{3}"
+     ]
+    },
+    {
+     "heading": "防跌倒的居家计划与团体计划",
+     "paras": [
+      "Simek、McPhate和Haines（Preventive Medicine，2012年）汇总了23项针对老年人的居家防跌倒运动计划随机试验。完全遵循处方剂量的参与者合并比例为21%（95%置信区间15%至29%；范围0%至68%）。包含平衡或步行练习、适度家访支持、由物理治疗师主导且不含柔韧性训练的计划完全依从率较高。完全依从和部分依从均与计划的防跌倒效果无关。{4}",
+      "McPhate、Simek和Haines（Journal of Physiotherapy，2013年）分析了18项针对60岁及以上成年人的团体防跌倒运动试验。合并出勤比例为0.74（95%置信区间0.67至0.80）。持续20周或以上、每周两次或更少、或含柔韧性成分的计划出勤率较低。依从性与防跌倒效果之间未发现显著关系。{5}"
+     ]
+    },
+    {
+     "heading": "与依从性相关的因素",
+     "paras": [
+      "在Picorelli的综述中，与较好依从性相关的个人因素包括：较高的社会经济地位、独居、较少的健康问题、较好的自评健康、服药较少、较好的身体能力、较好的认知能力和较少的抑郁症状。{2}",
+      "Hawley-Hague等人（The Gerontologist，2014年）追踪了英格兰16名教练开设的26个社区运动课程中193名60至100岁的参与者（平均76.1岁；女性占90.7%）。6个月内参与者平均参加14.76节课，17人（8.8%）退出。住房、教育、心理健康、团体凝聚力和态度可预测3个月和6个月时的出勤；教练的年龄、性别、经验、激励培训和性格也与出勤相关。研究开始时参加不足6个月的参与者，在6个月时仍在参加的可能性较低（比值比0.20）。{6}",
+      "Collado-Mateo等人（International Journal of Environmental Research and Public Health，2021年）综述了55篇关于慢性病患者和老年人依从性的综述。至少十篇综述共同确认了十四个因素，包括计划特征、监督、社会支持、乐趣、融入日常生活、进展监测、自我效能和目标设定。55篇综述中有36篇认为健康状况或既往习惯与预测依从性相关。{8}"
+     ]
+    },
+    {
+     "heading": "为提高依从性而检验的干预措施",
+     "paras": [
+      "Room等人（BMJ Open，2017年）综述了11项在平均年龄65岁及以上人群中提高运动依从性的干预随机试验；偏倚风险为中到高。四项研究报告了依从性的积极结果，其中三项干预属于反馈与监测类别。作者的结论是，这些干预显示出积极结果，但目前证据不足以推荐使用。{7}"
+     ]
+    }
+   ],
+   "listHeading": "比较及所引来源的发现",
+   "items": [
+    {
+     "name": "前瞻性依从性研究中的完成率和出勤率，老年人（9项研究）",
+     "why": "完成率65%至86%；出勤课次58%至77%；有监督的计划总体较高。{2}"
+    },
+    {
+     "name": "社区防跌倒试验的参与情况，60岁及以上成年人（99项试验）",
+     "why": "步行和课堂式运动依从率70%或更高，个体化针对性运动52%；估计12个月时约一半仍在坚持。{3}"
+    },
+    {
+     "name": "居家防跌倒运动计划，老年人（23项试验）",
+     "why": "21%完全遵循处方剂量；依从性与防跌倒效果无关。{4}"
+    },
+    {
+     "name": "团体防跌倒运动，60岁及以上成年人（18项试验）",
+     "why": "出勤74%课次；持续20周以上、每周两次或更少或含柔韧性成分时较低。{5}"
+    },
+    {
+     "name": "英格兰社区运动课程，193名60至100岁人士（女性占90.7%）",
+     "why": "6个月内8.8%退出；参与者和教练的因素均与出勤相关。{6}"
+    },
+    {
+     "name": "提高依从性的干预，平均年龄65岁及以上（11项试验）",
+     "why": "4项报告积极结果，其中3项为反馈与监测；偏倚风险中到高。{7}"
+    }
+   ],
+   "enoughHeading": "研究对象与局限",
+   "enough": [
+    "只有Hawley-Hague研究报告大多数参与者为女性；这些综述没有单独报告50岁或60岁及以上女性的依从性，其中几篇仅限于防跌倒计划或纳入了慢性病患者。{3}{4}{5}{6}{8}",
+    "各研究对依从性的定义和测量方式不同（完成计划、出勤课次、每周居家次数、完全或部分剂量），因此比率不能直接比较。{2}{4}许多结果来自临床试验；Nyman和Victor的估计针对试验参与者，Room等人将偏倚风险评为中到高。{3}{7}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "世卫组织2020年指南的表述",
+     "paras": [
+      "世卫组织2020年指南针对老年人指出：作为每周身体活动的一部分，老年人应进行多样化的多成分身体活动，着重于功能性平衡和中等或更高强度的力量训练，每周3天或以上，以增强功能能力并预防跌倒。{1}",
+      "指南还指出：对所有人群而言，做一些身体活动胜过不做；个人应从少量身体活动开始，并随时间逐步增加频率、强度和时长。{1}"
+     ]
+    }
+   ],
+   "safety": [
+    "世卫组织2020年指南指出：对于没有禁忌症的个人，在开始不超过快走或日常生活强度的轻度或中等强度身体活动之前，通常无需运动前医学许可。指南还指出：在增加活动水平时出现新症状的人应咨询医疗保健人员。{1}"
+   ],
+   "faq": [
+    {
+     "q": "有多少老年人能坚持运动计划？",
+     "a": "在一篇综述中，65%至86%的人完成了计划，出勤课次为58%至77%；在99项防跌倒试验中，估计12个月时约一半参与者仍在坚持。{2}{3}"
+    },
+    {
+     "q": "居家计划和团体计划的依从性不同吗？",
+     "a": "在防跌倒试验中，21%的参与者完全遵循居家计划，团体计划的出勤课次为74%；两篇综述测量依从性的方式不同。{4}{5}"
+    },
+    {
+     "q": "研究是否包括50岁以上的女性？",
+     "a": "一项英格兰社区课程研究中，60至100岁参与者里女性占90.7%；综述纳入了女性，但没有单独报告她们的结果。{6}"
+    }
+   ],
+   "updated": "更新于2026年12月13日",
+   "credentialsNote": "ASCA Level 1（力量与体能）和 ACE（解剖学与生物力学）。这些是教练持有的资格证书，均不是医学或物理治疗资质。两家机构均不为本业务或本文背书。本页引用的期刊、作者和机构仅作为来源引用，不为 OnlineFitnessWorldwide 或本文背书。",
+   "labels": {
+    "home": "首页",
+    "blog": "博客",
+    "why": "为什么",
+    "how": "怎么做",
+    "dose": "训练量",
+    "sources": "参考来源",
+    "readIn": "其他语言版本",
+    "programs": "查看课程",
+    "whatsapp": "通过WhatsApp咨询",
+    "whatsappText": "你好Susmit，我读了关于50岁后坚持锻炼的文章，想预约咨询",
+    "skip": "跳到正文",
+    "crumb": "50岁后坚持锻炼"
+   },
+   "authorLine": "作者：Susmit Jalan，Online Fitness Worldwide 力量与体能教练。"
+  },
+  "ja": {
+   "metaTitle": "50歳以降に運動を続ける：エビデンス",
+   "metaDescription": "高齢者はどのくらい運動プログラムを続けられるのか。系統的レビューと地域教室の研究によるアドヒアランス率と関連要因、WHO 2020ガイドライン。出典付き。",
+   "h1": "50歳以降に運動を続ける：研究が報告していること",
+   "dek": "高齢者の運動プログラムに関する系統的レビューでのアドヒアランス率と関連要因、参加者の10人に9人が女性だった地域運動教室の研究、そしてWHO 2020ガイドラインの記述。",
+   "intro": [
+    "アドヒアランスとは、人が運動プログラムに参加し続ける程度のことです。このページでは、高齢者でそれを測定した系統的レビューをまとめています。前向き研究での完了率と出席率、集団型・自宅型の転倒予防プログラムでの出席、99件の転倒予防試験での参加状況、そしてアドヒアランスに関連する要因と介入のレビューです。{2}{3}{4}{5}{7}{8}",
+    "これらのレビューの多くは男女を合わせて対象とし、女性の結果を別に報告していません。引用したイングランドの地域運動教室の研究では、女性が90.7%でした。各結果には対象者を併記しています。最後の節ではWHO 2020ガイドラインを引用しています。{1}{6}"
+   ],
+   "sections": [
+    {
+     "heading": "高齢者はどのくらい続けているか",
+     "paras": [
+      "Picorelliら（Journal of Physiotherapy、2014年）は、高齢者の運動プログラムへのアドヒアランス評価を主目的とした前向き研究9件をレビューしました。プログラムを完了した参加者の割合は65〜86%（4件）、提供されたセッションへの出席割合は58〜77%（5件）、自宅での運動の実施回数は週1.5〜3回（2件）でした。アドヒアランス率は、指導者の監督があるプログラムで概して高くなっていました。{2}",
+      "NymanとVictor（Age and Ageing、2012年）は、コクランレビューに含まれる地域の転倒予防試験99件について、60歳以上の成人の参加状況を分析しました。募集率の中央値は70.7%、12か月時点の脱落率の中央値（死亡を含む）は10.9%でした。アドヒアランスはウォーキングと教室形式の運動で70%以上、個別に設定された運動で52%でした。中央値をもとに著者らは、12か月時点で、臨床試験において地域在住高齢者の平均で約半数が転倒予防介入を継続していると推定しました。{3}"
+     ]
+    },
+    {
+     "heading": "転倒予防の自宅プログラムと集団プログラム",
+     "paras": [
+      "Simek、McPhate、Haines（Preventive Medicine、2012年）は、高齢者の転倒予防を目的とした自宅運動プログラムのランダム化試験23件を統合しました。処方された量を完全に実施した参加者の統合割合は21%（95%信頼区間15〜29%、範囲0〜68%）でした。完全なアドヒアランスは、バランスまたはウォーキングの運動を含む、適度な家庭訪問の支援がある、理学療法士が主導する、柔軟性トレーニングを含まないプログラムで高くなっていました。完全・部分的いずれのアドヒアランスも、プログラムの転倒予防効果とは関連していませんでした。{4}",
+      "McPhate、Simek、Haines（Journal of Physiotherapy、2013年）は、60歳以上の成人を対象とした転倒予防の集団運動試験18件を分析しました。出席したセッションの統合割合は0.74（95%信頼区間0.67〜0.80）でした。期間が20週以上、週2回以下、または柔軟性の要素を含むプログラムでは出席率が低くなっていました。アドヒアランスと転倒予防効果の間に有意な関係は見られませんでした。{5}"
+     ]
+    },
+    {
+     "heading": "アドヒアランスに関連する要因",
+     "paras": [
+      "Picorelliのレビューでは、より良いアドヒアランスに関連する個人要因は、社会経済的地位が高いこと、一人暮らし、健康上の問題が少ないこと、主観的健康感が良いこと、服用薬が少ないこと、身体能力が高いこと、認知機能が高いこと、抑うつ症状が少ないことでした。{2}",
+      "Hawley-Hagueら（The Gerontologist、2014年）は、イングランドで16人のインストラクターが運営する26の地域運動教室に参加する60〜100歳の193人（平均76.1歳、女性90.7%）を追跡しました。6か月間の平均出席回数は14.76回で、17人（8.8%）が脱落しました。住居、教育、精神的ウェルビーイング、グループの結束、態度が3か月と6か月の出席を予測し、インストラクターの年齢、性別、経験、動機づけの研修、性格も出席と関連していました。開始時点で参加期間が6か月未満だった人は、6か月時点でも参加している可能性が低くなっていました（オッズ比0.20）。{6}",
+      "Collado-Mateoら（International Journal of Environmental Research and Public Health、2021年）は、慢性疾患のある人と高齢者のアドヒアランスに関するレビュー55件をレビューしました。少なくとも10件のレビューで14の要因が特定され、プログラムの特徴、監督、社会的支援、楽しさ、日常生活への組み込み、進捗のモニタリング、自己効力感、目標設定などが含まれていました。55件中36件のレビューが、健康状態または以前の習慣をアドヒアランスの予測に関連するとしていました。{8}"
+     ]
+    },
+    {
+     "heading": "アドヒアランス向上のために検証された介入",
+     "paras": [
+      "Roomら（BMJ Open、2017年）は、平均年齢65歳以上の集団で運動アドヒアランスを高める介入のランダム化試験11件をレビューしました。バイアスのリスクは中〜高でした。4件の研究がアドヒアランスに良い結果を報告し、そのうち3件の介入はフィードバックとモニタリングのカテゴリーに属していました。著者らは、これらの介入は良い結果を示したものの、現時点では使用を推奨するには証拠が不十分だと結論づけています。{7}"
+     ]
+    }
+   ],
+   "listHeading": "比較と引用した情報源が示したこと",
+   "items": [
+    {
+     "name": "前向きアドヒアランス研究での完了と出席、高齢者（9件）",
+     "why": "完了65〜86%、出席セッション58〜77%、監督のあるプログラムで概して高い。{2}"
+    },
+    {
+     "name": "地域の転倒予防試験への参加、60歳以上の成人（99件）",
+     "why": "ウォーキングと教室形式の運動で70%以上、個別の運動で52%、12か月時点で約半数が継続と推定。{3}"
+    },
+    {
+     "name": "転倒予防の自宅運動プログラム、高齢者（23件）",
+     "why": "21%が処方量を完全に実施、アドヒアランスは転倒予防効果と関連せず。{4}"
+    },
+    {
+     "name": "転倒予防の集団運動、60歳以上の成人（18件）",
+     "why": "セッションの74%に出席、20週以上、週2回以下、柔軟性の要素ありで低い。{5}"
+    },
+    {
+     "name": "イングランドの地域運動教室、60〜100歳の193人（女性90.7%）",
+     "why": "6か月で8.8%が脱落、参加者とインストラクター双方の要因が出席と関連。{6}"
+    },
+    {
+     "name": "アドヒアランス向上の介入、平均年齢65歳以上（11件）",
+     "why": "4件が良い結果を報告し、うち3件はフィードバックとモニタリング、バイアスのリスクは中〜高。{7}"
+    }
+   ],
+   "enoughHeading": "対象者と限界",
+   "enough": [
+    "参加者の大半が女性だと報告したのはHawley-Hagueの研究だけです。レビューは50歳または60歳以上の女性のアドヒアランスを別に報告しておらず、いくつかは転倒予防プログラムに限られるか、慢性疾患のある人を含んでいます。{3}{4}{5}{6}{8}",
+    "研究ごとにアドヒアランスの定義と測定方法（完了、出席セッション、週あたりの自宅実施回数、完全または部分的な量）が異なるため、率を直接比較することはできません。{2}{4}多くの結果は臨床試験に基づいています。NymanとVictorの推定は試験参加者についてのものであり、Roomらはバイアスのリスクを中〜高と評価しています。{3}{7}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "WHO 2020ガイドラインの記述",
+     "paras": [
+      "WHO 2020ガイドラインは高齢者について、週の身体活動の一部として、機能的なバランスと中強度以上の筋力トレーニングを重視した多様な複合的身体活動を週3日以上行うべきであり、それにより機能的能力を高め、転倒を予防するとしています。{1}",
+      "また、すべての集団にとって、何らかの身体活動を行うことは何もしないよりも良いこと、そして個人は少量の身体活動から始め、時間をかけて頻度、強度、時間を徐々に増やすべきであることも記しています。{1}"
+     ]
+    }
+   ],
+   "safety": [
+    "WHO 2020ガイドラインは、禁忌のない人が、早歩きや日常生活の負荷を超えない軽強度または中強度の身体活動を始める前に、運動前の医学的許可は一般に必要ないと記しています。また、活動レベルを上げたときに新たな症状が出た人は医療提供者に相談すべきだとしています。{1}"
+   ],
+   "faq": [
+    {
+     "q": "高齢者のどのくらいが運動プログラムを続けていますか？",
+     "a": "あるレビューでは65〜86%がプログラムを完了し、セッションの58〜77%に出席していました。転倒予防試験99件では、12か月時点で参加者の約半数が継続していると推定されています。{2}{3}"
+    },
+    {
+     "q": "自宅プログラムと集団プログラムでアドヒアランスは違いますか？",
+     "a": "転倒予防試験では、自宅プログラムを完全に実施した参加者は21%、集団プログラムではセッションの74%に出席していました。2つのレビューはアドヒアランスを異なる方法で測定しています。{4}{5}"
+    },
+    {
+     "q": "50歳以上の女性は研究されていますか？",
+     "a": "イングランドの地域教室の研究では、60〜100歳の参加者の90.7%が女性でした。レビューには女性が含まれていましたが、女性の結果は別に報告されていません。{6}"
+    }
+   ],
+   "updated": "2026年12月13日更新",
+   "credentialsNote": "ASCA Level 1（ストレングス＆コンディショニング）と ACE（解剖学とバイオメカニクス）。これらはコーチが保有する資格であり、いずれも医療資格や理学療法の資格ではありません。いずれの団体もこの事業やこの記事を推奨していません。このページで引用している学術誌、著者、団体は情報源として引用しているだけであり、OnlineFitnessWorldwide やこの記事を推奨するものではありません。",
+   "labels": {
+    "home": "ホーム",
+    "blog": "ブログ",
+    "why": "なぜ",
+    "how": "やり方",
+    "dose": "回数・量",
+    "sources": "出典",
+    "readIn": "他の言語で読む",
+    "programs": "プログラムを見る",
+    "whatsapp": "WhatsAppで質問する",
+    "whatsappText": "こんにちはSusmitさん、50歳以降に運動を続ける記事を読みました。相談を予約したいです",
+    "skip": "本文へスキップ",
+    "crumb": "50歳以降に運動を続ける"
+   },
+   "authorLine": "執筆：Susmit Jalan、Online Fitness Worldwide のストレングス＆コンディショニングコーチ。"
+  },
+  "gu": {
+   "metaTitle": "50 પછી કસરત ચાલુ રાખવી: પુરાવા",
+   "metaDescription": "કેટલા વૃદ્ધ વયસ્કો કસરત કાર્યક્રમ ચાલુ રાખે છે? સિસ્ટમેટિક રિવ્યુ અને એક ક્લાસ અભ્યાસમાંથી પાલન દરો અને સંકળાયેલા પરિબળો, સાથે WHO 2020. સ્ત્રોતો સાથે.",
+   "h1": "50 પછી કસરત ચાલુ રાખવી: અભ્યાસો શું જણાવે છે",
+   "dek": "વૃદ્ધ વયસ્કોના કસરત કાર્યક્રમોના સિસ્ટમેટિક રિવ્યુમાં પાલન (adherence) દરો અને તેની સાથે સંકળાયેલા પરિબળો, સામુદાયિક ક્લાસનો એક અભ્યાસ જેમાં 10માંથી 9 સહભાગીઓ મહિલાઓ હતી, અને WHO 2020 માર્ગદર્શિકા શું કહે છે.",
+   "intro": [
+    "પાલન (adherence) એટલે લોકો કોઈ કસરત કાર્યક્રમમાં કેટલી હદ સુધી ભાગ લેતા રહે છે. આ પેજ વૃદ્ધ વયસ્કોમાં તેને માપનારા સિસ્ટમેટિક રિવ્યુ એકસાથે રજૂ કરે છે: પ્રોસ્પેક્ટિવ અભ્યાસોમાં કાર્યક્રમ પૂરો કરવાના અને હાજરીના દરો, પડવાથી બચાવના જૂથ અને ઘરેલુ કાર્યક્રમોમાં હાજરી, પડવાથી બચાવના 99 ટ્રાયલમાં ભાગીદારી, અને પાલન સાથે સંકળાયેલા પરિબળો તથા હસ્તક્ષેપોના રિવ્યુ.{2}{3}{4}{5}{7}{8}",
+    "આમાંના મોટા ભાગના રિવ્યુમાં પુરુષો અને મહિલાઓ સાથે હતા અને મહિલાઓના પરિણામો અલગથી જણાવાયા નથી; ઇંગ્લેન્ડના સામુદાયિક કસરત ક્લાસના એક ટાંકેલા અભ્યાસમાં 90.7% મહિલાઓ હતી. દરેક પરિણામની સાથે અભ્યાસ કરાયેલું જૂથ આપેલું છે. છેલ્લો વિભાગ WHO 2020 માર્ગદર્શિકા ટાંકે છે.{1}{6}"
+   ],
+   "sections": [
+    {
+     "heading": "વૃદ્ધ વયસ્કો કેટલી વાર ચાલુ રાખે છે",
+     "paras": [
+      "Picorelli અને સહયોગીઓ (Journal of Physiotherapy, 2014)એ એવા નવ પ્રોસ્પેક્ટિવ અભ્યાસોની સમીક્ષા કરી જેનો મુખ્ય હેતુ વૃદ્ધ લોકોમાં કસરત કાર્યક્રમોના પાલનનું મૂલ્યાંકન હતો. કાર્યક્રમ પૂરો કરનારા સહભાગીઓનું પ્રમાણ 65થી 86% (ચાર અભ્યાસ), ઉપલબ્ધ સત્રોમાં હાજરી 58થી 77% (પાંચ અભ્યાસ), અને પૂરાં કરાયેલાં ઘરેલુ કસરત સત્રો અઠવાડિયે 1.5થી 3 (બે અભ્યાસ) રહ્યાં. દેખરેખ હેઠળના કાર્યક્રમોમાં પાલન દરો સામાન્ય રીતે વધુ હતા.{2}",
+      "Nyman અને Victor (Age and Ageing, 2012)એ એક Cochrane રિવ્યુના 99 સામુદાયિક પડવાથી-બચાવ ટ્રાયલમાં 60 વર્ષ અને તેથી વધુ ઉંમરના વયસ્કોની ભાગીદારીનું વિશ્લેષણ કર્યું. ભરતીનો મધ્યક દર 70.7% અને 12 મહિને, મૃત્યુ સહિત, છોડી દેવાનો મધ્યક દર 10.9% હતો. ચાલવા અને ક્લાસ-આધારિત કસરત માટે પાલન 70% કે વધુ, અને વ્યક્તિગત રીતે લક્ષિત કસરત માટે 52% હતું. મધ્યક દરોના આધારે લેખકોનો અંદાજ હતો કે 12 મહિને, સરેરાશ સમુદાયમાં રહેતા અડધા વૃદ્ધ લોકો ક્લિનિકલ ટ્રાયલમાં પડવાથી-બચાવ હસ્તક્ષેપોનું પાલન કરતા હશે.{3}"
+     ]
+    },
+    {
+     "heading": "પડવાથી બચાવના ઘરેલુ અને જૂથ કાર્યક્રમો",
+     "paras": [
+      "Simek, McPhate અને Haines (Preventive Medicine, 2012)એ વૃદ્ધ વયસ્કોમાં પડવાથી બચાવના ઘરેલુ કસરત કાર્યક્રમોના 23 રેન્ડમાઇઝ્ડ ટ્રાયલને જોડ્યા. નિર્ધારિત ડોઝનું સંપૂર્ણ પાલન કરનારા સહભાગીઓનું સંયુક્ત પ્રમાણ 21% હતું (95% કોન્ફિડન્સ ઇન્ટરવલ 15થી 29%; રેન્જ 0થી 68%). સંપૂર્ણ પાલન એવા કાર્યક્રમોમાં વધુ હતું જેમાં સંતુલન કે ચાલવાની કસરત, મધ્યમ ઘરેલુ મુલાકાત સહાય, ફિઝિયોથેરાપિસ્ટના નેતૃત્વમાં સંચાલન હતું અને લચીલાપણાની તાલીમ ન હતી. ન તો સંપૂર્ણ કે ન તો આંશિક પાલન કાર્યક્રમોની પડવાથી બચાવની અસરકારકતા સાથે સંકળાયેલું જણાયું.{4}",
+      "McPhate, Simek અને Haines (Journal of Physiotherapy, 2013)એ 60 વર્ષ અને તેથી વધુ ઉંમરના વયસ્કોમાં પડવાથી બચાવ માટે જૂથ કસરતના 18 ટ્રાયલનું વિશ્લેષણ કર્યું. હાજર રહેલા સત્રોનું સંયુક્ત પ્રમાણ 0.74 હતું (95% કોન્ફિડન્સ ઇન્ટરવલ 0.67થી 0.80). 20 અઠવાડિયા કે તેથી લાંબા, અઠવાડિયે બે કે ઓછાં સત્રોવાળા, અથવા લચીલાપણાના ઘટકવાળા કાર્યક્રમોમાં હાજરી ઓછી હતી. પાલન અને પડવાથી બચાવની અસરકારકતા વચ્ચે કોઈ નોંધપાત્ર સંબંધ મળ્યો નહીં.{5}"
+     ]
+    },
+    {
+     "heading": "પાલન સાથે સંકળાયેલા પરિબળો",
+     "paras": [
+      "Picorelli રિવ્યુમાં વધુ સારા પાલન સાથે સંકળાયેલા વ્યક્તિગત પરિબળો હતા: ઊંચી સામાજિક-આર્થિક સ્થિતિ, એકલા રહેવું, ઓછી સ્વાસ્થ્ય સમસ્યાઓ, વધુ સારું સ્વ-આકલિત સ્વાસ્થ્ય, ઓછી દવાઓ લેવી, વધુ સારી શારીરિક ક્ષમતા, વધુ સારી જ્ઞાનાત્મક ક્ષમતા અને ડિપ્રેશનનાં ઓછાં લક્ષણો.{2}",
+      "Hawley-Hague અને સહયોગીઓ (The Gerontologist, 2014)એ ઇંગ્લેન્ડમાં 16 પ્રશિક્ષકો દ્વારા ચલાવાતા 26 સામુદાયિક કસરત ક્લાસમાં 60થી 100 વર્ષના 193 સહભાગીઓ (સરેરાશ ઉંમર 76.1 વર્ષ; 90.7% મહિલાઓ)ને અનુસર્યા. 6 મહિનામાં સહભાગીઓએ સરેરાશ 14.76 ક્લાસમાં હાજરી આપી અને 17 (8.8%)એ છોડી દીધું. રહેઠાણ, શિક્ષણ, માનસિક સુખાકારી, જૂથ એકતા અને વલણોએ 3 અને 6 મહિને હાજરીનું પૂર્વાનુમાન આપ્યું; પ્રશિક્ષકોની ઉંમર, લિંગ, અનુભવ, પ્રેરક તાલીમ અને વ્યક્તિત્વ પણ હાજરી સાથે સંકળાયેલાં હતાં. જે સહભાગીઓ શરૂઆતમાં 6 મહિનાથી ઓછા સમયથી આવતા હતા, તેમની 6 મહિને પણ આવતા રહેવાની શક્યતા ઓછી હતી (ઑડ્સ રેશિયો 0.20).{6}",
+      "Collado-Mateo અને સહયોગીઓ (International Journal of Environmental Research and Public Health, 2021)એ લાંબા ગાળાના રોગો ધરાવતા લોકો અને વૃદ્ધ વયસ્કોમાં પાલન પરના 55 રિવ્યુની સમીક્ષા કરી. ઓછામાં ઓછા દસ રિવ્યુએ ચૌદ પરિબળો ઓળખ્યાં, જેમાં કાર્યક્રમની લાક્ષણિકતાઓ, દેખરેખ, સામાજિક સહાય, આનંદ, દૈનિક જીવનમાં સમાવેશ, પ્રગતિની દેખરેખ, સ્વ-અસરકારકતા અને લક્ષ્ય નિર્ધારણનો સમાવેશ થાય છે. 55માંથી 36 રિવ્યુએ સ્વાસ્થ્ય સ્થિતિ કે અગાઉની આદતોને પાલનના પૂર્વાનુમાન માટે પ્રાસંગિક ગણી.{8}"
+     ]
+    },
+    {
+     "heading": "પાલન સુધારવા માટે ચકાસાયેલા હસ્તક્ષેપો",
+     "paras": [
+      "Room અને સહયોગીઓ (BMJ Open, 2017)એ 65 વર્ષ કે તેથી વધુ સરેરાશ ઉંમરવાળી વસ્તીમાં કસરત પાલન સુધારવાના હસ્તક્ષેપોના 11 રેન્ડમાઇઝ્ડ ટ્રાયલની સમીક્ષા કરી; પક્ષપાતનું જોખમ મધ્યમથી ઊંચું હતું. ચાર અભ્યાસોએ પાલનમાં સકારાત્મક પરિણામ જણાવ્યું, અને તેમાંના ત્રણ હસ્તક્ષેપો ફીડબેક અને દેખરેખની શ્રેણીના હતા. લેખકોનું તારણ હતું કે આ હસ્તક્ષેપોએ સકારાત્મક પરિણામો દર્શાવ્યાં, જોકે હાલમાં તેમના ઉપયોગની ભલામણ માટે પુરાવા અપૂરતા છે.{7}"
+     ]
+    }
+   ],
+   "listHeading": "તુલનાઓ અને ટાંકેલા સ્ત્રોતોના તારણો",
+   "items": [
+    {
+     "name": "પ્રોસ્પેક્ટિવ પાલન અભ્યાસોમાં કાર્યક્રમ પૂરો કરવો અને હાજરી, વૃદ્ધ લોકો (9 અભ્યાસ)",
+     "why": "પૂરો કરવો 65થી 86%; હાજર સત્રો 58થી 77%; દેખરેખ હેઠળના કાર્યક્રમોમાં સામાન્ય રીતે વધુ.{2}"
+    },
+    {
+     "name": "સામુદાયિક પડવાથી-બચાવ ટ્રાયલમાં ભાગીદારી, 60+ વયસ્કો (99 ટ્રાયલ)",
+     "why": "ચાલવા અને ક્લાસ-આધારિત કસરતમાં પાલન 70% કે વધુ, વ્યક્તિગત લક્ષિત કસરતમાં 52%; 12 મહિને અંદાજે અડધા પાલન કરતા હતા.{3}"
+    },
+    {
+     "name": "પડવાથી બચાવના ઘરેલુ કસરત કાર્યક્રમો, વૃદ્ધ વયસ્કો (23 ટ્રાયલ)",
+     "why": "21%એ નિર્ધારિત ડોઝનું સંપૂર્ણ પાલન કર્યું; પાલન પડવાથી બચાવની અસરકારકતા સાથે સંકળાયેલું ન હતું.{4}"
+    },
+    {
+     "name": "પડવાથી બચાવ માટે જૂથ કસરત, 60+ વયસ્કો (18 ટ્રાયલ)",
+     "why": "74% સત્રોમાં હાજરી; 20+ અઠવાડિયા, અઠવાડિયે બે કે ઓછાં સત્રો અથવા લચીલાપણાના ઘટક સાથે ઓછી.{5}"
+    },
+    {
+     "name": "ઇંગ્લેન્ડમાં સામુદાયિક કસરત ક્લાસ, 60થી 100 વર્ષના 193 લોકો (90.7% મહિલાઓ)",
+     "why": "6 મહિનામાં 8.8%એ છોડ્યું; સહભાગી અને પ્રશિક્ષક બંનેનાં પરિબળો હાજરી સાથે સંકળાયેલાં.{6}"
+    },
+    {
+     "name": "પાલન સુધારવાના હસ્તક્ષેપો, સરેરાશ ઉંમર 65+ (11 ટ્રાયલ)",
+     "why": "4એ સકારાત્મક પરિણામ જણાવ્યું, તેમાંથી 3 ફીડબેક અને દેખરેખના; પક્ષપાતનું જોખમ મધ્યમથી ઊંચું.{7}"
+    }
+   ],
+   "enoughHeading": "કોનો અભ્યાસ થયો અને મર્યાદાઓ",
+   "enough": [
+    "માત્ર Hawley-Hague અભ્યાસે જણાવ્યું કે મોટા ભાગના સહભાગીઓ મહિલાઓ હતી; રિવ્યુ 50 કે 60 વર્ષ અને તેથી વધુ ઉંમરની મહિલાઓનું પાલન અલગથી જણાવતા નથી, અને કેટલાક માત્ર પડવાથી-બચાવ કાર્યક્રમો સુધી મર્યાદિત હતા અથવા તેમાં લાંબા ગાળાના રોગો ધરાવતા લોકો સામેલ હતા.{3}{4}{5}{6}{8}",
+    "અભ્યાસોએ પાલનને અલગ-અલગ રીતે વ્યાખ્યાયિત કર્યું અને માપ્યું (કાર્યક્રમ પૂરો કરવો, હાજર સત્રો, અઠવાડિયે ઘરેલુ સત્રો, સંપૂર્ણ કે આંશિક ડોઝ), તેથી દરોની સીધી તુલના થઈ શકતી નથી.{2}{4} ઘણાં પરિણામો ક્લિનિકલ ટ્રાયલમાંથી છે; Nyman અને Victorનો અંદાજ ટ્રાયલ સહભાગીઓ વિશે છે, અને Room અને સહયોગીઓએ પક્ષપાતનું જોખમ મધ્યમથી ઊંચું આંક્યું.{3}{7}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "WHO 2020 માર્ગદર્શિકા શું કહે છે",
+     "paras": [
+      "WHO 2020 માર્ગદર્શિકા વૃદ્ધ વયસ્કો માટે કહે છે કે તેમની સાપ્તાહિક શારીરિક પ્રવૃત્તિના ભાગરૂપે તેમણે વિવિધ બહુ-ઘટક શારીરિક પ્રવૃત્તિ કરવી જોઈએ જેમાં કાર્યાત્મક સંતુલન અને મધ્યમ કે વધુ તીવ્રતાની સ્ટ્રેન્થ તાલીમ પર ભાર હોય, અઠવાડિયે 3 કે વધુ દિવસ, જેથી કાર્યાત્મક ક્ષમતા વધે અને પડવાથી બચાવ થાય.{1}",
+      "તે એ પણ કહે છે કે બધી વસ્તીઓ માટે થોડી શારીરિક પ્રવૃત્તિ કરવી કંઈ ન કરવા કરતાં વધુ સારી છે, અને વ્યક્તિઓએ થોડી માત્રામાં શારીરિક પ્રવૃત્તિથી શરૂઆત કરીને સમય સાથે તેની આવર્તન, તીવ્રતા અને અવધિ ધીમે ધીમે વધારવી જોઈએ.{1}"
+     ]
+    }
+   ],
+   "safety": [
+    "WHO 2020 માર્ગદર્શિકા કહે છે કે કોઈ પ્રતિકૂળ સ્થિતિ (contraindication) ન ધરાવતી વ્યક્તિઓ માટે, ઝડપી ચાલવા કે રોજિંદા જીવનની માંગથી વધુ ન હોય તેવી હળવી કે મધ્યમ તીવ્રતાની શારીરિક પ્રવૃત્તિ શરૂ કરતાં પહેલાં કસરત-પૂર્વ તબીબી મંજૂરી સામાન્ય રીતે જરૂરી નથી. તે એ પણ કહે છે કે પ્રવૃત્તિ વધારતી વખતે જેમને નવાં લક્ષણો દેખાય તેમણે આરોગ્ય સેવા પ્રદાતાની સલાહ લેવી જોઈએ.{1}"
+   ],
+   "faq": [
+    {
+     "q": "કેટલા વૃદ્ધ વયસ્કો કસરત કાર્યક્રમ ચાલુ રાખે છે?",
+     "a": "એક રિવ્યુમાં 65થી 86%એ કાર્યક્રમો પૂરા કર્યા અને 58થી 77% સત્રોમાં હાજરી રહી; પડવાથી બચાવના 99 ટ્રાયલમાં અંદાજે અડધા સહભાગીઓ 12 મહિને પાલન કરતા હતા.{2}{3}"
+    },
+    {
+     "q": "શું ઘરેલુ અને જૂથ કાર્યક્રમોમાં પાલન અલગ હોય છે?",
+     "a": "પડવાથી બચાવના ટ્રાયલમાં 21% સહભાગીઓએ ઘરેલુ કાર્યક્રમોનું સંપૂર્ણ પાલન કર્યું, અને જૂથ કાર્યક્રમોમાં 74% સત્રોમાં હાજરી રહી; બંને રિવ્યુએ પાલનને અલગ રીતે માપ્યું.{4}{5}"
+    },
+    {
+     "q": "શું 50થી વધુ ઉંમરની મહિલાઓનો અભ્યાસ થયો?",
+     "a": "ઇંગ્લેન્ડના સામુદાયિક ક્લાસના એક અભ્યાસમાં 60થી 100 વર્ષના સહભાગીઓમાં 90.7% મહિલાઓ હતી; રિવ્યુમાં મહિલાઓ સામેલ હતી પણ તેમનાં પરિણામો અલગથી જણાવાયાં નથી.{6}"
+    }
+   ],
+   "updated": "અપડેટ 13 ડિસેમ્બર 2026",
+   "credentialsNote": "ASCA Level 1 (સ્ટ્રેન્થ અને કન્ડિશનિંગ) અને ACE (એનાટોમી અને બાયોમિકેનિક્સ). આ કોચ પાસેનાં પ્રમાણપત્રો છે; તેમાંથી કોઈ પણ તબીબી કે ફિઝિયોથેરાપી લાયકાત નથી. આમાંની કોઈ પણ સંસ્થા આ વ્યવસાય કે આ લેખને સમર્થન આપતી નથી. આ પાના પર ટાંકેલાં જર્નલ્સ, લેખકો અને સંસ્થાઓ ફક્ત સ્રોત તરીકે ટાંકવામાં આવ્યાં છે અને OnlineFitnessWorldwide કે આ લેખને સમર્થન આપતાં નથી.",
+   "labels": {
+    "home": "હોમ",
+    "blog": "બ્લોગ",
+    "why": "શા માટે",
+    "how": "કેવી રીતે",
+    "dose": "ડોઝ",
+    "sources": "સ્રોતો",
+    "readIn": "આ ભાષામાં વાંચો",
+    "programs": "પ્રોગ્રામ જુઓ",
+    "whatsapp": "WhatsApp પર પૂછો",
+    "whatsappText": "નમસ્તે Susmit, મેં 50 પછી કસરત ચાલુ રાખવા વિશેનો લેખ વાંચ્યો અને કન્સલ્ટેશન બુક કરવા માંગું છું",
+    "skip": "સામગ્રી પર જાઓ",
+    "crumb": "50 પછી કસરત ચાલુ રાખવી"
+   },
+   "authorLine": "લેખક: સુસ્મિત જાલાન, Online Fitness Worldwide માં સ્ટ્રેન્થ અને કન્ડિશનિંગ કોચ."
+  }
+ },
+ "format": "evidence"
+}
