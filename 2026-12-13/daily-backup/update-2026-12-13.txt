@@ -1,0 +1,33 @@
+# Online Fitness Worldwide – daily update, Sun 13 Dec 2026 (IST)
+
+## Blog
+- 1 new post (Batch 54) in 7 languages (en, ar, hi, es, zh, ja, gu): Sticking with exercise after 50: the evidence (slug sticking-with-exercise-after-50), 8 sources. No ebook block (ebooks map is null for this post).
+- Blog indexes, fat-loss Read next and sitemap updated. Local verify OK: 428 pages, 471 sitemap URLs. Design unchanged (29 Oct black/white/blue template).
+- Preview: https://github.com/susmitjalan0-design/online-fitness-worldwide/blob/grokbot/blog-on-latest/cpanel-overlay/blog/sticking-with-exercise-after-50/index.html (source HTML; live URL only after cPanel upload).
+- Research: knowledge-base entry 33 (Google Books) at research/knowledge-base/2026-12-13.md. No new bot needed today.
+
+## Carousels
+- 1 carousel, 10 slides, on the new post: /workspace/carousel/2026-12-13 (caption, alt text and post text in the zip; PNGs stay on the box, zip on the box at carousel/2026-12-13/ofw-carousel-2026-12-13.zip).
+
+## Other deliverables
+- None new beyond the above.
+
+## Site deploys
+- None recorded today. The site is the cPanel overlay in the repo; Batch 47 to 54 are not on the live host yet.
+
+## Outreach
+- Cold emails sent today from sydneysoutreach@gmail.com: 0 (no entry for today in /workspace/outreach/sent_log.csv; last entry 20 Oct 2026).
+- Outreach is still on hold, waiting on the group size from Susmit before Sydney restarts (up to 8/day).
+
+## GitHub (never main)
+- Branch grokbot/blog-on-latest, head a49afe4: https://github.com/susmitjalan0-design/online-fitness-worldwide/commit/a49afe4
+- Today's commits (5, Batch 54): 2365171, d00b29b, a9e5bda, c4d108f, a49afe4. History: https://github.com/susmitjalan0-design/online-fitness-worldwide/commits/grokbot/blog-on-latest
+- Backup branch daily-backup, folder 2026-12-13: https://github.com/susmitjalan0-design/online-fitness-worldwide/tree/daily-backup/2026-12-13
+- Outreach logs, contacts and credentials are not pushed (public repo).
+- Website bot folder is not a git clone on this box; nothing else to push.
+- Stale local deletion of cpanel-overlay/assets/blog-extra-a551474e.css left unpushed.
+
+## Pending
+- Upload the Batch 47 to 54 cPanel overlay to the live host and check the live pages.
+- Restart cold outreach once Susmit gives the group size.
+- The 5 Dec update is still waiting on Susmit's yes before it goes to Jennifer.
