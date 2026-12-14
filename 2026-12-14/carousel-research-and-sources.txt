@@ -1,0 +1,120 @@
+Tai chi for women over 60: what the studies report
+
+Falls results for tai chi from a Cochrane review and two meta-analyses, two trials in which most participants were women aged 70 and over, bone and sway results in postmenopausal women, a review of seated tai chi, and what the WHO 2020 and 2022 World falls guidelines state.
+
+By Susmit Jalan, strength and conditioning coach at Online Fitness Worldwide. Updated 14 December 2026
+
+URL: https://onlinefitnessworldwide.com/blog/tai-chi-for-women-over-60
+
+
+Tai chi (also written tai ji quan) is a slow, continuous form of movement. This page collects randomised trials and systematic reviews that measured its effect on falls in older adults, a trial of bone density and sway in postmenopausal women, and a review of sitting tai chi.[3][4][5][6][7][9]
+
+Women made up 77% of participants in the Cochrane review, 65% in one large trial and 94% in another; the bone trial enrolled only women. The meta-analyses did not report results for women separately. The group studied is given beside each result, and the last section quotes the WHO 2020 guidelines and the 2022 World guidelines for falls prevention.[1][2][3][6][7][8]
+
+
+FALLS: THE COCHRANE REVIEW
+
+Sherrington and colleagues (Cochrane Database of Systematic Reviews, 2019) included 108 randomised trials with 23,407 people aged 60 and older living in the community in 25 countries; on average participants were 76 years old and 77% were women. Compared with control, tai chi may reduce the rate of falls by 19% (rate ratio 0.81, 95% confidence interval 0.67 to 0.99; 2,655 participants, 7 studies; low-certainty evidence) and reduced the number of people who fell by 20% (risk ratio 0.80, 0.70 to 0.91; 2,677 participants, 8 studies; high-certainty evidence).[3]
+
+In the same review, balance and functional exercises reduced the rate of falls by 24% (rate ratio 0.76; 39 studies; high-certainty evidence) and programmes with multiple types of exercise probably reduced it by 34% (rate ratio 0.66; 11 studies; moderate-certainty evidence). The authors concluded that "Tai Chi may also prevent falls".[3]
+
+
+FALLS: TWO TAI CHI META-ANALYSES
+
+Huang and colleagues (BMJ Open, 2017) pooled 18 randomised trials with 3,824 older adults. Tai chi was associated with a lower chance of falling at least once (risk ratio 0.80, 95% confidence interval 0.72 to 0.88) and a lower rate of falls (incidence rate ratio 0.69, 0.60 to 0.80) than control. In subgroup analyses the effect was likely to increase with exercise frequency, and Yang style was likely to be more effective than Sun style. Funnel plots were asymmetric, so the results might be influenced by publication bias.[4]
+
+Lomas-Vega and colleagues (Journal of the American Geriatrics Society, 2017) included 10 randomised trials in older adults and at-risk adults. Tai chi was linked with a lower incidence of falls over the short term, under 12 months (incidence rate ratio 0.57, 0.46 to 0.70; high-quality evidence), and over the long term (0.87, 0.77 to 0.98). For injurious falls the ratios were 0.50 short term and 0.72 long term (very low-quality evidence). There was no effect on time to first fall (hazard ratio 0.98, 0.69 to 1.37; moderate quality).[5]
+
+
+TRIALS WHERE MOST PARTICIPANTS WERE WOMEN AGED 70 AND OVER
+
+Li and colleagues (JAMA Internal Medicine, 2018) randomised 670 community-dwelling adults aged 70 or older in Oregon, USA, who had fallen in the preceding year or had impaired mobility; mean age was 77.7 years and 436 (65%) were women. The groups took two 60-minute classes a week for 24 weeks of a therapeutic tai ji quan programme (Tai Ji Quan: Moving for Better Balance), a multimodal exercise programme (balance, aerobic, strength and flexibility) or stretching. There were 152 falls in the tai ji quan group, 218 in the multimodal group and 363 in the stretching group. At 6 months the incidence rate ratio against stretching was 0.42 (0.31 to 0.56) for tai ji quan and 0.60 (0.45 to 0.80) for multimodal exercise; falls were 31% lower with tai ji quan than with multimodal exercise (0.69, 0.52 to 0.94).[6]
+
+Wolf and colleagues (Journal of the American Geriatrics Society, 2003) randomised 291 women and 20 men aged 70 to 97, described as transitioning to frailty, in 20 congregate living facilities in Atlanta, USA, to 48 weeks of intense tai chi or a wellness education programme. The risk of falling was not statistically different between groups (risk ratio 0.75, 0.52 to 1.08; P = 0.13). The percentage who fell at least once was 47.6% with tai chi and 60.3% with wellness education.[7]
+
+
+BONE DENSITY AND SWAY IN POSTMENOPAUSAL WOMEN
+
+Wayne and colleagues (BMC Complementary and Alternative Medicine, 2012) randomised 86 postmenopausal women aged 45 to 70 with osteopenia to nine months of tai chi plus usual care or usual care alone. In intention-to-treat analyses, no bone mineral density result was statistically significant. In per-protocol analyses, limited to tai chi participants who completed at least 75% of training, the change in femoral neck bone density was +0.04% with tai chi and −0.98% with usual care (P = 0.05). In a subsample of 16 women, average sway velocity and front-to-back sway range improved with tai chi compared with usual care; clinical balance tests showed non-significant trends. The authors described it as a pilot trial.[8]
+
+
+SITTING TAI CHI
+
+Zhao and colleagues (International Journal of Nursing Studies, 2021) reviewed 11 randomised and non-randomised trials of sitting tai chi in people with impaired physical mobility; the review was not limited to older women. Pooled results favoured sitting tai chi for depressive symptoms (standardised mean difference −1.53; 2 studies; very low quality), heart rate (mean difference −5.72; 2 studies; low quality) and the social domain of quality of life (3 studies; low quality). The authors stated that very low to low quality evidence "does not support the effectiveness of sitting Tai Chi on dynamic sitting balance, handgrip strength" and the physical and psychological domains of quality of life.[9]
+
+
+COMPARISONS AND WHAT THE CITED SOURCES FOUND
+
+- Tai chi vs control, community-dwelling adults aged 60+, 77% women overall (Cochrane, 7 to 8 trials): Rate of falls 19% lower (low certainty); number of people falling 20% lower (high certainty).[3]
+
+- Tai chi vs control, older adults (18 trials, 3,824 participants): Risk of falling at least once: ratio 0.80; rate of falls: ratio 0.69; possible publication bias.[4]
+
+- Tai chi vs other treatments, older and at-risk adults (10 trials): Falls incidence ratio 0.57 under 12 months and 0.87 longer term; no effect on time to first fall.[5]
+
+- Tai ji quan vs multimodal exercise vs stretching, 670 adults aged 70+ at high risk, 65% women: Falls ratio vs stretching 0.42 (tai ji quan) and 0.60 (multimodal); 31% fewer falls with tai ji quan than multimodal.[6]
+
+- Intense tai chi vs wellness education, 311 transitionally frail adults aged 70 to 97, 94% women: Risk of falling not statistically different (ratio 0.75, P = 0.13).[7]
+
+- Tai chi plus usual care vs usual care, 86 postmenopausal women aged 45 to 70 with osteopenia: No significant bone density result by intention to treat; femoral neck +0.04% vs −0.98% per protocol; sway improved in a subsample of 16.[8]
+
+- Sitting tai chi, people with impaired physical mobility (11 trials): Favourable for depressive symptoms, heart rate and social quality of life; evidence did not support effects on dynamic sitting balance or handgrip.[9]
+
+
+WHO WAS STUDIED AND THE LIMITS
+
+No cited review reported tai chi results for women aged 60 and older separately. The two falls trials enrolled mainly women aged 70 and over, and the bone trial enrolled women aged 45 to 70; the sitting tai chi review covered people with impaired mobility of any sex.[3][4][5][6][7][8][9]
+
+The certainty of evidence differed by outcome: high for the number of people falling and low for the rate of falls in the Cochrane review, very low for injurious falls in one meta-analysis, and very low to low in the sitting tai chi review.[3][5][9] Programmes differed in style, frequency and length, Huang and colleagues reported possible publication bias, and the bone trial was a pilot with a significant result only in per-protocol analysis.[4][8]
+
+
+WHAT THE GUIDELINES STATE
+
+The 2022 World guidelines for falls prevention and management for older adults (Montero-Odasso and colleagues, Age and Ageing) recommend exercise programmes for fall prevention for community-dwelling older adults "which include balance challenging and functional exercises (e.g. sit-to-stand, stepping), with sessions three times or more weekly which are individualised, progressed in intensity for at least 12 weeks and continued longer for greater effect." They also recommend "inclusion, when feasible, of Tai Chi and/or additional individualised progressive resistance strength training."[2]
+
+The WHO 2020 guidelines state for older adults: "As part of their weekly physical activity, older adults should do varied multicomponent physical activity that emphasises functional balance and strength training at moderate or greater intensity on 3 or more days a week, to enhance functional capacity and to prevent falls."[1]
+
+
+SAFETY
+
+The WHO 2020 guidelines state: "Pre-exercise medical clearance is generally unnecessary for individuals without contraindications prior to beginning light-intensity or moderate-intensity physical activity not exceeding the demands of brisk walking or everyday living." They also state: "Those who develop new symptoms when increasing their levels of activity should consult a healthcare provider."[1]
+
+In the Cochrane review, adverse events across all exercise types were reported to some degree in 27 trials; apart from two serious events in one trial, they were non-serious and mainly musculoskeletal.[3]
+
+
+FAQ
+
+Q: Does tai chi reduce falls in older adults?
+A: In the Cochrane review, tai chi reduced the number of people who fell by 20% (high certainty) and may reduce the rate of falls by 19% (low certainty); one trial in frail adults aged 70 to 97 found no statistically significant difference.[3][7]
+
+Q: How did tai chi compare with other exercise?
+A: In a trial of 670 adults aged 70 and over at high risk of falling, 65% women, a tai ji quan programme had 31% fewer falls than a multimodal exercise programme, and both had fewer falls than stretching.[6]
+
+Q: Has tai chi been studied for bone density in women?
+A: In a pilot trial of 86 postmenopausal women with osteopenia, bone density results were not significant by intention to treat; a femoral neck difference appeared only in per-protocol analysis.[8]
+
+Q: What about seated tai chi?
+A: A review of 11 trials in people with impaired mobility found favourable effects on depressive symptoms, heart rate and social quality of life, and stated that the evidence did not support effects on dynamic sitting balance or handgrip strength.[9]
+
+
+SOURCES
+
+[1] Bull FC, Al-Ansari SS, Biddle S, et al. World Health Organization 2020 guidelines on physical activity and sedentary behaviour. Br J Sports Med. 2020;54(24):1451–1462. https://doi.org/10.1136/bjsports-2020-102955
+
+[2] Montero-Odasso M, van der Velde N, Martin FC, et al. World guidelines for falls prevention and management for older adults: a global initiative. Age Ageing. 2022;51(9):afac205. https://doi.org/10.1093/ageing/afac205
+
+[3] Sherrington C, Fairhall NJ, Wallbank GK, et al. Exercise for preventing falls in older people living in the community. Cochrane Database Syst Rev. 2019;1(1):CD012424. https://doi.org/10.1002/14651858.CD012424.pub2
+
+[4] Huang ZG, Feng YH, Li YH, et al. Systematic review and meta-analysis: Tai Chi for preventing falls in older adults. BMJ Open. 2017;7(2):e013661. https://doi.org/10.1136/bmjopen-2016-013661
+
+[5] Lomas-Vega R, Obrero-Gaitán E, Molina-Ortega FJ, Del-Pino-Casado R. Tai Chi for risk of falls. A meta-analysis. J Am Geriatr Soc. 2017;65(9):2037–2043. https://doi.org/10.1111/jgs.15008
+
+[6] Li F, Harmer P, Fitzgerald K, et al. Effectiveness of a therapeutic Tai Ji Quan intervention vs a multimodal exercise intervention to prevent falls among older adults at high risk of falling: a randomized clinical trial. JAMA Intern Med. 2018;178(10):1301–1310. https://doi.org/10.1001/jamainternmed.2018.3915
+
+[7] Wolf SL, Sattin RW, Kutner M, O'Grady M, Greenspan AI, Gregor RJ. Intense tai chi exercise training and fall occurrences in older, transitionally frail adults: a randomized, controlled trial. J Am Geriatr Soc. 2003;51(12):1693–1701. https://doi.org/10.1046/j.1532-5415.2003.51552.x
+
+[8] Wayne PM, Kiel DP, Buring JE, et al. Impact of Tai Chi exercise on multiple fracture-related risk factors in post-menopausal osteopenic women: a pilot pragmatic, randomized trial. BMC Complement Altern Med. 2012;12:7. https://doi.org/10.1186/1472-6882-12-7
+
+[9] Zhao J, Chau JPC, Lo SHS, et al. The effects of sitting Tai Chi on physical and psychosocial health outcomes among individuals with impaired physical mobility: a systematic review and meta-analysis. Int J Nurs Stud. 2021;118:103911. https://doi.org/10.1016/j.ijnurstu.2021.103911
+
+
+ASCA Level 1 (strength and conditioning) and ACE (anatomy and biomechanics). These are credentials held by the coach; neither is a medical or physiotherapy qualification. Neither body endorses this business or this article. The journals, authors and organisations cited on this page are cited only as sources and do not endorse OnlineFitnessWorldwide or this article.
