@@ -299,12 +299,37 @@ function cited(text, label, rtl) {
     .join("");
 }
 
+/* ------------------------------------------------------------------- covers */
+
+/* One generated cover per post, shared by its 7 language versions (data/covers.json: per-language alt text). The image files are
+   kept as base64 text in tools/blog/covers/<slug>.jpg.b64 (1200 x 630, post hero and og:image) and <slug>-sm.jpg.b64 (600 x 315,
+   blog index card), because the push route writes text only. The build decodes them into cpanel-overlay/assets/covers/. */
+export const COVER = { w: 1200, h: 630, smW: 600, smH: 315, dir: "covers", assets: "/assets/covers" };
+let coverData;
+export const coversData = () => (coverData ??= json("data/covers.json").covers);
+export const coverFor = (slug, lang) => {
+  const c = coversData()[slug];
+  if (!c) return null;
+  return { src: `${COVER.assets}/${slug}.jpg`, smSrc: `${COVER.assets}/${slug}-sm.jpg`, alt: c.alt[lang] ?? c.alt.en };
+};
+/** Hero <img> under the post's byline. Eager and high priority: it is the largest thing above the fold. */
+export const coverHero = (slug, lang) => {
+  const c = coverFor(slug, lang);
+  return c ? `<figure class="post-cover"><img src="${c.src}" alt="${esc(c.alt)}" width="${COVER.w}" height="${COVER.h}" fetchpriority="high" decoding="async" class="post-cover-img"/></figure>` : "";
+};
+/** Thumbnail at the top of a blog index card. Lazy, with its size set so the card does not jump when it loads. */
+export const coverThumb = (slug, lang) => {
+  const c = coverFor(slug, lang);
+  return c ? `<img src="${c.smSrc}" alt="${esc(c.alt)}" width="${COVER.smW}" height="${COVER.smH}" loading="lazy" decoding="async" class="card-thumb"/>` : "";
+};
+
 export function postHeadTags(T, post, lang) {
   const s = T.sample[lang];
   const copy = post.copy[lang];
   const path = postPathFor(post.slug, lang);
   const url = abs(path);
   const ogLocale = T.shared.LANG_META[lang].ogLocale;
+  const cover = coverFor(post.slug, lang);
   const meta = [
     `<title>${esc(copy.metaTitle)}</title>`,
     `<meta name="theme-color" content="#ffffff"/>`,
@@ -317,9 +342,11 @@ export function postHeadTags(T, post, lang) {
     `<meta property="og:description" content="${esc(copy.metaDescription)}"/>`,
     `<meta property="og:url" content="${url}"/>`,
     `<meta property="og:locale" content="${ogLocale}"/>`,
-    `<meta name="twitter:card" content="summary"/>`,
+    ...(cover ? [`<meta property="og:image" content="${abs(cover.src)}"/>`, `<meta property="og:image:type" content="image/jpeg"/>`, `<meta property="og:image:width" content="${COVER.w}"/>`, `<meta property="og:image:height" content="${COVER.h}"/>`, `<meta property="og:image:alt" content="${esc(cover.alt)}"/>`] : []),
+    `<meta name="twitter:card" content="${cover ? "summary_large_image" : "summary"}"/>`,
     `<meta name="twitter:title" content="${esc(copy.metaTitle)}"/>`,
     `<meta name="twitter:description" content="${esc(copy.metaDescription)}"/>`,
+    ...(cover ? [`<meta name="twitter:image" content="${abs(cover.src)}"/>`, `<meta name="twitter:image:alt" content="${esc(cover.alt)}"/>`] : []),
     `<meta property="article:published_time" content="${post.published}"/>`,
     `<meta property="article:modified_time" content="${post.modified}"/>`,
   ].join("");
@@ -355,6 +382,7 @@ export function postJsonLd(T, post, lang, entities) {
     datePublished: post.published,
     dateModified: post.modified,
     mainEntityOfPage: abs(path),
+    ...(coverFor(post.slug, lang) ? { image: { "@type": "ImageObject", url: abs(coverFor(post.slug, lang).src), width: COVER.w, height: COVER.h, description: coverFor(post.slug, lang).alt } } : {}),
     author: entities.author,
     publisher: entities.publisher,
     about: { "@type": "Thing", name: post.about },
@@ -507,7 +535,7 @@ export function renderPost(T, posts, post, lang, ctx) {
         .join("")}</ul><p class="mt-6"><a href="${blogPath}" class="btn-light inline-flex min-h-11 items-center gap-1 rounded-full px-5 text-sm font-semibold">${esc(s.blogLabel)}${ARROW("size-4 rtl:-scale-x-100")}</a></p></nav>`
     : "";
 
-  const article = `<article class="shell band max-w-3xl text-start"><nav aria-label="${esc(shared.BREADCRUMB_LABEL?.[lang] ?? "Breadcrumb")}" class="text-sm text-mist"><ol class="flex flex-wrap items-center gap-2"><li><a href="/" class="underline-offset-4 hover:underline">${esc(s.homeLabel)}</a></li><li aria-hidden="true">/</li><li><a href="${blogPath}" class="underline-offset-4 hover:underline">${esc(s.blogLabel)}</a></li><li aria-hidden="true">/</li><li aria-current="page" class="text-ink">${esc(copy.labels.crumb)}</li></ol></nav><p class="eyebrow mt-8 text-xs font-semibold tracking-widest text-copper uppercase">${esc(s.blogLabel)}</p><h1 class="mt-3 font-display text-4xl leading-[1.05] sm:text-5xl">${esc(copy.h1)}</h1><p class="mt-5 text-lg leading-relaxed text-mist">${esc(copy.dek)}</p><p class="mt-4 text-sm text-mist"><span>${esc(copy.authorLine ?? s.byline)}</span> <time dateTime="${post.modified}">${esc(copy.updated)}</time></p><nav aria-label="${esc(copy.labels.readIn)}" class="mt-5 rounded-2xl border border-line bg-ink-2 p-4 text-sm"><p class="font-medium">${esc(copy.labels.readIn)}</p><ul class="mt-2 flex flex-wrap gap-x-4 gap-y-2">${langNav}</ul></nav><div class="prose-links mt-8 space-y-4 text-base leading-relaxed sm:text-lg">${copy.intro.map((l) => `<p>${cited(l, sourceLabel, rtl)}</p>`).join("")}</div>${seeAlsoHtml}${sectionsHtml(copy.sections)}${copy.items.length ? `<h2 class="mt-12 font-display text-3xl">${esc(copy.listHeading)}</h2>${jump}${items}` : ""}${post.ctaMid ? coached : ""}${ebookHtml}${copy.enough.length ? `<h2 class="mt-12 font-display text-3xl">${esc(copy.enoughHeading)}</h2><div class="mt-4 space-y-4 text-base leading-relaxed sm:text-lg">${copy.enough.map((l) => `<p>${cited(l, sourceLabel, rtl)}</p>`).join("")}</div>` : ""}${sectionsHtml(copy.sectionsAfter)}${copy.sample?.length ? `<h2 class="mt-12 font-display text-3xl">${esc(copy.sampleHeading)}</h2><div class="mt-4 rounded-2xl border-2 border-dashed border-copper/60 p-5"><p class="text-sm font-semibold text-copper">${esc(copy.sampleLabel)}</p><ul class="list-mark mt-3 list-disc space-y-2 ps-5 text-base leading-relaxed">${copy.sample.map((l) => `<li>${esc(l)}</li>`).join("")}</ul></div>` : ""}${post.ctaMid ? "" : coached}<h2 class="mt-12 font-display text-2xl">${esc(copy.safetyHeading)}</h2>${[copy.safety].flat().map((l) => `<p class="note-safety mt-3 text-base leading-relaxed text-mist">${cited(l, sourceLabel, rtl)}</p>`).join("")}${copy.disclaimer ? `<p class="mt-3 text-base leading-relaxed text-mist">${bidi(copy.disclaimer, rtl)}</p>` : ""}<p class="mt-6 text-sm leading-relaxed text-mist">${bidi(copy.credentialsNote, rtl)}</p>${faqHtml}<h2 class="mt-12 font-display text-2xl">${esc(copy.labels.sources)}</h2>${sources}${clusterHtml}${relatedHtml}</article>`;
+  const article = `<article class="shell band max-w-3xl text-start"><nav aria-label="${esc(shared.BREADCRUMB_LABEL?.[lang] ?? "Breadcrumb")}" class="text-sm text-mist"><ol class="flex flex-wrap items-center gap-2"><li><a href="/" class="underline-offset-4 hover:underline">${esc(s.homeLabel)}</a></li><li aria-hidden="true">/</li><li><a href="${blogPath}" class="underline-offset-4 hover:underline">${esc(s.blogLabel)}</a></li><li aria-hidden="true">/</li><li aria-current="page" class="text-ink">${esc(copy.labels.crumb)}</li></ol></nav><p class="eyebrow mt-8 text-xs font-semibold tracking-widest text-copper uppercase">${esc(s.blogLabel)}</p><h1 class="mt-3 font-display text-4xl leading-[1.05] sm:text-5xl">${esc(copy.h1)}</h1><p class="mt-5 text-lg leading-relaxed text-mist">${esc(copy.dek)}</p><p class="mt-4 text-sm text-mist"><span>${esc(copy.authorLine ?? s.byline)}</span> <time dateTime="${post.modified}">${esc(copy.updated)}</time></p>${coverHero(post.slug, lang)}<nav aria-label="${esc(copy.labels.readIn)}" class="mt-5 rounded-2xl border border-line bg-ink-2 p-4 text-sm"><p class="font-medium">${esc(copy.labels.readIn)}</p><ul class="mt-2 flex flex-wrap gap-x-4 gap-y-2">${langNav}</ul></nav><div class="prose-links mt-8 space-y-4 text-base leading-relaxed sm:text-lg">${copy.intro.map((l) => `<p>${cited(l, sourceLabel, rtl)}</p>`).join("")}</div>${seeAlsoHtml}${sectionsHtml(copy.sections)}${copy.items.length ? `<h2 class="mt-12 font-display text-3xl">${esc(copy.listHeading)}</h2>${jump}${items}` : ""}${post.ctaMid ? coached : ""}${ebookHtml}${copy.enough.length ? `<h2 class="mt-12 font-display text-3xl">${esc(copy.enoughHeading)}</h2><div class="mt-4 space-y-4 text-base leading-relaxed sm:text-lg">${copy.enough.map((l) => `<p>${cited(l, sourceLabel, rtl)}</p>`).join("")}</div>` : ""}${sectionsHtml(copy.sectionsAfter)}${copy.sample?.length ? `<h2 class="mt-12 font-display text-3xl">${esc(copy.sampleHeading)}</h2><div class="mt-4 rounded-2xl border-2 border-dashed border-copper/60 p-5"><p class="text-sm font-semibold text-copper">${esc(copy.sampleLabel)}</p><ul class="list-mark mt-3 list-disc space-y-2 ps-5 text-base leading-relaxed">${copy.sample.map((l) => `<li>${esc(l)}</li>`).join("")}</ul></div>` : ""}${post.ctaMid ? "" : coached}<h2 class="mt-12 font-display text-2xl">${esc(copy.safetyHeading)}</h2>${[copy.safety].flat().map((l) => `<p class="note-safety mt-3 text-base leading-relaxed text-mist">${cited(l, sourceLabel, rtl)}</p>`).join("")}${copy.disclaimer ? `<p class="mt-3 text-base leading-relaxed text-mist">${bidi(copy.disclaimer, rtl)}</p>` : ""}<p class="mt-6 text-sm leading-relaxed text-mist">${bidi(copy.credentialsNote, rtl)}</p>${faqHtml}<h2 class="mt-12 font-display text-2xl">${esc(copy.labels.sources)}</h2>${sources}${clusterHtml}${relatedHtml}</article>`;
 
   const skip = `<a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-3 focus:start-3 focus:z-50 focus:rounded-full focus:bg-ink focus:px-4 focus:py-2 focus:text-bone">${esc(s.skip)}</a>`;
   const prefix = s.prefix
@@ -556,12 +584,18 @@ export function renderIndex(T, posts, lang, ctx) {
       // Evidence posts are articles, not lists: their card button says "Read the article" in the page language
       // (EVIDENCE_READ_LABEL). The zip's 6 cards keep their own "Read the list" label.
       const label = (post.format === "evidence" && shared.EVIDENCE_READ_LABEL?.[lang]) || read;
-      return `<li class="card-lift rounded-2xl border border-line bg-ink-2 p-5 sm:p-6"><p class="text-sm text-mist"><time dateTime="${post.modified}">${esc(copy.updated)}</time></p><h3 class="mt-2 font-display text-2xl"><a href="${path}" class="underline-offset-4 hover:underline">${esc(copy.h1)}</a></h3><p class="mt-2 leading-relaxed text-mist">${esc(copy.dek)}</p><p class="mt-4 text-sm"><span class="text-mist">${esc(alsoIn)}<!-- --> </span>${others}</p><a href="${path}" aria-label="${esc(label)}: ${esc(copy.h1)}" class="btn mt-5 inline-flex min-h-11 items-center gap-1 rounded-full px-5 text-sm font-semibold">${esc(label)}${ARROW("size-4 rtl:-scale-x-100")}</a></li>`;
+      return `<li class="card-lift rounded-2xl border border-line bg-ink-2 p-5 sm:p-6">${coverThumb(slug, lang)}<p class="text-sm text-mist"><time dateTime="${post.modified}">${esc(copy.updated)}</time></p><h3 class="mt-2 font-display text-2xl"><a href="${path}" class="underline-offset-4 hover:underline">${esc(copy.h1)}</a></h3><p class="mt-2 leading-relaxed text-mist">${esc(copy.dek)}</p><p class="mt-4 text-sm"><span class="text-mist">${esc(alsoIn)}<!-- --> </span>${others}</p><a href="${path}" aria-label="${esc(label)}: ${esc(copy.h1)}" class="btn mt-5 inline-flex min-h-11 items-center gap-1 rounded-full px-5 text-sm font-semibold">${esc(label)}${ARROW("size-4 rtl:-scale-x-100")}</a></li>`;
     })
     .join("");
   const marker = '<ul class="mt-10 space-y-4">';
   if (!html.includes(marker)) throw new Error(`index ${lang}: list marker not found`);
   html = html.replace(marker, marker + cards);
+  // The zip's own 6 cards get the same thumbnail (their post pages live in the zip and are not touched).
+  for (const slug of Object.keys(T.old)) {
+    const re = new RegExp(`(<li class="card-lift[^"]*">)(<p class="text-sm text-mist"><time[^>]*>[^<]*</time></p><h3 class="mt-2 font-display text-2xl"><a href="[^"]*/blog/${slug}")`);
+    if (!re.test(html)) throw new Error(`index ${lang}: zip card for ${slug} not found`);
+    html = html.replace(re, (_, a, c) => a + coverThumb(slug, lang) + c);
+  }
   html = html.replace(
     '<script async=""',
     `<link rel="stylesheet" href="${ctx.extraCssHref}" data-precedence="default"/><script async=""`,
@@ -663,6 +697,20 @@ export function renderSitemap(T, posts, ctx) {
 
 export const EXTRA_CSS = () => read("blog-extra.css");
 
+/** Decode every cover from tools/blog/covers/*.b64 into <out>/assets/covers/. Fails on a missing file, so a post never ships without its image. */
+export function writeCovers(out) {
+  const dir = join(here, COVER.dir);
+  const dest = join(out, "assets/covers");
+  mkdirSync(dest, { recursive: true });
+  for (const slug of Object.keys(coversData())) {
+    for (const name of [`${slug}.jpg`, `${slug}-sm.jpg`]) {
+      const src = join(dir, `${name}.b64`);
+      if (!existsSync(src)) throw new Error(`covers: ${src} is missing`);
+      writeFileSync(join(dest, name), Buffer.from(readFileSync(src, "utf8").trim(), "base64"));
+    }
+  }
+}
+
 async function main() {
   const T = loadTemplate();
   const posts = loadPosts(T);
@@ -693,6 +741,7 @@ async function main() {
   };
 
   put(`assets/${extraCssName}`, css);
+  writeCovers(out);
   let pages = 0;
   for (const slug of newOrder) {
     for (const lang of T.langs) {

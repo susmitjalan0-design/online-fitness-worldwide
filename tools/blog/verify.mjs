@@ -36,6 +36,38 @@ const placeholderValues = Object.entries(ebookData.ebooks ?? {})
 const shared = JSON.parse(readFileSync(join(here, "data/shared.json"), "utf8"));
 const postsDir = join(here, "data/posts");
 const evidenceSlugs = new Set(readdirSync(postsDir).filter((f) => f.endsWith(".json")).map((f) => JSON.parse(readFileSync(join(postsDir, f), "utf8"))).filter((p) => p.format === "evidence").map((p) => p.slug));
+// Covers: every post (and each of the 6 zip posts) has an entry with alt text in all 7 languages, and its two image files exist in the output as real JPEGs of the right size.
+const LANGS7 = ["en", "ar", "hi", "es", "zh", "ja", "gu"];
+const coverMap = JSON.parse(readFileSync(join(here, "data/covers.json"), "utf8")).covers ?? {};
+const jpegSize = (buf) => {
+  if (buf[0] !== 0xff || buf[1] !== 0xd8) return null;
+  for (let i = 2; i + 9 < buf.length; ) {
+    if (buf[i] !== 0xff) return null;
+    const m = buf[i + 1];
+    if (m >= 0xc0 && m <= 0xcf && m !== 0xc4 && m !== 0xc8 && m !== 0xcc) return [buf.readUInt16BE(i + 7), buf.readUInt16BE(i + 5)];
+    i += 2 + buf.readUInt16BE(i + 2);
+  }
+  return null;
+};
+for (const slug of [...evidenceSlugs, ...existing]) {
+  const c = coverMap[slug];
+  if (!c) { bad("covers", `${slug}: no entry in data/covers.json`); continue; }
+  for (const l of LANGS7) {
+    const a = c.alt?.[l];
+    if (!a || a.trim().length < 15) bad("covers", `${slug}: alt text missing or too short in ${l}`);
+    else if (a.length > 220) bad("covers", `${slug}: alt text over 220 characters in ${l}`);
+    else if (/Jalan PT|Pune|[₹€£$]/.test(a)) bad("covers", `${slug}: alt text in ${l} has a currency symbol or old brand/location`);
+  }
+  for (const [name, w, h, max] of [[`${slug}.jpg`, 1200, 630, 200000], [`${slug}-sm.jpg`, 600, 315, 60000]]) {
+    const f = join(overlay, "assets/covers", name);
+    if (!existsSync(f)) { bad("covers", `${name} missing in the output`); continue; }
+    const buf = readFileSync(f);
+    const dim = jpegSize(buf);
+    if (!dim) bad("covers", `${name} is not a valid JPEG`);
+    else if (dim[0] !== w || dim[1] !== h) bad("covers", `${name} is ${dim[0]}x${dim[1]}, expected ${w}x${h}`);
+    if (buf.length > max) bad("covers", `${name} is ${buf.length} bytes (max ${max})`);
+  }
+}
 let checked = 0;
 const pages = walk(overlay).filter((f) => f.endsWith("index.html"));
 for (const file of pages) {
@@ -107,6 +139,37 @@ for (const file of pages) {
       const slug = m[1].split("/").pop();
       if (existing.includes(slug) || !evidenceSlugs.has(slug)) continue;
       if (!want || m[3] !== want || !m[2].startsWith(`${want}: `)) bad(rel, `index card button for ${slug} is not "${want}"`);
+    }
+  }
+  // Cover wiring: hero, og:image, twitter:image and JSON-LD image on every generated post page; a thumbnail on every blog index card.
+  const unescAttr = (s) => s.replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+  const postSlug = rel.match(/\/blog\/([^/]+)$/)?.[1];
+  if (postSlug && evidenceSlugs.has(postSlug)) {
+    const c = coverMap[postSlug];
+    const want = `/assets/covers/${postSlug}.jpg`;
+    const hero = h.match(/<figure class="post-cover"><img src="([^"]*)" alt="([^"]*)" width="1200" height="630"[^>]*>/);
+    if (!hero) bad(rel, "no cover hero image");
+    else {
+      if (hero[1] !== want) bad(rel, `hero src ${hero[1]} != ${want}`);
+      if (unescAttr(hero[2]) !== c?.alt?.[lang]) bad(rel, "hero alt does not match data/covers.json");
+    }
+    const og = h.match(/<meta property="og:image" content="([^"]*)"/)?.[1];
+    const tw = h.match(/<meta name="twitter:image" content="([^"]*)"/)?.[1];
+    if (og !== ORIGIN + want) bad(rel, `og:image ${og} != ${ORIGIN + want}`);
+    if (tw !== ORIGIN + want) bad(rel, `twitter:image ${tw} != ${ORIGIN + want}`);
+    if (!/<meta name="twitter:card" content="summary_large_image"\/>/.test(h)) bad(rel, "twitter:card is not summary_large_image");
+    if (!/<meta property="og:image:width" content="1200"\/><meta property="og:image:height" content="630"\/>/.test(h)) bad(rel, "og:image width/height missing");
+    const ogAlt = h.match(/<meta property="og:image:alt" content="([^"]*)"/)?.[1];
+    if (!ogAlt || unescAttr(ogAlt) !== c?.alt?.[lang]) bad(rel, "og:image:alt missing or not the cover alt");
+    const ldImg = [...h.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => { try { return JSON.parse(m[1]); } catch { return null; } }).find((o) => o?.["@type"] === "Article")?.image;
+    if (ldImg?.url !== ORIGIN + want || ldImg?.width !== 1200 || ldImg?.height !== 630) bad(rel, "Article JSON-LD image missing or wrong");
+  }
+  if (/^(\/(ar|hi|es|zh|ja|gu))?\/blog$/.test(rel)) {
+    for (const slug of [...evidenceSlugs, ...existing]) {
+      const re = new RegExp(`<li class="card-lift[^"]*"><img src="/assets/covers/${slug}-sm\\.jpg" alt="([^"]*)" width="600" height="315"[^>]*>`);
+      const m = h.match(re);
+      if (!m) bad(rel, `index card for ${slug} has no cover thumbnail`);
+      else if (unescAttr(m[1]) !== coverMap[slug]?.alt?.[lang]) bad(rel, `index card thumbnail alt for ${slug} does not match data/covers.json`);
     }
   }
   const title = h.match(/<title>([^<]*)<\/title>/)?.[1] ?? "";

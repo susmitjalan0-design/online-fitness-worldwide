@@ -1,0 +1,742 @@
+{
+ "_note": "One cover per post, shared by its 7 language versions. Image files: tools/blog/covers/<slug>.jpg.b64 (1200x630) and <slug>-sm.jpg.b64 (600x315), base64 text because the push route writes text only; build.mjs decodes them into cpanel-overlay/assets/covers/. alt is the plain scene description per language.",
+ "covers": {
+  "achilles-and-patellar-tendon-pain": {
+   "alt": {
+    "en": "A woman doing a slow single-leg calf raise on a low step at home, one hand on the wall",
+    "ar": "امرأة تؤدي رفعة ساق واحدة للسمانة ببطء على درجة منخفضة في المنزل ويدها على الحائط",
+    "hi": "एक महिला घर पर नीची सीढ़ी पर एक पैर से धीरे-धीरे एड़ी उठाने का अभ्यास कर रही है, एक हाथ दीवार पर",
+    "es": "Una mujer hace una elevación lenta de talón con una pierna sobre un escalón bajo en casa, con una mano en la pared",
+    "zh": "一位女士在家中的矮台阶上缓慢地单腿提踵，一只手扶着墙",
+    "ja": "女性が自宅の低いステップで、片手を壁に添えてゆっくり片脚カーフレイズをしている",
+    "gu": "એક મહિલા ઘરે નીચા પગથિયા પર એક પગે ધીમે ધીમે પંજા ઊંચા કરી રહી છે, એક હાથ દીવાલ પર છે"
+   }
+  },
+  "aquatic-exercise-for-women-over-60": {
+   "alt": {
+    "en": "Two women in their sixties smiling as they exercise in a bright indoor pool with blue foam noodles",
+    "ar": "امرأتان في الستينات تبتسمان أثناء التمرن في مسبح داخلي مضيء ومعهما عصيّ رغوية زرقاء",
+    "hi": "साठ के दशक की दो महिलाएँ नीले फ़ोम नूडल लेकर रोशन इनडोर पूल में मुस्कुराते हुए व्यायाम कर रही हैं",
+    "es": "Dos mujeres de unos sesenta años sonríen mientras hacen ejercicio en una piscina cubierta luminosa con churros de espuma azules",
+    "zh": "两位六十多岁的女士在明亮的室内泳池里拿着蓝色泡沫棒微笑着锻炼",
+    "ja": "60代の女性2人が、明るい屋内プールで青いヌードルを持ち、笑顔で運動している",
+    "gu": "સાઠના દાયકાની બે મહિલાઓ ઉજ્જવળ ઇન્ડોર પૂલમાં વાદળી ફોમ નૂડલ સાથે હસતાં કસરત કરી રહી છે"
+   }
+  },
+  "best-bodyweight-exercises-for-travel": {
+   "alt": {
+    "en": "A woman doing a lunge on a blue mat in a hotel room next to a small open suitcase",
+    "ar": "امرأة تؤدي تمرين الاندفاع على سجادة زرقاء في غرفة فندق بجانب حقيبة سفر صغيرة مفتوحة",
+    "hi": "होटल के कमरे में एक महिला नीली मैट पर लंज कर रही है, पास में एक छोटा खुला सूटकेस है",
+    "es": "Una mujer hace una zancada sobre una esterilla azul en una habitación de hotel, junto a una maleta pequeña abierta",
+    "zh": "一位女士在酒店房间的蓝色垫子上做弓步，旁边放着一个打开的小行李箱",
+    "ja": "ホテルの部屋で、女性が青いマットの上でランジをしている。隣には開いた小さなスーツケースがある",
+    "gu": "હોટેલના રૂમમાં એક મહિલા વાદળી મેટ પર લંજ કરી રહી છે, બાજુમાં નાની ખુલ્લી સૂટકેસ છે"
+   }
+  },
+  "best-core-exercises-for-lower-back-health": {
+   "alt": {
+    "en": "A woman in a bird-dog position on a blue mat in a bright room, back straight",
+    "ar": "امرأة في وضعية «الطائر والكلب» على سجادة زرقاء في غرفة مضيئة وظهرها مستقيم",
+    "hi": "एक महिला रोशन कमरे में नीली मैट पर बर्ड-डॉग मुद्रा में है, पीठ सीधी",
+    "es": "Una mujer en posición de bird-dog sobre una esterilla azul en una sala luminosa, con la espalda recta",
+    "zh": "一位女士在明亮的房间里于蓝色垫子上做鸟狗式，背部挺直",
+    "ja": "明るい部屋の青いマットの上で、女性が背中をまっすぐにしてバードドッグの姿勢をとっている",
+    "gu": "એક મહિલા ઉજ્જવળ રૂમમાં વાદળી મેટ પર બર્ડ-ડોગ મુદ્રામાં છે, પીઠ સીધી છે"
+   }
+  },
+  "best-exercises-for-balance-and-fall-prevention": {
+   "alt": {
+    "en": "A woman in her sixties standing on one leg with her fingertips on the back of a chair",
+    "ar": "امرأة في الستينات تقف على ساق واحدة وأطراف أصابعها على ظهر كرسي",
+    "hi": "साठ के दशक की एक महिला कुर्सी की पीठ पर उँगलियाँ टिकाकर एक पैर पर खड़ी है",
+    "es": "Una mujer de unos sesenta años se mantiene sobre una pierna con las yemas de los dedos apoyadas en el respaldo de una silla",
+    "zh": "一位六十多岁的女士单腿站立，指尖轻扶椅背",
+    "ja": "60代の女性が、椅子の背に指先を添えて片脚で立っている",
+    "gu": "સાઠના દાયકાની એક મહિલા ખુરશીની પીઠ પર આંગળીઓ રાખીને એક પગે ઊભી છે"
+   }
+  },
+  "best-exercises-for-grip-strength": {
+   "alt": {
+    "en": "Close-up of a smiling woman in her sixties gripping a kettlebell handle",
+    "ar": "لقطة قريبة لامرأة في الستينات تبتسم وهي تقبض على مقبض كيتلبل",
+    "hi": "साठ के दशक की मुस्कुराती महिला का क्लोज़-अप, जो केटलबेल का हैंडल पकड़े हुए है",
+    "es": "Primer plano de una mujer sonriente de unos sesenta años agarrando el asa de una pesa rusa",
+    "zh": "一位六十多岁的女士微笑着握住壶铃把手的特写",
+    "ja": "60代の女性が笑顔でケトルベルのハンドルを握っているクローズアップ",
+    "gu": "સાઠના દાયકાની હસતી મહિલા કેટલબેલનું હેન્ડલ પકડી રહી છે તેનો ક્લોઝ-અપ"
+   }
+  },
+  "best-home-workouts-with-one-dumbbell": {
+   "alt": {
+    "en": "A woman doing a goblet squat with one dumbbell in a bright living room",
+    "ar": "امرأة تؤدي سكوات الكأس بدمبل واحد في غرفة جلوس مضيئة",
+    "hi": "एक महिला रोशन लिविंग रूम में एक डम्बल के साथ गॉब्लेट स्क्वैट कर रही है",
+    "es": "Una mujer hace una sentadilla goblet con una sola mancuerna en un salón luminoso",
+    "zh": "一位女士在明亮的客厅里手持一只哑铃做高脚杯深蹲",
+    "ja": "女性が明るいリビングで、ダンベル1個を持ってゴブレットスクワットをしている",
+    "gu": "એક મહિલા ઉજ્જવળ લિવિંગ રૂમમાં એક ડમ્બેલ સાથે ગોબ્લેટ સ્ક્વૉટ કરી રહી છે"
+   }
+  },
+  "best-leg-exercises-for-knee-friendly-strength": {
+   "alt": {
+    "en": "A woman in her sixties squatting down to a bench in a home gym, a band around her thighs",
+    "ar": "امرأة في الستينات تجلس القرفصاء نحو مقعد في صالة منزلية وحول فخذيها شريط مطاطي",
+    "hi": "साठ के दशक की एक महिला होम जिम में बेंच तक स्क्वैट कर रही है, जाँघों पर बैंड बँधा है",
+    "es": "Una mujer de unos sesenta años se sienta en cuclillas hasta un banco en un gimnasio en casa, con una banda elástica en los muslos",
+    "zh": "一位六十多岁的女士在家庭健身房里蹲向长凳，大腿上套着弹力带",
+    "ja": "60代の女性が、太ももにバンドを付けて自宅ジムでベンチにゆっくりスクワットしている",
+    "gu": "સાઠના દાયકાની એક મહિલા હોમ જિમમાં બેન્ચ સુધી સ્ક્વૉટ કરી રહી છે, જાંઘ પર બેન્ડ છે"
+   }
+  },
+  "best-strength-exercises-for-bone-density": {
+   "alt": {
+    "en": "A woman in her sixties standing tall with a light barbell across her upper back",
+    "ar": "امرأة في الستينات تقف منتصبة وعلى أعلى ظهرها بار خفيف",
+    "hi": "साठ के दशक की एक महिला सीधी खड़ी है, ऊपरी पीठ पर हल्का बारबेल रखा है",
+    "es": "Una mujer de unos sesenta años de pie, erguida, con una barra ligera sobre la parte alta de la espalda",
+    "zh": "一位六十多岁的女士挺直站立，上背部扛着一根轻杠铃",
+    "ja": "60代の女性が、上背部に軽いバーベルを担いで背筋を伸ばして立っている",
+    "gu": "સાઠના દાયકાની એક મહિલા ઉપલી પીઠ પર હળવો બારબેલ રાખીને સીધી ઊભી છે"
+   }
+  },
+  "best-strength-exercises-for-busy-parents": {
+   "alt": {
+    "en": "A parent doing a one-arm dumbbell row on a mat in a family living room with toy blocks nearby",
+    "ar": "أحد الوالدين يؤدي تمرين التجديف بدمبل بذراع واحدة على سجادة في غرفة جلوس عائلية وبجانبه مكعبات ألعاب",
+    "hi": "एक अभिभावक पारिवारिक लिविंग रूम में मैट पर एक हाथ से डम्बल रो कर रहा है, पास में खिलौनों के ब्लॉक हैं",
+    "es": "Un padre o una madre hace remo con mancuerna a una mano sobre una esterilla en un salón familiar con bloques de juguete cerca",
+    "zh": "一位家长在家庭客厅的垫子上单臂哑铃划船，旁边有玩具积木",
+    "ja": "親が家族のリビングのマットで片手ダンベルロウをしている。近くには積み木のおもちゃがある",
+    "gu": "એક માતા-પિતા પરિવારના લિવિંગ રૂમમાં મેટ પર એક હાથે ડમ્બેલ રો કરી રહ્યા છે, નજીક રમકડાંના બ્લૉક છે"
+   }
+  },
+  "best-strength-exercises-for-cancer-survivors": {
+   "alt": {
+    "en": "A woman lifting a light dumbbell while seated on a blue cushion in a bright, quiet room",
+    "ar": "امرأة ترفع دمبل خفيفاً وهي جالسة على وسادة زرقاء في غرفة هادئة مضيئة",
+    "hi": "एक महिला रोशन, शांत कमरे में नीले कुशन पर बैठकर हल्का डम्बल उठा रही है",
+    "es": "Una mujer levanta una mancuerna ligera sentada sobre un cojín azul en una sala luminosa y tranquila",
+    "zh": "一位女士坐在明亮安静房间的蓝色坐垫上举起一只轻哑铃",
+    "ja": "女性が、明るく静かな部屋で青いクッションに座り、軽いダンベルを持ち上げている",
+    "gu": "એક મહિલા ઉજ્જવળ શાંત રૂમમાં વાદળી ગાદી પર બેસીને હળવો ડમ્બેલ ઉપાડી રહી છે"
+   }
+  },
+  "best-strength-exercises-for-cyclists": {
+   "alt": {
+    "en": "A cyclist doing a barbell Romanian deadlift in a garage gym with a road bike behind him",
+    "ar": "دراج يؤدي الرفعة الرومانية بالبار في صالة داخل مرآب وخلفه دراجة طرق",
+    "hi": "एक साइकिल चालक गैराज जिम में बारबेल रोमानियन डेडलिफ़्ट कर रहा है, पीछे रोड बाइक खड़ी है",
+    "es": "Un ciclista hace un peso muerto rumano con barra en un gimnasio de garaje, con una bici de carretera detrás",
+    "zh": "一位骑行者在车库健身房里做杠铃罗马尼亚硬拉，身后是一辆公路自行车",
+    "ja": "サイクリストがガレージジムでバーベルのルーマニアンデッドリフトをしている。後ろにロードバイクがある",
+    "gu": "એક સાઇકલ સવાર ગૅરેજ જિમમાં બારબેલ રોમાનિયન ડેડલિફ્ટ કરી રહ્યો છે, પાછળ રોડ બાઇક છે"
+   }
+  },
+  "best-strength-exercises-for-desk-neck-and-shoulders": {
+   "alt": {
+    "en": "A woman pulling a blue resistance band apart at chest height beside a home desk and laptop",
+    "ar": "امرأة تشدّ شريطاً مطاطياً أزرق بعيداً عن بعضه عند مستوى الصدر بجانب مكتب منزلي وحاسوب محمول",
+    "hi": "एक महिला घर की डेस्क और लैपटॉप के पास छाती की ऊँचाई पर नीला रेज़िस्टेंस बैंड खींच रही है",
+    "es": "Una mujer separa una banda elástica azul a la altura del pecho junto a un escritorio en casa con un portátil",
+    "zh": "一位女士在家中书桌和笔记本电脑旁，将蓝色弹力带在胸前拉开",
+    "ja": "女性が、自宅のデスクとノートパソコンの横で、胸の高さで青いバンドを左右に引いている",
+    "gu": "એક મહિલા ઘરના ડેસ્ક અને લૅપટૉપ પાસે છાતીની ઊંચાઈએ વાદળી રેઝિસ્ટન્સ બેન્ડ ખેંચી રહી છે"
+   }
+  },
+  "best-strength-exercises-for-fat-loss": {
+   "alt": {
+    "en": "A smiling woman with a blue towel over her shoulder lifting a dumbbell in a home gym",
+    "ar": "امرأة مبتسمة ومنشفة زرقاء على كتفها ترفع دمبل في صالة منزلية",
+    "hi": "मुस्कुराती हुई एक महिला, कंधे पर नीला तौलिया, होम जिम में डम्बल उठा रही है",
+    "es": "Una mujer sonriente con una toalla azul al hombro levanta una mancuerna en un gimnasio en casa",
+    "zh": "一位微笑的女士肩上搭着蓝色毛巾，在家庭健身房里举起哑铃",
+    "ja": "女性が、肩に青いタオルをかけて笑顔で、自宅ジムでダンベルを持ち上げている",
+    "gu": "ખભા પર વાદળી ટુવાલ સાથે હસતી એક મહિલા હોમ જિમમાં ડમ્બેલ ઉપાડી રહી છે"
+   }
+  },
+  "best-strength-exercises-for-fatty-liver": {
+   "alt": {
+    "en": "A man in his fifties doing a seated dumbbell shoulder press on a bench in a home gym",
+    "ar": "رجل في الخمسينات يؤدي ضغط الكتف بالدمبل جالساً على مقعد في صالة منزلية",
+    "hi": "पचास के दशक का एक पुरुष होम जिम में बेंच पर बैठकर डम्बल शोल्डर प्रेस कर रहा है",
+    "es": "Un hombre de unos cincuenta años hace press de hombros con mancuernas sentado en un banco en un gimnasio en casa",
+    "zh": "一位五十多岁的男士在家庭健身房的长凳上坐姿哑铃推举",
+    "ja": "50代の男性が、自宅ジムのベンチに座ってダンベルショルダープレスをしている",
+    "gu": "પચાસના દાયકાનો એક પુરુષ હોમ જિમમાં બેન્ચ પર બેસીને ડમ્બેલ શોલ્ડર પ્રેસ કરી રહ્યો છે"
+   }
+  },
+  "best-strength-exercises-for-high-blood-pressure": {
+   "alt": {
+    "en": "A woman in her sixties doing a slow wall push-up in a sunny hallway",
+    "ar": "امرأة في الستينات تؤدي ضغطاً ببطء على الحائط في ممر مشمس",
+    "hi": "साठ के दशक की एक महिला धूप वाले गलियारे में दीवार पर धीरे-धीरे पुश-अप कर रही है",
+    "es": "Una mujer de unos sesenta años hace una flexión lenta contra la pared en un pasillo soleado",
+    "zh": "一位六十多岁的女士在阳光充足的走廊里缓慢地做靠墙俯卧撑",
+    "ja": "60代の女性が、日の差す廊下でゆっくり壁腕立て伏せをしている",
+    "gu": "સાઠના દાયકાની એક મહિલા તડકાવાળી પરસાળમાં દીવાલ પર ધીમે ધીમે પુશ-અપ કરી રહી છે"
+   }
+  },
+  "best-strength-exercises-for-knee-and-hip-osteoarthritis": {
+   "alt": {
+    "en": "A woman in her sixties standing up from a sturdy chair with her arms crossed over her chest",
+    "ar": "امرأة في الستينات تنهض من كرسي متين وذراعاها متقاطعتان على صدرها",
+    "hi": "साठ के दशक की एक महिला मज़बूत कुर्सी से, हाथ सीने पर क्रॉस करके, खड़ी हो रही है",
+    "es": "Una mujer de unos sesenta años se levanta de una silla firme con los brazos cruzados sobre el pecho",
+    "zh": "一位六十多岁的女士双臂交叉于胸前，从结实的椅子上站起来",
+    "ja": "60代の女性が、腕を胸の前で組み、しっかりした椅子から立ち上がっている",
+    "gu": "સાઠના દાયકાની એક મહિલા હાથ છાતી પર ક્રૉસ કરીને મજબૂત ખુરશીમાંથી ઊભી થઈ રહી છે"
+   }
+  },
+  "best-strength-exercises-for-menopause": {
+   "alt": {
+    "en": "A smiling woman in her fifties holding a dumbbell beside a bench in a bright home gym",
+    "ar": "امرأة مبتسمة في الخمسينات تحمل دمبل بجانب مقعد في صالة منزلية مضيئة",
+    "hi": "पचास के दशक की एक मुस्कुराती महिला रोशन होम जिम में बेंच के पास डम्बल पकड़े हुए है",
+    "es": "Una mujer sonriente de unos cincuenta años sostiene una mancuerna junto a un banco en un gimnasio en casa luminoso",
+    "zh": "一位五十多岁的女士微笑着在明亮的家庭健身房里，站在长凳旁手持哑铃",
+    "ja": "50代の女性が、明るい自宅ジムでベンチの横に立ち、笑顔でダンベルを持っている",
+    "gu": "પચાસના દાયકાની હસતી મહિલા ઉજ્જવળ હોમ જિમમાં બેન્ચ પાસે ડમ્બેલ પકડીને ઊભી છે"
+   }
+  },
+  "best-strength-exercises-for-mood-stress-and-sleep": {
+   "alt": {
+    "en": "A calm woman in her fifties holding a light dumbbell on a terrace at sunrise",
+    "ar": "امرأة هادئة في الخمسينات تحمل دمبل خفيفاً على شرفة عند شروق الشمس",
+    "hi": "पचास के दशक की एक शांत महिला सूर्योदय के समय छत पर हल्का डम्बल पकड़े हुए है",
+    "es": "Una mujer tranquila de unos cincuenta años sostiene una mancuerna ligera en una terraza al amanecer",
+    "zh": "一位五十多岁的平静女士在日出时的露台上手持轻哑铃",
+    "ja": "50代の穏やかな女性が、日の出のテラスで軽いダンベルを持っている",
+    "gu": "પચાસના દાયકાની શાંત મહિલા સૂર્યોદય સમયે ટેરેસ પર હળવો ડમ્બેલ પકડીને ઊભી છે"
+   }
+  },
+  "best-strength-exercises-for-over-60s": {
+   "alt": {
+    "en": "A smiling woman in her late sixties with silver hair doing a goblet squat with a dumbbell in a home gym",
+    "ar": "امرأة مبتسمة في أواخر الستينات بشعر فضي تؤدي سكوات الكأس بدمبل في صالة منزلية",
+    "hi": "साठ के दशक के अंत की चाँदी जैसे बालों वाली मुस्कुराती महिला होम जिम में डम्बल के साथ गॉब्लेट स्क्वैट कर रही है",
+    "es": "Una mujer sonriente de casi setenta años, con el pelo plateado, hace una sentadilla goblet con mancuerna en un gimnasio en casa",
+    "zh": "一位六十多岁、银发的微笑女士在家庭健身房里手持哑铃做高脚杯深蹲",
+    "ja": "銀髪の60代後半の女性が、笑顔で自宅ジムでダンベルを持ってゴブレットスクワットをしている",
+    "gu": "સાઠના દાયકાના અંતની ચાંદી જેવા વાળવાળી હસતી મહિલા હોમ જિમમાં ડમ્બેલ સાથે ગોબ્લેટ સ્ક્વૉટ કરી રહી છે"
+   }
+  },
+  "best-strength-exercises-for-pcos": {
+   "alt": {
+    "en": "A woman doing a dumbbell hip thrust with her upper back on a bench in a home gym",
+    "ar": "امرأة تؤدي دفع الورك بدمبل وأعلى ظهرها على مقعد في صالة منزلية",
+    "hi": "एक महिला होम जिम में ऊपरी पीठ बेंच पर टिकाकर डम्बल के साथ हिप थ्रस्ट कर रही है",
+    "es": "Una mujer hace un empuje de cadera con mancuerna con la parte alta de la espalda apoyada en un banco en un gimnasio en casa",
+    "zh": "一位女士在家庭健身房里上背靠着长凳，手持哑铃做臀推",
+    "ja": "女性が自宅ジムで、上背部をベンチに乗せてダンベルヒップスラストをしている",
+    "gu": "એક મહિલા હોમ જિમમાં ઉપલી પીઠ બેન્ચ પર રાખીને ડમ્બેલ સાથે હિપ થ્રસ્ટ કરી રહી છે"
+   }
+  },
+  "best-strength-exercises-for-postpartum-recovery": {
+   "alt": {
+    "en": "A mother sitting on a blue mat in a sunlit room, arms stretched forward, a baby bouncer chair behind her",
+    "ar": "أم تجلس على سجادة زرقاء في غرفة مشمسة وذراعاها ممدودتان للأمام وخلفها كرسي هزاز للطفل",
+    "hi": "एक माँ धूप भरे कमरे में नीली मैट पर बैठी है, बाँहें आगे फैली हैं, पीछे बच्चे की बाउंसर कुर्सी है",
+    "es": "Una madre sentada sobre una esterilla azul en una habitación soleada, con los brazos estirados hacia delante y una hamaca de bebé detrás",
+    "zh": "一位妈妈坐在阳光充足房间的蓝色垫子上，双臂向前伸展，身后是婴儿摇椅",
+    "ja": "母親が日の差す部屋で青いマットに座って腕を前に伸ばしている。後ろにはベビーバウンサーがある",
+    "gu": "એક માતા તડકાવાળા રૂમમાં વાદળી મેટ પર બેસીને હાથ આગળ લંબાવી રહી છે, પાછળ બાળકની બાઉન્સર ખુરશી છે"
+   }
+  },
+  "best-strength-exercises-for-runners": {
+   "alt": {
+    "en": "A woman in running shoes stepping up onto a box in a bright gym with a park visible outside",
+    "ar": "امرأة بحذاء ركض تصعد على صندوق في صالة مضيئة وتظهر حديقة في الخارج",
+    "hi": "दौड़ने के जूते पहने एक महिला रोशन जिम में बॉक्स पर चढ़ रही है, बाहर पार्क दिखता है",
+    "es": "Una mujer con zapatillas de correr sube a un cajón en un gimnasio luminoso con un parque visible al fondo",
+    "zh": "一位穿跑鞋的女士在明亮的健身房里踏上跳箱，窗外可见公园",
+    "ja": "ランニングシューズの女性が、明るいジムでボックスに片脚で踏み上がっている。外には公園が見える",
+    "gu": "દોડવાના જૂતા પહેરેલી એક મહિલા ઉજ્જવળ જિમમાં બૉક્સ પર ચડી રહી છે, બહાર બગીચો દેખાય છે"
+   }
+  },
+  "best-strength-exercises-for-teenagers": {
+   "alt": {
+    "en": "A teenage girl and boy doing bodyweight squats side by side in a bright gym hall",
+    "ar": "فتاة ومراهق يؤديان تمرين السكوات بوزن الجسم جنباً إلى جنب في صالة رياضية مضيئة",
+    "hi": "एक किशोरी और एक किशोर रोशन जिम हॉल में साथ-साथ बॉडीवेट स्क्वैट कर रहे हैं",
+    "es": "Una adolescente y un adolescente hacen sentadillas con el peso del cuerpo, uno al lado del otro, en un gimnasio luminoso",
+    "zh": "一位少女和一位少年在明亮的体育馆里并排做徒手深蹲",
+    "ja": "10代の女の子と男の子が、明るい体育館で並んで自重スクワットをしている",
+    "gu": "એક કિશોરી અને એક કિશોર ઉજ્જવળ જિમ હૉલમાં સાથે બૉડીવેટ સ્ક્વૉટ કરી રહ્યાં છે"
+   }
+  },
+  "best-strength-exercises-for-type-2-diabetes": {
+   "alt": {
+    "en": "A man in his late fifties doing a one-arm dumbbell row with a hand on a bench",
+    "ar": "رجل في أواخر الخمسينات يؤدي التجديف بدمبل بذراع واحدة ويده الأخرى على مقعد",
+    "hi": "पचास के दशक के अंत का एक पुरुष एक हाथ बेंच पर रखकर एक हाथ से डम्बल रो कर रहा है",
+    "es": "Un hombre de casi sesenta años hace remo con mancuerna a una mano, con la otra apoyada en un banco",
+    "zh": "一位五十多岁的男士一只手撑着长凳，单臂做哑铃划船",
+    "ja": "50代後半の男性が、片手をベンチについて片手ダンベルロウをしている",
+    "gu": "પચાસના દાયકાના અંતનો એક પુરુષ એક હાથ બેન્ચ પર રાખીને બીજા હાથે ડમ્બેલ રો કરી રહ્યો છે"
+   }
+  },
+  "chair-exercise-for-women-over-60": {
+   "alt": {
+    "en": "Three older women seated on chairs in a bright room, smiling with their arms raised",
+    "ar": "ثلاث نساء مسنّات جالسات على كراسٍ في غرفة مضيئة، يبتسمن وأذرعهن مرفوعة",
+    "hi": "तीन वरिष्ठ महिलाएँ रोशन कमरे में कुर्सियों पर बैठी हैं, मुस्कुराते हुए बाँहें ऊपर उठाए",
+    "es": "Tres mujeres mayores sentadas en sillas en una sala luminosa, sonriendo con los brazos en alto",
+    "zh": "三位年长女士坐在明亮房间的椅子上，微笑着举起双臂",
+    "ja": "3人の年配の女性が明るい部屋で椅子に座り、笑顔で腕を上げている",
+    "gu": "ત્રણ વરિષ્ઠ મહિલાઓ ઉજ્જવળ રૂમમાં ખુરશીઓ પર બેઠી છે, હસતાં હાથ ઊંચા કરેલા છે"
+   }
+  },
+  "circuit-training-vs-strength-training": {
+   "alt": {
+    "en": "A woman swinging a kettlebell in a bright studio with a barbell rack behind her",
+    "ar": "امرأة تؤرجح كيتلبل في استوديو مضيء وخلفها حامل بار",
+    "hi": "एक महिला रोशन स्टूडियो में केटलबेल स्विंग कर रही है, पीछे बारबेल रैक है",
+    "es": "Una mujer balancea una pesa rusa en un estudio luminoso con un rack de barra detrás",
+    "zh": "一位女士在明亮的工作室里摆荡壶铃，身后是杠铃架",
+    "ja": "女性が、明るいスタジオでケトルベルスイングをしている。後ろにはバーベルラックがある",
+    "gu": "એક મહિલા ઉજ્જવળ સ્ટુડિયોમાં કેટલબેલ સ્વિંગ કરી રહી છે, પાછળ બારબેલ રેક છે"
+   }
+  },
+  "deka-fit-mile-strong-guide": {
+   "alt": {
+    "en": "An athlete in black pushing a weighted sled along a turf strip in a bright indoor fitness hall",
+    "ar": "رياضي يرتدي الأسود يدفع زلاجة موزونة على شريط عشبي صناعي في قاعة لياقة داخلية مضيئة",
+    "hi": "काले कपड़ों में एक एथलीट रोशन इनडोर फ़िटनेस हॉल में टर्फ़ की पट्टी पर वज़नी स्लेज धकेल रहा है",
+    "es": "Un atleta de negro empuja un trineo con peso por una franja de césped artificial en una sala de fitness cubierta y luminosa",
+    "zh": "一位身穿黑衣的运动员在明亮的室内健身馆的人造草道上推着负重雪橇",
+    "ja": "黒いウェアの選手が、明るい屋内フィットネスホールの人工芝のレーンで重りを載せたスレッドを押している",
+    "gu": "કાળા કપડાંમાં એક ખેલાડી ઉજ્જવળ ઇન્ડોર ફિટનેસ હૉલમાં ટર્ફ પટ્ટી પર વજનવાળી સ્લેજ ધકેલી રહ્યો છે"
+   }
+  },
+  "does-yoga-count-as-strength-training": {
+   "alt": {
+    "en": "A woman holding a warrior two pose on a blue mat beside a rack of dumbbells",
+    "ar": "امرأة تثبت وضعية المحارب الثانية على سجادة زرقاء بجانب حامل دمبلات",
+    "hi": "एक महिला नीली मैट पर वॉरियर टू मुद्रा में है, पास में डम्बल का रैक है",
+    "es": "Una mujer mantiene la postura del guerrero dos sobre una esterilla azul junto a un soporte de mancuernas",
+    "zh": "一位女士在蓝色垫子上保持战士二式，旁边是一排哑铃架",
+    "ja": "女性が青いマットの上で戦士のポーズ2をとっている。隣にはダンベルラックがある",
+    "gu": "એક મહિલા વાદળી મેટ પર વૉરિયર ટૂ મુદ્રામાં છે, બાજુમાં ડમ્બેલનો રેક છે"
+   }
+  },
+  "exercise-in-hot-weather-and-fluid-loss": {
+   "alt": {
+    "en": "A smiling woman in her sixties in a white cap walking on a shaded park path with a blue water bottle",
+    "ar": "امرأة مبتسمة في الستينات بقبعة بيضاء تمشي في ممر حديقة مظلل ومعها زجاجة ماء زرقاء",
+    "hi": "साठ के दशक की मुस्कुराती महिला सफ़ेद टोपी में, नीली पानी की बोतल लिए, छायादार पार्क के रास्ते पर चल रही है",
+    "es": "Una mujer sonriente de unos sesenta años con gorra blanca camina por un sendero sombreado de un parque con una botella de agua azul",
+    "zh": "一位六十多岁、戴白色帽子的微笑女士拿着蓝色水瓶，走在公园的林荫小路上",
+    "ja": "白い帽子の60代の女性が、青い水筒を持って、木陰の公園の道を笑顔で歩いている",
+    "gu": "સફેદ ટોપી પહેરેલી સાઠના દાયકાની હસતી મહિલા વાદળી પાણીની બોટલ સાથે છાંયડાવાળા બગીચાના રસ્તા પર ચાલી રહી છે"
+   }
+  },
+  "fitness-during-a-blackout": {
+   "alt": {
+    "en": "A woman doing a lunge on a blue mat in a living room lit by daylight and a lantern, candles on the shelf",
+    "ar": "امرأة تؤدي تمرين الاندفاع على سجادة زرقاء في غرفة جلوس يضيئها ضوء النهار وفانوس، وعلى الرف شموع",
+    "hi": "एक महिला दिन की रोशनी और लालटेन से रोशन लिविंग रूम में नीली मैट पर लंज कर रही है, शेल्फ़ पर मोमबत्तियाँ हैं",
+    "es": "Una mujer hace una zancada sobre una esterilla azul en un salón iluminado por la luz del día y un farol, con velas en la estantería",
+    "zh": "一位女士在被日光和提灯照亮的客厅里于蓝色垫子上做弓步，架子上有蜡烛",
+    "ja": "日光とランタンに照らされたリビングで、女性が青いマットの上でランジをしている。棚にはろうそくがある",
+    "gu": "એક મહિલા દિવસના અજવાળા અને ફાનસથી પ્રકાશિત લિવિંગ રૂમમાં વાદળી મેટ પર લંજ કરી રહી છે, છાજલી પર મીણબત્તીઓ છે"
+   }
+  },
+  "fitness-during-a-lockdown": {
+   "alt": {
+    "en": "A woman in her sixties holding a plank on a blue mat in front of a laptop showing a video call",
+    "ar": "امرأة في الستينات تثبت وضعية البلانك على سجادة زرقاء أمام حاسوب محمول يعرض مكالمة فيديو",
+    "hi": "साठ के दशक की एक महिला वीडियो कॉल दिखाते लैपटॉप के सामने नीली मैट पर प्लैंक कर रही है",
+    "es": "Una mujer de unos sesenta años mantiene una plancha sobre una esterilla azul frente a un portátil con una videollamada",
+    "zh": "一位六十多岁的女士在显示视频通话的笔记本电脑前，于蓝色垫子上做平板支撑",
+    "ja": "60代の女性が、ビデオ通話を映したノートパソコンの前で青いマットの上でプランクをしている",
+    "gu": "સાઠના દાયકાની એક મહિલા વીડિયો કૉલ બતાવતા લૅપટૉપ સામે વાદળી મેટ પર પ્લૅન્ક કરી રહી છે"
+   }
+  },
+  "fitness-during-a-power-outage": {
+   "alt": {
+    "en": "A woman doing a push-up against a kitchen counter in daylight",
+    "ar": "امرأة تؤدي تمرين الضغط على سطح مطبخ في ضوء النهار",
+    "hi": "एक महिला दिन की रोशनी में रसोई के काउंटर पर हाथ टिकाकर पुश-अप कर रही है",
+    "es": "Una mujer hace una flexión apoyada en la encimera de la cocina a la luz del día",
+    "zh": "一位女士在日光下的厨房台面上做斜式俯卧撑",
+    "ja": "女性が、日中のキッチンでカウンターに手をついて腕立て伏せをしている",
+    "gu": "એક મહિલા દિવસના અજવાળામાં રસોડાના કાઉન્ટર પર હાથ રાખીને પુશ-અપ કરી રહી છે"
+   }
+  },
+  "four-minute-strength-training": {
+   "alt": {
+    "en": "A smiling woman doing a quick bodyweight squat in a bright hallway",
+    "ar": "امرأة مبتسمة تؤدي سكوات سريعاً بوزن الجسم في ممر مضيء",
+    "hi": "एक मुस्कुराती महिला रोशन गलियारे में तेज़ बॉडीवेट स्क्वैट कर रही है",
+    "es": "Una mujer sonriente hace una sentadilla rápida con el peso del cuerpo en un pasillo luminoso",
+    "zh": "一位微笑的女士在明亮的走廊里快速做徒手深蹲",
+    "ja": "女性が、明るい廊下で笑顔でテンポよく自重スクワットをしている",
+    "gu": "એક હસતી મહિલા ઉજ્જવળ પરસાળમાં ઝડપથી બૉડીવેટ સ્ક્વૉટ કરી રહી છે"
+   }
+  },
+  "group-vs-individual-exercise": {
+   "alt": {
+    "en": "Four women in their sixties sitting on mats with dumbbells, laughing, with a laptop showing a video call beside them",
+    "ar": "أربع نساء في الستينات يجلسن على سجادات ومعهن دمبلات ويضحكن، وبجانبهن حاسوب محمول يعرض مكالمة فيديو",
+    "hi": "साठ के दशक की चार महिलाएँ डम्बल लिए मैट पर बैठी हँस रही हैं, पास में वीडियो कॉल दिखाता लैपटॉप है",
+    "es": "Cuatro mujeres de unos sesenta años sentadas en esterillas con mancuernas, riendo, con un portátil con una videollamada a su lado",
+    "zh": "四位六十多岁的女士坐在垫子上手持哑铃，开怀大笑，旁边的笔记本电脑显示着视频通话",
+    "ja": "60代の女性4人がダンベルを持ってマットに座り笑っている。隣にはビデオ通話を映したノートパソコンがある",
+    "gu": "સાઠના દાયકાની ચાર મહિલાઓ ડમ્બેલ સાથે મેટ પર બેસીને હસી રહી છે, બાજુમાં વીડિયો કૉલ બતાવતું લૅપટૉપ છે"
+   }
+  },
+  "how-to-train-for-hyrox-at-home": {
+   "alt": {
+    "en": "A woman pushing a weighted sled across a garage floor with a kettlebell and a wall ball nearby",
+    "ar": "امرأة تدفع زلاجة موزونة على أرضية مرآب وبجانبها كيتلبل وكرة جدارية",
+    "hi": "एक महिला गैराज के फ़र्श पर वज़नी स्लेज धकेल रही है, पास में केटलबेल और वॉल बॉल रखे हैं",
+    "es": "Una mujer empuja un trineo con peso por el suelo de un garaje, con una pesa rusa y un balón medicinal cerca",
+    "zh": "一位女士在车库地面上推着负重雪橇，旁边有壶铃和药球",
+    "ja": "女性が、ガレージの床で重りを載せたスレッドを押している。近くにはケトルベルとウォールボールがある",
+    "gu": "એક મહિલા ગૅરેજના ફ્લોર પર વજનવાળી સ્લેજ ધકેલી રહી છે, નજીક કેટલબેલ અને વૉલ બૉલ છે"
+   }
+  },
+  "hybrid-strength-training": {
+   "alt": {
+    "en": "A woman holding a kettlebell beside a treadmill in a bright gym",
+    "ar": "امرأة تحمل كيتلبل بجانب جهاز مشي في صالة مضيئة",
+    "hi": "एक महिला रोशन जिम में ट्रेडमिल के पास केटलबेल पकड़े खड़ी है",
+    "es": "Una mujer sostiene una pesa rusa junto a una cinta de correr en un gimnasio luminoso",
+    "zh": "一位女士在明亮的健身房里站在跑步机旁，手持壶铃",
+    "ja": "女性が、明るいジムでランニングマシンの横でケトルベルを持っている",
+    "gu": "એક મહિલા ઉજ્જવળ જિમમાં ટ્રેડમિલ પાસે કેટલબેલ પકડીને ઊભી છે"
+   }
+  },
+  "hyrox-times-and-results": {
+   "alt": {
+    "en": "A row of rowing machines on a turf lane in an empty bright indoor arena",
+    "ar": "صف من أجهزة التجديف على مسار عشبي صناعي في ساحة داخلية مضيئة فارغة",
+    "hi": "खाली रोशन इनडोर अखाड़े में टर्फ़ लेन पर रोइंग मशीनों की कतार",
+    "es": "Una fila de máquinas de remo sobre una pista de césped artificial en un pabellón cubierto, luminoso y vacío",
+    "zh": "空旷明亮的室内场馆中，人造草道上排成一列的划船机",
+    "ja": "誰もいない明るい屋内アリーナの人工芝レーンに並ぶローイングマシン",
+    "gu": "ખાલી ઉજ્જવળ ઇન્ડોર એરેનામાં ટર્ફ લેન પર રોઇંગ મશીનોની હરોળ"
+   }
+  },
+  "hyrox-training-plan-for-beginners": {
+   "alt": {
+    "en": "A woman rowing on an indoor rower in a bright gym, kettlebells on the floor beside her",
+    "ar": "امرأة تتمرن على جهاز تجديف داخلي في صالة مضيئة وبجانبها كيتلبل على الأرض",
+    "hi": "एक महिला रोशन जिम में इनडोर रोअर पर रोइंग कर रही है, पास में फ़र्श पर केटलबेल हैं",
+    "es": "Una mujer rema en una máquina de remo en un gimnasio luminoso, con pesas rusas en el suelo a su lado",
+    "zh": "一位女士在明亮的健身房里使用划船机，旁边地上放着壶铃",
+    "ja": "女性が、明るいジムでローイングマシンを漕いでいる。横の床にはケトルベルがある",
+    "gu": "એક મહિલા ઉજ્જવળ જિમમાં ઇન્ડોર રોઅર પર રોઇંગ કરી રહી છે, બાજુમાં ફ્લોર પર કેટલબેલ છે"
+   }
+  },
+  "hyrox-vs-crossfit": {
+   "alt": {
+    "en": "A man and a woman side by side holding kettlebells, with a sled and a barbell behind them",
+    "ar": "رجل وامرأة جنباً إلى جنب يحملان كيتلبل، وخلفهما زلاجة وبار",
+    "hi": "एक पुरुष और एक महिला साथ-साथ केटलबेल पकड़े हैं, पीछे स्लेज और बारबेल हैं",
+    "es": "Un hombre y una mujer, uno al lado del otro, sostienen pesas rusas, con un trineo y una barra detrás",
+    "zh": "一男一女并肩手持壶铃，身后是雪橇和杠铃",
+    "ja": "男性と女性が並んでケトルベルを持っている。後ろにはスレッドとバーベルがある",
+    "gu": "એક પુરુષ અને એક મહિલા સાથે કેટલબેલ પકડીને ઊભાં છે, પાછળ સ્લેજ અને બારબેલ છે"
+   }
+  },
+  "hyrox-vs-deka-vs-athx": {
+   "alt": {
+    "en": "An athlete walking along a turf lane in a bright indoor fitness hall with rowing machines",
+    "ar": "رياضي يمشي على مسار عشبي صناعي في قاعة لياقة داخلية مضيئة فيها أجهزة تجديف",
+    "hi": "एक एथलीट रोइंग मशीनों वाले रोशन इनडोर फ़िटनेस हॉल में टर्फ़ लेन पर चल रहा है",
+    "es": "Un atleta camina por una pista de césped artificial en una sala de fitness cubierta y luminosa con máquinas de remo",
+    "zh": "一位运动员走在明亮的室内健身馆的人造草道上，旁边是划船机",
+    "ja": "選手が、ローイングマシンが並ぶ明るい屋内フィットネスホールの人工芝レーンを歩いている",
+    "gu": "એક ખેલાડી રોઇંગ મશીનોવાળા ઉજ્જવળ ઇન્ડોર ફિટનેસ હૉલમાં ટર્ફ લેન પર ચાલી રહ્યો છે"
+   }
+  },
+  "isometric-exercise": {
+   "alt": {
+    "en": "A woman in her sixties holding a wall sit with her back against a white wall",
+    "ar": "امرأة في الستينات تثبت وضعية الجلوس على الحائط وظهرها إلى جدار أبيض",
+    "hi": "साठ के दशक की एक महिला सफ़ेद दीवार से पीठ टिकाकर वॉल सिट में रुकी हुई है",
+    "es": "Una mujer de unos sesenta años mantiene una sentadilla isométrica con la espalda contra una pared blanca",
+    "zh": "一位六十多岁的女士背靠白墙保持靠墙静蹲",
+    "ja": "60代の女性が、白い壁に背中をつけてウォールシットを保っている",
+    "gu": "સાઠના દાયકાની એક મહિલા સફેદ દીવાલ સામે પીઠ રાખીને વૉલ સિટમાં સ્થિર છે"
+   }
+  },
+  "kettlebell-training-for-hyrox": {
+   "alt": {
+    "en": "A woman doing a lunge while holding a kettlebell in a bright industrial-style gym",
+    "ar": "امرأة تؤدي تمرين الاندفاع وهي تحمل كيتلبل في صالة بطراز صناعي مضيئة",
+    "hi": "एक महिला रोशन इंडस्ट्रियल शैली के जिम में केटलबेल पकड़े लंज कर रही है",
+    "es": "Una mujer hace una zancada sosteniendo una pesa rusa en un gimnasio luminoso de estilo industrial",
+    "zh": "一位女士在明亮的工业风健身房里手持壶铃做弓步",
+    "ja": "女性が、明るいインダストリアル調のジムでケトルベルを持ってランジをしている",
+    "gu": "એક મહિલા ઉજ્જવળ ઇન્ડસ્ટ્રિયલ શૈલીના જિમમાં કેટલબેલ પકડીને લંજ કરી રહી છે"
+   }
+  },
+  "menstrual-cycle-phase-and-training": {
+   "alt": {
+    "en": "A smiling woman holding a rolled blue mat in a bright studio with plants",
+    "ar": "امرأة مبتسمة تحمل سجادة زرقاء ملفوفة في استوديو مضيء فيه نباتات",
+    "hi": "एक मुस्कुराती महिला पौधों वाले रोशन स्टूडियो में लपेटी हुई नीली मैट पकड़े है",
+    "es": "Una mujer sonriente sostiene una esterilla azul enrollada en un estudio luminoso con plantas",
+    "zh": "一位微笑的女士在摆着绿植的明亮工作室里抱着卷起的蓝色垫子",
+    "ja": "女性が、植物のある明るいスタジオで、丸めた青いマットを持って笑顔でいる",
+    "gu": "એક હસતી મહિલા છોડવાળા ઉજ્જવળ સ્ટુડિયોમાં વાળેલી વાદળી મેટ પકડીને ઊભી છે"
+   }
+  },
+  "neck-hump-and-tech-neck-exercises": {
+   "alt": {
+    "en": "A woman sitting upright at a desk holding a blue resistance band across her chest, laptop and phone beside her",
+    "ar": "امرأة تجلس منتصبة إلى مكتب وتمسك شريطاً مطاطياً أزرق أمام صدرها، وبجانبها حاسوب وهاتف",
+    "hi": "एक महिला डेस्क पर सीधी बैठी है और सीने के आगे नीला रेज़िस्टेंस बैंड पकड़े है, पास में लैपटॉप और फ़ोन है",
+    "es": "Una mujer sentada erguida en un escritorio sostiene una banda elástica azul ante el pecho, con un portátil y un móvil al lado",
+    "zh": "一位女士在书桌前坐直，胸前握着蓝色弹力带，旁边是笔记本电脑和手机",
+    "ja": "女性が、デスクで背筋を伸ばして座り、胸の前で青いバンドを持っている。横にはノートパソコンとスマートフォンがある",
+    "gu": "એક મહિલા ડેસ્ક પર સીધી બેસીને છાતી સામે વાદળી રેઝિસ્ટન્સ બેન્ડ પકડી રહી છે, બાજુમાં લૅપટૉપ અને ફોન છે"
+   }
+  },
+  "nordic-walking-for-women-over-50": {
+   "alt": {
+    "en": "Two smiling women in jackets Nordic walking with poles on a tree-lined path in autumn",
+    "ar": "امرأتان مبتسمتان بسترتين تمارسان المشي الشمالي بالعصيّ على ممر تحيط به الأشجار في الخريف",
+    "hi": "जैकेट पहने दो मुस्कुराती महिलाएँ पतझड़ में पेड़ों से घिरे रास्ते पर पोल के साथ नॉर्डिक वॉकिंग कर रही हैं",
+    "es": "Dos mujeres sonrientes con chaqueta practican marcha nórdica con bastones por un camino arbolado en otoño",
+    "zh": "两位穿夹克的微笑女士在秋天的林荫路上手持手杖进行北欧式健走",
+    "ja": "ジャケットを着た2人の女性が、秋の並木道でポールを使い笑顔でノルディックウォーキングをしている",
+    "gu": "જૅકેટ પહેરેલી બે હસતી મહિલાઓ પાનખરમાં વૃક્ષોવાળા રસ્તા પર પોલ સાથે નૉર્ડિક વૉકિંગ કરી રહી છે"
+   }
+  },
+  "patellofemoral-pain-and-exercise": {
+   "alt": {
+    "en": "A woman doing a bodyweight squat while holding the back of a wooden chair in a home gym",
+    "ar": "امرأة تؤدي سكوات بوزن الجسم وهي تمسك ظهر كرسي خشبي في صالة منزلية",
+    "hi": "एक महिला होम जिम में लकड़ी की कुर्सी की पीठ पकड़कर बॉडीवेट स्क्वैट कर रही है",
+    "es": "Una mujer hace una sentadilla con el peso del cuerpo sujetando el respaldo de una silla de madera en un gimnasio en casa",
+    "zh": "一位女士在家庭健身房里扶着木椅靠背做徒手深蹲",
+    "ja": "女性が、自宅ジムで木製の椅子の背をつかんで自重スクワットをしている",
+    "gu": "એક મહિલા હોમ જિમમાં લાકડાની ખુરશીની પીઠ પકડીને બૉડીવેટ સ્ક્વૉટ કરી રહી છે"
+   }
+  },
+  "protein-and-strength-training": {
+   "alt": {
+    "en": "A kitchen counter with eggs, lentils, yogurt, tofu and nuts beside a dumbbell and a blue shaker",
+    "ar": "سطح مطبخ عليه بيض وعدس وزبادي وتوفو ومكسرات بجانب دمبل وزجاجة خلط زرقاء",
+    "hi": "रसोई के काउंटर पर अंडे, दाल, दही, टोफ़ू और मेवे रखे हैं, पास में डम्बल और नीला शेकर है",
+    "es": "Una encimera de cocina con huevos, lentejas, yogur, tofu y frutos secos junto a una mancuerna y un agitador azul",
+    "zh": "厨房台面上摆着鸡蛋、扁豆、酸奶、豆腐和坚果，旁边是一只哑铃和一个蓝色摇杯",
+    "ja": "キッチンカウンターに卵、レンズ豆、ヨーグルト、豆腐、ナッツがあり、横にダンベルと青いシェイカーが置かれている",
+    "gu": "રસોડાના કાઉન્ટર પર ઈંડાં, દાળ, દહીં, ટોફુ અને સૂકો મેવો છે, બાજુમાં ડમ્બેલ અને વાદળી શેકર છે"
+   }
+  },
+  "sarcopenia-in-women-and-resistance-training": {
+   "alt": {
+    "en": "A woman in her late sixties doing a seated dumbbell curl in a bright home gym",
+    "ar": "امرأة في أواخر الستينات تؤدي ثني الذراع بدمبل وهي جالسة في صالة منزلية مضيئة",
+    "hi": "साठ के दशक के अंत की एक महिला रोशन होम जिम में बैठकर डम्बल कर्ल कर रही है",
+    "es": "Una mujer de casi setenta años hace un curl con mancuerna sentada en un gimnasio en casa luminoso",
+    "zh": "一位六十多岁的女士在明亮的家庭健身房里坐着做哑铃弯举",
+    "ja": "60代後半の女性が、明るい自宅ジムで座ってダンベルカールをしている",
+    "gu": "સાઠના દાયકાના અંતની એક મહિલા ઉજ્જવળ હોમ જિમમાં બેસીને ડમ્બેલ કર્લ કરી રહી છે"
+   }
+  },
+  "starting-strength-training-at-60-or-later": {
+   "alt": {
+    "en": "A smiling woman in her sixties lifting a light dumbbell beside a laptop showing a video call",
+    "ar": "امرأة مبتسمة في الستينات ترفع دمبل خفيفاً بجانب حاسوب محمول يعرض مكالمة فيديو",
+    "hi": "साठ के दशक की मुस्कुराती महिला वीडियो कॉल दिखाते लैपटॉप के पास हल्का डम्बल उठा रही है",
+    "es": "Una mujer sonriente de unos sesenta años levanta una mancuerna ligera junto a un portátil con una videollamada",
+    "zh": "一位六十多岁的微笑女士在显示视频通话的笔记本电脑旁举起一只轻哑铃",
+    "ja": "60代の女性が、ビデオ通話を映したノートパソコンの横で、笑顔で軽いダンベルを持ち上げている",
+    "gu": "સાઠના દાયકાની હસતી મહિલા વીડિયો કૉલ બતાવતા લૅપટૉપ પાસે હળવો ડમ્બેલ ઉપાડી રહી છે"
+   }
+  },
+  "sticking-with-exercise-after-50": {
+   "alt": {
+    "en": "A woman in her fifties tying her sneakers on a bench beside a gym bag and a rolled blue mat",
+    "ar": "امرأة في الخمسينات تربط حذاءها الرياضي على مقعد بجانب حقيبة رياضة وسجادة زرقاء ملفوفة",
+    "hi": "पचास के दशक की एक महिला बेंच पर जूते के फ़ीते बाँध रही है, पास में जिम बैग और लपेटी हुई नीली मैट है",
+    "es": "Una mujer de unos cincuenta años se ata las zapatillas en un banco junto a una bolsa de deporte y una esterilla azul enrollada",
+    "zh": "一位五十多岁的女士坐在长凳上系运动鞋带，旁边是健身包和卷起的蓝色垫子",
+    "ja": "50代の女性が、ジムバッグと丸めた青いマットの横のベンチでスニーカーの紐を結んでいる",
+    "gu": "પચાસના દાયકાની એક મહિલા જિમ બૅગ અને વાળેલી વાદળી મેટ પાસે બેન્ચ પર સ્નીકરની દોરી બાંધી રહી છે"
+   }
+  },
+  "strength-training-and-testosterone": {
+   "alt": {
+    "en": "A man doing a barbell back squat in a power rack in a bright home gym",
+    "ar": "رجل يؤدي سكوات خلفي بالبار داخل حامل قوة في صالة منزلية مضيئة",
+    "hi": "एक पुरुष रोशन होम जिम में पावर रैक के भीतर बारबेल बैक स्क्वैट कर रहा है",
+    "es": "Un hombre hace una sentadilla trasera con barra en un rack de potencia en un gimnasio en casa luminoso",
+    "zh": "一位男士在明亮的家庭健身房里于力量架中做杠铃背蹲",
+    "ja": "男性が、明るい自宅ジムのパワーラックでバーベルバックスクワットをしている",
+    "gu": "એક પુરુષ ઉજ્જવળ હોમ જિમમાં પાવર રૅકમાં બારબેલ બૅક સ્ક્વૉટ કરી રહ્યો છે"
+   }
+  },
+  "strength-training-for-pickleball-players-over-50": {
+   "alt": {
+    "en": "A smiling woman in her fifties holding a pickleball paddle on a blue court",
+    "ar": "امرأة مبتسمة في الخمسينات تمسك مضرب بيكلبول على ملعب أزرق",
+    "hi": "पचास के दशक की एक मुस्कुराती महिला नीले कोर्ट पर पिकलबॉल पैडल पकड़े है",
+    "es": "Una mujer sonriente de unos cincuenta años sostiene una pala de pickleball en una pista azul",
+    "zh": "一位五十多岁的微笑女士在蓝色球场上手持匹克球球拍",
+    "ja": "50代の女性が、青いコートで笑顔でピックルボールのパドルを構えている",
+    "gu": "પચાસના દાયકાની હસતી મહિલા વાદળી કોર્ટ પર પિકલબૉલ પેડલ પકડીને ઊભી છે"
+   }
+  },
+  "strength-training-for-walkers-and-hikers-over-50": {
+   "alt": {
+    "en": "A woman with a light backpack and hiking boots stepping up onto a box, a mountain picture on the wall",
+    "ar": "امرأة بحقيبة ظهر خفيفة وحذاء تنزه تصعد على صندوق، وعلى الجدار صورة جبل",
+    "hi": "हल्का बैकपैक और हाइकिंग बूट पहने एक महिला बॉक्स पर चढ़ रही है, दीवार पर पहाड़ की तस्वीर है",
+    "es": "Una mujer con una mochila ligera y botas de senderismo sube a un cajón, con un cuadro de montaña en la pared",
+    "zh": "一位背着轻便背包、穿登山靴的女士踏上跳箱，墙上挂着一幅山景画",
+    "ja": "軽いリュックと登山靴の女性が、山の写真が飾られた壁の前でボックスに踏み上がっている",
+    "gu": "હળવી બૅકપૅક અને હાઇકિંગ બૂટ સાથે એક મહિલા બૉક્સ પર ચડી રહી છે, દીવાલ પર પર્વતનું ચિત્ર છે"
+   }
+  },
+  "strength-training-for-women-over-50-and-60": {
+   "alt": {
+    "en": "Two women in their fifties and sixties laughing together while lifting dumbbells in a home gym",
+    "ar": "امرأتان في الخمسينات والستينات تضحكان معاً وهما ترفعان دمبلات في صالة منزلية",
+    "hi": "पचास और साठ के दशक की दो महिलाएँ होम जिम में डम्बल उठाते हुए साथ हँस रही हैं",
+    "es": "Dos mujeres de unos cincuenta y sesenta años ríen juntas mientras levantan mancuernas en un gimnasio en casa",
+    "zh": "两位五十多岁和六十多岁的女士在家庭健身房里一边举哑铃一边开怀大笑",
+    "ja": "50代と60代の女性2人が、自宅ジムで笑いながらダンベルを持ち上げている",
+    "gu": "પચાસ અને સાઠના દાયકાની બે મહિલાઓ હોમ જિમમાં ડમ્બેલ ઉપાડતાં સાથે હસી રહી છે"
+   }
+  },
+  "strength-training-in-pregnancy": {
+   "alt": {
+    "en": "An expecting woman in loose clothes standing beside a chair holding a light dumbbell",
+    "ar": "امرأة حامل بملابس واسعة تقف بجانب كرسي وتحمل دمبل خفيفاً",
+    "hi": "ढीले कपड़ों में एक गर्भवती महिला कुर्सी के पास खड़ी है और हल्का डम्बल पकड़े है",
+    "es": "Una mujer embarazada con ropa holgada de pie junto a una silla sosteniendo una mancuerna ligera",
+    "zh": "一位穿宽松衣服的孕妇站在椅子旁，手持一只轻哑铃",
+    "ja": "ゆったりした服の妊娠中の女性が、椅子のそばで軽いダンベルを持って立っている",
+    "gu": "ઢીલાં કપડાંમાં એક સગર્ભા મહિલા ખુરશી પાસે હળવો ડમ્બેલ પકડીને ઊભી છે"
+   }
+  },
+  "tai-chi-for-women-over-60": {
+   "alt": {
+    "en": "Five older women practising tai chi on a misty park lawn at sunrise, one wearing a blue scarf",
+    "ar": "خمس نساء مسنّات يمارسن التاي تشي على مرج حديقة ضبابي عند شروق الشمس، إحداهن ترتدي وشاحاً أزرق",
+    "hi": "पाँच वरिष्ठ महिलाएँ सूर्योदय के समय धुंध भरे पार्क के लॉन पर ताई ची कर रही हैं, एक ने नीला स्कार्फ़ पहना है",
+    "es": "Cinco mujeres mayores practican taichí en el césped de un parque con niebla al amanecer, una de ellas con un pañuelo azul",
+    "zh": "五位年长女士在日出时薄雾笼罩的公园草坪上练太极，其中一人系着蓝色围巾",
+    "ja": "5人の年配の女性が、日の出の霧がかった公園の芝生で太極拳をしている。1人は青いスカーフを巻いている",
+    "gu": "પાંચ વરિષ્ઠ મહિલાઓ સૂર્યોદય સમયે ધુમ્મસવાળા બગીચાના લૉન પર તાઈ ચી કરી રહી છે, એકે વાદળી સ્કાર્ફ પહેર્યો છે"
+   }
+  },
+  "tapering-before-an-event": {
+   "alt": {
+    "en": "A woman in her fifties resting on a bench holding a blue running shoe, runners blurred behind her",
+    "ar": "امرأة في الخمسينات تستريح على مقعد وتمسك حذاء ركض أزرق، وخلفها عدّاؤون غير واضحين",
+    "hi": "पचास के दशक की एक महिला बेंच पर आराम कर रही है, हाथ में नीला दौड़ने का जूता है, पीछे धुँधले धावक हैं",
+    "es": "Una mujer de unos cincuenta años descansa en un banco con una zapatilla de correr azul en la mano, con corredores desenfocados detrás",
+    "zh": "一位五十多岁的女士坐在长凳上休息，手里拿着一只蓝色跑鞋，身后是模糊的跑者",
+    "ja": "50代の女性が、青いランニングシューズを手にベンチで休んでいる。後ろにはぼんやりとランナーたちが見える",
+    "gu": "પચાસના દાયકાની એક મહિલા હાથમાં વાદળી દોડવાનું જૂતું પકડીને બેન્ચ પર આરામ કરી રહી છે, પાછળ ઝાંખા દોડવીરો છે"
+   }
+  },
+  "what-is-athx": {
+   "alt": {
+    "en": "A woman in black pushing a weighted sled on a black rubber floor in a bright fitness hall",
+    "ar": "امرأة بالأسود تدفع زلاجة موزونة على أرضية مطاطية سوداء في قاعة لياقة مضيئة",
+    "hi": "काले कपड़ों में एक महिला रोशन फ़िटनेस हॉल में काले रबर के फ़र्श पर वज़नी स्लेज धकेल रही है",
+    "es": "Una mujer de negro empuja un trineo con peso sobre un suelo de caucho negro en una sala de fitness luminosa",
+    "zh": "一位身穿黑衣的女士在明亮的健身馆里于黑色橡胶地面上推着负重雪橇",
+    "ja": "黒いウェアの女性が、明るいフィットネスホールの黒いゴム床で重りを載せたスレッドを押している",
+    "gu": "કાળા કપડાંમાં એક મહિલા ઉજ્જવળ ફિટનેસ હૉલમાં કાળા રબર ફ્લોર પર વજનવાળી સ્લેજ ધકેલી રહી છે"
+   }
+  },
+  "what-is-hyrox": {
+   "alt": {
+    "en": "Two people in black each carrying a kettlebell along a turf lane in a bright indoor fitness hall",
+    "ar": "شخصان بالأسود يحمل كل منهما كيتلبل ويسيران على مسار عشبي صناعي في قاعة لياقة داخلية مضيئة",
+    "hi": "काले कपड़ों में दो लोग रोशन इनडोर फ़िटनेस हॉल में टर्फ़ लेन पर केटलबेल उठाए चल रहे हैं",
+    "es": "Dos personas de negro caminan cada una con una pesa rusa por una pista de césped artificial en una sala de fitness cubierta y luminosa",
+    "zh": "两个身穿黑衣的人各提一只壶铃，走在明亮的室内健身馆的人造草道上",
+    "ja": "黒いウェアの2人が、明るい屋内フィットネスホールの人工芝レーンでそれぞれケトルベルを持って歩いている",
+    "gu": "કાળા કપડાંમાં બે વ્યક્તિઓ ઉજ્જવળ ઇન્ડોર ફિટનેસ હૉલમાં ટર્ફ લેન પર કેટલબેલ લઈને ચાલી રહી છે"
+   }
+  },
+  "workplace-sitting-and-desk-interventions": {
+   "alt": {
+    "en": "A woman in her fifties working at a standing desk in a bright open office while colleagues sit behind her",
+    "ar": "امرأة في الخمسينات تعمل على مكتب واقف في مكتب مفتوح مضيء بينما يجلس زملاؤها خلفها",
+    "hi": "पचास के दशक की एक महिला रोशन ओपन ऑफ़िस में स्टैंडिंग डेस्क पर काम कर रही है, पीछे सहकर्मी बैठे हैं",
+    "es": "Una mujer de unos cincuenta años trabaja en un escritorio de pie en una oficina abierta luminosa mientras sus compañeros están sentados detrás",
+    "zh": "一位五十多岁的女士在明亮的开放式办公室里使用站立式办公桌，同事们坐在她身后",
+    "ja": "50代の女性が、明るいオープンオフィスでスタンディングデスクで働いている。後ろには同僚が座っている",
+    "gu": "પચાસના દાયકાની એક મહિલા ઉજ્જવળ ઓપન ઑફિસમાં સ્ટેન્ડિંગ ડેસ્ક પર કામ કરી રહી છે, પાછળ સહકર્મીઓ બેઠા છે"
+   }
+  },
+  "best-cool-down-stretches-after-strength-training": {
+   "alt": {
+    "en": "A woman in her fifties doing a seated hamstring stretch on a blue mat, dumbbells racked behind her",
+    "ar": "امرأة في الخمسينات تؤدي تمدد أوتار الركبة جالسة على سجادة زرقاء وخلفها دمبلات على الحامل",
+    "hi": "पचास के दशक की एक महिला नीली मैट पर बैठकर हैमस्ट्रिंग स्ट्रेच कर रही है, पीछे डम्बल रैक में रखे हैं",
+    "es": "Una mujer de unos cincuenta años hace un estiramiento sentado de isquiotibiales sobre una esterilla azul, con las mancuernas guardadas detrás",
+    "zh": "一位五十多岁的女士坐在蓝色垫子上拉伸腘绳肌，身后的架子上放着哑铃",
+    "ja": "50代の女性が、青いマットに座ってハムストリングスのストレッチをしている。後ろにはダンベルがラックに並んでいる",
+    "gu": "પચાસના દાયકાની એક મહિલા વાદળી મેટ પર બેસીને હૅમસ્ટ્રિંગ સ્ટ્રેચ કરી રહી છે, પાછળ ડમ્બેલ રૅકમાં છે"
+   }
+  },
+  "best-strength-and-conditioning-exercises-for-beginners": {
+   "alt": {
+    "en": "A smiling woman in her fifties doing a bodyweight squat in front of a laptop showing a video call",
+    "ar": "امرأة مبتسمة في الخمسينات تؤدي سكوات بوزن الجسم أمام حاسوب محمول يعرض مكالمة فيديو",
+    "hi": "पचास के दशक की एक मुस्कुराती महिला वीडियो कॉल दिखाते लैपटॉप के सामने बॉडीवेट स्क्वैट कर रही है",
+    "es": "Una mujer sonriente de unos cincuenta años hace una sentadilla con el peso del cuerpo frente a un portátil con una videollamada",
+    "zh": "一位五十多岁的微笑女士在显示视频通话的笔记本电脑前做徒手深蹲",
+    "ja": "50代の女性が、ビデオ通話を映したノートパソコンの前で笑顔で自重スクワットをしている",
+    "gu": "પચાસના દાયકાની હસતી મહિલા વીડિયો કૉલ બતાવતા લૅપટૉપ સામે બૉડીવેટ સ્ક્વૉટ કરી રહી છે"
+   }
+  },
+  "best-warm-up-exercises-before-strength-training": {
+   "alt": {
+    "en": "A woman in her fifties with arms stretched out to the sides warming up in a home gym",
+    "ar": "امرأة في الخمسينات تفرد ذراعيها جانباً للإحماء في صالة منزلية",
+    "hi": "पचास के दशक की एक महिला होम जिम में बाँहें दोनों ओर फैलाकर वार्म-अप कर रही है",
+    "es": "Una mujer de unos cincuenta años con los brazos extendidos a los lados calienta en un gimnasio en casa",
+    "zh": "一位五十多岁的女士在家庭健身房里双臂向两侧展开热身",
+    "ja": "50代の女性が、自宅ジムで両腕を横に広げてウォームアップしている",
+    "gu": "પચાસના દાયકાની એક મહિલા હોમ જિમમાં હાથ બંને બાજુ ફેલાવીને વૉર્મ-અપ કરી રહી છે"
+   }
+  },
+  "best-strength-exercises-for-women-over-40": {
+   "alt": {
+    "en": "A smiling woman in her early forties doing a dumbbell squat in a bright home gym",
+    "ar": "امرأة مبتسمة في أوائل الأربعينات تؤدي سكوات بدمبل في صالة منزلية مضيئة",
+    "hi": "चालीस के दशक की शुरुआत की एक मुस्कुराती महिला रोशन होम जिम में डम्बल स्क्वैट कर रही है",
+    "es": "Una mujer sonriente de poco más de cuarenta años hace una sentadilla con mancuerna en un gimnasio en casa luminoso",
+    "zh": "一位四十出头的微笑女士在明亮的家庭健身房里手持哑铃深蹲",
+    "ja": "40代前半の女性が、明るい自宅ジムで笑顔でダンベルスクワットをしている",
+    "gu": "ચાલીસના દાયકાની શરૂઆતની હસતી મહિલા ઉજ્જવળ હોમ જિમમાં ડમ્બેલ સ્ક્વૉટ કરી રહી છે"
+   }
+  },
+  "best-exercises-after-a-long-break": {
+   "alt": {
+    "en": "A woman in her fifties doing a gentle bodyweight squat on a blue mat in a sunny living room, a laptop with a video call beside her",
+    "ar": "امرأة في الخمسينات تؤدي سكوات خفيفاً بوزن الجسم على سجادة زرقاء في غرفة جلوس مشمسة وبجانبها حاسوب محمول يعرض مكالمة فيديو",
+    "hi": "पचास के दशक की एक महिला धूप भरे लिविंग रूम में नीली मैट पर हल्का बॉडीवेट स्क्वैट कर रही है, पास में वीडियो कॉल वाला लैपटॉप है",
+    "es": "Una mujer de unos cincuenta años hace una sentadilla suave con el peso del cuerpo sobre una esterilla azul en un salón soleado, con un portátil con una videollamada al lado",
+    "zh": "一位五十多岁的女士在阳光充足的客厅里于蓝色垫子上轻柔地做徒手深蹲，旁边的笔记本电脑显示着视频通话",
+    "ja": "50代の女性が、日の差すリビングで青いマットの上でゆっくり自重スクワットをしている。横にはビデオ通話を映したノートパソコンがある",
+    "gu": "પચાસના દાયકાની એક મહિલા તડકાવાળા લિવિંગ રૂમમાં વાદળી મેટ પર ધીમેથી બૉડીવેટ સ્ક્વૉટ કરી રહી છે, બાજુમાં વીડિયો કૉલ બતાવતું લૅપટૉપ છે"
+   }
+  },
+  "best-exercises-for-desk-workers": {
+   "alt": {
+    "en": "A woman in her fifties standing from her home desk with her arms stretched overhead",
+    "ar": "امرأة في الخمسينات تقف من مكتبها المنزلي وذراعاها ممدودتان فوق رأسها",
+    "hi": "पचास के दशक की एक महिला घर की डेस्क से उठकर बाँहें सिर के ऊपर फैलाए है",
+    "es": "Una mujer de unos cincuenta años de pie junto a su escritorio en casa con los brazos estirados por encima de la cabeza",
+    "zh": "一位五十多岁的女士从家中书桌前站起，双臂向上伸展",
+    "ja": "50代の女性が、自宅のデスクから立ち上がり、両腕を頭上に伸ばしている",
+    "gu": "પચાસના દાયકાની એક મહિલા ઘરના ડેસ્કથી ઊભી થઈને હાથ માથા ઉપર લંબાવી રહી છે"
+   }
+  }
+ }
+}
