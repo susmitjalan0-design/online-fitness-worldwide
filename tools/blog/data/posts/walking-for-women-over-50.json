@@ -1,0 +1,932 @@
+{
+ "slug": "walking-for-women-over-50",
+ "published": "2026-12-15",
+ "modified": "2026-12-15",
+ "about": "Walking for women over 50 (daily step counts, walking pace and brisk walking): step counts and mortality in 16,741 US women with a mean age of 72 (Lee 2019) and in 47,471 adults from 15 cohorts (Paluch 2022), a meta-analysis of 18 cohorts of walking and cardiovascular disease (Hamer 2008), a meta-analysis of 32 walking trials on blood pressure and other risk factors (Murtagh 2015), two meta-analyses of walking and bone density in perimenopausal and postmenopausal women (Ma 2013; Martyn-St James 2008), a brisk-walking trial in 165 postmenopausal women (Ebrahim 1997) and the WHO 2020 guidelines",
+ "sources": [
+  {
+   "cite": "Bull FC, Al-Ansari SS, Biddle S, et al. World Health Organization 2020 guidelines on physical activity and sedentary behaviour. Br J Sports Med. 2020;54(24):1451–1462.",
+   "url": "https://doi.org/10.1136/bjsports-2020-102955"
+  },
+  {
+   "cite": "Paluch AE, Bajpai S, Bassett DR, et al. Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts. Lancet Public Health. 2022;7(3):e219–e228.",
+   "url": "https://doi.org/10.1016/S2468-2667(21)00302-9"
+  },
+  {
+   "cite": "Lee IM, Shiroma EJ, Kamada M, et al. Association of step volume and intensity with all-cause mortality in older women. JAMA Intern Med. 2019;179(8):1105–1112.",
+   "url": "https://doi.org/10.1001/jamainternmed.2019.0899"
+  },
+  {
+   "cite": "Hamer M, Chida Y. Walking and primary prevention: a meta-analysis of prospective cohort studies. Br J Sports Med. 2008;42(4):238–243.",
+   "url": "https://doi.org/10.1136/bjsm.2007.039974"
+  },
+  {
+   "cite": "Murtagh EM, Nichols L, Mohammed MA, et al. The effect of walking on risk factors for cardiovascular disease: an updated systematic review and meta-analysis of randomised control trials. Prev Med. 2015;72:34–43.",
+   "url": "https://doi.org/10.1016/j.ypmed.2014.12.041"
+  },
+  {
+   "cite": "Ma D, Wu L, He Z. Effects of walking on the preservation of bone mineral density in perimenopausal and postmenopausal women: a systematic review and meta-analysis. Menopause. 2013;20(11):1216–1226.",
+   "url": "https://doi.org/10.1097/GME.0000000000000100"
+  },
+  {
+   "cite": "Martyn-St James M, Carroll S. Meta-analysis of walking for preservation of bone mineral density in postmenopausal women. Bone. 2008;43(3):521–531.",
+   "url": "https://doi.org/10.1016/j.bone.2008.05.012"
+  },
+  {
+   "cite": "Ebrahim S, Thompson PW, Baskaran V, Evans K. Randomized placebo-controlled trial of brisk walking in the prevention of postmenopausal osteoporosis. Age Ageing. 1997;26(4):253–260.",
+   "url": "https://doi.org/10.1093/ageing/26.4.253"
+  }
+ ],
+ "seeAlso": [
+  "nordic-walking-for-women-over-50",
+  "strength-training-for-walkers-and-hikers-over-50",
+  "best-strength-exercises-for-bone-density",
+  "best-strength-exercises-for-high-blood-pressure"
+ ],
+ "ctaMid": true,
+ "copy": {
+  "en": {
+   "metaTitle": "Walking for women over 50: the evidence",
+   "metaDescription": "Daily steps, walking pace and brisk walking in women over 50: mortality, blood pressure and bone density figures from cohorts and trials, with WHO wording.",
+   "h1": "Walking for women over 50: what the studies report",
+   "dek": "Daily steps and mortality in 16,741 older women and in 15 international cohorts, walking pace and heart disease, walking trials on blood pressure, three reviews and a trial of walking and bone density in postmenopausal women, and what the WHO 2020 guidelines state.",
+   "intro": [
+    "This page collects studies that measured walking, either as daily step counts recorded by a device or as a prescribed walking programme, against mortality, cardiovascular risk factors and bone mineral density.{2}{3}{4}{5}{6}{7}{8}",
+    "Two step-count studies report results for adults aged 60 and over or for women with a mean age of 72; the bone reviews and the brisk-walking trial enrolled only perimenopausal or postmenopausal women. The blood pressure meta-analysis and the walking cohort review covered adults of any age and both sexes. The group studied is given beside each result, and the last section quotes the WHO 2020 guidelines.{1}{2}{3}{4}{5}{6}{7}{8}"
+   ],
+   "sections": [
+    {
+     "heading": "Daily steps and mortality in older women",
+     "paras": [
+      "Lee and colleagues (JAMA Internal Medicine, 2019) analysed 16,741 women in the US Women's Health Study who wore an accelerometer for 7 days between 2011 and 2015; their mean age was 72.0 years and their mean step count was 5,499 a day. Over a mean of 4.3 years, 504 women died. Compared with the lowest quartile (median 2,718 steps a day), the adjusted hazard ratios for death were 0.59 (95% confidence interval 0.47 to 0.75) at a median of 4,363 steps, 0.54 (0.41 to 0.72) at 5,905 steps and 0.42 (0.30 to 0.60) at 8,442 steps.{3}",
+      "In the same study, mortality declined with more steps a day until approximately 7,500 steps, after which it levelled. Measures of stepping intensity, such as peak cadence, were linked to lower mortality, but after adjustment for total steps most of these associations were no longer significant. The authors concluded that \"as few as approximately 4400 steps/d was significantly related to lower mortality rates compared with approximately 2700 steps/d.\"{3}"
+     ]
+    },
+    {
+     "heading": "Daily steps and mortality: 15 cohorts",
+     "paras": [
+      "Paluch and colleagues (Lancet Public Health, 2022) pooled participant-level data from 15 cohorts with 47,471 adults aged 18 and over, of whom 3,013 died over a median of 7.1 years. Compared with the lowest quartile (median 3,553 steps a day), the adjusted hazard ratio for death was 0.60 (0.51 to 0.71) at a median of 5,801 steps, 0.55 (0.49 to 0.62) at 7,842 steps and 0.47 (0.39 to 0.57) at 10,901 steps.{2}",
+      "Among adults aged 60 and older, the risk of death decreased progressively with more steps until 6,000 to 8,000 steps a day; among adults younger than 60 it decreased until 8,000 to 10,000 steps a day. After adjustment for total steps, time spent walking at 100 steps a minute or faster was not significantly associated with mortality (hazard ratio 0.86, 0.58 to 1.28).{2}"
+     ]
+    },
+    {
+     "heading": "Walking, heart disease and blood pressure",
+     "paras": [
+      "Hamer and Chida (British Journal of Sports Medicine, 2008) pooled 18 prospective cohort studies with 459,833 men and women free of cardiovascular disease at the start. Compared with the lowest walking category, the highest was associated with a hazard ratio of 0.69 (0.61 to 0.77) for cardiovascular disease and 0.68 (0.59 to 0.78) for all-cause mortality. The effects were robust among men and women. Walking pace was a stronger independent predictor than walking volume (48% versus 26% risk reductions). There was evidence of publication bias for the cardiovascular results.{4}",
+      "Murtagh and colleagues (Preventive Medicine, 2015) pooled 32 randomised trials lasting at least 4 weeks in which inactive adults walked or did no exercise; the analysis was not limited to women or to older adults. Walking reduced systolic blood pressure by 3.58 mm Hg (95% confidence interval 1.97 to 5.19) and diastolic blood pressure by 1.54 mm Hg (0.26 to 2.83), increased aerobic capacity by 3.04 mL/kg/min, and reduced waist circumference by 1.51 cm, weight by 1.37 kg and body fat by 1.22 percentage points. It did not alter blood lipids.{5}"
+     ]
+    },
+    {
+     "heading": "Walking and bone density after menopause",
+     "paras": [
+      "Martyn-St James and Carroll (Bone, 2008) included 8 randomised and non-randomised trials of walking lasting 6 to 24 months in sedentary postmenopausal women. There was no significant change in lumbar spine bone mineral density (weighted mean difference 0.007 g/cm², −0.001 to 0.016; P = 0.09). At the femoral neck, 5 trials gave inconsistent results with a positive effect (0.014 g/cm², 0.000 to 0.028; P = 0.05). Trial quality scores ranged from 0 to 3 on a 5-point scale, and the authors wrote that other exercise \"that provide greater targeted skeletal loading may be required\" to preserve bone density in this population.{7}",
+      "Ma and colleagues (Menopause, 2013) included 10 trials in perimenopausal and postmenopausal women. Walking had no significant effect on bone mineral density at the lumbar spine, radius or whole body. Femoral neck bone density was not significantly changed when all trials were pooled (0.01 g/cm², −0.00 to 0.01; P = 0.07), but increased in trials lasting more than 6 months.{6}",
+      "Ebrahim and colleagues (Age and Ageing, 1997) randomised 165 postmenopausal women who had fractured an arm in the previous 2 years to self-paced brisk walking or upper limb exercises for 2 years; 41% dropped out. Among completers, femoral neck bone density fell more in the upper limb group than in the walking group (net difference 0.019 g/cm², −0.0026 to 0.041; P = 0.056), and lumbar spine density rose by a similar amount in both groups. The cumulative risk of falls was higher in the brisk-walking group (excess risk of 15 per 100 person-years, 1.4 to 29; P < 0.05).{8}"
+     ]
+    }
+   ],
+   "listHeading": "Comparisons and what the cited sources found",
+   "items": [
+    {
+     "name": "Daily steps, 16,741 US women, mean age 72 (cohort)",
+     "why": "About 4,400 vs 2,700 steps a day: hazard ratio for death 0.59; mortality levelled at about 7,500 steps a day.{3}"
+    },
+    {
+     "name": "Daily steps, 47,471 adults in 15 cohorts",
+     "why": "Highest vs lowest quartile: hazard ratio 0.47; in adults aged 60+, risk fell until 6,000 to 8,000 steps a day.{2}"
+    },
+    {
+     "name": "Highest vs lowest walking, 459,833 men and women (18 cohorts)",
+     "why": "Cardiovascular disease ratio 0.69, all-cause mortality ratio 0.68; pace a stronger predictor than volume.{4}"
+    },
+    {
+     "name": "Walking vs no exercise, inactive adults of any age (32 trials)",
+     "why": "Systolic blood pressure −3.58 mm Hg, diastolic −1.54 mm Hg; no change in blood lipids.{5}"
+    },
+    {
+     "name": "Walking programmes, sedentary postmenopausal women (8 trials)",
+     "why": "No significant change at the spine; femoral neck +0.014 g/cm² with inconsistent results.{7}"
+    },
+    {
+     "name": "Walking, perimenopausal and postmenopausal women (10 trials)",
+     "why": "No significant effect at the spine, radius or whole body; femoral neck increase only in trials over 6 months.{6}"
+    },
+    {
+     "name": "Brisk walking vs upper limb exercises, 165 postmenopausal women after an arm fracture",
+     "why": "Femoral neck net difference 0.019 g/cm² (P = 0.056); higher cumulative risk of falls with brisk walking.{8}"
+    }
+   ],
+   "enoughHeading": "Who was studied and the limits",
+   "enough": [
+    "The two step-count studies are observational: they report associations with mortality, not the effect of starting to walk more. The Women's Health Study enrolled only US women with a mean age of 72, and the 15-cohort analysis reported results by age group, not separately for women.{2}{3} The walking cohort review and the blood pressure meta-analysis included men and women of all adult ages.{4}{5}",
+    "The bone reviews included non-randomised trials and trials of low quality scores, and their femoral neck results were borderline or inconsistent.{6}{7} In the brisk-walking trial, 41% of women dropped out and results were reported for completers.{8}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "What the WHO 2020 guidelines state",
+     "paras": [
+      "The WHO 2020 guidelines (Bull and colleagues, British Journal of Sports Medicine) state that all adults should undertake \"150-300 min of moderate-intensity, or 75-150 min of vigorous-intensity physical activity, or some equivalent combination\" per week, and that adults \"should also do muscle-strengthening activities at moderate or greater intensity that involve all major muscle groups on 2 or more days a week.\"{1}",
+      "The WHO 2020 guidelines state for older adults: \"As part of their weekly physical activity, older adults should do varied multicomponent physical activity that emphasises functional balance and strength training at moderate or greater intensity on 3 or more days a week, to enhance functional capacity and to prevent falls.\"{1}",
+      "The guidelines' glossary gives walking as the aerobic part of an example multicomponent programme, alongside lifting weights and balance training. They also state: \"Some physical activity is better than none.\"{1}"
+     ]
+    }
+   ],
+   "safety": [
+    "The WHO 2020 guidelines state: \"Pre-exercise medical clearance is generally unnecessary for individuals without contraindications prior to beginning light-intensity or moderate-intensity physical activity not exceeding the demands of brisk walking or everyday living.\" They also state: \"Those who develop new symptoms when increasing their levels of activity should consult a healthcare provider.\"{1}",
+    "In the trial of brisk walking in postmenopausal women who had fractured an arm, the cumulative risk of falls was higher in the walking group than in the upper limb exercise group; the authors called for further work on the best means of safely increasing activity in older women and those at high risk of fractures.{8}"
+   ],
+   "faq": [
+    {
+     "q": "How many steps a day were linked to lower mortality in older women?",
+     "a": "In 16,741 women with a mean age of 72, about 4,400 steps a day was linked to lower mortality than about 2,700, and mortality levelled at about 7,500 steps a day.{3}"
+    },
+    {
+     "q": "Is 10,000 steps a day supported for people over 60?",
+     "a": "In the 15-cohort analysis, risk of death among adults aged 60 and older decreased until 6,000 to 8,000 steps a day; the 8,000 to 10,000 range applied to adults younger than 60.{2}"
+    },
+    {
+     "q": "Does walking lower blood pressure?",
+     "a": "Across 32 trials in inactive adults of any age and sex, walking reduced systolic blood pressure by 3.58 mm Hg and diastolic by 1.54 mm Hg compared with no exercise.{5}"
+    },
+    {
+     "q": "Does walking protect bone density after menopause?",
+     "a": "Two reviews found no significant effect at the lumbar spine; femoral neck results were borderline or seen only in programmes over 6 months.{6}{7}"
+    }
+   ],
+   "updated": "Updated 15 December 2026",
+   "credentialsNote": "ASCA Level 1 (strength and conditioning) and ACE (anatomy and biomechanics). These are credentials held by the coach; neither is a medical or physiotherapy qualification. Neither body endorses this business or this article. The journals, authors and organisations cited on this page are cited only as sources and do not endorse OnlineFitnessWorldwide or this article.",
+   "labels": {
+    "home": "Home",
+    "blog": "Blog",
+    "why": "Why",
+    "how": "How",
+    "dose": "Dose",
+    "sources": "Sources",
+    "readIn": "Read this in",
+    "programs": "See the programs",
+    "whatsapp": "Ask on WhatsApp",
+    "whatsappText": "Hi Susmit, I read the article on walking for women over 50 and want to book a consultation",
+    "skip": "Skip to content",
+    "crumb": "Walking for women over 50"
+   },
+   "authorLine": "By Susmit Jalan, strength and conditioning coach at Online Fitness Worldwide."
+  },
+  "ar": {
+   "metaTitle": "المشي للنساء فوق الخمسين: الأدلة",
+   "metaDescription": "الخطوات اليومية وسرعة المشي والمشي السريع لدى النساء فوق الخمسين: أرقام الوفيات وضغط الدم وكثافة العظام من دراسات أترابية وتجارب، ونص منظمة الصحة العالمية.",
+   "h1": "المشي للنساء فوق الخمسين: ما تذكره الدراسات",
+   "dek": "الخطوات اليومية والوفيات لدى 16,741 امرأة مسنّة وفي 15 مجموعة أترابية دولية، وسرعة المشي وأمراض القلب، وتجارب المشي على ضغط الدم، وثلاث مراجعات وتجربة عن المشي وكثافة العظام لدى النساء بعد انقطاع الطمث، وما تنص عليه إرشادات منظمة الصحة العالمية لعام 2020.",
+   "intro": [
+    "تجمع هذه الصفحة دراسات قاست المشي، إما بعدد الخطوات اليومية الذي يسجله جهاز أو ببرنامج مشي محدد، مقابل الوفيات وعوامل خطر أمراض القلب والأوعية الدموية وكثافة المعادن في العظام.{2}{3}{4}{5}{6}{7}{8}",
+    "تذكر دراستان عن عدد الخطوات نتائج للبالغين في سن 60 فأكثر أو لنساء متوسط أعمارهن 72 عامًا؛ أما مراجعات العظام وتجربة المشي السريع فشملت نساء في مرحلة ما حول انقطاع الطمث أو بعده فقط. وشمل التحليل التلوي لضغط الدم ومراجعة الدراسات الأترابية للمشي بالغين من كل الأعمار ومن الجنسين. تُذكر الفئة المدروسة بجانب كل نتيجة، ويقتبس القسم الأخير إرشادات منظمة الصحة العالمية لعام 2020.{1}{2}{3}{4}{5}{6}{7}{8}"
+   ],
+   "sections": [
+    {
+     "heading": "الخطوات اليومية والوفيات لدى النساء المسنّات",
+     "paras": [
+      "حلّل لي وزملاؤه (JAMA Internal Medicine، 2019) بيانات 16,741 امرأة من دراسة صحة المرأة الأمريكية (Women's Health Study) ارتدين مقياس تسارع لمدة 7 أيام بين 2011 و2015؛ كان متوسط أعمارهن 72.0 عامًا ومتوسط خطواتهن 5,499 خطوة يوميًا. وخلال متابعة متوسطها 4.3 سنوات توفيت 504 نساء. مقارنةً بالربيع الأدنى (وسيط 2,718 خطوة يوميًا)، كانت نسب الخطر المعدّلة للوفاة 0.59 (فاصل ثقة 95% من 0.47 إلى 0.75) عند وسيط 4,363 خطوة، و0.54 (0.41 إلى 0.72) عند 5,905 خطوات، و0.42 (0.30 إلى 0.60) عند 8,442 خطوة.{3}",
+      "وفي الدراسة نفسها انخفضت الوفيات مع زيادة الخطوات اليومية حتى نحو 7,500 خطوة، ثم استقرت. وارتبطت مقاييس شدة المشي، مثل أعلى إيقاع للخطى، بوفيات أقل، لكن بعد التعديل حسب مجموع الخطوات لم تعد معظم هذه الارتباطات ذات دلالة. وخلص الباحثون إلى أن نحو 4,400 خطوة يوميًا فقط ارتبطت بدلالة بمعدلات وفيات أقل مقارنةً بنحو 2,700 خطوة يوميًا.{3}"
+     ]
+    },
+    {
+     "heading": "الخطوات اليومية والوفيات: 15 مجموعة أترابية",
+     "paras": [
+      "جمع پالوك وزملاؤه (Lancet Public Health، 2022) بيانات فردية من 15 مجموعة أترابية تضم 47,471 بالغًا في سن 18 فأكثر، توفي منهم 3,013 خلال مدة وسيطها 7.1 سنوات. مقارنةً بالربيع الأدنى (وسيط 3,553 خطوة يوميًا)، كانت نسبة الخطر المعدّلة للوفاة 0.60 (0.51 إلى 0.71) عند وسيط 5,801 خطوة، و0.55 (0.49 إلى 0.62) عند 7,842 خطوة، و0.47 (0.39 إلى 0.57) عند 10,901 خطوة.{2}",
+      "لدى البالغين في سن 60 فأكثر انخفض خطر الوفاة تدريجيًا مع زيادة الخطوات حتى 6,000 إلى 8,000 خطوة يوميًا؛ ولدى من هم دون 60 انخفض حتى 8,000 إلى 10,000 خطوة يوميًا. وبعد التعديل حسب مجموع الخطوات، لم يرتبط الوقت المقضي في المشي بسرعة 100 خطوة في الدقيقة أو أكثر بالوفيات ارتباطًا ذا دلالة (نسبة الخطر 0.86، من 0.58 إلى 1.28).{2}"
+     ]
+    },
+    {
+     "heading": "المشي وأمراض القلب وضغط الدم",
+     "paras": [
+      "جمع هامر وتشيدا (British Journal of Sports Medicine، 2008) 18 دراسة أترابية استباقية تضم 459,833 رجلًا وامرأة خالين من أمراض القلب والأوعية الدموية عند البدء. مقارنةً بأدنى فئة مشي، ارتبطت أعلى فئة بنسبة خطر 0.69 (0.61 إلى 0.77) لأمراض القلب والأوعية الدموية و0.68 (0.59 إلى 0.78) للوفاة لأي سبب. وكانت التأثيرات ثابتة لدى الرجال والنساء. وكانت سرعة المشي مؤشرًا مستقلًا أقوى من حجم المشي (انخفاض في الخطر بنسبة 48% مقابل 26%). ووُجدت دلائل على تحيز النشر في نتائج أمراض القلب.{4}",
+      "جمع مورتا وزملاؤه (Preventive Medicine، 2015) 32 تجربة عشوائية مدتها 4 أسابيع على الأقل، مشى فيها بالغون غير نشطين أو لم يمارسوا أي تمرين؛ ولم يقتصر التحليل على النساء أو كبار السن. خفّض المشي ضغط الدم الانقباضي بمقدار 3.58 ملم زئبق (فاصل ثقة 95% من 1.97 إلى 5.19) والانبساطي بمقدار 1.54 ملم زئبق (0.26 إلى 2.83)، ورفع القدرة الهوائية بمقدار 3.04 مل/كغ/دقيقة، وقلّل محيط الخصر بمقدار 1.51 سم والوزن بمقدار 1.37 كغ ودهون الجسم بمقدار 1.22 نقطة مئوية. ولم يغيّر دهون الدم.{5}"
+     ]
+    },
+    {
+     "heading": "المشي وكثافة العظام بعد انقطاع الطمث",
+     "paras": [
+      "شملت مارتن-سانت جيمس وكارول (Bone، 2008) 8 تجارب عشوائية وغير عشوائية للمشي مدتها من 6 إلى 24 شهرًا لدى نساء غير نشطات بعد انقطاع الطمث. لم يحدث تغير ذو دلالة في كثافة المعادن في عظام الفقرات القطنية (فرق المتوسطات الموزون 0.007 غ/سم²، من −0.001 إلى 0.016؛ P = 0.09). وفي عنق الفخذ أعطت 5 تجارب نتائج غير متسقة مع أثر إيجابي (0.014 غ/سم²، من 0.000 إلى 0.028؛ P = 0.05). تراوحت درجات جودة التجارب بين 0 و3 على مقياس من 5 نقاط، وكتب الباحثان أن تمارين أخرى ذات تحميل أكثر استهدافًا للعظام قد تكون لازمة للحفاظ على كثافة العظام لدى هذه الفئة.{7}",
+      "شمل ما وزملاؤه (Menopause، 2013) 10 تجارب لدى نساء في مرحلة ما حول انقطاع الطمث وبعده. لم يكن للمشي أثر ذو دلالة على كثافة المعادن في عظام الفقرات القطنية أو الكعبرة أو الجسم كله. ولم تتغير كثافة عنق الفخذ بدلالة عند جمع كل التجارب (0.01 غ/سم²، من −0.00 إلى 0.01؛ P = 0.07)، لكنها زادت في التجارب التي تجاوزت 6 أشهر.{6}",
+      "وزّع إبراهيم وزملاؤه (Age and Ageing، 1997) عشوائيًا 165 امرأة بعد انقطاع الطمث كُسرت ذراعهن خلال العامين السابقين على المشي السريع بالوتيرة الذاتية أو تمارين الطرف العلوي لمدة عامين؛ وانسحبت 41% منهن. وبين من أكملن التجربة، انخفضت كثافة عنق الفخذ في مجموعة الطرف العلوي أكثر من مجموعة المشي (الفرق الصافي 0.019 غ/سم²، من −0.0026 إلى 0.041؛ P = 0.056)، وارتفعت كثافة الفقرات القطنية بمقدار مماثل في المجموعتين. وكان الخطر التراكمي للسقوط أعلى في مجموعة المشي السريع (زيادة قدرها 15 لكل 100 شخص-سنة، من 1.4 إلى 29؛ P < 0.05).{8}"
+     ]
+    }
+   ],
+   "listHeading": "المقارنات وما وجدته المصادر المذكورة",
+   "items": [
+    {
+     "name": "الخطوات اليومية، 16,741 امرأة أمريكية، متوسط العمر 72 (دراسة أترابية)",
+     "why": "نحو 4,400 مقابل 2,700 خطوة يوميًا: نسبة خطر الوفاة 0.59؛ استقرت الوفيات عند نحو 7,500 خطوة يوميًا.{3}"
+    },
+    {
+     "name": "الخطوات اليومية، 47,471 بالغًا في 15 مجموعة أترابية",
+     "why": "الربيع الأعلى مقابل الأدنى: نسبة الخطر 0.47؛ لدى من هم في سن 60 فأكثر انخفض الخطر حتى 6,000 إلى 8,000 خطوة يوميًا.{2}"
+    },
+    {
+     "name": "أعلى مقابل أدنى مشي، 459,833 رجلًا وامرأة (18 دراسة أترابية)",
+     "why": "أمراض القلب والأوعية 0.69، الوفاة لأي سبب 0.68؛ السرعة مؤشر أقوى من الحجم.{4}"
+    },
+    {
+     "name": "المشي مقابل عدم التمرين، بالغون غير نشطين من كل الأعمار (32 تجربة)",
+     "why": "الضغط الانقباضي −3.58 ملم زئبق والانبساطي −1.54 ملم زئبق؛ لا تغير في دهون الدم.{5}"
+    },
+    {
+     "name": "برامج المشي، نساء غير نشطات بعد انقطاع الطمث (8 تجارب)",
+     "why": "لا تغير ذو دلالة في الفقرات؛ عنق الفخذ +0.014 غ/سم² مع نتائج غير متسقة.{7}"
+    },
+    {
+     "name": "المشي، نساء حول انقطاع الطمث وبعده (10 تجارب)",
+     "why": "لا أثر ذو دلالة في الفقرات أو الكعبرة أو الجسم كله؛ زيادة في عنق الفخذ فقط في تجارب تجاوزت 6 أشهر.{6}"
+    },
+    {
+     "name": "المشي السريع مقابل تمارين الطرف العلوي، 165 امرأة بعد انقطاع الطمث وبعد كسر في الذراع",
+     "why": "الفرق الصافي في عنق الفخذ 0.019 غ/سم² (P = 0.056)؛ خطر تراكمي أعلى للسقوط مع المشي السريع.{8}"
+    }
+   ],
+   "enoughHeading": "من شملتهم الدراسات والحدود",
+   "enough": [
+    "دراستا عدد الخطوات رصديتان: تذكران ارتباطات بالوفيات، لا أثر البدء في المشي أكثر. شملت دراسة صحة المرأة نساء أمريكيات فقط متوسط أعمارهن 72 عامًا، وذكر تحليل الـ15 مجموعة أترابية النتائج حسب الفئة العمرية لا للنساء على حدة.{2}{3} وشملت مراجعة الدراسات الأترابية للمشي والتحليل التلوي لضغط الدم رجالًا ونساء من كل أعمار البالغين.{4}{5}",
+    "شملت مراجعات العظام تجارب غير عشوائية وتجارب ذات درجات جودة منخفضة، وكانت نتائجها في عنق الفخذ حدّية أو غير متسقة.{6}{7} وفي تجربة المشي السريع انسحبت 41% من النساء وذُكرت النتائج لمن أكملن التجربة.{8}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "ما تنص عليه إرشادات منظمة الصحة العالمية لعام 2020",
+     "paras": [
+      "تنص إرشادات منظمة الصحة العالمية لعام 2020 (بول وزملاؤه، British Journal of Sports Medicine) على أن جميع البالغين ينبغي أن يمارسوا «150-300 دقيقة من النشاط البدني متوسط الشدة، أو 75-150 دقيقة من النشاط عالي الشدة، أو مزيجًا مكافئًا» أسبوعيًا، وأن البالغين «ينبغي أيضًا أن يمارسوا أنشطة تقوية العضلات بشدة متوسطة أو أعلى تشمل جميع المجموعات العضلية الرئيسية في يومين أو أكثر أسبوعيًا».{1}",
+      "تنص إرشادات منظمة الصحة العالمية لعام 2020 لكبار السن على أنه ينبغي لهم، ضمن نشاطهم البدني الأسبوعي، ممارسة نشاط بدني متنوع متعدد المكونات يركز على التوازن الوظيفي وتمارين القوة بشدة متوسطة أو أعلى، في 3 أيام أو أكثر أسبوعيًا، لتعزيز القدرة الوظيفية والوقاية من السقوط.{1}",
+      "يذكر مسرد الإرشادات المشي بوصفه الجزء الهوائي في برنامج متعدد المكونات على سبيل المثال، إلى جانب رفع الأثقال وتدريب التوازن. وتنص أيضًا على أن «بعض النشاط البدني أفضل من لا شيء».{1}"
+     ]
+    }
+   ],
+   "safety": [
+    "تنص إرشادات منظمة الصحة العالمية لعام 2020 على أن التصريح الطبي قبل التمارين غير ضروري عمومًا للأفراد الذين ليست لديهم موانع قبل البدء بنشاط بدني خفيف أو متوسط الشدة لا يتجاوز متطلبات المشي السريع أو الحياة اليومية. وتنص أيضًا على أن من تظهر عليهم أعراض جديدة عند زيادة مستويات نشاطهم ينبغي أن يستشيروا مقدّم رعاية صحية.{1}",
+    "في تجربة المشي السريع لدى نساء بعد انقطاع الطمث كُسرت ذراعهن، كان الخطر التراكمي للسقوط أعلى في مجموعة المشي منه في مجموعة تمارين الطرف العلوي؛ ودعا الباحثون إلى مزيد من البحث في أفضل السبل لزيادة النشاط بأمان لدى النساء الأكبر سنًا ومن هم أكثر عرضة للكسور.{8}"
+   ],
+   "faq": [
+    {
+     "q": "كم خطوة يوميًا ارتبطت بوفيات أقل لدى النساء المسنّات؟",
+     "a": "لدى 16,741 امرأة متوسط أعمارهن 72 عامًا، ارتبط نحو 4,400 خطوة يوميًا بوفيات أقل من نحو 2,700، واستقرت الوفيات عند نحو 7,500 خطوة يوميًا.{3}"
+    },
+    {
+     "q": "هل تدعم البيانات 10,000 خطوة يوميًا لمن تجاوزوا الستين؟",
+     "a": "في تحليل الـ15 مجموعة أترابية، انخفض خطر الوفاة لدى البالغين في سن 60 فأكثر حتى 6,000 إلى 8,000 خطوة يوميًا؛ أما نطاق 8,000 إلى 10,000 فكان لمن هم دون 60.{2}"
+    },
+    {
+     "q": "هل يخفّض المشي ضغط الدم؟",
+     "a": "في 32 تجربة على بالغين غير نشطين من كل الأعمار والجنسين، خفّض المشي الضغط الانقباضي بمقدار 3.58 ملم زئبق والانبساطي بمقدار 1.54 ملم زئبق مقارنةً بعدم التمرين.{5}"
+    },
+    {
+     "q": "هل يحمي المشي كثافة العظام بعد انقطاع الطمث؟",
+     "a": "لم تجد مراجعتان أثرًا ذا دلالة في الفقرات القطنية؛ وكانت نتائج عنق الفخذ حدّية أو ظهرت فقط في برامج تجاوزت 6 أشهر.{6}{7}"
+    }
+   ],
+   "updated": "حدّث في 15 ديسمبر 2026",
+   "credentialsNote": "ASCA Level 1 (القوة واللياقة البدنية) وACE (التشريح والميكانيكا الحيوية). هذه شهادات يحملها المدرب، وليست أيٌّ منهما مؤهلًا طبيًا أو في العلاج الطبيعي. ولا تؤيد أيٌّ من الجهتين هذا النشاط أو هذا المقال. وتُذكر المجلات والمؤلفون والمنظمات المذكورة في هذه الصفحة بوصفها مصادر فقط، ولا تؤيد OnlineFitnessWorldwide أو هذا المقال.",
+   "labels": {
+    "home": "الرئيسية",
+    "blog": "المدونة",
+    "why": "لماذا",
+    "how": "كيف",
+    "dose": "الجرعة",
+    "sources": "المصادر",
+    "readIn": "اقرأ بلغة أخرى",
+    "programs": "اطّلع على البرامج",
+    "whatsapp": "اسأل عبر واتساب",
+    "whatsappText": "مرحبًا Susmit، قرأت المقال عن المشي للنساء فوق الخمسين وأرغب في حجز استشارة",
+    "skip": "انتقل إلى المحتوى",
+    "crumb": "المشي للنساء فوق الخمسين"
+   },
+   "authorLine": "بقلم سوسميت جالان، مدرب القوة واللياقة البدنية في Online Fitness Worldwide."
+  },
+  "hi": {
+   "metaTitle": "50 से अधिक उम्र की महिलाओं के लिए पैदल चलना: प्रमाण",
+   "metaDescription": "50+ महिलाओं में रोज़ के कदम, चलने की गति और तेज़ चलना: कोहोर्ट अध्ययनों और ट्रायल से मृत्यु दर, ब्लड प्रेशर और हड्डी घनत्व के आँकड़े, WHO के शब्द।",
+   "h1": "50 से अधिक उम्र की महिलाओं के लिए पैदल चलना: अध्ययन क्या बताते हैं",
+   "dek": "16,741 बुज़ुर्ग महिलाओं और 15 अंतरराष्ट्रीय कोहोर्ट में रोज़ के कदम और मृत्यु दर, चलने की गति और हृदय रोग, ब्लड प्रेशर पर पैदल चलने के ट्रायल, मेनोपॉज़ के बाद की महिलाओं में पैदल चलने और हड्डी घनत्व पर तीन समीक्षाएँ और एक ट्रायल, और WHO 2020 दिशानिर्देश क्या कहते हैं।",
+   "intro": [
+    "यह पेज उन अध्ययनों को एक साथ रखता है जिन्होंने पैदल चलने को, चाहे किसी डिवाइस से दर्ज रोज़ के कदमों के रूप में या तय किए गए पैदल चलने के कार्यक्रम के रूप में, मृत्यु दर, हृदय रोग के जोखिम कारकों और हड्डी के खनिज घनत्व के सामने मापा।{2}{3}{4}{5}{6}{7}{8}",
+    "कदमों की गिनती वाले दो अध्ययन 60 वर्ष और उससे अधिक उम्र के वयस्कों या 72 वर्ष औसत उम्र वाली महिलाओं के नतीजे बताते हैं; हड्डी की समीक्षाओं और तेज़ चलने वाले ट्रायल में केवल पेरिमेनोपॉज़ल या पोस्टमेनोपॉज़ल महिलाएँ शामिल थीं। ब्लड प्रेशर वाले मेटा-विश्लेषण और पैदल चलने की कोहोर्ट समीक्षा में हर उम्र के और दोनों लिंगों के वयस्क शामिल थे। हर नतीजे के साथ अध्ययन किया गया समूह दिया गया है, और अंतिम खंड WHO 2020 दिशानिर्देशों को उद्धृत करता है।{1}{2}{3}{4}{5}{6}{7}{8}"
+   ],
+   "sections": [
+    {
+     "heading": "बुज़ुर्ग महिलाओं में रोज़ के कदम और मृत्यु दर",
+     "paras": [
+      "ली और सहयोगियों (JAMA Internal Medicine, 2019) ने अमेरिका के Women's Health Study की 16,741 महिलाओं का विश्लेषण किया जिन्होंने 2011 से 2015 के बीच 7 दिन तक एक्सेलेरोमीटर पहना; उनकी औसत उम्र 72.0 वर्ष थी और औसत कदम 5,499 प्रतिदिन थे। औसतन 4.3 वर्ष के फ़ॉलो-अप में 504 महिलाओं की मृत्यु हुई। सबसे निचले चतुर्थक (माध्यिका 2,718 कदम प्रतिदिन) की तुलना में मृत्यु के समायोजित हैज़र्ड अनुपात 4,363 कदम की माध्यिका पर 0.59 (95% विश्वास अंतराल 0.47 से 0.75), 5,905 कदम पर 0.54 (0.41 से 0.72) और 8,442 कदम पर 0.42 (0.30 से 0.60) थे।{3}",
+      "इसी अध्ययन में रोज़ के अधिक कदमों के साथ मृत्यु दर लगभग 7,500 कदम तक घटती गई, उसके बाद स्थिर हो गई। चलने की तीव्रता के माप, जैसे अधिकतम कैडेंस, कम मृत्यु दर से जुड़े थे, लेकिन कुल कदमों के लिए समायोजन के बाद इनमें से अधिकांश संबंध महत्वपूर्ण नहीं रहे। लेखकों ने निष्कर्ष निकाला कि लगभग 2,700 कदम प्रतिदिन की तुलना में केवल लगभग 4,400 कदम प्रतिदिन भी कम मृत्यु दर से महत्वपूर्ण रूप से जुड़े थे।{3}"
+     ]
+    },
+    {
+     "heading": "रोज़ के कदम और मृत्यु दर: 15 कोहोर्ट",
+     "paras": [
+      "पालुच और सहयोगियों (Lancet Public Health, 2022) ने 15 कोहोर्ट के व्यक्तिगत स्तर के डेटा को मिलाया जिनमें 18 वर्ष और उससे अधिक उम्र के 47,471 वयस्क थे; इनमें से 3,013 की मृत्यु 7.1 वर्ष की माध्यिका अवधि में हुई। सबसे निचले चतुर्थक (माध्यिका 3,553 कदम प्रतिदिन) की तुलना में मृत्यु का समायोजित हैज़र्ड अनुपात 5,801 कदम की माध्यिका पर 0.60 (0.51 से 0.71), 7,842 कदम पर 0.55 (0.49 से 0.62) और 10,901 कदम पर 0.47 (0.39 से 0.57) था।{2}",
+      "60 वर्ष और उससे अधिक उम्र के वयस्कों में मृत्यु का जोखिम अधिक कदमों के साथ 6,000 से 8,000 कदम प्रतिदिन तक धीरे-धीरे घटता गया; 60 से कम उम्र वालों में यह 8,000 से 10,000 कदम प्रतिदिन तक घटा। कुल कदमों के लिए समायोजन के बाद, 100 कदम प्रति मिनट या उससे तेज़ चलने में बिताया गया समय मृत्यु दर से महत्वपूर्ण रूप से नहीं जुड़ा था (हैज़र्ड अनुपात 0.86, 0.58 से 1.28)।{2}"
+     ]
+    },
+    {
+     "heading": "पैदल चलना, हृदय रोग और ब्लड प्रेशर",
+     "paras": [
+      "हैमर और चिडा (British Journal of Sports Medicine, 2008) ने 18 प्रॉस्पेक्टिव कोहोर्ट अध्ययनों को मिलाया जिनमें शुरुआत में हृदय रोग से मुक्त 459,833 पुरुष और महिलाएँ थे। सबसे कम पैदल चलने वाली श्रेणी की तुलना में सबसे अधिक वाली श्रेणी हृदय रोग के लिए 0.69 (0.61 से 0.77) और किसी भी कारण से मृत्यु के लिए 0.68 (0.59 से 0.78) के हैज़र्ड अनुपात से जुड़ी थी। ये प्रभाव पुरुषों और महिलाओं दोनों में मज़बूत थे। चलने की गति, चलने की मात्रा की तुलना में अधिक मज़बूत स्वतंत्र संकेतक थी (जोखिम में 48% बनाम 26% कमी)। हृदय रोग के नतीजों में प्रकाशन पक्षपात के संकेत थे।{4}",
+      "मर्टा और सहयोगियों (Preventive Medicine, 2015) ने कम से कम 4 सप्ताह के 32 रैंडमाइज़्ड ट्रायल मिलाए जिनमें निष्क्रिय वयस्क पैदल चले या कोई व्यायाम नहीं किया; विश्लेषण केवल महिलाओं या बुज़ुर्गों तक सीमित नहीं था। पैदल चलने से सिस्टोलिक ब्लड प्रेशर 3.58 mm Hg (95% विश्वास अंतराल 1.97 से 5.19) और डायस्टोलिक 1.54 mm Hg (0.26 से 2.83) घटा, एरोबिक क्षमता 3.04 mL/kg/min बढ़ी, और कमर की माप 1.51 cm, वज़न 1.37 kg और शरीर की चर्बी 1.22 प्रतिशत अंक घटी। रक्त लिपिड में बदलाव नहीं हुआ।{5}"
+     ]
+    },
+    {
+     "heading": "मेनोपॉज़ के बाद पैदल चलना और हड्डी घनत्व",
+     "paras": [
+      "मार्टिन-सेंट जेम्स और कैरोल (Bone, 2008) ने निष्क्रिय पोस्टमेनोपॉज़ल महिलाओं में 6 से 24 महीने के पैदल चलने के 8 रैंडमाइज़्ड और नॉन-रैंडमाइज़्ड ट्रायल शामिल किए। लम्बर स्पाइन के हड्डी खनिज घनत्व में कोई महत्वपूर्ण बदलाव नहीं हुआ (भारित औसत अंतर 0.007 g/cm², −0.001 से 0.016; P = 0.09)। फ़ीमरल नेक पर 5 ट्रायल ने सकारात्मक प्रभाव के साथ असंगत नतीजे दिए (0.014 g/cm², 0.000 से 0.028; P = 0.05)। ट्रायल की गुणवत्ता के अंक 5-अंकीय पैमाने पर 0 से 3 थे, और लेखकों ने लिखा कि इस समूह में हड्डी घनत्व बनाए रखने के लिए हड्डी पर अधिक लक्षित भार डालने वाले अन्य व्यायाम की ज़रूरत हो सकती है।{7}",
+      "मा और सहयोगियों (Menopause, 2013) ने पेरिमेनोपॉज़ल और पोस्टमेनोपॉज़ल महिलाओं में 10 ट्रायल शामिल किए। पैदल चलने का लम्बर स्पाइन, रेडियस या पूरे शरीर के हड्डी खनिज घनत्व पर कोई महत्वपूर्ण प्रभाव नहीं था। सभी ट्रायल मिलाने पर फ़ीमरल नेक का घनत्व महत्वपूर्ण रूप से नहीं बदला (0.01 g/cm², −0.00 से 0.01; P = 0.07), लेकिन 6 महीने से लंबे ट्रायल में बढ़ा।{6}",
+      "इब्राहिम और सहयोगियों (Age and Ageing, 1997) ने उन 165 पोस्टमेनोपॉज़ल महिलाओं को, जिनकी पिछले 2 वर्षों में बाँह टूटी थी, 2 वर्ष के लिए अपनी गति से तेज़ चलने या ऊपरी अंग के व्यायाम में रैंडम रूप से बाँटा; 41% ने बीच में छोड़ दिया। ट्रायल पूरा करने वालों में फ़ीमरल नेक का घनत्व ऊपरी अंग वाले समूह में पैदल चलने वाले समूह से अधिक गिरा (शुद्ध अंतर 0.019 g/cm², −0.0026 से 0.041; P = 0.056), और लम्बर स्पाइन का घनत्व दोनों समूहों में समान रूप से बढ़ा। तेज़ चलने वाले समूह में गिरने का संचयी जोखिम अधिक था (प्रति 100 व्यक्ति-वर्ष 15 का अतिरिक्त जोखिम, 1.4 से 29; P < 0.05)।{8}"
+     ]
+    }
+   ],
+   "listHeading": "तुलनाएँ और उद्धृत स्रोतों ने क्या पाया",
+   "items": [
+    {
+     "name": "रोज़ के कदम, 16,741 अमेरिकी महिलाएँ, औसत उम्र 72 (कोहोर्ट)",
+     "why": "लगभग 4,400 बनाम 2,700 कदम प्रतिदिन: मृत्यु का हैज़र्ड अनुपात 0.59; मृत्यु दर लगभग 7,500 कदम प्रतिदिन पर स्थिर हुई।{3}"
+    },
+    {
+     "name": "रोज़ के कदम, 15 कोहोर्ट में 47,471 वयस्क",
+     "why": "सबसे ऊँचा बनाम सबसे निचला चतुर्थक: हैज़र्ड अनुपात 0.47; 60+ वयस्कों में जोखिम 6,000 से 8,000 कदम प्रतिदिन तक घटा।{2}"
+    },
+    {
+     "name": "सबसे अधिक बनाम सबसे कम पैदल चलना, 459,833 पुरुष और महिलाएँ (18 कोहोर्ट)",
+     "why": "हृदय रोग 0.69, किसी भी कारण से मृत्यु 0.68; गति मात्रा से अधिक मज़बूत संकेतक।{4}"
+    },
+    {
+     "name": "पैदल चलना बनाम कोई व्यायाम नहीं, हर उम्र के निष्क्रिय वयस्क (32 ट्रायल)",
+     "why": "सिस्टोलिक −3.58 mm Hg, डायस्टोलिक −1.54 mm Hg; रक्त लिपिड में बदलाव नहीं।{5}"
+    },
+    {
+     "name": "पैदल चलने के कार्यक्रम, निष्क्रिय पोस्टमेनोपॉज़ल महिलाएँ (8 ट्रायल)",
+     "why": "स्पाइन पर कोई महत्वपूर्ण बदलाव नहीं; फ़ीमरल नेक +0.014 g/cm², असंगत नतीजों के साथ।{7}"
+    },
+    {
+     "name": "पैदल चलना, पेरिमेनोपॉज़ल और पोस्टमेनोपॉज़ल महिलाएँ (10 ट्रायल)",
+     "why": "स्पाइन, रेडियस या पूरे शरीर पर कोई महत्वपूर्ण प्रभाव नहीं; फ़ीमरल नेक में वृद्धि केवल 6 महीने से लंबे ट्रायल में।{6}"
+    },
+    {
+     "name": "तेज़ चलना बनाम ऊपरी अंग के व्यायाम, बाँह टूटने के बाद 165 पोस्टमेनोपॉज़ल महिलाएँ",
+     "why": "फ़ीमरल नेक में शुद्ध अंतर 0.019 g/cm² (P = 0.056); तेज़ चलने के साथ गिरने का संचयी जोखिम अधिक।{8}"
+    }
+   ],
+   "enoughHeading": "किसका अध्ययन हुआ और सीमाएँ",
+   "enough": [
+    "कदमों की गिनती वाले दोनों अध्ययन ऑब्ज़र्वेशनल हैं: वे मृत्यु दर से संबंध बताते हैं, अधिक चलना शुरू करने का प्रभाव नहीं। Women's Health Study में केवल 72 वर्ष औसत उम्र वाली अमेरिकी महिलाएँ थीं, और 15 कोहोर्ट वाले विश्लेषण ने नतीजे उम्र समूह के अनुसार बताए, महिलाओं के लिए अलग से नहीं।{2}{3} पैदल चलने की कोहोर्ट समीक्षा और ब्लड प्रेशर मेटा-विश्लेषण में सभी वयस्क उम्र के पुरुष और महिलाएँ शामिल थे।{4}{5}",
+    "हड्डी की समीक्षाओं में नॉन-रैंडमाइज़्ड ट्रायल और कम गुणवत्ता अंकों वाले ट्रायल शामिल थे, और उनके फ़ीमरल नेक के नतीजे सीमा पर या असंगत थे।{6}{7} तेज़ चलने वाले ट्रायल में 41% महिलाओं ने बीच में छोड़ दिया और नतीजे ट्रायल पूरा करने वालों के लिए बताए गए।{8}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "WHO 2020 दिशानिर्देश क्या कहते हैं",
+     "paras": [
+      "WHO 2020 दिशानिर्देश (बुल और सहयोगी, British Journal of Sports Medicine) कहते हैं कि सभी वयस्कों को प्रति सप्ताह \"150-300 मिनट मध्यम-तीव्रता, या 75-150 मिनट तीव्र-तीव्रता की शारीरिक गतिविधि, या कोई समकक्ष संयोजन\" करना चाहिए, और वयस्कों को \"मध्यम या उससे अधिक तीव्रता पर सभी प्रमुख मांसपेशी समूहों वाली मांसपेशी-मज़बूती गतिविधियाँ सप्ताह में 2 या अधिक दिन भी करनी चाहिए।\"{1}",
+      "WHO 2020 दिशानिर्देश वृद्ध वयस्कों के लिए कहते हैं कि अपनी साप्ताहिक शारीरिक गतिविधि के हिस्से के रूप में उन्हें विविध बहु-घटक शारीरिक गतिविधि करनी चाहिए जिसमें कार्यात्मक संतुलन और मध्यम या अधिक तीव्रता के स्ट्रेंथ प्रशिक्षण पर ज़ोर हो, सप्ताह में 3 या अधिक दिन, ताकि कार्यात्मक क्षमता बढ़े और गिरने से बचाव हो।{1}",
+      "दिशानिर्देशों की शब्दावली एक उदाहरण बहु-घटक कार्यक्रम के एरोबिक हिस्से के रूप में पैदल चलना बताती है, साथ में वज़न उठाना और संतुलन प्रशिक्षण। वे यह भी कहते हैं: \"कुछ शारीरिक गतिविधि कुछ न करने से बेहतर है।\"{1}"
+     ]
+    }
+   ],
+   "safety": [
+    "WHO 2020 दिशानिर्देश कहते हैं कि बिना किसी प्रतिकूल स्थिति (contraindication) वाले व्यक्तियों के लिए, तेज़ चलने या रोज़मर्रा के जीवन की माँगों से अधिक न होने वाली हल्की या मध्यम तीव्रता की शारीरिक गतिविधि शुरू करने से पहले व्यायाम-पूर्व चिकित्सा अनुमति आमतौर पर आवश्यक नहीं है। वे यह भी कहते हैं कि जिन लोगों में गतिविधि बढ़ाने पर नए लक्षण उभरें, उन्हें किसी स्वास्थ्य सेवा प्रदाता से परामर्श करना चाहिए।{1}",
+    "बाँह टूटने वाली पोस्टमेनोपॉज़ल महिलाओं में तेज़ चलने वाले ट्रायल में, पैदल चलने वाले समूह में गिरने का संचयी जोखिम ऊपरी अंग के व्यायाम वाले समूह से अधिक था; लेखकों ने बुज़ुर्ग महिलाओं और फ्रैक्चर के उच्च जोखिम वालों में गतिविधि को सुरक्षित रूप से बढ़ाने के सर्वोत्तम तरीकों पर और शोध की ज़रूरत बताई।{8}"
+   ],
+   "faq": [
+    {
+     "q": "बुज़ुर्ग महिलाओं में रोज़ कितने कदम कम मृत्यु दर से जुड़े थे?",
+     "a": "72 वर्ष औसत उम्र वाली 16,741 महिलाओं में लगभग 4,400 कदम प्रतिदिन लगभग 2,700 की तुलना में कम मृत्यु दर से जुड़े थे, और मृत्यु दर लगभग 7,500 कदम प्रतिदिन पर स्थिर हुई।{3}"
+    },
+    {
+     "q": "क्या 60 से अधिक उम्र वालों के लिए 10,000 कदम प्रतिदिन का समर्थन मिलता है?",
+     "a": "15 कोहोर्ट वाले विश्लेषण में 60 वर्ष और उससे अधिक उम्र के वयस्कों में मृत्यु का जोखिम 6,000 से 8,000 कदम प्रतिदिन तक घटा; 8,000 से 10,000 की सीमा 60 से कम उम्र वालों पर लागू थी।{2}"
+    },
+    {
+     "q": "क्या पैदल चलने से ब्लड प्रेशर घटता है?",
+     "a": "हर उम्र और लिंग के निष्क्रिय वयस्कों पर 32 ट्रायल में, कोई व्यायाम न करने की तुलना में पैदल चलने से सिस्टोलिक ब्लड प्रेशर 3.58 mm Hg और डायस्टोलिक 1.54 mm Hg घटा।{5}"
+    },
+    {
+     "q": "क्या मेनोपॉज़ के बाद पैदल चलना हड्डी घनत्व बचाता है?",
+     "a": "दो समीक्षाओं में लम्बर स्पाइन पर कोई महत्वपूर्ण प्रभाव नहीं मिला; फ़ीमरल नेक के नतीजे सीमा पर थे या केवल 6 महीने से लंबे कार्यक्रमों में दिखे।{6}{7}"
+    }
+   ],
+   "updated": "अपडेट 15 दिसंबर 2026",
+   "credentialsNote": "ASCA Level 1 (स्ट्रेंथ और कंडीशनिंग) और ACE (एनाटॉमी और बायोमैकेनिक्स)। ये कोच के पास मौजूद प्रमाणपत्र हैं; इनमें से कोई भी चिकित्सा या फ़िज़ियोथेरेपी योग्यता नहीं है। इनमें से कोई भी संस्था इस व्यवसाय या इस लेख का समर्थन नहीं करती। इस पृष्ठ पर उद्धृत पत्रिकाएँ, लेखक और संगठन केवल स्रोत के रूप में उद्धृत हैं और OnlineFitnessWorldwide या इस लेख का समर्थन नहीं करते।",
+   "labels": {
+    "home": "होम",
+    "blog": "ब्लॉग",
+    "why": "क्यों",
+    "how": "कैसे",
+    "dose": "डोज़",
+    "sources": "स्रोत",
+    "readIn": "इसे इस भाषा में पढ़ें",
+    "programs": "प्रोग्राम देखें",
+    "whatsapp": "WhatsApp पर पूछें",
+    "whatsappText": "नमस्ते Susmit, मैंने 50 से अधिक उम्र की महिलाओं के लिए पैदल चलने वाला लेख पढ़ा और परामर्श बुक करना चाहती हूँ",
+    "skip": "सामग्री पर जाएँ",
+    "crumb": "50 से अधिक उम्र की महिलाओं के लिए पैदल चलना"
+   },
+   "authorLine": "लेखक: सुस्मित जालान, Online Fitness Worldwide में स्ट्रेंथ और कंडीशनिंग कोच।"
+  },
+  "es": {
+   "metaTitle": "Caminar para mujeres mayores de 50: la evidencia",
+   "metaDescription": "Pasos diarios, ritmo y caminata rápida en mujeres mayores de 50: datos de mortalidad, presión arterial y densidad ósea de cohortes y ensayos, y texto de la OMS.",
+   "h1": "Caminar para mujeres mayores de 50: lo que informan los estudios",
+   "dek": "Pasos diarios y mortalidad en 16.741 mujeres mayores y en 15 cohortes internacionales, ritmo de marcha y enfermedad cardiovascular, ensayos de caminata sobre la presión arterial, tres revisiones y un ensayo sobre caminar y densidad ósea en mujeres posmenopáusicas, y lo que establecen las directrices de la OMS de 2020.",
+   "intro": [
+    "Esta página reúne estudios que midieron la caminata, ya sea como pasos diarios registrados por un dispositivo o como un programa de caminata prescrito, frente a la mortalidad, los factores de riesgo cardiovascular y la densidad mineral ósea.{2}{3}{4}{5}{6}{7}{8}",
+    "Dos estudios de pasos informan resultados de adultos de 60 años o más o de mujeres con una edad media de 72 años; las revisiones sobre hueso y el ensayo de caminata rápida incluyeron solo mujeres perimenopáusicas o posmenopáusicas. El metaanálisis de presión arterial y la revisión de cohortes de caminata abarcaron adultos de cualquier edad y de ambos sexos. Junto a cada resultado se indica el grupo estudiado, y la última sección cita las directrices de la OMS de 2020.{1}{2}{3}{4}{5}{6}{7}{8}"
+   ],
+   "sections": [
+    {
+     "heading": "Pasos diarios y mortalidad en mujeres mayores",
+     "paras": [
+      "Lee y colaboradores (JAMA Internal Medicine, 2019) analizaron a 16.741 mujeres del Women's Health Study de EE. UU. que llevaron un acelerómetro durante 7 días entre 2011 y 2015; su edad media era de 72,0 años y su media de pasos, 5.499 al día. En un seguimiento medio de 4,3 años murieron 504 mujeres. Frente al cuartil más bajo (mediana de 2.718 pasos al día), los cocientes de riesgo ajustados de muerte fueron 0,59 (intervalo de confianza del 95 % 0,47 a 0,75) con una mediana de 4.363 pasos, 0,54 (0,41 a 0,72) con 5.905 pasos y 0,42 (0,30 a 0,60) con 8.442 pasos.{3}",
+      "En el mismo estudio, la mortalidad descendió con más pasos al día hasta aproximadamente 7.500 pasos, y después se estabilizó. Las medidas de intensidad de la marcha, como la cadencia máxima, se asociaron con menor mortalidad, pero tras ajustar por el total de pasos la mayoría de esas asociaciones dejaron de ser significativas. Los autores concluyeron que tan solo unos 4.400 pasos al día se relacionaron de forma significativa con menores tasas de mortalidad en comparación con unos 2.700 pasos al día.{3}"
+     ]
+    },
+    {
+     "heading": "Pasos diarios y mortalidad: 15 cohortes",
+     "paras": [
+      "Paluch y colaboradores (Lancet Public Health, 2022) combinaron datos individuales de 15 cohortes con 47.471 adultos de 18 años o más, de los que 3.013 murieron en una mediana de 7,1 años. Frente al cuartil más bajo (mediana de 3.553 pasos al día), el cociente de riesgo ajustado de muerte fue 0,60 (0,51 a 0,71) con una mediana de 5.801 pasos, 0,55 (0,49 a 0,62) con 7.842 pasos y 0,47 (0,39 a 0,57) con 10.901 pasos.{2}",
+      "En los adultos de 60 años o más, el riesgo de muerte disminuyó progresivamente con más pasos hasta 6.000 a 8.000 pasos al día; en los menores de 60 años disminuyó hasta 8.000 a 10.000 pasos al día. Tras ajustar por el total de pasos, el tiempo caminando a 100 pasos por minuto o más no se asoció de forma significativa con la mortalidad (cociente de riesgo 0,86; 0,58 a 1,28).{2}"
+     ]
+    },
+    {
+     "heading": "Caminar, enfermedad cardiovascular y presión arterial",
+     "paras": [
+      "Hamer y Chida (British Journal of Sports Medicine, 2008) combinaron 18 estudios de cohortes prospectivos con 459.833 hombres y mujeres sin enfermedad cardiovascular al inicio. Frente a la categoría de caminata más baja, la más alta se asoció con un cociente de riesgo de 0,69 (0,61 a 0,77) para enfermedad cardiovascular y de 0,68 (0,59 a 0,78) para mortalidad por cualquier causa. Los efectos fueron sólidos en hombres y mujeres. El ritmo de marcha fue un predictor independiente más fuerte que el volumen (reducciones del riesgo del 48 % frente al 26 %). Hubo indicios de sesgo de publicación en los resultados cardiovasculares.{4}",
+      "Murtagh y colaboradores (Preventive Medicine, 2015) combinaron 32 ensayos aleatorizados de al menos 4 semanas en los que adultos inactivos caminaban o no hacían ejercicio; el análisis no se limitó a mujeres ni a personas mayores. Caminar redujo la presión arterial sistólica en 3,58 mm Hg (intervalo de confianza del 95 % 1,97 a 5,19) y la diastólica en 1,54 mm Hg (0,26 a 2,83), aumentó la capacidad aeróbica en 3,04 mL/kg/min y redujo el perímetro de cintura en 1,51 cm, el peso en 1,37 kg y la grasa corporal en 1,22 puntos porcentuales. No modificó los lípidos en sangre.{5}"
+     ]
+    },
+    {
+     "heading": "Caminar y densidad ósea después de la menopausia",
+     "paras": [
+      "Martyn-St James y Carroll (Bone, 2008) incluyeron 8 ensayos aleatorizados y no aleatorizados de caminata de 6 a 24 meses en mujeres posmenopáusicas sedentarias. No hubo un cambio significativo en la densidad mineral ósea de la columna lumbar (diferencia de medias ponderada 0,007 g/cm²; −0,001 a 0,016; P = 0,09). En el cuello femoral, 5 ensayos dieron resultados inconsistentes con un efecto positivo (0,014 g/cm²; 0,000 a 0,028; P = 0,05). Las puntuaciones de calidad de los ensayos fueron de 0 a 3 en una escala de 5 puntos, y los autores escribieron que puede ser necesario otro ejercicio con una carga ósea más dirigida para preservar la densidad ósea en esta población.{7}",
+      "Ma y colaboradores (Menopause, 2013) incluyeron 10 ensayos en mujeres perimenopáusicas y posmenopáusicas. Caminar no tuvo un efecto significativo en la densidad mineral ósea de la columna lumbar, el radio ni el cuerpo entero. La densidad del cuello femoral no cambió de forma significativa al combinar todos los ensayos (0,01 g/cm²; −0,00 a 0,01; P = 0,07), pero aumentó en los ensayos de más de 6 meses.{6}",
+      "Ebrahim y colaboradores (Age and Ageing, 1997) asignaron al azar a 165 mujeres posmenopáusicas que se habían fracturado un brazo en los 2 años previos a caminata rápida a su propio ritmo o a ejercicios de miembro superior durante 2 años; el 41 % abandonó. Entre quienes completaron el estudio, la densidad del cuello femoral cayó más en el grupo de miembro superior que en el de caminata (diferencia neta 0,019 g/cm²; −0,0026 a 0,041; P = 0,056), y la densidad de la columna lumbar aumentó de forma similar en ambos grupos. El riesgo acumulado de caídas fue mayor en el grupo de caminata rápida (exceso de 15 por 100 personas-año; 1,4 a 29; P < 0,05).{8}"
+     ]
+    }
+   ],
+   "listHeading": "Comparaciones y lo que hallaron las fuentes citadas",
+   "items": [
+    {
+     "name": "Pasos diarios, 16.741 mujeres de EE. UU., edad media 72 (cohorte)",
+     "why": "Unos 4.400 frente a 2.700 pasos al día: cociente de riesgo de muerte 0,59; la mortalidad se estabilizó en unos 7.500 pasos al día.{3}"
+    },
+    {
+     "name": "Pasos diarios, 47.471 adultos en 15 cohortes",
+     "why": "Cuartil más alto frente al más bajo: cociente de riesgo 0,47; en adultos de 60 años o más, el riesgo bajó hasta 6.000 a 8.000 pasos al día.{2}"
+    },
+    {
+     "name": "Caminata más alta frente a más baja, 459.833 hombres y mujeres (18 cohortes)",
+     "why": "Enfermedad cardiovascular 0,69, mortalidad por cualquier causa 0,68; el ritmo predijo más que el volumen.{4}"
+    },
+    {
+     "name": "Caminar frente a no hacer ejercicio, adultos inactivos de cualquier edad (32 ensayos)",
+     "why": "Presión sistólica −3,58 mm Hg, diastólica −1,54 mm Hg; sin cambios en los lípidos en sangre.{5}"
+    },
+    {
+     "name": "Programas de caminata, mujeres posmenopáusicas sedentarias (8 ensayos)",
+     "why": "Sin cambio significativo en la columna; cuello femoral +0,014 g/cm² con resultados inconsistentes.{7}"
+    },
+    {
+     "name": "Caminar, mujeres perimenopáusicas y posmenopáusicas (10 ensayos)",
+     "why": "Sin efecto significativo en columna, radio ni cuerpo entero; aumento en el cuello femoral solo en ensayos de más de 6 meses.{6}"
+    },
+    {
+     "name": "Caminata rápida frente a ejercicios de miembro superior, 165 mujeres posmenopáusicas tras una fractura de brazo",
+     "why": "Diferencia neta en el cuello femoral 0,019 g/cm² (P = 0,056); mayor riesgo acumulado de caídas con caminata rápida.{8}"
+    }
+   ],
+   "enoughHeading": "A quién se estudió y los límites",
+   "enough": [
+    "Los dos estudios de pasos son observacionales: informan asociaciones con la mortalidad, no el efecto de empezar a caminar más. El Women's Health Study incluyó solo mujeres de EE. UU. con una edad media de 72 años, y el análisis de 15 cohortes informó resultados por grupo de edad, no por separado para mujeres.{2}{3} La revisión de cohortes de caminata y el metaanálisis de presión arterial incluyeron hombres y mujeres de todas las edades adultas.{4}{5}",
+    "Las revisiones sobre hueso incluyeron ensayos no aleatorizados y ensayos con puntuaciones de calidad bajas, y sus resultados en el cuello femoral fueron limítrofes o inconsistentes.{6}{7} En el ensayo de caminata rápida abandonó el 41 % de las mujeres y los resultados se informaron para quienes completaron el estudio.{8}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "Lo que establecen las directrices de la OMS de 2020",
+     "paras": [
+      "Las directrices de la OMS de 2020 (Bull y colaboradores, British Journal of Sports Medicine) establecen que todos los adultos deberían realizar «150-300 minutos de actividad física de intensidad moderada, o 75-150 minutos de intensidad vigorosa, o una combinación equivalente» por semana, y que los adultos «también deberían realizar actividades de fortalecimiento muscular de intensidad moderada o mayor que trabajen todos los grandes grupos musculares 2 o más días a la semana».{1}",
+      "Las directrices de la OMS de 2020 establecen para las personas mayores que, como parte de su actividad física semanal, deberían realizar actividades físicas multicomponente variadas que den prioridad al equilibrio funcional y a un entrenamiento de fuerza de intensidad moderada o mayor, 3 o más días a la semana, para mejorar su capacidad funcional y prevenir caídas.{1}",
+      "El glosario de las directrices pone la caminata como la parte aeróbica de un programa multicomponente de ejemplo, junto con levantar pesas y el entrenamiento del equilibrio. También establecen: «Algo de actividad física es mejor que nada».{1}"
+     ]
+    }
+   ],
+   "safety": [
+    "Las directrices de la OMS de 2020 establecen que la autorización médica previa al ejercicio generalmente no es necesaria para personas sin contraindicaciones antes de comenzar actividad física de intensidad ligera o moderada que no supere las exigencias de caminar a paso ligero o de la vida diaria. También establecen que quienes presenten síntomas nuevos al aumentar su nivel de actividad deberían consultar a un profesional de la salud.{1}",
+    "En el ensayo de caminata rápida en mujeres posmenopáusicas que se habían fracturado un brazo, el riesgo acumulado de caídas fue mayor en el grupo de caminata que en el de ejercicios de miembro superior; los autores pidieron más investigación sobre la mejor forma de aumentar la actividad de manera segura en mujeres mayores y en personas con alto riesgo de fractura.{8}"
+   ],
+   "faq": [
+    {
+     "q": "¿Cuántos pasos al día se asociaron con menor mortalidad en mujeres mayores?",
+     "a": "En 16.741 mujeres con una edad media de 72 años, unos 4.400 pasos al día se asociaron con menor mortalidad que unos 2.700, y la mortalidad se estabilizó en unos 7.500 pasos al día.{3}"
+    },
+    {
+     "q": "¿Respaldan los datos 10.000 pasos al día para mayores de 60?",
+     "a": "En el análisis de 15 cohortes, el riesgo de muerte en adultos de 60 años o más disminuyó hasta 6.000 a 8.000 pasos al día; el rango de 8.000 a 10.000 correspondió a los menores de 60.{2}"
+    },
+    {
+     "q": "¿Caminar baja la presión arterial?",
+     "a": "En 32 ensayos con adultos inactivos de cualquier edad y sexo, caminar redujo la presión sistólica en 3,58 mm Hg y la diastólica en 1,54 mm Hg frente a no hacer ejercicio.{5}"
+    },
+    {
+     "q": "¿Caminar protege la densidad ósea después de la menopausia?",
+     "a": "Dos revisiones no hallaron efecto significativo en la columna lumbar; los resultados en el cuello femoral fueron limítrofes o solo se vieron en programas de más de 6 meses.{6}{7}"
+    }
+   ],
+   "updated": "Actualizado el 15 de diciembre de 2026",
+   "credentialsNote": "ASCA Level 1 (fuerza y acondicionamiento) y ACE (anatomía y biomecánica). Son credenciales del entrenador; ninguna es una titulación médica ni de fisioterapia. Ninguno de los dos organismos respalda este negocio ni este artículo. Las revistas, los autores y las organizaciones citados en esta página se citan solo como fuentes y no respaldan a OnlineFitnessWorldwide ni este artículo.",
+   "labels": {
+    "home": "Inicio",
+    "blog": "Blog",
+    "why": "Por qué",
+    "how": "Cómo",
+    "dose": "Dosis",
+    "sources": "Fuentes",
+    "readIn": "Leer en",
+    "programs": "Ver los programas",
+    "whatsapp": "Pregunta por WhatsApp",
+    "whatsappText": "Hola Susmit, leí el artículo sobre caminar para mujeres mayores de 50 y quiero reservar una consulta",
+    "skip": "Saltar al contenido",
+    "crumb": "Caminar para mujeres mayores de 50"
+   },
+   "authorLine": "Por Susmit Jalan, entrenador de fuerza y acondicionamiento en Online Fitness Worldwide."
+  },
+  "zh": {
+   "metaTitle": "50岁以上女性的步行：证据",
+   "metaDescription": "50岁以上女性的每日步数、步行速度与快走：来自队列研究和试验的死亡率、血压与骨密度数据，以及世卫组织指南原文。",
+   "h1": "50岁以上女性的步行：研究报告了什么",
+   "dek": "16,741名老年女性及15个国际队列中的每日步数与死亡率、步行速度与心血管疾病、步行对血压的试验、关于绝经后女性步行与骨密度的三项综述和一项试验，以及世卫组织2020年指南的表述。",
+   "intro": [
+    "本页汇集了将步行（无论是设备记录的每日步数，还是规定的步行计划）与死亡率、心血管危险因素和骨矿物质密度进行比较的研究。{2}{3}{4}{5}{6}{7}{8}",
+    "两项步数研究报告了60岁及以上成年人或平均年龄72岁女性的结果；骨骼综述和快走试验只纳入围绝经期或绝经后女性。血压荟萃分析和步行队列综述涵盖各年龄段、男女两性的成年人。每项结果旁注明研究人群，最后一节引用世卫组织2020年指南。{1}{2}{3}{4}{5}{6}{7}{8}"
+   ],
+   "sections": [
+    {
+     "heading": "老年女性的每日步数与死亡率",
+     "paras": [
+      "Lee等人（JAMA Internal Medicine，2019）分析了美国妇女健康研究（Women's Health Study）中的16,741名女性，她们在2011年至2015年间佩戴加速度计7天；平均年龄72.0岁，平均每天5,499步。在平均4.3年的随访中，504名女性死亡。与最低四分位（中位数每天2,718步）相比，校正后的死亡风险比在中位数4,363步时为0.59（95%置信区间0.47至0.75），5,905步时为0.54（0.41至0.72），8,442步时为0.42（0.30至0.60）。{3}",
+      "在同一研究中，死亡率随每日步数增加而下降，直到约7,500步后趋于平稳。峰值步频等步行强度指标与较低死亡率相关，但在校正总步数后，大多数关联不再显著。作者的结论是，与每天约2,700步相比，每天仅约4,400步即与显著较低的死亡率相关。{3}"
+     ]
+    },
+    {
+     "heading": "每日步数与死亡率：15个队列",
+     "paras": [
+      "Paluch等人（Lancet Public Health，2022）汇总了15个队列的个体数据，共47,471名18岁及以上成年人，其中3,013人在中位7.1年内死亡。与最低四分位（中位数每天3,553步）相比，校正后的死亡风险比在中位数5,801步时为0.60（0.51至0.71），7,842步时为0.55（0.49至0.62），10,901步时为0.47（0.39至0.57）。{2}",
+      "在60岁及以上成年人中，死亡风险随步数增加逐步下降，直到每天6,000至8,000步；在60岁以下成年人中则下降至每天8,000至10,000步。校正总步数后，以每分钟100步或更快速度步行的时间与死亡率无显著关联（风险比0.86，0.58至1.28）。{2}"
+     ]
+    },
+    {
+     "heading": "步行、心血管疾病与血压",
+     "paras": [
+      "Hamer和Chida（British Journal of Sports Medicine，2008）汇总了18项前瞻性队列研究，共459,833名基线时无心血管疾病的男性和女性。与最低步行类别相比，最高类别的心血管疾病风险比为0.69（0.61至0.77），全因死亡风险比为0.68（0.59至0.78）。这些效应在男性和女性中都很稳健。步行速度是比步行量更强的独立预测因素（风险分别降低48%和26%）。心血管结果存在发表偏倚的迹象。{4}",
+      "Murtagh等人（Preventive Medicine，2015）汇总了32项持续至少4周的随机试验，其中不活跃的成年人步行或不运动；该分析并不限于女性或老年人。步行使收缩压降低3.58 mm Hg（95%置信区间1.97至5.19），舒张压降低1.54 mm Hg（0.26至2.83），有氧能力提高3.04 mL/kg/min，腰围减少1.51 cm，体重减少1.37 kg，体脂率降低1.22个百分点。血脂没有改变。{5}"
+     ]
+    },
+    {
+     "heading": "绝经后的步行与骨密度",
+     "paras": [
+      "Martyn-St James和Carroll（Bone，2008）纳入了8项在久坐的绝经后女性中进行、为期6至24个月的步行随机和非随机试验。腰椎骨矿物质密度没有显著变化（加权均数差0.007 g/cm²，−0.001至0.016；P = 0.09）。在股骨颈，5项试验显示正向效应但结果不一致（0.014 g/cm²，0.000至0.028；P = 0.05）。试验质量评分在5分制中为0至3分，作者写道，可能需要其他对骨骼有更针对性负荷的运动来维持这一人群的骨密度。{7}",
+      "Ma等人（Menopause，2013）纳入了10项围绝经期和绝经后女性的试验。步行对腰椎、桡骨或全身骨矿物质密度没有显著影响。汇总所有试验时股骨颈骨密度无显著变化（0.01 g/cm²，−0.00至0.01；P = 0.07），但在超过6个月的试验中有所增加。{6}",
+      "Ebrahim等人（Age and Ageing，1997）将165名在过去2年内发生手臂骨折的绝经后女性随机分为自定节奏的快走组或上肢练习组，为期2年；41%的人退出。在完成试验者中，上肢组的股骨颈骨密度下降多于步行组（净差0.019 g/cm²，−0.0026至0.041；P = 0.056），两组腰椎骨密度上升幅度相近。快走组的累积跌倒风险更高（每100人年多15次，1.4至29；P < 0.05）。{8}"
+     ]
+    }
+   ],
+   "listHeading": "比较及所引来源的发现",
+   "items": [
+    {
+     "name": "每日步数，16,741名美国女性，平均72岁（队列）",
+     "why": "约4,400步对比2,700步：死亡风险比0.59；死亡率在约7,500步时趋于平稳。{3}"
+    },
+    {
+     "name": "每日步数，15个队列中的47,471名成年人",
+     "why": "最高对比最低四分位：风险比0.47；60岁以上人群风险下降至每天6,000至8,000步。{2}"
+    },
+    {
+     "name": "最多对比最少步行，459,833名男女（18个队列）",
+     "why": "心血管疾病0.69，全因死亡0.68；速度比步行量预测力更强。{4}"
+    },
+    {
+     "name": "步行对比不运动，各年龄不活跃成年人（32项试验）",
+     "why": "收缩压−3.58 mm Hg，舒张压−1.54 mm Hg；血脂无变化。{5}"
+    },
+    {
+     "name": "步行计划，久坐的绝经后女性（8项试验）",
+     "why": "腰椎无显著变化；股骨颈+0.014 g/cm²，结果不一致。{7}"
+    },
+    {
+     "name": "步行，围绝经期和绝经后女性（10项试验）",
+     "why": "腰椎、桡骨和全身无显著影响；股骨颈仅在超过6个月的试验中增加。{6}"
+    },
+    {
+     "name": "快走对比上肢练习，165名手臂骨折后的绝经后女性",
+     "why": "股骨颈净差0.019 g/cm²（P = 0.056）；快走组累积跌倒风险更高。{8}"
+    }
+   ],
+   "enoughHeading": "研究对象与局限",
+   "enough": [
+    "两项步数研究都是观察性研究：它们报告的是与死亡率的关联，而不是开始多走路的效果。妇女健康研究只纳入平均年龄72岁的美国女性，15个队列的分析按年龄组报告结果，未单独报告女性结果。{2}{3}步行队列综述和血压荟萃分析纳入了所有成年年龄段的男性和女性。{4}{5}",
+    "骨骼综述纳入了非随机试验和质量评分较低的试验，其股骨颈结果处于临界或不一致。{6}{7}在快走试验中，41%的女性退出，结果仅针对完成者报告。{8}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "世卫组织2020年指南的表述",
+     "paras": [
+      "世卫组织2020年指南（Bull等人，British Journal of Sports Medicine）指出，所有成年人每周应进行“150-300分钟中等强度，或75-150分钟高强度身体活动，或同等的组合”，并且成年人“还应每周2天或以上进行涉及所有主要肌群的中等或更高强度的肌肉强化活动”。{1}",
+      "世卫组织2020年指南针对老年人指出：作为每周身体活动的一部分，老年人应进行多样化的多成分身体活动，着重于功能性平衡和中等或更高强度的力量训练，每周3天或以上，以增强功能能力并预防跌倒。{1}",
+      "指南的术语表将步行列为一个多元组分活动示例方案中的有氧部分，与举重和平衡训练并列。指南还指出：“有一些身体活动总比没有好。”{1}"
+     ]
+    }
+   ],
+   "safety": [
+    "世卫组织2020年指南指出：对于没有禁忌症的个人，在开始不超过快走或日常生活强度的轻度或中等强度身体活动之前，通常无需运动前医学许可。指南还指出：在增加活动水平时出现新症状的人应咨询医疗保健人员。{1}",
+    "在针对手臂骨折后绝经后女性的快走试验中，步行组的累积跌倒风险高于上肢练习组；作者呼吁进一步研究在老年女性和高骨折风险人群中安全增加活动量的最佳方式。{8}"
+   ],
+   "faq": [
+    {
+     "q": "老年女性每天多少步与较低死亡率相关？",
+     "a": "在16,741名平均年龄72岁的女性中，每天约4,400步与比约2,700步更低的死亡率相关，死亡率在每天约7,500步时趋于平稳。{3}"
+    },
+    {
+     "q": "数据是否支持60岁以上人群每天走10,000步？",
+     "a": "在15个队列的分析中，60岁及以上成年人的死亡风险下降至每天6,000至8,000步；8,000至10,000步的范围适用于60岁以下人群。{2}"
+    },
+    {
+     "q": "步行能降低血压吗？",
+     "a": "在32项针对各年龄、各性别不活跃成年人的试验中，与不运动相比，步行使收缩压降低3.58 mm Hg，舒张压降低1.54 mm Hg。{5}"
+    },
+    {
+     "q": "步行能保护绝经后的骨密度吗？",
+     "a": "两项综述在腰椎未发现显著效果；股骨颈结果处于临界，或仅在超过6个月的计划中出现。{6}{7}"
+    }
+   ],
+   "updated": "更新于2026年12月15日",
+   "credentialsNote": "ASCA Level 1（力量与体能）和 ACE（解剖学与生物力学）。这些是教练持有的资格证书，均不是医学或物理治疗资质。两家机构均不为本业务或本文背书。本页引用的期刊、作者和机构仅作为来源引用，不为 OnlineFitnessWorldwide 或本文背书。",
+   "labels": {
+    "home": "首页",
+    "blog": "博客",
+    "why": "为什么",
+    "how": "怎么做",
+    "dose": "训练量",
+    "sources": "参考来源",
+    "readIn": "其他语言版本",
+    "programs": "查看课程",
+    "whatsapp": "通过WhatsApp咨询",
+    "whatsappText": "你好Susmit，我读了关于50岁以上女性步行的文章，想预约咨询",
+    "skip": "跳到正文",
+    "crumb": "50岁以上女性的步行"
+   },
+   "authorLine": "作者：Susmit Jalan，Online Fitness Worldwide 力量与体能教练。"
+  },
+  "ja": {
+   "metaTitle": "50歳以上の女性のウォーキング：エビデンス",
+   "metaDescription": "50歳以上の女性の1日の歩数、歩行速度、速歩き：コホート研究と試験による死亡率・血圧・骨密度のデータと、WHOガイドラインの文言。",
+   "h1": "50歳以上の女性のウォーキング：研究が報告していること",
+   "dek": "高齢女性16,741人と15の国際コホートにおける1日の歩数と死亡率、歩行速度と心血管疾患、血圧に関するウォーキング試験、閉経後女性のウォーキングと骨密度に関する3つのレビューと1つの試験、そしてWHO 2020年ガイドラインの記載。",
+   "intro": [
+    "このページでは、ウォーキングを、機器で記録した1日の歩数として、または処方されたウォーキングプログラムとして測定し、死亡率、心血管危険因子、骨密度と比較した研究をまとめています。{2}{3}{4}{5}{6}{7}{8}",
+    "2つの歩数研究は60歳以上の成人、または平均年齢72歳の女性の結果を報告しています。骨のレビューと速歩き試験は閉経周辺期または閉経後の女性のみを対象としました。血圧のメタ解析とウォーキングのコホートレビューは、あらゆる年齢の男女の成人を対象としています。各結果の横に対象集団を示し、最後のセクションでWHO 2020年ガイドラインを引用します。{1}{2}{3}{4}{5}{6}{7}{8}"
+   ],
+   "sections": [
+    {
+     "heading": "高齢女性の1日の歩数と死亡率",
+     "paras": [
+      "Leeら（JAMA Internal Medicine、2019年）は、2011年から2015年に加速度計を7日間装着した米国Women's Health Studyの女性16,741人を分析しました。平均年齢は72.0歳、平均歩数は1日5,499歩でした。平均4.3年の追跡期間中に504人が亡くなりました。最も少ない四分位（中央値1日2,718歩）と比べた調整後の死亡ハザード比は、中央値4,363歩で0.59（95%信頼区間0.47〜0.75）、5,905歩で0.54（0.41〜0.72）、8,442歩で0.42（0.30〜0.60）でした。{3}",
+      "同じ研究で、死亡率は1日の歩数が増えるほど約7,500歩まで低下し、その後は横ばいになりました。ピーク歩調などの歩行強度の指標は低い死亡率と関連していましたが、総歩数で調整すると、その多くは有意ではなくなりました。著者らは、1日約2,700歩と比べて、わずか約4,400歩でも有意に低い死亡率と関連していたと結論づけています。{3}"
+     ]
+    },
+    {
+     "heading": "1日の歩数と死亡率：15のコホート",
+     "paras": [
+      "Paluchら（Lancet Public Health、2022年）は、18歳以上の成人47,471人を含む15のコホートの個人データを統合しました。中央値7.1年の間に3,013人が亡くなりました。最も少ない四分位（中央値1日3,553歩）と比べた調整後の死亡ハザード比は、中央値5,801歩で0.60（0.51〜0.71）、7,842歩で0.55（0.49〜0.62）、10,901歩で0.47（0.39〜0.57）でした。{2}",
+      "60歳以上の成人では、死亡リスクは歩数が増えるにつれて1日6,000〜8,000歩まで徐々に低下し、60歳未満では1日8,000〜10,000歩まで低下しました。総歩数で調整すると、1分間100歩以上の速さで歩いた時間は死亡率と有意に関連しませんでした（ハザード比0.86、0.58〜1.28）。{2}"
+     ]
+    },
+    {
+     "heading": "ウォーキング、心血管疾患、血圧",
+     "paras": [
+      "HamerとChida（British Journal of Sports Medicine、2008年）は、開始時に心血管疾患のない男女459,833人を含む18の前向きコホート研究を統合しました。最も少ない歩行カテゴリーと比べて、最も多いカテゴリーのハザード比は心血管疾患で0.69（0.61〜0.77）、全死亡で0.68（0.59〜0.78）でした。この効果は男女ともに頑健でした。歩行速度は歩行量よりも強い独立した予測因子でした（リスク低下48%対26%）。心血管疾患の結果には出版バイアスの兆候がありました。{4}",
+      "Murtaghら（Preventive Medicine、2015年）は、運動習慣のない成人が歩くか運動しないかを比較した、4週間以上の無作為化試験32件を統合しました。分析は女性や高齢者に限定されていません。ウォーキングは収縮期血圧を3.58 mm Hg（95%信頼区間1.97〜5.19）、拡張期血圧を1.54 mm Hg（0.26〜2.83）低下させ、有酸素能力を3.04 mL/kg/分高め、腹囲を1.51 cm、体重を1.37 kg、体脂肪率を1.22ポイント減らしました。血中脂質は変化しませんでした。{5}"
+     ]
+    },
+    {
+     "heading": "閉経後のウォーキングと骨密度",
+     "paras": [
+      "Martyn-St JamesとCarroll（Bone、2008年）は、運動習慣のない閉経後女性を対象とした6〜24か月のウォーキングの無作為化・非無作為化試験8件を対象としました。腰椎の骨密度に有意な変化はありませんでした（加重平均差0.007 g/cm²、−0.001〜0.016、P = 0.09）。大腿骨頸部では、5件の試験が一貫しないながらも正の効果を示しました（0.014 g/cm²、0.000〜0.028、P = 0.05）。試験の質のスコアは5点満点中0〜3点で、著者らは、この集団の骨密度を維持するには、より的を絞った骨への負荷をかける他の運動が必要かもしれないと述べています。{7}",
+      "Maら（Menopause、2013年）は、閉経周辺期および閉経後女性の試験10件を対象としました。ウォーキングは腰椎、橈骨、全身の骨密度に有意な効果を示しませんでした。全試験を統合すると大腿骨頸部の骨密度に有意な変化はありませんでしたが（0.01 g/cm²、−0.00〜0.01、P = 0.07）、6か月を超える試験では増加しました。{6}",
+      "Ebrahimら（Age and Ageing、1997年）は、過去2年以内に腕を骨折した閉経後女性165人を、自分のペースでの速歩きか上肢の運動に2年間無作為に割り付けました。41%が脱落しました。完了者では、大腿骨頸部の骨密度は上肢群で歩行群より大きく低下し（正味の差0.019 g/cm²、−0.0026〜0.041、P = 0.056）、腰椎の骨密度は両群で同程度上昇しました。累積転倒リスクは速歩き群で高くなりました（100人年あたり15件の超過、1.4〜29、P < 0.05）。{8}"
+     ]
+    }
+   ],
+   "listHeading": "比較と引用した情報源の結果",
+   "items": [
+    {
+     "name": "1日の歩数、米国女性16,741人、平均72歳（コホート）",
+     "why": "約4,400歩対2,700歩：死亡ハザード比0.59。死亡率は約7,500歩で横ばい。{3}"
+    },
+    {
+     "name": "1日の歩数、15コホートの成人47,471人",
+     "why": "最多対最少四分位：ハザード比0.47。60歳以上ではリスクは1日6,000〜8,000歩まで低下。{2}"
+    },
+    {
+     "name": "最多対最少の歩行、男女459,833人（18コホート）",
+     "why": "心血管疾患0.69、全死亡0.68。速度は量より強い予測因子。{4}"
+    },
+    {
+     "name": "ウォーキング対運動なし、あらゆる年齢の運動習慣のない成人（32試験）",
+     "why": "収縮期血圧−3.58 mm Hg、拡張期−1.54 mm Hg。血中脂質は変化なし。{5}"
+    },
+    {
+     "name": "ウォーキングプログラム、運動習慣のない閉経後女性（8試験）",
+     "why": "腰椎に有意な変化なし。大腿骨頸部+0.014 g/cm²、結果は一貫せず。{7}"
+    },
+    {
+     "name": "ウォーキング、閉経周辺期・閉経後女性（10試験）",
+     "why": "腰椎、橈骨、全身に有意な効果なし。大腿骨頸部の増加は6か月超の試験のみ。{6}"
+    },
+    {
+     "name": "速歩き対上肢運動、腕の骨折後の閉経後女性165人",
+     "why": "大腿骨頸部の正味の差0.019 g/cm²（P = 0.056）。速歩きで累積転倒リスクが高い。{8}"
+    }
+   ],
+   "enoughHeading": "対象者と限界",
+   "enough": [
+    "2つの歩数研究は観察研究であり、死亡率との関連を報告するもので、歩く量を増やし始めた場合の効果を示すものではありません。Women's Health Studyは平均年齢72歳の米国女性のみを対象とし、15コホートの分析は年齢層別に結果を報告しており、女性別の結果は示していません。{2}{3}ウォーキングのコホートレビューと血圧のメタ解析は、成人のあらゆる年齢の男女を含んでいます。{4}{5}",
+    "骨のレビューには非無作為化試験や質のスコアが低い試験が含まれ、大腿骨頸部の結果は境界的または一貫しないものでした。{6}{7}速歩き試験では女性の41%が脱落し、結果は完了者について報告されています。{8}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "WHO 2020年ガイドラインの記載",
+     "paras": [
+      "WHO 2020年ガイドライン（Bullら、British Journal of Sports Medicine）は、すべての成人が1週間に「150〜300分の中強度、または75〜150分の高強度の身体活動、または同等の組み合わせ」を行うべきであり、成人は「すべての主要な筋群を使う中強度以上の筋力強化活動も週2日以上行うべきである」と述べています。{1}",
+      "WHO 2020ガイドラインは高齢者について、週の身体活動の一部として、機能的なバランスと中強度以上の筋力トレーニングを重視した多様な複合的身体活動を週3日以上行うべきであり、それにより機能的能力を高め、転倒を予防するとしています。{1}",
+      "ガイドラインの用語集は、多要素の身体活動プログラムの例の有酸素部分としてウォーキングを挙げ、ウェイトリフティングやバランストレーニングと並べています。また「いくらかの身体活動は、何もしないよりよい」と述べています。{1}"
+     ]
+    }
+   ],
+   "safety": [
+    "WHO 2020ガイドラインは、禁忌のない人が、早歩きや日常生活の負荷を超えない軽強度または中強度の身体活動を始める前に、運動前の医学的許可は一般に必要ないと記しています。また、活動レベルを上げたときに新たな症状が出た人は医療提供者に相談すべきだとしています。{1}",
+    "腕を骨折した閉経後女性を対象とした速歩き試験では、累積転倒リスクが上肢運動群より歩行群で高くなりました。著者らは、高齢女性や骨折リスクの高い人で活動量を安全に増やす最善の方法について、さらなる研究が必要だとしています。{8}"
+   ],
+   "faq": [
+    {
+     "q": "高齢女性では1日何歩が低い死亡率と関連していましたか？",
+     "a": "平均年齢72歳の女性16,741人では、1日約4,400歩が約2,700歩より低い死亡率と関連し、死亡率は1日約7,500歩で横ばいになりました。{3}"
+    },
+    {
+     "q": "60歳以上に1日10,000歩は裏づけられていますか？",
+     "a": "15コホートの分析では、60歳以上の成人の死亡リスクは1日6,000〜8,000歩まで低下しました。8,000〜10,000歩の範囲は60歳未満に当てはまるものでした。{2}"
+    },
+    {
+     "q": "ウォーキングで血圧は下がりますか？",
+     "a": "あらゆる年齢・性別の運動習慣のない成人を対象とした32試験で、運動なしと比べてウォーキングは収縮期血圧を3.58 mm Hg、拡張期血圧を1.54 mm Hg低下させました。{5}"
+    },
+    {
+     "q": "ウォーキングは閉経後の骨密度を守りますか？",
+     "a": "2つのレビューでは腰椎に有意な効果は見られませんでした。大腿骨頸部の結果は境界的か、6か月を超えるプログラムでのみ見られました。{6}{7}"
+    }
+   ],
+   "updated": "2026年12月15日更新",
+   "credentialsNote": "ASCA Level 1（ストレングス＆コンディショニング）と ACE（解剖学とバイオメカニクス）。これらはコーチが保有する資格であり、いずれも医療資格や理学療法の資格ではありません。いずれの団体もこの事業やこの記事を推奨していません。このページで引用している学術誌、著者、団体は情報源として引用しているだけであり、OnlineFitnessWorldwide やこの記事を推奨するものではありません。",
+   "labels": {
+    "home": "ホーム",
+    "blog": "ブログ",
+    "why": "なぜ",
+    "how": "やり方",
+    "dose": "回数・量",
+    "sources": "出典",
+    "readIn": "他の言語で読む",
+    "programs": "プログラムを見る",
+    "whatsapp": "WhatsAppで質問する",
+    "whatsappText": "こんにちはSusmitさん、50歳以上の女性のウォーキングの記事を読みました。相談を予約したいです",
+    "skip": "本文へスキップ",
+    "crumb": "50歳以上の女性のウォーキング"
+   },
+   "authorLine": "執筆：Susmit Jalan、Online Fitness Worldwide のストレングス＆コンディショニングコーチ。"
+  },
+  "gu": {
+   "metaTitle": "50થી વધુ ઉંમરની મહિલાઓ માટે ચાલવું: પુરાવા",
+   "metaDescription": "50+ મહિલાઓમાં રોજનાં પગલાં, ચાલવાની ઝડપ અને ઝડપી ચાલ: કોહોર્ટ અભ્યાસો અને ટ્રાયલમાંથી મૃત્યુદર, બ્લડ પ્રેશર અને હાડકાંની ઘનતાના આંકડા, WHOના શબ્દો.",
+   "h1": "50થી વધુ ઉંમરની મહિલાઓ માટે ચાલવું: અભ્યાસો શું જણાવે છે",
+   "dek": "16,741 વૃદ્ધ મહિલાઓ અને 15 આંતરરાષ્ટ્રીય કોહોર્ટમાં રોજનાં પગલાં અને મૃત્યુદર, ચાલવાની ઝડપ અને હૃદયરોગ, બ્લડ પ્રેશર પર ચાલવાના ટ્રાયલ, મેનોપોઝ પછીની મહિલાઓમાં ચાલવું અને હાડકાંની ઘનતા પર ત્રણ સમીક્ષાઓ અને એક ટ્રાયલ, અને WHO 2020 માર્ગદર્શિકા શું કહે છે.",
+   "intro": [
+    "આ પેજ એવા અભ્યાસો એકઠા કરે છે જેમણે ચાલવાને, ભલે ઉપકરણથી નોંધાયેલાં રોજનાં પગલાં તરીકે કે નિર્ધારિત ચાલવાના કાર્યક્રમ તરીકે, મૃત્યુદર, હૃદયરોગના જોખમી પરિબળો અને હાડકાંની ખનિજ ઘનતા સામે માપ્યું.{2}{3}{4}{5}{6}{7}{8}",
+    "પગલાંની ગણતરીવાળા બે અભ્યાસો 60 વર્ષ અને તેથી વધુ ઉંમરના પુખ્તો અથવા 72 વર્ષ સરેરાશ ઉંમરની મહિલાઓનાં પરિણામો આપે છે; હાડકાંની સમીક્ષાઓ અને ઝડપી ચાલના ટ્રાયલમાં ફક્ત પેરિમેનોપોઝલ અથવા પોસ્ટમેનોપોઝલ મહિલાઓ હતી. બ્લડ પ્રેશરના મેટા-વિશ્લેષણ અને ચાલવાની કોહોર્ટ સમીક્ષામાં દરેક ઉંમરના અને બંને જાતિના પુખ્તો હતા. દરેક પરિણામની સાથે અભ્યાસ કરાયેલ જૂથ આપેલ છે, અને છેલ્લો વિભાગ WHO 2020 માર્ગદર્શિકાને ટાંકે છે.{1}{2}{3}{4}{5}{6}{7}{8}"
+   ],
+   "sections": [
+    {
+     "heading": "વૃદ્ધ મહિલાઓમાં રોજનાં પગલાં અને મૃત્યુદર",
+     "paras": [
+      "લી અને સાથીઓએ (JAMA Internal Medicine, 2019) અમેરિકાના Women's Health Studyની 16,741 મહિલાઓનું વિશ્લેષણ કર્યું જેમણે 2011થી 2015 વચ્ચે 7 દિવસ એક્સેલરોમીટર પહેર્યું હતું; તેમની સરેરાશ ઉંમર 72.0 વર્ષ અને સરેરાશ પગલાં રોજનાં 5,499 હતાં. સરેરાશ 4.3 વર્ષના ફોલો-અપમાં 504 મહિલાઓનું મૃત્યુ થયું. સૌથી નીચા ચતુર્થક (મધ્યક રોજનાં 2,718 પગલાં)ની સરખામણીમાં મૃત્યુના સમાયોજિત હેઝાર્ડ ગુણોત્તર 4,363 પગલાંના મધ્યક પર 0.59 (95% વિશ્વાસ અંતરાલ 0.47થી 0.75), 5,905 પગલાં પર 0.54 (0.41થી 0.72) અને 8,442 પગલાં પર 0.42 (0.30થી 0.60) હતા.{3}",
+      "આ જ અભ્યાસમાં રોજનાં વધુ પગલાં સાથે મૃત્યુદર આશરે 7,500 પગલાં સુધી ઘટતો ગયો, પછી સ્થિર થયો. ચાલવાની તીવ્રતાનાં માપ, જેમ કે મહત્તમ કેડન્સ, ઓછા મૃત્યુદર સાથે જોડાયેલાં હતાં, પરંતુ કુલ પગલાં માટે સમાયોજન પછી તેમાંના મોટા ભાગના સંબંધો નોંધપાત્ર ન રહ્યા. લેખકોએ તારણ કાઢ્યું કે રોજનાં આશરે 2,700 પગલાંની સરખામણીમાં ફક્ત આશરે 4,400 પગલાં પણ નોંધપાત્ર રીતે ઓછા મૃત્યુદર સાથે જોડાયેલાં હતાં.{3}"
+     ]
+    },
+    {
+     "heading": "રોજનાં પગલાં અને મૃત્યુદર: 15 કોહોર્ટ",
+     "paras": [
+      "પાલુચ અને સાથીઓએ (Lancet Public Health, 2022) 15 કોહોર્ટના વ્યક્તિગત સ્તરના ડેટા ભેગા કર્યા જેમાં 18 વર્ષ અને તેથી વધુ ઉંમરના 47,471 પુખ્તો હતા; તેમાંથી 3,013નું મૃત્યુ 7.1 વર્ષના મધ્યક સમયગાળામાં થયું. સૌથી નીચા ચતુર્થક (મધ્યક રોજનાં 3,553 પગલાં)ની સરખામણીમાં મૃત્યુનો સમાયોજિત હેઝાર્ડ ગુણોત્તર 5,801 પગલાંના મધ્યક પર 0.60 (0.51થી 0.71), 7,842 પગલાં પર 0.55 (0.49થી 0.62) અને 10,901 પગલાં પર 0.47 (0.39થી 0.57) હતો.{2}",
+      "60 વર્ષ અને તેથી વધુ ઉંમરના પુખ્તોમાં મૃત્યુનું જોખમ વધુ પગલાં સાથે રોજનાં 6,000થી 8,000 પગલાં સુધી ધીમે ધીમે ઘટ્યું; 60થી ઓછી ઉંમરનામાં તે રોજનાં 8,000થી 10,000 પગલાં સુધી ઘટ્યું. કુલ પગલાં માટે સમાયોજન પછી, પ્રતિ મિનિટ 100 પગલાં કે તેથી ઝડપે ચાલવામાં વિતાવેલો સમય મૃત્યુદર સાથે નોંધપાત્ર રીતે જોડાયેલો ન હતો (હેઝાર્ડ ગુણોત્તર 0.86, 0.58થી 1.28).{2}"
+     ]
+    },
+    {
+     "heading": "ચાલવું, હૃદયરોગ અને બ્લડ પ્રેશર",
+     "paras": [
+      "હેમર અને ચિડાએ (British Journal of Sports Medicine, 2008) 18 પ્રોસ્પેક્ટિવ કોહોર્ટ અભ્યાસો ભેગા કર્યા જેમાં શરૂઆતમાં હૃદયરોગ વિનાના 459,833 પુરુષો અને મહિલાઓ હતાં. સૌથી ઓછું ચાલવાની શ્રેણીની સરખામણીમાં સૌથી વધુ ચાલવાની શ્રેણી હૃદયરોગ માટે 0.69 (0.61થી 0.77) અને કોઈપણ કારણે મૃત્યુ માટે 0.68 (0.59થી 0.78)ના હેઝાર્ડ ગુણોત્તર સાથે જોડાયેલી હતી. આ અસરો પુરુષો અને મહિલાઓ બંનેમાં મજબૂત હતી. ચાલવાની ઝડપ ચાલવાના પ્રમાણ કરતાં વધુ મજબૂત સ્વતંત્ર સૂચક હતી (જોખમમાં 48% વિરુદ્ધ 26% ઘટાડો). હૃદયરોગનાં પરિણામોમાં પ્રકાશન પક્ષપાતના સંકેત હતા.{4}",
+      "મર્ટા અને સાથીઓએ (Preventive Medicine, 2015) ઓછામાં ઓછા 4 અઠવાડિયાના 32 રેન્ડમાઇઝ્ડ ટ્રાયલ ભેગા કર્યા જેમાં નિષ્ક્રિય પુખ્તો ચાલ્યા અથવા કોઈ કસરત ન કરી; વિશ્લેષણ ફક્ત મહિલાઓ કે વૃદ્ધો સુધી મર્યાદિત ન હતું. ચાલવાથી સિસ્ટોલિક બ્લડ પ્રેશર 3.58 mm Hg (95% વિશ્વાસ અંતરાલ 1.97થી 5.19) અને ડાયસ્ટોલિક 1.54 mm Hg (0.26થી 2.83) ઘટ્યું, એરોબિક ક્ષમતા 3.04 mL/kg/min વધી, અને કમરનો ઘેરાવો 1.51 cm, વજન 1.37 kg અને શરીરની ચરબી 1.22 ટકા પોઇન્ટ ઘટી. લોહીના લિપિડમાં ફેરફાર ન થયો.{5}"
+     ]
+    },
+    {
+     "heading": "મેનોપોઝ પછી ચાલવું અને હાડકાંની ઘનતા",
+     "paras": [
+      "માર્ટિન-સેન્ટ જેમ્સ અને કેરોલે (Bone, 2008) નિષ્ક્રિય પોસ્ટમેનોપોઝલ મહિલાઓમાં 6થી 24 મહિનાના ચાલવાના 8 રેન્ડમાઇઝ્ડ અને નોન-રેન્ડમાઇઝ્ડ ટ્રાયલ સમાવ્યા. લમ્બર સ્પાઇનની હાડકાંની ખનિજ ઘનતામાં કોઈ નોંધપાત્ર ફેરફાર ન થયો (ભારિત સરેરાશ તફાવત 0.007 g/cm², −0.001થી 0.016; P = 0.09). ફીમરલ નેક પર 5 ટ્રાયલે સકારાત્મક અસર સાથે અસંગત પરિણામો આપ્યાં (0.014 g/cm², 0.000થી 0.028; P = 0.05). ટ્રાયલની ગુણવત્તાના ગુણ 5-ગુણના માપદંડ પર 0થી 3 હતા, અને લેખકોએ લખ્યું કે આ જૂથમાં હાડકાંની ઘનતા જાળવવા માટે હાડકાં પર વધુ લક્ષિત ભાર નાખતી અન્ય કસરતની જરૂર પડી શકે.{7}",
+      "મા અને સાથીઓએ (Menopause, 2013) પેરિમેનોપોઝલ અને પોસ્ટમેનોપોઝલ મહિલાઓમાં 10 ટ્રાયલ સમાવ્યા. ચાલવાની લમ્બર સ્પાઇન, રેડિયસ કે આખા શરીરની હાડકાંની ખનિજ ઘનતા પર કોઈ નોંધપાત્ર અસર ન હતી. બધા ટ્રાયલ ભેગા કરતાં ફીમરલ નેકની ઘનતા નોંધપાત્ર રીતે બદલાઈ નહીં (0.01 g/cm², −0.00થી 0.01; P = 0.07), પરંતુ 6 મહિનાથી લાંબા ટ્રાયલમાં વધી.{6}",
+      "ઇબ્રાહિમ અને સાથીઓએ (Age and Ageing, 1997) જે 165 પોસ્ટમેનોપોઝલ મહિલાઓનો હાથ છેલ્લાં 2 વર્ષમાં તૂટ્યો હતો તેમને 2 વર્ષ માટે પોતાની ગતિએ ઝડપી ચાલ અથવા ઉપલા અંગની કસરતમાં રેન્ડમ રીતે વહેંચી; 41%એ વચ્ચેથી છોડી દીધું. ટ્રાયલ પૂરો કરનારાઓમાં ફીમરલ નેકની ઘનતા ઉપલા અંગવાળા જૂથમાં ચાલવાવાળા જૂથ કરતાં વધુ ઘટી (ચોખ્ખો તફાવત 0.019 g/cm², −0.0026થી 0.041; P = 0.056), અને લમ્બર સ્પાઇનની ઘનતા બંને જૂથમાં સમાન રીતે વધી. ઝડપી ચાલવાળા જૂથમાં પડવાનું સંચિત જોખમ વધુ હતું (પ્રતિ 100 વ્યક્તિ-વર્ષ 15નું વધારાનું જોખમ, 1.4થી 29; P < 0.05).{8}"
+     ]
+    }
+   ],
+   "listHeading": "સરખામણીઓ અને ટાંકેલા સ્ત્રોતોએ શું શોધ્યું",
+   "items": [
+    {
+     "name": "રોજનાં પગલાં, 16,741 અમેરિકન મહિલાઓ, સરેરાશ ઉંમર 72 (કોહોર્ટ)",
+     "why": "આશરે 4,400 વિરુદ્ધ 2,700 પગલાં રોજ: મૃત્યુનો હેઝાર્ડ ગુણોત્તર 0.59; મૃત્યુદર આશરે 7,500 પગલાં પર સ્થિર થયો.{3}"
+    },
+    {
+     "name": "રોજનાં પગલાં, 15 કોહોર્ટમાં 47,471 પુખ્તો",
+     "why": "સૌથી ઊંચો વિરુદ્ધ સૌથી નીચો ચતુર્થક: હેઝાર્ડ ગુણોત્તર 0.47; 60+ પુખ્તોમાં જોખમ રોજનાં 6,000થી 8,000 પગલાં સુધી ઘટ્યું.{2}"
+    },
+    {
+     "name": "સૌથી વધુ વિરુદ્ધ સૌથી ઓછું ચાલવું, 459,833 પુરુષો અને મહિલાઓ (18 કોહોર્ટ)",
+     "why": "હૃદયરોગ 0.69, કોઈપણ કારણે મૃત્યુ 0.68; ઝડપ પ્રમાણ કરતાં વધુ મજબૂત સૂચક.{4}"
+    },
+    {
+     "name": "ચાલવું વિરુદ્ધ કોઈ કસરત નહીં, દરેક ઉંમરના નિષ્ક્રિય પુખ્તો (32 ટ્રાયલ)",
+     "why": "સિસ્ટોલિક −3.58 mm Hg, ડાયસ્ટોલિક −1.54 mm Hg; લોહીના લિપિડમાં ફેરફાર નહીં.{5}"
+    },
+    {
+     "name": "ચાલવાના કાર્યક્રમો, નિષ્ક્રિય પોસ્ટમેનોપોઝલ મહિલાઓ (8 ટ્રાયલ)",
+     "why": "સ્પાઇન પર નોંધપાત્ર ફેરફાર નહીં; ફીમરલ નેક +0.014 g/cm², અસંગત પરિણામો સાથે.{7}"
+    },
+    {
+     "name": "ચાલવું, પેરિમેનોપોઝલ અને પોસ્ટમેનોપોઝલ મહિલાઓ (10 ટ્રાયલ)",
+     "why": "સ્પાઇન, રેડિયસ કે આખા શરીર પર નોંધપાત્ર અસર નહીં; ફીમરલ નેકમાં વધારો ફક્ત 6 મહિનાથી લાંબા ટ્રાયલમાં.{6}"
+    },
+    {
+     "name": "ઝડપી ચાલ વિરુદ્ધ ઉપલા અંગની કસરત, હાથ તૂટ્યા પછી 165 પોસ્ટમેનોપોઝલ મહિલાઓ",
+     "why": "ફીમરલ નેકમાં ચોખ્ખો તફાવત 0.019 g/cm² (P = 0.056); ઝડપી ચાલ સાથે પડવાનું સંચિત જોખમ વધુ.{8}"
+    }
+   ],
+   "enoughHeading": "કોનો અભ્યાસ થયો અને મર્યાદાઓ",
+   "enough": [
+    "પગલાંની ગણતરીવાળા બંને અભ્યાસો નિરીક્ષણાત્મક છે: તેઓ મૃત્યુદર સાથેના સંબંધો જણાવે છે, વધુ ચાલવાનું શરૂ કરવાની અસર નહીં. Women's Health Studyમાં ફક્ત 72 વર્ષ સરેરાશ ઉંમરની અમેરિકન મહિલાઓ હતી, અને 15 કોહોર્ટવાળા વિશ્લેષણે પરિણામો ઉંમર જૂથ મુજબ આપ્યાં, મહિલાઓ માટે અલગથી નહીં.{2}{3} ચાલવાની કોહોર્ટ સમીક્ષા અને બ્લડ પ્રેશર મેટા-વિશ્લેષણમાં બધી પુખ્ત ઉંમરના પુરુષો અને મહિલાઓ હતાં.{4}{5}",
+    "હાડકાંની સમીક્ષાઓમાં નોન-રેન્ડમાઇઝ્ડ ટ્રાયલ અને ઓછા ગુણવત્તા ગુણવાળા ટ્રાયલ હતા, અને તેમનાં ફીમરલ નેકનાં પરિણામો સીમારેખા પર અથવા અસંગત હતાં.{6}{7} ઝડપી ચાલના ટ્રાયલમાં 41% મહિલાઓએ વચ્ચેથી છોડી દીધું અને પરિણામો ટ્રાયલ પૂરો કરનારાઓ માટે આપવામાં આવ્યાં.{8}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "WHO 2020 માર્ગદર્શિકા શું કહે છે",
+     "paras": [
+      "WHO 2020 માર્ગદર્શિકા (બુલ અને સાથીઓ, British Journal of Sports Medicine) કહે છે કે બધા પુખ્તોએ અઠવાડિયે \"150-300 મિનિટ મધ્યમ-તીવ્રતાની, અથવા 75-150 મિનિટ જોરદાર-તીવ્રતાની શારીરિક પ્રવૃત્તિ, અથવા કોઈ સમકક્ષ સંયોજન\" કરવું જોઈએ, અને પુખ્તોએ \"મધ્યમ કે વધુ તીવ્રતાએ બધા મુખ્ય સ્નાયુ જૂથોને સમાવતી સ્નાયુ-મજબૂતીની પ્રવૃત્તિઓ અઠવાડિયામાં 2 કે વધુ દિવસ પણ કરવી જોઈએ.\"{1}",
+      "WHO 2020 માર્ગદર્શિકા વૃદ્ધ વયસ્કો માટે કહે છે કે તેમની સાપ્તાહિક શારીરિક પ્રવૃત્તિના ભાગરૂપે તેમણે વિવિધ બહુ-ઘટક શારીરિક પ્રવૃત્તિ કરવી જોઈએ જેમાં કાર્યાત્મક સંતુલન અને મધ્યમ કે વધુ તીવ્રતાની સ્ટ્રેન્થ તાલીમ પર ભાર હોય, અઠવાડિયે 3 કે વધુ દિવસ, જેથી કાર્યાત્મક ક્ષમતા વધે અને પડવાથી બચાવ થાય.{1}",
+      "માર્ગદર્શિકાની શબ્દાવલિ ઉદાહરણરૂપ બહુ-ઘટક કાર્યક્રમના એરોબિક ભાગ તરીકે ચાલવું દર્શાવે છે, સાથે વજન ઉપાડવું અને સંતુલન તાલીમ. તે એમ પણ કહે છે: \"થોડી શારીરિક પ્રવૃત્તિ કંઈ ન કરવા કરતાં સારી છે.\"{1}"
+     ]
+    }
+   ],
+   "safety": [
+    "WHO 2020 માર્ગદર્શિકા કહે છે કે કોઈ પ્રતિકૂળ સ્થિતિ (contraindication) ન ધરાવતી વ્યક્તિઓ માટે, ઝડપી ચાલવા કે રોજિંદા જીવનની માંગથી વધુ ન હોય તેવી હળવી કે મધ્યમ તીવ્રતાની શારીરિક પ્રવૃત્તિ શરૂ કરતાં પહેલાં કસરત-પૂર્વ તબીબી મંજૂરી સામાન્ય રીતે જરૂરી નથી. તે એ પણ કહે છે કે પ્રવૃત્તિ વધારતી વખતે જેમને નવાં લક્ષણો દેખાય તેમણે આરોગ્ય સેવા પ્રદાતાની સલાહ લેવી જોઈએ.{1}",
+    "હાથ તૂટ્યો હોય તેવી પોસ્ટમેનોપોઝલ મહિલાઓમાં ઝડપી ચાલના ટ્રાયલમાં, ચાલવાવાળા જૂથમાં પડવાનું સંચિત જોખમ ઉપલા અંગની કસરતવાળા જૂથ કરતાં વધુ હતું; લેખકોએ વૃદ્ધ મહિલાઓ અને ફ્રેક્ચરના ઊંચા જોખમવાળા લોકોમાં પ્રવૃત્તિ સુરક્ષિત રીતે વધારવાની શ્રેષ્ઠ રીતો પર વધુ સંશોધનની જરૂર જણાવી.{8}"
+   ],
+   "faq": [
+    {
+     "q": "વૃદ્ધ મહિલાઓમાં રોજનાં કેટલાં પગલાં ઓછા મૃત્યુદર સાથે જોડાયેલાં હતાં?",
+     "a": "72 વર્ષ સરેરાશ ઉંમરની 16,741 મહિલાઓમાં રોજનાં આશરે 4,400 પગલાં આશરે 2,700 કરતાં ઓછા મૃત્યુદર સાથે જોડાયેલાં હતાં, અને મૃત્યુદર રોજનાં આશરે 7,500 પગલાં પર સ્થિર થયો.{3}"
+    },
+    {
+     "q": "શું 60થી વધુ ઉંમરના લોકો માટે રોજનાં 10,000 પગલાંનું સમર્થન મળે છે?",
+     "a": "15 કોહોર્ટવાળા વિશ્લેષણમાં 60 વર્ષ અને તેથી વધુ ઉંમરના પુખ્તોમાં મૃત્યુનું જોખમ રોજનાં 6,000થી 8,000 પગલાં સુધી ઘટ્યું; 8,000થી 10,000ની શ્રેણી 60થી ઓછી ઉંમરના લોકોને લાગુ પડતી હતી.{2}"
+    },
+    {
+     "q": "શું ચાલવાથી બ્લડ પ્રેશર ઘટે છે?",
+     "a": "દરેક ઉંમર અને જાતિના નિષ્ક્રિય પુખ્તો પરના 32 ટ્રાયલમાં, કોઈ કસરત ન કરવાની સરખામણીમાં ચાલવાથી સિસ્ટોલિક બ્લડ પ્રેશર 3.58 mm Hg અને ડાયસ્ટોલિક 1.54 mm Hg ઘટ્યું.{5}"
+    },
+    {
+     "q": "શું મેનોપોઝ પછી ચાલવું હાડકાંની ઘનતાનું રક્ષણ કરે છે?",
+     "a": "બે સમીક્ષાઓમાં લમ્બર સ્પાઇન પર કોઈ નોંધપાત્ર અસર મળી નહીં; ફીમરલ નેકનાં પરિણામો સીમારેખા પર હતાં અથવા ફક્ત 6 મહિનાથી લાંબા કાર્યક્રમોમાં દેખાયાં.{6}{7}"
+    }
+   ],
+   "updated": "અપડેટ 15 ડિસેમ્બર 2026",
+   "credentialsNote": "ASCA Level 1 (સ્ટ્રેન્થ અને કન્ડિશનિંગ) અને ACE (એનાટોમી અને બાયોમિકેનિક્સ). આ કોચ પાસેનાં પ્રમાણપત્રો છે; તેમાંથી કોઈ પણ તબીબી કે ફિઝિયોથેરાપી લાયકાત નથી. આમાંની કોઈ પણ સંસ્થા આ વ્યવસાય કે આ લેખને સમર્થન આપતી નથી. આ પાના પર ટાંકેલાં જર્નલ્સ, લેખકો અને સંસ્થાઓ ફક્ત સ્રોત તરીકે ટાંકવામાં આવ્યાં છે અને OnlineFitnessWorldwide કે આ લેખને સમર્થન આપતાં નથી.",
+   "labels": {
+    "home": "હોમ",
+    "blog": "બ્લોગ",
+    "why": "શા માટે",
+    "how": "કેવી રીતે",
+    "dose": "ડોઝ",
+    "sources": "સ્રોતો",
+    "readIn": "આ ભાષામાં વાંચો",
+    "programs": "પ્રોગ્રામ જુઓ",
+    "whatsapp": "WhatsApp પર પૂછો",
+    "whatsappText": "નમસ્તે Susmit, મેં 50થી વધુ ઉંમરની મહિલાઓ માટે ચાલવા વિશેનો લેખ વાંચ્યો અને કન્સલ્ટેશન બુક કરવા માંગું છું",
+    "skip": "સામગ્રી પર જાઓ",
+    "crumb": "50થી વધુ ઉંમરની મહિલાઓ માટે ચાલવું"
+   },
+   "authorLine": "લેખક: સુસ્મિત જાલાન, Online Fitness Worldwide માં સ્ટ્રેન્થ અને કન્ડિશનિંગ કોચ."
+  }
+ },
+ "format": "evidence"
+}
