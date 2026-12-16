@@ -1,0 +1,71 @@
+Resistance band training for women over 60: what the studies report
+
+URL: https://onlinefitnessworldwide.com/blog/resistance-band-training-for-women-over-60
+Published: 2026-12-16
+
+Elastic band training compared with no exercise and with weights in older adults, three trials in women, two of them in older women, and what the WHO 2020 guidelines state.
+
+This page collects reviews and trials in which people trained with elastic resistance bands or tubing, compared with no exercise or with weight machines and free weights.{2}{3}{4}{5}{6}{7}{8}
+Three trials enrolled only women: two in older women and one in sedentary women described as middle-aged. The reviews pooled older adults, and their abstracts do not give results for women separately; one review comparing bands with conventional equipment included people aged 15 to 88. The group studied is given beside each result, and the last section quotes the WHO 2020 guidelines.{1}{2}{3}{4}{5}{6}{7}{8}
+
+## Elastic band training compared with no exercise in older adults
+Martins and colleagues (Archives of Gerontology and Geriatrics, 2013) pooled 11 controlled trials with 834 people aged 60 to 79 who trained with progressive elastic resistance. Compared with controls, the standardised mean difference (SMD) in muscle strength was 1.30 (95% confidence interval 0.90 to 1.71) in healthy older adults, 1.01 (0.82 to 1.19) in those with some functional incapacity and 0.54 (0.12 to 0.96) in older patients with a disease. The authors reported that little information was available about training intensity.{2}
+Hernandez-Martinez and colleagues (Experimental Gerontology, 2024) included 9 randomised and non-randomised controlled trials with 477 apparently healthy older people. Elastic band training improved the 30-second chair stand (SMD 3.03, 0.14 to 5.93), sit-and-reach (SMD 2.09, 0.15 to 4.03) and timed up-and-go (SMD 3.10, 1.67 to 4.53). Handgrip strength, the back-scratch test and fat-free mass showed no significant improvement. Heterogeneity (I²) was 98% to 100%, and the authors rated the certainty of the evidence as very low.{5}
+
+## Bands compared with machines and free weights
+Wiedenmann and colleagues (Gerontology, 2025) ran a network meta-analysis of 102 trials with 4,754 community-dwelling older adults, mean age 70 (range 63 to 87). Compared with no training, the SMD for maximal strength was 1.34 (1.16 to 1.52) for machine-based training, 1.15 (0.28 to 2.03) for free weights, 0.93 (0.49 to 1.37) for elastic bands, 0.88 (0.51 to 1.25) for mixed training and 0.71 (0.16 to 1.26) for bodyweight training. The authors reported that machine-based training produced the largest effects with the smallest variance, and that the various modes "can have large positive effects on strength development in older adults."{4}
+Lopes and colleagues (SAGE Open Medicine, 2019; corrected 2020) pooled 8 studies with 224 people aged 15 to 88 that compared elastic devices (tubes and Thera-Bands) with weight machines and dumbbells; the groups included adolescents, young soccer players, physically fit young women, men with coronary disease and patients with chronic obstructive pulmonary disease. There was no difference between the two methods for lower limb strength (SMD −0.11, −0.40 to 0.19; P = 0.48) or upper limb strength (SMD 0.09, −0.18 to 0.35; P = 0.52).{3}
+
+## Trials of band training in women
+Colado and Triplett (Journal of Strength and Conditioning Research, 2008) randomised 45 healthy sedentary middle-aged women to elastic bands (21), weight machines (14) or a control group (10). Both training groups followed the same periodised muscular endurance programme of 6 exercises twice a week for 10 weeks, with intensity matched by a target number of repetitions and perceived exertion. Both groups decreased fat mass and increased fat-free mass and repetitions in knee push-up and 60-second squat tests; the control group did not change significantly. The authors concluded that the band benefits were comparable to those from weight machines in the early phase of training in this group.{6}
+Liao and colleagues (Scientific Reports, 2018) randomised 56 women with sarcopenic obesity (mean age 67.3 ± 5.1 years) to 12 weeks of elastic band resistance training or no exercise, with intention-to-treat analysis. The between-group difference in total skeletal mass was 0.70 kg (0.12 to 1.28) at 3 months and 0.72 kg (0.21 to 1.23) at the 9-month follow-up. The authors reported similar results for muscle quality, physical capacity and physical function.{7}
+Yasuda and colleagues (Oncotarget, 2016) divided 30 older women into three groups of 10: low-intensity elastic band training with blood flow restriction cuffs around the thighs, middle- to high-intensity elastic band training without cuffs, and no training. The training groups did squats and knee extensions with bands 2 days a week for 12 weeks. Quadriceps cross-sectional area rose by 6.9% and knee extension strength by 13.7% in the cuff group, but not in the middle- to high-intensity band group or the control group. Central systolic blood pressure, augmentation index, cardio-ankle vascular index and ankle-brachial index did not change in any group.{8}
+
+## Comparisons and what the cited sources found
+- Elastic band training vs control, 834 people aged 60 to 79 (11 trials): Strength SMD 1.30 in healthy older adults, 1.01 with functional incapacity, 0.54 with a disease.{2}
+- Elastic band training, 477 healthy older people (9 trials): Chair stand, sit-and-reach and timed up-and-go improved; handgrip and fat-free mass did not; certainty very low.{5}
+- Five training modes vs no training, 4,754 older adults (102 trials): Strength SMD: machines 1.34, free weights 1.15, elastic bands 0.93, mixed 0.88, bodyweight 0.71.{4}
+- Elastic vs conventional resistance, 224 people aged 15 to 88 (8 studies): No difference: lower limb SMD −0.11, upper limb SMD 0.09.{3}
+- Bands vs weight machines, 45 sedentary middle-aged women (10 weeks): Both groups lost fat mass and gained fat-free mass and test repetitions; the control group did not change.{6}
+- Bands vs no exercise, 56 older women with sarcopenic obesity (12 weeks): Total skeletal mass 0.70 kg higher than control at 3 months and 0.72 kg at 9 months.{7}
+- Bands with or without blood flow restriction, 30 older women (12 weeks): Thigh muscle size +6.9% and knee strength +13.7% only in the cuff group; no change in vascular measures.{8}
+
+## Who was studied and the limits
+Of the sources on this page, three trials enrolled only women, and each had 30 to 56 participants.{6}{7}{8} The abstracts of the two reviews of older adults do not give results for women separately, and the review comparing bands with conventional equipment included adolescents, young athletes and men with coronary disease.{2}{3}{5}
+The review of functional tests rated its evidence as very low certainty, with heterogeneity of 98% to 100%.{5} Martins and colleagues reported little information on training intensity.{2} In the trial of older women, the band group trained at middle to high intensity without cuffs did not increase thigh muscle size or knee strength over 12 weeks.{8}
+
+## What the WHO 2020 guidelines state
+The WHO 2020 guidelines (Bull and colleagues, British Journal of Sports Medicine) state that all adults should undertake "150-300 min of moderate-intensity, or 75-150 min of vigorous-intensity physical activity, or some equivalent combination" per week, and that adults "should also do muscle-strengthening activities at moderate or greater intensity that involve all major muscle groups on 2 or more days a week."{1}
+The WHO 2020 guidelines state for older adults: "As part of their weekly physical activity, older adults should do varied multicomponent physical activity that emphasises functional balance and strength training at moderate or greater intensity on 3 or more days a week, to enhance functional capacity and to prevent falls."{1}
+
+## Safety
+The WHO 2020 guidelines state: "Pre-exercise medical clearance is generally unnecessary for individuals without contraindications prior to beginning light-intensity or moderate-intensity physical activity not exceeding the demands of brisk walking or everyday living." They also state: "Those who develop new symptoms when increasing their levels of activity should consult a healthcare provider."{1}
+
+## FAQ
+Q: Did elastic band training increase strength in people over 60?
+A: In 11 controlled trials with 834 people aged 60 to 79, elastic band training increased muscle strength compared with controls (SMD 1.30 in healthy older adults).{2}
+
+Q: How did bands compare with weights?
+A: A review of 8 studies in people aged 15 to 88 found no difference in strength gains. A network meta-analysis in older adults reported an SMD of 0.93 for bands and 1.34 for machines, each compared with no training.{3}{4}
+
+Q: Which band trials enrolled only older women?
+A: A 12-week trial in 56 women with sarcopenic obesity (mean age 67.3) and a 12-week trial in 30 older women that compared band training with and without blood flow restriction.{7}{8}
+
+Q: What do the WHO 2020 guidelines state for older adults?
+A: They state that older adults should do "varied multicomponent physical activity that emphasises functional balance and strength training at moderate or greater intensity on 3 or more days a week".{1}
+
+ASCA Level 1 (strength and conditioning) and ACE (anatomy and biomechanics). These are credentials held by the coach; neither is a medical or physiotherapy qualification. Neither body endorses this business or this article. The journals, authors and organisations cited on this page are cited only as sources and do not endorse OnlineFitnessWorldwide or this article.
+By Susmit Jalan, strength and conditioning coach at Online Fitness Worldwide.
+Updated 16 December 2026
+
+## Sources (numbered as {n} above)
+1. Bull FC, Al-Ansari SS, Biddle S, et al. World Health Organization 2020 guidelines on physical activity and sedentary behaviour. Br J Sports Med. 2020;54(24):1451–1462. https://doi.org/10.1136/bjsports-2020-102955
+2. Martins WR, de Oliveira RJ, Carvalho RS, et al. Elastic resistance training to increase muscle strength in elderly: a systematic review with meta-analysis. Arch Gerontol Geriatr. 2013;57(1):8–15. https://doi.org/10.1016/j.archger.2013.03.002
+3. Lopes JSS, Machado AF, Micheletti JK, et al. Effects of training with elastic resistance versus conventional resistance on muscular strength: a systematic review and meta-analysis. SAGE Open Med. 2019;7:2050312119831116 (correction: SAGE Open Med. 2020;8:2050312120961220). https://doi.org/10.1177/2050312119831116
+4. Wiedenmann T, Held S, Morat T, et al. The effects of different resistance training modalities on muscle strength in community-dwelling older adults: a network meta-analysis. Gerontology. 2025;71(7):576–588. https://doi.org/10.1159/000546346
+5. Hernandez-Martinez J, Cid-Calfucura I, Chiguay C, et al. Effects of elastic band training on body composition and physical performance in older people: a systematic review with meta-analysis. Exp Gerontol. 2024;196:112553. https://doi.org/10.1016/j.exger.2024.112553
+6. Colado JC, Triplett NT. Effects of a short-term resistance program using elastic bands versus weight machines for sedentary middle-aged women. J Strength Cond Res. 2008;22(5):1441–1448. https://doi.org/10.1519/JSC.0b013e31817ae67a
+7. Liao CD, Tsauo JY, Huang SW, et al. Effects of elastic band exercise on lean mass and physical capacity in older women with sarcopenic obesity: a randomized controlled trial. Sci Rep. 2018;8(1):2317. https://doi.org/10.1038/s41598-018-20677-7
+8. Yasuda T, Fukumura K, Tomaru T, et al. Thigh muscle size and vascular function after blood flow-restricted elastic band training in older women. Oncotarget. 2016;7(23):33595–33607. https://doi.org/10.18632/oncotarget.9564
+
+Design check 2026-12-16: live site CSS on grokbot/blog-on-latest uses --color-copper #0050f8 (blue), white, --color-line #e5e5e5, --color-mist #555, font Outfit; carousel follows chosen style A3.
