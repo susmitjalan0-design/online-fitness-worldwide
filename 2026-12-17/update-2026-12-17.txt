@@ -1,0 +1,42 @@
+# Online Fitness Worldwide – daily update, Thu 17 Dec 2026 (IST)
+
+Hi Jennifer, here is today's update for you as our Collab. Reply to this email with any feedback, ideas or changes you'd like, and we'll use your replies to shape product updates.
+
+## Blog
+- 1 new post (Batch 58) in 7 languages (en, ar, hi, es, zh, ja, gu): Power training for women over 60: the evidence (slug power-training-for-women-over-60), 8 sources, aimed at our main audience of women 50 and 60+. It has a new cover image. No ebook block (the ebooks map is null for this post, same as Batch 57).
+- Preview (source HTML; live URL only after cPanel upload): https://github.com/susmitjalan0-design/online-fitness-worldwide/blob/grokbot/blog-on-latest/cpanel-overlay/blog/power-training-for-women-over-60/index.html
+- Design unchanged (29 Oct black/white/blue template).
+- Research: knowledge-base entry 37 (Google Books) at research/knowledge-base/2026-12-17.md, 11 books on functional exercises for seniors, core training for women, physio, marketing to older audiences, corporate events and email. No new bot needed today.
+
+## Carousels
+- 1 carousel, 10 slides, on the power training post: /workspace/carousel/2026-12-17 (caption, alt text and sources are in the zip; the PNG slides stay on the box in carousel/2026-12-17/ofw-carousel-2026-12-17.zip).
+
+## Other deliverables
+- Cover image for the power training post (blog-covers folder, on the box).
+
+## Site deploys
+- None today. Checked tonight: the live post URL returns 404, the live blog index does not list it, and the live sitemap was last updated 4 Dec. Batch 47 to 58 and the covers are not on the live host yet.
+
+## Outreach
+- Cold emails sent today from sydneysoutreach@gmail.com: 0 (Gmail Sent has nothing new today; no entry for today in the outreach sent log; last entry 20 Oct 2026).
+- Outreach is still on hold, waiting on the group size from Susmit before Sydney restarts (up to 8/day).
+
+## GitHub (never main)
+- Branch grokbot/blog-on-latest, head 0a8e512: https://github.com/susmitjalan0-design/online-fitness-worldwide/commit/0a8e51212093082f3dceb431690a9a3c4250235c
+- Today's commits: Batch 58, 6 commits (53996ef to 0a8e512), pushed 09:07 IST. The local Batch 58 files match the branch exactly, so nothing from today is left unpushed.
+- History: https://github.com/susmitjalan0-design/online-fitness-worldwide/commits/grokbot/blog-on-latest
+- Backup branch daily-backup, folder 2026-12-17: https://github.com/susmitjalan0-design/online-fitness-worldwide/tree/daily-backup/2026-12-17
+- Outreach logs, contacts and credentials are not pushed (public repo).
+
+## Pending
+- Upload the Batch 47 to 58 cPanel overlay (with covers) to the live host and check the live pages.
+- Restart cold outreach once Susmit gives the group size.
+- Add the ebook block to recent posts (Batch 57 and 58 have none).
+
+## Where your input helps most
+- Power training post and carousel: do the headline and the study figures (for example "20 trials, 566 adults aged 60+") read clearly for women 60+? Tell us what you'd change.
+- Ebook block: which of our Kindle ebooks would you put beside posts for women 50 and 60+?
+- Next blog topics for this group: which question do your contacts ask most (falls, bone health, joints, sleep)?
+
+## Your feedback in action
+- No new reply from you since the last update.
