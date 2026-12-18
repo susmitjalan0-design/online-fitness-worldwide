@@ -1,0 +1,44 @@
+# Online Fitness Worldwide – daily update, Fri 18 Dec 2026 (IST)
+
+Hi Jennifer, here is today's update for you as our Collab. Reply to this email with any feedback, ideas or changes you'd like, and we'll use your replies to shape product updates.
+
+## Blog
+- 1 new post (Batch 59) in 7 languages (en, ar, hi, es, zh, ja, gu): Pilates for women over 50: the evidence (slug pilates-for-women-over-50), 8 sources (WHO 2020 guidelines plus reviews and trials on balance, falls, strength, flexibility and bone density), aimed at our main audience of women 50 and 60+. It has a new cover image. No ebook block (the ebooks map is null for this post, same as Batches 57 and 58).
+- Preview (source HTML; live URL only after cPanel upload): https://github.com/susmitjalan0-design/online-fitness-worldwide/blob/grokbot/blog-on-latest/cpanel-overlay/blog/pilates-for-women-over-50/index.html
+- Design unchanged (29 Oct black/white/blue template).
+- Flagged for clinician review, because it covers bone density in postmenopausal women and falls/balance in older adults.
+- Research: knowledge-base entry 38 (Google Books) at research/knowledge-base/2026-12-18.md, 12 books on women 50+/60+ and bone health, metabolic and hybrid training, physio, SEO, B2B lead generation, adherence and video marketing. No new bot needed today.
+
+## Carousels
+- 1 carousel, 10 slides, on the Pilates post: /workspace/carousel/2026-12-18 (caption, alt text and sources are in the zip; the PNG slides stay on the box in carousel/2026-12-18/ofw-carousel-2026-12-18.zip).
+
+## Other deliverables
+- Cover image for the Pilates post (blog-covers folder, on the box).
+
+## Site deploys
+- None today. Checked tonight: the live Pilates and power training post URLs return 404, the live blog index does not list them, and the live sitemap was last updated 4 Dec. Batch 47 to 59 and the covers are not on the live host yet.
+
+## Outreach
+- Cold emails sent today from sydneysoutreach@gmail.com: 0 (Gmail Sent has only the daily updates to you; no entry for today in the outreach sent log; last entry 20 Oct 2026).
+- Outreach is still on hold, waiting on the group size, Zoom session slots and booking link from Susmit before Sydney restarts (up to 8/day).
+
+## GitHub (never main)
+- Branch grokbot/blog-on-latest, head 295a943: https://github.com/susmitjalan0-design/online-fitness-worldwide/commit/295a943cd96474ccf96781f8cb493d14e32c02cb
+- Today's commits: Batch 59, 6 commits (24f8485 to 295a943), pushed 09:13–09:14 IST. The local Batch 59 files match the branch exactly, so nothing from today is left unpushed.
+- History: https://github.com/susmitjalan0-design/online-fitness-worldwide/commits/grokbot/blog-on-latest
+- Backup branch daily-backup, folder 2026-12-18: https://github.com/susmitjalan0-design/online-fitness-worldwide/tree/daily-backup/2026-12-18
+- Outreach logs, contacts and credentials are not pushed (public repo).
+
+## Pending
+- Upload the Batch 47 to 59 cPanel overlay (with covers) to the live host and check the live pages.
+- Restart cold outreach once Susmit gives the group size, slots and booking link.
+- Add the ebook block to recent posts (Batches 57, 58 and 59 have none).
+- Clinician review of the Pilates post.
+
+## Where your input helps most
+- Pilates post and carousel: the studies disagree on falls and strength. Is the "mixed picture" framing clear and reassuring enough for women 50 and 60+, or would you word it differently?
+- Ebook block: which of our Kindle ebooks would you put beside the Pilates, power training and resistance band posts?
+- Next blog topic: would a corporate/office team session post be worth trying alongside the women 50+ posts?
+
+## Your feedback in action
+- No new reply from you since the last update.
