@@ -1,0 +1,807 @@
+{
+ "slug": "strength-training-after-hip-or-knee-replacement",
+ "published": "2026-12-20",
+ "modified": "2026-12-20",
+ "about": "Strength training after hip or knee replacement: a meta-analysis of 7 trials of lower-limb progressive resistance exercise after total knee arthroplasty (Liu 2021), a meta-analysis of 15 studies of early fast-track progressive resistance training after hip or knee replacement (Chen 2021), a systematic review of 15 studies on total hip arthroplasty rehabilitation (Konnyu 2023), randomized trials after total knee replacement (Bade 2017, 162 adults including 89 women; Jakobsen 2014, 82 adults) and total hip replacement (Winther 2018, 60 adults including 32 women), and clinical guidelines from NICE (NG157, 2020) and APTA (Jette 2020)",
+ "sources": [
+  {
+   "cite": "National Institute for Health and Care Excellence (NICE). Joint replacement (primary): hip, knee and shoulder. NICE guideline [NG157]. Published 4 June 2020.",
+   "url": "https://www.nice.org.uk/guidance/ng157/chapter/Recommendations"
+  },
+  {
+   "cite": "Jette DU, Hunter SJ, Burkett L, et al. Physical Therapist Management of Total Knee Arthroplasty. Phys Ther. 2020;100(9):1603–1631.",
+   "url": "https://doi.org/10.1093/ptj/pzaa099"
+  },
+  {
+   "cite": "Liu H, Cong H, Chen L, Wu H, Yang X, Cao Y. Efficacy and Safety of Lower Limb Progressive Resistance Exercise for Patients With Total Knee Arthroplasty: A Meta-analysis of Randomized Controlled Trials. Arch Phys Med Rehabil. 2021;102(3):488–501.",
+   "url": "https://doi.org/10.1016/j.apmr.2020.05.021"
+  },
+  {
+   "cite": "Chen X, Li X, Zhu Z, Wang H, Yu Z, Bai X. Effects of progressive resistance training for early postoperative fast-track total hip or knee arthroplasty: A systematic review and meta-analysis. Asian J Surg. 2021;44(10):1245–1253.",
+   "url": "https://doi.org/10.1016/j.asjsur.2021.02.007"
+  },
+  {
+   "cite": "Bade MJ, Struessel T, Dayton M, et al. Early High-Intensity Versus Low-Intensity Rehabilitation After Total Knee Arthroplasty: A Randomized Controlled Trial. Arthritis Care Res (Hoboken). 2017;69(9):1360–1368.",
+   "url": "https://doi.org/10.1002/acr.23139"
+  },
+  {
+   "cite": "Jakobsen TL, Kehlet H, Husted H, Petersen J, Bandholm T. Early progressive strength training to enhance recovery after fast-track total knee arthroplasty: a randomized controlled trial. Arthritis Care Res (Hoboken). 2014;66(12):1856–1866.",
+   "url": "https://doi.org/10.1002/acr.22405"
+  },
+  {
+   "cite": "Winther SB, Foss OA, Husby OS, Wik TS, Klaksvik J, Husby VS. A randomized controlled trial on maximal strength training in 60 patients undergoing total hip arthroplasty. Acta Orthop. 2018;89(3):295–301.",
+   "url": "https://doi.org/10.1080/17453674.2018.1441362"
+  },
+  {
+   "cite": "Konnyu KJ, Pinto D, Cao W, et al. Rehabilitation for Total Hip Arthroplasty: A Systematic Review. Am J Phys Med Rehabil. 2023;102(1):11–18.",
+   "url": "https://doi.org/10.1097/PHM.0000000000002007"
+  }
+ ],
+ "seeAlso": [
+  "best-strength-exercises-for-knee-and-hip-osteoarthritis",
+  "best-exercises-for-balance-and-fall-prevention",
+  "strength-training-for-women-over-50-and-60",
+  "starting-strength-training-at-60-or-later",
+  "best-leg-exercises-for-knee-friendly-strength"
+ ],
+ "ctaMid": true,
+ "format": "evidence",
+ "copy": {
+  "en": {
+   "metaTitle": "Strength training after hip or knee replacement: the evidence",
+   "metaDescription": "Strength training after hip or knee replacement: meta-analyses, randomized trials in adults aged 60+, and what NICE NG157 and APTA 2020 guidelines state.",
+   "h1": "Strength training after hip or knee replacement: what the studies report",
+   "dek": "Progressive resistance and maximal strength training compared with standard or low-intensity rehabilitation after total knee or hip arthroplasty, and what the NICE NG157 and APTA 2020 guidelines state.",
+   "intro": [
+    "This page collects randomized controlled trials, systematic reviews, meta-analyses, and clinical guidelines that examined progressive resistance or strength training after primary total knee arthroplasty (TKA) or total hip arthroplasty (THA).{1}{2}{3}{4}{5}{6}{7}{8}",
+    "None of the cited trials or reviews enrolled only women; joint replacement cohorts in these studies were mixed-sex older adult populations. Where sex and age were reported, women made up over half of participants: 89 of 162 adults (mean age 63 years) in Bade and colleagues, and 32 of 60 adults (mean ages 61 and 66 years) in Winther and colleagues.{5}{7} The abstracts of the other trials and reviews do not report outcomes for women separately. The final section quotes the NICE NG157 (2020) and APTA (2020) guidelines.{1}{2}{3}{4}{6}{8}"
+   ],
+   "sections": [
+    {
+     "heading": "Meta-analyses and systematic reviews",
+     "paras": [
+      "Liu and colleagues (Archives of Physical Medicine and Rehabilitation, 2021) pooled 7 randomized controlled trials of lower-limb progressive resistance exercise (PRE) after total knee arthroplasty. Compared with rehabilitation without PRE, physiotherapy including PRE was associated with greater knee extension strength (standardized mean difference [SMD] 0.72, 95% CI 0.47 to 0.96; P < 0.001) and knee flexion strength (SMD 0.47, 95% CI 0.19 to 0.74; P < 0.001). PRE was associated with an improvement in the 6-minute walk test (weighted mean difference [WMD] 19.22 m, 95% CI 0.48 to 37.95; P = 0.04), though a sensitivity analysis omitting 1 study that included preoperative rehabilitation was not statistically significant (WMD 15.15 m; P = 0.16). PRE did not significantly change maximal walking speed (WMD 0.05 m/s, 95% CI 0.00 to 0.11; P = 0.05), self-reported physical function (SMD −0.17, 95% CI −0.37 to 0.03; P = 0.10), or pain scores (SMD 0.11, 95% CI −0.15 to 0.37; P = 0.40).{3}",
+      "Chen and colleagues (Asian Journal of Surgery, 2021) pooled 15 studies (6 THA and 8 TKA; 1,021 adult patients) examining progressive resistance training (PRT) early after fast-track hip or knee replacement compared with standard rehabilitation. After TKA, there were no statistically significant between-group differences in the 6-minute walk test within 1 month (95% CI −0.41 to 1.53), 3 months (95% CI −0.27 to 0.76), or 12 months (95% CI −0.29 to 0.66), nor in stair-climb performance, leg extension power, timed up-and-go (within 1, 3, or 12 months), or 30-second sit-to-stand. After THA, there were similarly no obvious between-group differences in 6-minute walk test, stair-climb performance, leg extension power, or 30-second sit-to-stand.{4}",
+      "Konnyu and colleagues (American Journal of Physical Medicine & Rehabilitation, 2023) systematically reviewed 15 studies of rehabilitation programs after elective unilateral total hip arthroplasty for primary osteoarthritis. Large heterogeneity across programs limited conclusions. Evidence from the 15 studies suggested that diverse rehabilitation programs may not differ in risk of harm or in outcomes of pain, strength, activities of daily living, or quality of life (all rated low strength of evidence).{8}"
+     ]
+    },
+    {
+     "heading": "Randomized trials after knee or hip replacement",
+     "paras": [
+      "Bade and colleagues (Arthritis Care & Research, 2017) randomized 162 adults after TKA (mean ± SD age 63 ± 7 years; 89 women) to high-intensity progressive resistance rehabilitation or low-intensity rehabilitation, starting 4 days after surgery and delivered 2 to 3 times per week for 11 weeks (26 outpatient sessions). At 3 months (primary end point) and 12 months, there were no statistically significant differences between groups in the stair climbing test (primary outcome), timed up-and-go, 6-minute walk test, WOMAC scores, knee range of motion, quadriceps or hamstring strength, or quadriceps activation. By 12 months, both groups had improved beyond preoperative baseline on the 6-minute walk test, timed up-and-go, WOMAC, SF-12, quadriceps and hamstring strength, and quadriceps activation.{5}",
+      "Jakobsen and colleagues (Arthritis Care & Research, 2014) randomized 82 adults after unilateral primary fast-track TKA to 7 weeks of supervised physical rehabilitation with progressive strength training or without progressive strength training. For the primary outcome, change in 6-minute walk distance from baseline to 8 weeks, there was no statistically significant difference between groups (mean difference −11.3 m, 95% CI −45.4 to 22.7; P = 0.51). There were no statistically significant or clinically meaningful differences between groups in secondary outcomes (lower-extremity strength and power, effusion, range of motion, pain, disability, or quality of life) at 4, 8, or 26 weeks, and knee extension strength did not reach preoperative levels in either group.{6}",
+      "Winther and colleagues (Acta Orthopaedica, 2018) randomized 60 patients undergoing primary THA (32 women and 28 men; mean age 61 years [range 35–77] in the maximal strength training [MST] group and 66 years [range 44–83] in the conventional physiotherapy [CP] group; 27 per group completed) to MST or CP up to 3 months postoperatively. The MST group began training a mean of 15 days after surgery, performing leg press and hip abduction of the operated leg at 85% to 90% of maximal capacity (4 × 5 repetitions), 3 times per week at a municipal physiotherapy clinic; the CP group performed low- or no-load exercises. MST patients were stronger than CP patients in operated-leg leg press and hip abduction at 3 months (by 43 kg and 3 kg, respectively) and 6 months (by 30 kg and 3 kg, respectively; P ≤ 0.002). At 12 months, no between-group differences were found, and there were no statistically significant between-group differences in pain, 6-minute walk test, Harris Hip Score, or HOOS-PS at any time point.{7}"
+     ]
+    }
+   ],
+   "listHeading": "Comparisons and what the cited sources found",
+   "items": [
+    {
+     "name": "Lower-limb progressive resistance exercise after TKA, 7 trials",
+     "why": "Improved knee extension (SMD 0.72) and flexion (SMD 0.47) strength; no significant difference in pain, self-reported function, or adverse events (RR 1.19).{3}"
+    },
+    {
+     "name": "Early fast-track progressive resistance training after THA or TKA, 15 studies (1,021 adults)",
+     "why": "No significant difference vs standard rehabilitation in walking, stair climb, sit-to-stand, leg extension power, or adverse events.{4}"
+    },
+    {
+     "name": "High-intensity vs low-intensity TKA rehabilitation, 162 adults (89 women)",
+     "why": "No significant difference between groups at 3 or 12 months in stair climb, walking, strength, or adverse events; both improved beyond baseline by 12 months.{5}"
+    },
+    {
+     "name": "Supervised TKA rehabilitation with vs without progressive strength training, 82 adults",
+     "why": "No significant difference in 6-minute walk distance at 8 weeks (−11.3 m; P = 0.51) or secondary strength and pain outcomes through 26 weeks.{6}"
+    },
+    {
+     "name": "Maximal strength training vs conventional physiotherapy after THA, 60 adults (32 women)",
+     "why": "Greater operated-leg leg press and hip abduction strength at 3 months (+43 kg, +3 kg) and 6 months (+30 kg, +3 kg; P ≤ 0.002); no difference at 12 months.{7}"
+    },
+    {
+     "name": "Rehabilitation programs after elective unilateral THA, 15 studies",
+     "why": "Diverse programs showed no clear differences in pain, strength, daily activities, quality of life, or risk of harm (low strength of evidence).{8}"
+    }
+   ],
+   "enoughHeading": "Who was studied and the limits",
+   "enough": [
+    "All cited trials and reviews studied mixed-sex adult arthroplasty cohorts rather than women only. In the two trials reporting sex breakdown, women were the majority: 89 of 162 participants (55%, mean age 63 ± 7 years) in Bade and colleagues, and 32 of 60 participants (53%, mean ages 61 and 66 years) in Winther and colleagues.{5}{7} The abstracts of Liu 2021, Chen 2021, Jakobsen 2014, and Konnyu 2023 do not report outcomes for women separately.{3}{4}{6}{8}",
+    "Results varied across outcomes and follow-up times: Liu and colleagues found higher knee extension and flexion strength with progressive resistance exercise after TKA, whereas Chen and colleagues, Bade and colleagues, and Jakobsen and colleagues found no significant advantage of early progressive or high-intensity resistance training over standard or low-intensity rehabilitation on walking or functional tests.{3}{4}{5}{6} After THA, Winther and colleagues observed strength gains at 3 and 6 months that were no longer present at 12 months, and Konnyu and colleagues noted large heterogeneity across rehabilitation programs and rated all findings as low strength of evidence.{7}{8}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "What the NICE NG157 and APTA 2020 guidelines state",
+     "paras": [
+      "The NICE guideline NG157 (Joint replacement (primary): hip, knee and shoulder, 2020) states in recommendation 1.10.1: \"A physiotherapist or occupational therapist should offer rehabilitation, on the day of surgery if possible and no more than 24 hours after surgery, to people who have had a primary elective hip, knee or shoulder replacement.\" Recommendation 1.10.2 states that for people who have had primary elective hip or knee replacement, a member of the physiotherapy or occupational therapy team should give advice on self-directed rehabilitation before the person leaves hospital. Recommendation 1.10.5 states: \"Offer supervised group or individual outpatient rehabilitation to people who: have difficulties managing activities of daily living or have ongoing functional impairment leading to specific rehabilitation needs or find that self-directed rehabilitation is not meeting their rehabilitation goals.\"{1}",
+      "The American Physical Therapy Association (APTA) Clinical Practice Guideline on Physical Therapist Management of Total Knee Arthroplasty (Jette and colleagues, Physical Therapy, 2020) gives a moderate-strength recommendation stating: \"Physical therapists should design, implement, teach, and progress patients who have undergone TKA in high-intensity strength training and exercise programs during the early postacute period (ie, within 7 days after surgery) to improve function, strength, and ROM.\" It also gives a strong recommendation that physical therapists include motor function training (such as balance, walking, and movement symmetry), and a consensus statement that early mobility and progression of physical activity be based on safety, functional tolerance, and physiological response.{2}"
+     ]
+    }
+   ],
+   "safety": [
+    "In the meta-analysis of 7 TKA trials by Liu and colleagues, progressive resistance exercise did not increase the risk of adverse events compared with rehabilitation without it (risk ratio 1.19, 95% CI 0.52 to 2.71; P = 0.68).{3} In the 15-study meta-analysis of early fast-track THA and TKA by Chen and colleagues, there was no difference in the incidence of adverse events between progressive resistance training and standard rehabilitation (95% CI −0.01 to 0.10).{4} Bade and colleagues likewise reported no statistically significant difference in adverse event rates between high-intensity and low-intensity TKA rehabilitation.{5}",
+    "NICE guideline NG157 (recommendation 1.11.1) states: \"Primary care practitioners should refer people who develop new or worsening pain, limp or loss of function related to their joint replacement to an orthopaedic surgical service.\"{1}"
+   ],
+   "faq": [
+    {
+     "q": "Does progressive resistance training improve strength after knee replacement?",
+     "a": "In a meta-analysis of 7 randomized trials (Liu 2021), physiotherapy including progressive resistance exercise improved knee extension strength (SMD 0.72; P < 0.001) and knee flexion strength (SMD 0.47; P < 0.001) compared with rehabilitation without it, without significant differences in pain or self-reported function.{3}"
+    },
+    {
+     "q": "Was high-intensity rehabilitation better than low-intensity rehabilitation after knee replacement?",
+     "a": "In a randomized trial of 162 adults (89 women, mean age 63 years; Bade 2017), there were no statistically significant differences between high-intensity progressive resistance and low-intensity rehabilitation at 3 or 12 months in stair climbing, walking, strength, or adverse events; both groups improved beyond preoperative baseline by 12 months.{5}"
+    },
+    {
+     "q": "What did studies find about strength training after hip replacement?",
+     "a": "In a randomized trial of 60 THA patients (32 women; Winther 2018), maximal strength training produced greater operated-leg leg press and hip abduction strength than conventional physiotherapy at 3 and 6 months (P ≤ 0.002), with no between-group difference at 12 months. A 15-study review (Konnyu 2023) found no clear differences between diverse THA rehabilitation programs (low strength of evidence).{7}{8}"
+    },
+    {
+     "q": "Did progressive resistance training increase adverse events after hip or knee replacement?",
+     "a": "No increase in adverse events was found in Liu 2021 (risk ratio 1.19, 95% CI 0.52 to 2.71; P = 0.68), Chen 2021 (95% CI −0.01 to 0.10), or Bade 2017. NICE NG157 states that primary care practitioners should refer people who develop new or worsening pain, limp, or loss of function related to their joint replacement to an orthopaedic surgical service.{1}{3}{4}{5}"
+    }
+   ],
+   "updated": "20 December 2026",
+   "credentialsNote": "ASCA Level 1 (strength and conditioning) and ACE (anatomy and biomechanics). These are credentials held by the coach; neither is a medical or physiotherapy qualification. Neither body endorses this business or this article. The journals, authors and organisations cited on this page are cited only as sources and do not endorse OnlineFitnessWorldwide or this article.",
+   "labels": {
+    "home": "Home",
+    "blog": "Blog",
+    "why": "Why",
+    "how": "How",
+    "dose": "Dose",
+    "sources": "Sources",
+    "readIn": "Read this in",
+    "programs": "See the programs",
+    "whatsapp": "Ask on WhatsApp",
+    "whatsappText": "Hi Susmit, I read the post on strength training after hip or knee replacement and would like to book a consultation",
+    "skip": "Skip to content",
+    "crumb": "Strength training after hip or knee replacement"
+   },
+   "authorLine": "By Susmit Jalan, strength and conditioning coach at Online Fitness Worldwide."
+  },
+  "ar": {
+   "metaTitle": "تمارين القوة بعد استبدال الورك أو الركبة: ما تقوله الأدلة",
+   "metaDescription": "تمارين القوة بعد استبدال الورك أو الركبة: تحليلات تلوية، تجارب عشوائية لدى البالغين فوق 60 عامًا، وما تنص عليه إرشادات NICE NG157 وAPTA 2020.",
+   "h1": "تمارين القوة بعد استبدال الورك أو الركبة: ما تذكره الدراسات",
+   "dek": "مقارنة تمارين المقاومة التدريجية وتمارين القوة القصوى بإعادة التأهيل القياسي أو منخفض الشدة بعد استبدال الركبة أو الورك، وما تنص عليه إرشادات NICE NG157 وAPTA 2020.",
+   "intro": [
+    "تجمع هذه الصفحة تجارب عشوائية مضبوطة ومراجعات منهجية وتحليلات تلوية وإرشادات سريرية درست تمارين المقاومة التدريجية أو تمارين القوة بعد الاستبدال الكلي الأولي لمفصل الركبة (TKA) أو الورك (THA).{1}{2}{3}{4}{5}{6}{7}{8}",
+    "لم تقتصر أي من التجارب أو المراجعات المذكورة على النساء وحدهن؛ فقد شملت عينات استبدال المفاصل بالغين أكبر سنًا من الجنسين. وفي الدراستين اللتين أوردتا التوزيع حسب الجنس والعمر، شكلت النساء أكثر من نصف المشاركين: 89 امرأة من أصل 162 بالغًا (متوسط العمر 63 عامًا) في دراسة بيد وزملائه، و32 امرأة من أصل 60 بالغًا (متوسط العمر 61 و66 عامًا) في دراسة وينثر وزملائه.{5}{7} ولا تعرض ملخصات الدراسات والمراجعات الأخرى نتائج النساء بشكل منفصل. ويعرض القسم الأخير نصوص إرشادات NICE NG157 (2020) وAPTA (2020).{1}{2}{3}{4}{6}{8}"
+   ],
+   "sections": [
+    {
+     "heading": "التحليلات التلوية والمراجعات المنهجية",
+     "paras": [
+      "جمع ليو وزملاؤه (Archives of Physical Medicine and Rehabilitation، 2021) 7 تجارب عشوائية مضبوطة لتمارين المقاومة التدريجية للطرف السفلي (PRE) بعد استبدال الركبة الكلي. ومقارنةً بإعادة التأهيل دون تمارين المقاومة التدريجية، ارتبط العلاج الطبيعي المتضمن لهذه التمارين بزيادة قوة بسط الركبة (الفرق المتوسط المعياري SMD يساوي 0.72؛ فاصل الثقة 95% من 0.47 إلى 0.96؛ P < 0.001) وقوة ثني الركبة (SMD يساوي 0.47؛ فاصل الثقة 95% من 0.19 إلى 0.74؛ P < 0.001). كما ارتبطت بتحسن في اختبار المشي لمدة 6 دقائق (الفرق المتوسط الموزون WMD يساوي 19.22 مترًا؛ فاصل الثقة 95% من 0.48 إلى 37.95؛ P = 0.04)، غير أن تحليل الحساسية بعد استبعاد دراسة واحدة شملت التأهيل قبل الجراحة لم يكن ذا دلالة إحصائية (WMD يساوي 15.15 مترًا؛ P = 0.16). ولم تُحدث فرقًا ذا دلالة في سرعة المشي القصوى (WMD يساوي 0.05 م/ث؛ P = 0.05) أو الوظيفة الجسدية المبلغ عنها ذاتيًا (SMD يساوي −0.17؛ P = 0.10) أو درجات الألم (SMD يساوي 0.11؛ P = 0.40).{3}",
+      "جمع تشين وزملاؤه (Asian Journal of Surgery، 2021) 15 دراسة (6 لاستبدال الورك و8 لاستبدال الركبة؛ 1,021 مريضًا بالغًا) تناولت تمارين المقاومة التدريجية المبكرة بعد الجراحة السريعة مقارنةً بإعادة التأهيل القياسي. وبعد استبدال الركبة، لم تُسجَّل فروق ذات دلالة إحصائية بين المجموعتين في اختبار المشي لمدة 6 دقائق خلال شهر (فاصل الثقة 95% من −0.41 إلى 1.53) أو 3 أشهر (من −0.27 إلى 0.76) أو 12 شهرًا (من −0.29 إلى 0.66)، ولا في صعود الدرج أو قدرة بسط الساق أو اختبار النهوض والمشي الموقوت أو اختبار الجلوس والوقوف لمدة 30 ثانية. وبعد استبدال الورك، لم تُسجَّل كذلك فروق واضحة بين المجموعتين في اختبار المشي لمدة 6 دقائق أو صعود الدرج أو قدرة بسط الساق أو اختبار الجلوس والوقوف.{4}",
+      "راجع كونيو وزملاؤه (American Journal of Physical Medicine & Rehabilitation، 2023) بصورة منهجية 15 دراسة لبرامج إعادة التأهيل بعد الاستبدال الكلي الاختياري أحادي الجانب للورك بسبب الفصال العظمي الأولي. وقد حدَّ التباين الكبير بين البرامج من الاستنتاجات، وأشارت الأدلة من 15 دراسة إلى أن البرامج المختلفة قد لا تختلف في خطر الأضرار أو في نتائج الألم أو القوة أو أنشطة الحياة اليومية أو جودة الحياة (وجميعها بدرجة أدلة منخفضة).{8}"
+     ]
+    },
+    {
+     "heading": "التجارب العشوائية بعد استبدال الركبة أو الورك",
+     "paras": [
+      "وزّع بيد وزملاؤه (Arthritis Care & Research، 2017) عشوائيًا 162 بالغًا بعد استبدال الركبة الكلي (متوسط العمر 63 ± 7 سنوات؛ 89 امرأة) على برنامج إعادة تأهيل بمقاومة تدريجية عالية الشدة أو برنامج منخفض الشدة، بدءًا من اليوم الرابع بعد الجراحة، بمعدل مرتين إلى 3 مرات أسبوعيًا لمدة 11 أسبوعًا (26 جلسة). عند 3 أشهر (نقطة النهاية الأولية) و12 شهرًا، لم تكن هناك فروق ذات دلالة إحصائية بين المجموعتين في اختبار صعود الدرج (النتيجة الأولية) أو اختبار النهوض والمشي أو المشي لمدة 6 دقائق أو درجات WOMAC أو مدى حركة الركبة أو قوة العضلة الرباعية وأوتار الركبة. وبحلول 12 شهرًا، تحسّنت كلتا المجموعتين متجاوزتين مستوى ما قبل الجراحة في المشي لمدة 6 دقائق والنهوض والمشي وWOMAC وSF-12 وقوة العضلات.{5}",
+      "وزّع ياكوبسن وزملاؤه (Arthritis Care & Research، 2014) عشوائيًا 82 بالغًا بعد استبدال الركبة الكلي أحادي الجانب السريع على 7 أسابيع من إعادة التأهيل الخاضع للإشراف مع تمارين قوة تدريجية أو دونها. وفي النتيجة الأولية (التغير في مسافة المشي لمدة 6 دقائق من قبل الجراحة إلى 8 أسابيع)، لم يوجد فرق ذو دلالة إحصائية بين المجموعتين (متوسط الفرق −11.3 مترًا؛ فاصل الثقة 95% من −45.4 إلى 22.7؛ P = 0.51). كما لم توجد فروق ذات دلالة إحصائية أو سريرية في النتائج الثانوية (قوة وقدرة الطرف السفلي، الانصباب، مدى الحركة، الألم، العجز، أو جودة الحياة) عند 4 أو 8 أو 26 أسبوعًا، ولم تصل قوة بسط الركبة إلى مستوى ما قبل الجراحة في أي من المجموعتين.{6}",
+      "وزّع وينثر وزملاؤه (Acta Orthopaedica، 2018) عشوائيًا 60 مريضًا خضعوا لاستبدال الورك الكلي الأولي (32 امرأة و28 رجلًا؛ متوسط العمر 61 عامًا في مجموعة القوة القصوى و66 عامًا في مجموعة العلاج الطبيعي التقليدي؛ أكمل 27 في كل مجموعة) على تمارين القوة القصوى أو العلاج الطبيعي التقليدي حتى 3 أشهر بعد الجراحة. بدأت مجموعة القوة القصوى بعد متوسط 15 يومًا من الجراحة بأداء ضغط الساق وإبعاد الورك للساق الخاضعة للجراحة عند 85% إلى 90% من القدرة القصوى (4 × 5 تكرارات)، 3 مرات أسبوعيًا؛ بينما أدّت المجموعة التقليدية تمارين بأحمال منخفضة أو دون أحمال. وكانت مجموعة القوة القصوى أقوى في ضغط الساق وإبعاد الورك عند 3 أشهر (بفارق 43 كغم و3 كغم) وعند 6 أشهر (بفارق 30 كغم و3 كغم؛ P ≤ 0.002). وعند 12 شهرًا لم توجد فروق بين المجموعتين، ولم تُسجَّل فروق ذات دلالة في الألم أو المشي لمدة 6 دقائق أو درجات Harris Hip Score أو HOOS-PS.{7}"
+     ]
+    }
+   ],
+   "listHeading": "المقارنات وما وجدته المصادر المذكورة",
+   "items": [
+    {
+     "name": "تمارين المقاومة التدريجية للطرف السفلي بعد استبدال الركبة، 7 تجارب",
+     "why": "تحسنت قوة بسط الركبة (SMD 0.72) وثنيها (SMD 0.47)؛ دون فرق ذي دلالة في الألم أو الوظيفة المبلغ عنها ذاتيًا أو الأحداث الضارة (نسبة الخطر 1.19).{3}"
+    },
+    {
+     "name": "تمارين المقاومة التدريجية المبكرة بعد استبدال الورك أو الركبة، 15 دراسة (1,021 بالغًا)",
+     "why": "لا فرق ذو دلالة مقارنة بالتأهيل القياسي في المشي أو صعود الدرج أو الجلوس والوقوف أو قدرة بسط الساق أو الأحداث الضارة.{4}"
+    },
+    {
+     "name": "تأهيل عالي الشدة مقابل منخفض الشدة بعد استبدال الركبة، 162 بالغًا (89 امرأة)",
+     "why": "لا فرق ذو دلالة بين المجموعتين عند 3 أو 12 شهرًا في صعود الدرج أو المشي أو القوة أو الأحداث الضارة؛ تحسنت المجموعتان فوق مستوى ما قبل الجراحة عند 12 شهرًا.{5}"
+    },
+    {
+     "name": "تأهيل خاضع للإشراف مع أو دون تمارين قوة تدريجية بعد استبدال الركبة، 82 بالغًا",
+     "why": "لا فرق ذو دلالة في مسافة المشي لمدة 6 دقائق عند 8 أسابيع (−11.3 مترًا؛ P = 0.51) أو في القوة والألم حتى 26 أسبوعًا.{6}"
+    },
+    {
+     "name": "تمارين القوة القصوى مقابل العلاج الطبيعي التقليدي بعد استبدال الورك، 60 بالغًا (32 امرأة)",
+     "why": "قوة أكبر في ضغط الساق وإبعاد الورك عند 3 أشهر (+43 كغم، +3 كغم) و6 أشهر (+30 كغم، +3 كغم؛ P ≤ 0.002)؛ ولا فرق عند 12 شهرًا.{7}"
+    },
+    {
+     "name": "برامج إعادة التأهيل بعد استبدال الورك أحادي الجانب، 15 دراسة",
+     "why": "لم تظهر فروق واضحة بين البرامج المختلفة في الألم أو القوة أو الأنشطة اليومية أو جودة الحياة أو خطر الأضرار (أدلة منخفضة القوة).{8}"
+    }
+   ],
+   "enoughHeading": "من شملتهم الدراسات وحدود الأدلة",
+   "enough": [
+    "شملت جميع التجارب والمراجعات المذكورة بالغين من الجنسين وليس النساء وحدهن. وفي التجربتين اللتين أبلغتا عن التوزيع حسب الجنس، شكلت النساء الأغلبية: 89 من 162 مشاركًا (55%، متوسط العمر 63 ± 7 سنوات) في دراسة بيد وزملائه، و32 من 60 مشاركًا (53%، متوسط العمر 61 و66 عامًا) في دراسة وينثر وزملائه.{5}{7} ولا تعرض ملخصات ليو 2021 وتشين 2021 وياكوبسن 2014 وكونيو 2023 نتائج النساء بشكل منفصل.{3}{4}{6}{8}",
+    "اختلفت النتائج باختلاف المقاييس وفترات المتابعة: وجد ليو وزملاؤه زيادة في قوة بسط وثني الركبة مع تمارين المقاومة التدريجية بعد استبدال الركبة، بينما لم يجد تشين وزملاؤه وبيد وزملاؤه وياكوبسن وزملاؤه أفضلية ذات دلالة لتمارين المقاومة المبكرة أو عالية الشدة مقارنة بالتأهيل القياسي أو منخفض الشدة في اختبارات المشي والأداء الوظيفي.{3}{4}{5}{6} وبعد استبدال الورك، أظهرت دراسة وينثر وزملائه مكاسب قوة عند 3 و6 أشهر لم تستمر عند 12 شهرًا، وأشار كونيو وزملاؤه إلى تباين كبير بين البرامج وقيّموا الأدلة بأنها منخفضة القوة.{7}{8}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "ما تنص عليه إرشادات NICE NG157 وAPTA 2020",
+     "paras": [
+      "تنص إرشادات المعهد الوطني البريطاني للصحة وجودة الرعاية NICE NG157 (استبدال المفاصل الأولي: الورك والركبة والكتف، 2020) في التوصية 1.10.1 على أن يقدّم اختصاصي العلاج الطبيعي أو العلاج الوظيفي إعادة التأهيل في يوم الجراحة إن أمكن وبما لا يتجاوز 24 ساعة بعدها للأشخاص الذين خضعوا لاستبدال أولي اختياري للورك أو الركبة أو الكتف. وتنص التوصية 1.10.2 على تقديم مشورة حول إعادة التأهيل الذاتي قبل مغادرة المستشفى. وتنص التوصية 1.10.5 على تقديم إعادة تأهيل خارجي جماعي أو فردي تحت الإشراف لمن يواجهون صعوبات في أنشطة الحياة اليومية أو قصورًا وظيفيًا مستمرًا أو لا تحقق إعادة التأهيل الذاتي أهدافهم.{1}",
+      "وتقدم إرشادات الممارسة السريرية للجمعية الأمريكية للعلاج الطبيعي APTA (جيت وزملاؤه، Physical Therapy، 2020) حول إدارة العلاج الطبيعي لاستبدال الركبة الكلي توصية متوسطة القوة بأن يقوم اختصاصيو العلاج الطبيعي بتصميم وتنفيذ وتعليم وتطوير برامج تمارين القوة عالية الشدة خلال الفترة المبكرة بعد المرحلة الحادة (أي خلال 7 أيام من الجراحة) لتحسين الوظيفة والقوة ومدى الحركة، إلى جانب توصية قوية بإدراج تدريب الوظيفة الحركية (مثل التوازن والمشي وتناسق الحركة)، وبيان توافقي بأن يستند التدرج في النشاط البدني إلى السلامة والتحمل الوظيفي والاستجابة الفسيولوجية.{2}"
+     ]
+    }
+   ],
+   "safety": [
+    "في التحليل التلوي الذي أجراه ليو وزملاؤه لسبع تجارب بعد استبدال الركبة، لم ترفع تمارين المقاومة التدريجية خطر الأحداث الضارة مقارنة بالتأهيل دونها (نسبة الخطر 1.19؛ فاصل الثقة 95% من 0.52 إلى 2.71؛ P = 0.68).{3} وفي التحليل التلوي لتشين وزملائه (15 دراسة بعد استبدال الورك أو الركبة السريع)، لم يوجد فرق في معدل الأحداث الضارة بين تمارين المقاومة التدريجية والتأهيل القياسي (فاصل الثقة 95% من −0.01 إلى 0.10).{4} كما لم يسجل بيد وزملاؤه فرقًا ذا دلالة في معدلات الأحداث الضارة بين التأهيل عالي الشدة ومنخفض الشدة.{5}",
+    "وتنص إرشادات NICE NG157 (التوصية 1.11.1) على أنه ينبغي لأطباء الرعاية الأولية إحالة الأشخاص الذين يظهر لديهم ألم جديد أو متفاقم أو عرج أو فقدان للوظيفة متعلق بالمفصل الصناعي إلى خدمة جراحة العظام.{1}"
+   ],
+   "faq": [
+    {
+     "q": "هل تحسن تمارين المقاومة التدريجية القوة بعد استبدال الركبة؟",
+     "a": "في تحليل تلوي لسبع تجارب عشوائية (ليو 2021)، حسّن العلاج الطبيعي المتضمن لتمارين المقاومة التدريجية قوة بسط الركبة (SMD 0.72؛ P < 0.001) وثنيها (SMD 0.47؛ P < 0.001) مقارنة بالتأهيل دونها، دون فروق ذات دلالة في الألم أو الوظيفة المبلغ عنها ذاتيًا.{3}"
+    },
+    {
+     "q": "هل كان التأهيل عالي الشدة أفضل من منخفض الشدة بعد استبدال الركبة؟",
+     "a": "في تجربة عشوائية شملت 162 بالغًا (89 امرأة، متوسط العمر 63 عامًا؛ بيد 2017)، لم توجد فروق ذات دلالة بين المجموعتين عند 3 أو 12 شهرًا في صعود الدرج أو المشي أو القوة أو الأحداث الضارة، وتحسنت كلتا المجموعتين فوق مستوى ما قبل الجراحة عند 12 شهرًا.{5}"
+    },
+    {
+     "q": "ماذا وجدت الدراسات حول تمارين القوة بعد استبدال الورك؟",
+     "a": "في تجربة شملت 60 مريضًا (32 امرأة؛ وينثر 2018)، حققت تمارين القوة القصوى قوة أكبر في ضغط الساق وإبعاد الورك عند 3 و6 أشهر (P ≤ 0.002) مقارنة بالعلاج الطبيعي التقليدي، دون فرق عند 12 شهرًا. ولم تجد مراجعة لـ 15 دراسة (كونيو 2023) فروقًا واضحة بين برامج التأهيل المختلفة (أدلة منخفضة القوة).{7}{8}"
+    },
+    {
+     "q": "هل زادت تمارين المقاومة التدريجية من الأحداث الضارة بعد استبدال الورك أو الركبة؟",
+     "a": "لم تُسجَّل زيادة في الأحداث الضارة في ليو 2021 (نسبة الخطر 1.19؛ P = 0.68) أو تشين 2021 أو بيد 2017. وتنص إرشادات NICE NG157 على إحالة من يظهر لديهم ألم جديد أو متفاقم أو عرج أو فقدان للوظيفة متعلق بالمفصل الصناعي إلى جراحة العظام.{1}{3}{4}{5}"
+    }
+   ],
+   "updated": "20 ديسمبر 2026",
+   "credentialsNote": "ASCA Level 1 (القوة واللياقة البدنية) وACE (التشريح والميكانيكا الحيوية). هذه شهادات يحملها المدرب، وليست أيٌّ منهما مؤهلًا طبيًا أو في العلاج الطبيعي. ولا تؤيد أيٌّ من الجهتين هذا النشاط أو هذا المقال. وتُذكر المجلات والمؤلفون والمنظمات المذكورة في هذه الصفحة بوصفها مصادر فقط، ولا تؤيد OnlineFitnessWorldwide أو هذا المقال.",
+   "labels": {
+    "home": "الرئيسية",
+    "blog": "المدونة",
+    "why": "لماذا",
+    "how": "كيف",
+    "dose": "الجرعة",
+    "sources": "المصادر",
+    "readIn": "اقرأ بلغة أخرى",
+    "programs": "اطّلع على البرامج",
+    "whatsapp": "اسأل عبر واتساب",
+    "whatsappText": "مرحباً سوسميت، قرأت المقال حول تمارين القوة بعد استبدال الورك أو الركبة وأرغب في حجز استشارة",
+    "skip": "انتقل إلى المحتوى",
+    "crumb": "تمارين القوة بعد استبدال الورك أو الركبة"
+   },
+   "authorLine": "بقلم سوسميت جالان، مدرب القوة واللياقة البدنية في Online Fitness Worldwide."
+  },
+  "hi": {
+   "metaTitle": "हिप या नी रिप्लेसमेंट के बाद स्ट्रेंथ ट्रेनिंग: शोध के साक्ष्य",
+   "metaDescription": "हिप या नी रिप्लेसमेंट के बाद स्ट्रेंथ ट्रेनिंग: मेटा-एनालिसिस, 60+ वयस्कों में रैंडमाइज्ड ट्रायल, और NICE NG157 व APTA 2020 दिशानिर्देश क्या कहते हैं।",
+   "h1": "हिप या नी रिप्लेसमेंट के बाद स्ट्रेंथ ट्रेनिंग: अध्ययन क्या बताते हैं",
+   "dek": "टोटल नी या हिप आर्थ्रोप्लास्टी के बाद प्रोग्रेसिव रेजिस्टेंस व मैक्सिमल स्ट्रेंथ ट्रेनिंग की मानक या कम-तीव्रता वाले रिहैबिलिटेशन से तुलना, और NICE NG157 व APTA 2020 दिशानिर्देश।",
+   "intro": [
+    "इस पृष्ठ में वे रैंडमाइज्ड कंट्रोल्ड ट्रायल, सिस्टेमैटिक रिव्यू, मेटा-एनालिसिस और क्लिनिकल दिशानिर्देश संकलित हैं जिन्होंने प्राइमरी टोटल नी आर्थ्रोप्लास्टी (TKA) या टोटल हिप आर्थ्रोप्लास्टी (THA) के बाद प्रोग्रेसिव रेजिस्टेंस या स्ट्रेंथ ट्रेनिंग का अध्ययन किया।{1}{2}{3}{4}{5}{6}{7}{8}",
+    "उद्धृत किसी भी ट्रायल या रिव्यू में केवल महिलाओं को शामिल नहीं किया गया; इन अध्ययनों के प्रतिभागी मिश्रित लिंग के अधिक उम्र के वयस्क थे। जिन दो ट्रायल में लिंग और उम्र का विवरण दिया गया, उनमें आधी से अधिक प्रतिभागी महिलाएं थीं: बेड व सहकर्मियों के अध्ययन में 162 वयस्कों में से 89 महिलाएं (औसत उम्र 63 वर्ष), और विंथर व सहकर्मियों के अध्ययन में 60 वयस्कों में से 32 महिलाएं (औसत उम्र 61 और 66 वर्ष)।{5}{7} अन्य अध्ययनों और रिव्यू के सारांश महिलाओं के परिणाम अलग से नहीं देते। अंतिम खंड में NICE NG157 (2020) और APTA (2020) दिशानिर्देशों के कथन उद्धृत हैं।{1}{2}{3}{4}{6}{8}"
+   ],
+   "sections": [
+    {
+     "heading": "मेटा-एनालिसिस और सिस्टेमैटिक रिव्यू",
+     "paras": [
+      "लिउ व सहकर्मियों (Archives of Physical Medicine and Rehabilitation, 2021) ने TKA के बाद लोअर-लिंब प्रोग्रेसिव रेजिस्टेंस एक्सरसाइज (PRE) के 7 रैंडमाइज्ड ट्रायल का मेटा-एनालिसिस किया। बिना PRE वाले रिहैबिलिटेशन की तुलना में PRE युक्त फिजियोथेरेपी में नी एक्सटेंशन स्ट्रेंथ (SMD 0.72, 95% CI 0.47 से 0.96; P < 0.001) और नी फ्लेक्शन स्ट्रेंथ (SMD 0.47, 95% CI 0.19 से 0.74; P < 0.001) अधिक रही। 6-मिनट वॉक टेस्ट में सुधार देखा गया (WMD 19.22 मीटर, 95% CI 0.48 से 37.95; P = 0.04), लेकिन सर्जरी-पूर्व रिहैबिलिटेशन वाले एक अध्ययन को हटाने पर यह अंतर सांख्यिकीय रूप से सार्थक नहीं रहा (WMD 15.15 मीटर; P = 0.16)। अधिकतम चलने की गति (WMD 0.05 मी/से; P = 0.05), स्व-रिपोर्टेड शारीरिक कार्यक्षमता (SMD −0.17; P = 0.10), या दर्द के स्कोर (SMD 0.11; P = 0.40) में सार्थक अंतर नहीं मिला।{3}",
+      "चेन व सहकर्मियों (Asian Journal of Surgery, 2021) ने फास्ट-ट्रैक THA या TKA के तुरंत बाद प्रोग्रेसिव रेजिस्टेंस ट्रेनिंग (PRT) और मानक रिहैबिलिटेशन की तुलना करने वाले 15 अध्ययनों (6 THA, 8 TKA; 1,021 वयस्क) का मेटा-एनालिसिस किया। TKA के बाद 1 महीने (95% CI −0.41 से 1.53), 3 महीने (95% CI −0.27 से 0.76), या 12 महीने (95% CI −0.29 से 0.66) में 6-मिनट वॉक टेस्ट में कोई सार्थक अंतर नहीं मिला; सीढ़ी चढ़ने, लेग एक्सटेंशन पावर, टाइम्ड अप-एंड-गो, या 30-सेकंड सिट-टू-स्टैंड में भी कोई सार्थक अंतर नहीं था। THA के बाद भी इन परीक्षणों में दोनों समूहों के बीच कोई स्पष्ट अंतर नहीं मिला।{4}",
+      "कोन्यू व सहकर्मियों (American Journal of Physical Medicine & Rehabilitation, 2023) ने प्राइमरी ऑस्टियोआर्थराइटिस के लिए एकतरफा THA के बाद रिहैबिलिटेशन कार्यक्रमों के 15 अध्ययनों का सिस्टेमैटिक रिव्यू किया। कार्यक्रमों में अधिक विविधता के कारण निष्कर्ष सीमित रहे; 15 अध्ययनों के साक्ष्य ने संकेत दिया कि विभिन्न रिहैबिलिटेशन कार्यक्रमों के बीच नुकसान के जोखिम, दर्द, ताकत, दैनिक गतिविधियों या जीवन की गुणवत्ता में कोई स्पष्ट अंतर नहीं हो सकता (सभी कम स्तर के साक्ष्य)।{8}"
+     ]
+    },
+    {
+     "heading": "नी या हिप रिप्लेसमेंट के बाद रैंडमाइज्ड ट्रायल",
+     "paras": [
+      "बेड व सहकर्मियों (Arthritis Care & Research, 2017) ने TKA के बाद 162 वयस्कों (औसत उम्र 63 ± 7 वर्ष; 89 महिलाएं) को सर्जरी के 4 दिन बाद से शुरू होने वाले हाई-इंटेंसिटी प्रोग्रेसिव रेजिस्टेंस रिहैबिलिटेशन या लो-इंटेंसिटी रिहैबिलिटेशन (11 सप्ताह तक सप्ताह में 2–3 बार, कुल 26 सत्र) में रैंडमाइज किया। 3 महीने (प्राथमिक अंतिम बिंदु) और 12 महीने पर सीढ़ी चढ़ने के परीक्षण (प्राथमिक परिणाम), टाइम्ड अप-एंड-गो, 6-मिनट वॉक टेस्ट, WOMAC स्कोर, घुटने की गति सीमा, क्वाड्रिसेप्स या हैमस्ट्रिंग की ताकत में दोनों समूहों के बीच कोई सांख्यिकीय अंतर नहीं था। 12 महीने तक दोनों समूह 6-मिनट वॉक, टाइम्ड अप-एंड-गो, WOMAC, SF-12 और मांसपेशियों की ताकत में सर्जरी-पूर्व स्तर से ऊपर सुधरे।{5}",
+      "याकोबसेन व सहकर्मियों (Arthritis Care & Research, 2014) ने फास्ट-ट्रैक TKA के बाद 82 वयस्कों को 7 सप्ताह के पर्यवेक्षित रिहैबिलिटेशन (प्रोग्रेसिव स्ट्रेंथ ट्रेनिंग के साथ या बिना) में बांटा। 8 सप्ताह पर 6-मिनट वॉक टेस्ट में बदलाव (प्राथमिक परिणाम) में दोनों समूहों के बीच कोई सांख्यिकीय अंतर नहीं था (औसत अंतर −11.3 मीटर, 95% CI −45.4 से 22.7; P = 0.51)। 4, 8 या 26 सप्ताह पर द्वितीयक परिणामों (ताकत, पावर, सूजन, गति सीमा, दर्द, जीवन की गुणवत्ता) में कोई सार्थक अंतर नहीं मिला, और किसी भी समूह में नी एक्सटेंशन स्ट्रेंथ सर्जरी-पूर्व स्तर तक नहीं पहुंची।{6}",
+      "विंथर व सहकर्मियों (Acta Orthopaedica, 2018) ने प्राइमरी THA के 60 रोगियों (32 महिलाएं, 28 पुरुष; मैक्सिमल स्ट्रेंथ ट्रेनिंग [MST] समूह में औसत उम्र 61 वर्ष और पारंपरिक फिजियोथेरेपी [CP] समूह में 66 वर्ष; प्रत्येक समूह में 27 ने पूरा किया) को 3 महीने तक MST या CP में रैंडमाइज किया। MST समूह ने सर्जरी के औसतन 15 दिन बाद से सप्ताह में 3 बार ऑपरेटेड पैर के लिए 85%–90% अधिकतम क्षमता पर लेग प्रेस और हिप एबडक्शन (4 × 5 रेपिटिशन) किया, जबकि CP समूह ने कम या बिना भार वाले व्यायाम किए। MST समूह 3 महीने (+43 किग्रा और +3 किग्रा) और 6 महीने (+30 किग्रा और +3 किग्रा; P ≤ 0.002) पर लेग प्रेस और हिप एबडक्शन में काफी अधिक मजबूत था। 12 महीने पर दोनों समूहों में कोई अंतर नहीं रहा, और दर्द, 6-मिनट वॉक, Harris Hip Score या HOOS-PS में कोई सार्थक अंतर नहीं मिला।{7}"
+     ]
+    }
+   ],
+   "listHeading": "तुलनाएं और उद्धृत स्रोतों के निष्कर्ष",
+   "items": [
+    {
+     "name": "TKA के बाद लोअर-लिंब प्रोग्रेसिव रेजिस्टेंस एक्सरसाइज, 7 ट्रायल",
+     "why": "नी एक्सटेंशन (SMD 0.72) और फ्लेक्शन (SMD 0.47) ताकत में सुधार; दर्द, स्व-रिपोर्टेड कार्यक्षमता या प्रतिकूल घटनाओं (RR 1.19) में सार्थक अंतर नहीं।{3}"
+    },
+    {
+     "name": "फास्ट-ट्रैक THA या TKA के बाद शुरुआती प्रोग्रेसिव रेजिस्टेंस ट्रेनिंग, 15 अध्ययन (1,021 वयस्क)",
+     "why": "मानक रिहैबिलिटेशन की तुलना में चलने, सीढ़ी चढ़ने, सिट-टू-स्टैंड, लेग एक्सटेंशन पावर या प्रतिकूल घटनाओं में कोई सार्थक अंतर नहीं।{4}"
+    },
+    {
+     "name": "TKA में हाई-इंटेंसिटी बनाम लो-इंटेंसिटी रिहैबिलिटेशन, 162 वयस्क (89 महिलाएं)",
+     "why": "3 या 12 महीने पर सीढ़ी चढ़ने, चलने, ताकत या प्रतिकूल घटनाओं में कोई सार्थक अंतर नहीं; 12 महीने तक दोनों समूह बेसलाइन से ऊपर सुधरे।{5}"
+    },
+    {
+     "name": "TKA के बाद प्रोग्रेसिव स्ट्रेंथ ट्रेनिंग के साथ बनाम बिना पर्यवेक्षित रिहैबिलिटेशन, 82 वयस्क",
+     "why": "8 सप्ताह पर 6-मिनट वॉक दूरी (−11.3 मीटर; P = 0.51) या 26 सप्ताह तक ताकत और दर्द में कोई सार्थक अंतर नहीं।{6}"
+    },
+    {
+     "name": "THA के बाद मैक्सिमल स्ट्रेंथ ट्रेनिंग बनाम पारंपरिक फिजियोथेरेपी, 60 वयस्क (32 महिलाएं)",
+     "why": "3 महीने (+43 किग्रा, +3 किग्रा) और 6 महीने (+30 किग्रा, +3 किग्रा; P ≤ 0.002) पर अधिक ताकत; 12 महीने पर कोई अंतर नहीं।{7}"
+    },
+    {
+     "name": "एकतरफा THA के बाद रिहैबिलिटेशन कार्यक्रम, 15 अध्ययन",
+     "why": "विभिन्न कार्यक्रमों के बीच दर्द, ताकत, दैनिक गतिविधियों, जीवन की गुणवत्ता या नुकसान के जोखिम में कोई स्पष्ट अंतर नहीं (कम स्तर के साक्ष्य)।{8}"
+    }
+   ],
+   "enoughHeading": "किन पर अध्ययन हुआ और सीमाएं",
+   "enough": [
+    "सभी उद्धृत ट्रायल और रिव्यू में केवल महिलाओं के बजाय मिश्रित लिंग के वयस्कों को शामिल किया गया। लिंग का विवरण देने वाले दो ट्रायल में महिलाएं बहुमत में थीं: बेड व सहकर्मियों में 162 में से 89 (55%, औसत उम्र 63 ± 7 वर्ष) और विंथर व सहकर्मियों में 60 में से 32 (53%, औसत उम्र 61 और 66 वर्ष)।{5}{7} लिउ 2021, चेन 2021, याकोबसेन 2014 और कोन्यू 2023 के सारांश महिलाओं के परिणाम अलग से नहीं देते।{3}{4}{6}{8}",
+    "परिणाम माप और फॉलो-अप अवधि के अनुसार भिन्न रहे: लिउ व सहकर्मियों ने TKA के बाद प्रोग्रेसिव रेजिस्टेंस एक्सरसाइज से घुटने की ताकत में वृद्धि पाई, जबकि चेन, बेड और याकोबसेन के अध्ययनों में चलने या कार्यात्मक परीक्षणों में मानक या कम-तीव्रता वाले रिहैबिलिटेशन पर कोई सार्थक बढ़त नहीं मिली।{3}{4}{5}{6} THA के बाद विंथर के अध्ययन में 3 और 6 महीने पर मिली ताकत की बढ़त 12 महीने पर नहीं रही, और कोन्यू व सहकर्मियों ने कार्यक्रमों में भारी विविधता व कम स्तर के साक्ष्य दर्ज किए।{7}{8}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "NICE NG157 और APTA 2020 दिशानिर्देश क्या कहते हैं",
+     "paras": [
+      "NICE दिशानिर्देश NG157 (Joint replacement (primary): hip, knee and shoulder, 2020) की सिफारिश 1.10.1 कहती है कि प्राइमरी इलेक्टिव हिप, नी या शोल्डर रिप्लेसमेंट के बाद फिजियोथेरेपिस्ट या ऑक्यूपेशनल थेरेपिस्ट को संभव हो तो सर्जरी के दिन ही और 24 घंटे के भीतर रिहैबिलिटेशन देना चाहिए। सिफारिश 1.10.2 कहती है कि अस्पताल छोड़ने से पहले स्व-निर्देशित रिहैबिलिटेशन पर सलाह दी जानी चाहिए। सिफारिश 1.10.5 के अनुसार, जिन लोगों को दैनिक गतिविधियों में कठिनाई है, लगातार कार्यात्मक कमी है, या जिनका स्व-निर्देशित रिहैबिलिटेशन उनके लक्ष्य पूरे नहीं कर रहा है, उन्हें पर्यवेक्षित समूह या व्यक्तिगत आउटपेशेंट रिहैबिलिटेशन दिया जाना चाहिए।{1}",
+      "अमेरिकन फिजिकल थेरेपी एसोसिएशन (APTA) के TKA क्लिनिकल प्रैक्टिस दिशानिर्देश (जेटे व सहकर्मी, Physical Therapy, 2020) में मध्यम-शक्ति की सिफारिश है कि फिजियोथेरेपिस्ट को कार्यक्षमता, ताकत और गति सीमा सुधारने के लिए शुरुआती पोस्ट-एक्यूट अवधि (सर्जरी के 7 दिनों के भीतर) में हाई-इंटेंसिटी स्ट्रेंथ ट्रेनिंग और व्यायाम कार्यक्रम डिजाइन, लागू और आगे बढ़ाने चाहिए। इसमें मोटर फंक्शन ट्रेनिंग (संतुलन, चलना, गति समरूपता) के लिए मजबूत सिफारिश और सुरक्षा, कार्यात्मक सहनशीलता व शारीरिक प्रतिक्रिया के आधार पर गतिविधि बढ़ाने का सहमति-वक्तव्य भी है।{2}"
+     ]
+    }
+   ],
+   "safety": [
+    "लिउ व सहकर्मियों के 7 TKA ट्रायल के मेटा-एनालिसिस में प्रोग्रेसिव रेजिस्टेंस एक्सरसाइज से प्रतिकूल घटनाओं का जोखिम नहीं बढ़ा (रिस्क रेशियो 1.19, 95% CI 0.52 से 2.71; P = 0.68)।{3} चेन व सहकर्मियों के 15 अध्ययनों में शुरुआती फास्ट-ट्रैक THA व TKA के बाद प्रतिकूल घटनाओं की दर में कोई अंतर नहीं था (95% CI −0.01 से 0.10)।{4} बेड व सहकर्मियों ने भी हाई-इंटेंसिटी और लो-इंटेंसिटी TKA रिहैबिलिटेशन के बीच प्रतिकूल घटनाओं में कोई सार्थक अंतर नहीं पाया।{5}",
+    "NICE दिशानिर्देश NG157 (सिफारिश 1.11.1) कहता है कि प्राइमरी केयर चिकित्सकों को उन लोगों को ऑर्थोपेडिक सर्जिकल सेवा में रेफर करना चाहिए जिनमें अपने जॉइंट रिप्लेसमेंट से संबंधित नया या बढ़ता दर्द, लंगड़ापन या कार्यक्षमता की हानि विकसित होती है।{1}"
+   ],
+   "faq": [
+    {
+     "q": "क्या नी रिप्लेसमेंट के बाद प्रोग्रेसिव रेजिस्टेंस ट्रेनिंग से ताकत बढ़ती है?",
+     "a": "7 रैंडमाइज्ड ट्रायल के मेटा-एनालिसिस (लिउ 2021) में प्रोग्रेसिव रेजिस्टेंस एक्सरसाइज युक्त फिजियोथेरेपी से नी एक्सटेंशन (SMD 0.72; P < 0.001) और नी फ्लेक्शन (SMD 0.47; P < 0.001) ताकत में सुधार हुआ, जबकि दर्द या स्व-रिपोर्टेड कार्यक्षमता में सार्थक अंतर नहीं था।{3}"
+    },
+    {
+     "q": "क्या नी रिप्लेसमेंट के बाद हाई-इंटेंसिटी रिहैबिलिटेशन लो-इंटेंसिटी से बेहतर था?",
+     "a": "162 वयस्कों (89 महिलाएं, औसत उम्र 63 वर्ष; बेड 2017) के रैंडमाइज्ड ट्रायल में 3 या 12 महीने पर सीढ़ी चढ़ने, चलने, ताकत या प्रतिकूल घटनाओं में दोनों समूहों के बीच कोई सांख्यिकीय अंतर नहीं था; 12 महीने तक दोनों समूह सर्जरी-पूर्व स्तर से ऊपर सुधरे।{5}"
+    },
+    {
+     "q": "हिप रिप्लेसमेंट के बाद स्ट्रेंथ ट्रेनिंग पर अध्ययनों में क्या पाया गया?",
+     "a": "60 THA रोगियों (32 महिलाएं; विंथर 2018) के ट्रायल में मैक्सिमल स्ट्रेंथ ट्रेनिंग से 3 और 6 महीने पर लेग प्रेस और हिप एबडक्शन ताकत अधिक रही (P ≤ 0.002), पर 12 महीने पर अंतर नहीं रहा। 15 अध्ययनों के रिव्यू (कोन्यू 2023) में विभिन्न रिहैबिलिटेशन कार्यक्रमों में कोई स्पष्ट अंतर नहीं मिला (कम स्तर के साक्ष्य)।{7}{8}"
+    },
+    {
+     "q": "क्या हिप या नी रिप्लेसमेंट के बाद प्रोग्रेसिव रेजिस्टेंस ट्रेनिंग से प्रतिकूल घटनाएं बढ़ीं?",
+     "a": "लिउ 2021 (RR 1.19; P = 0.68), चेन 2021, या बेड 2017 में प्रतिकूल घटनाओं में कोई वृद्धि नहीं मिली। NICE NG157 कहता है कि जॉइंट रिप्लेसमेंट से जुड़े नए या बढ़ते दर्द, लंगड़ापन या कार्यक्षमता की हानि पर ऑर्थोपेडिक सर्जिकल सेवा में रेफर किया जाना चाहिए।{1}{3}{4}{5}"
+    }
+   ],
+   "updated": "20 दिसंबर 2026",
+   "credentialsNote": "ASCA Level 1 (स्ट्रेंथ और कंडीशनिंग) और ACE (एनाटॉमी और बायोमैकेनिक्स)। ये कोच के पास मौजूद प्रमाणपत्र हैं; इनमें से कोई भी चिकित्सा या फ़िज़ियोथेरेपी योग्यता नहीं है। इनमें से कोई भी संस्था इस व्यवसाय या इस लेख का समर्थन नहीं करती। इस पृष्ठ पर उद्धृत पत्रिकाएँ, लेखक और संगठन केवल स्रोत के रूप में उद्धृत हैं और OnlineFitnessWorldwide या इस लेख का समर्थन नहीं करते।",
+   "labels": {
+    "home": "होम",
+    "blog": "ब्लॉग",
+    "why": "क्यों",
+    "how": "कैसे",
+    "dose": "डोज़",
+    "sources": "स्रोत",
+    "readIn": "इसे इस भाषा में पढ़ें",
+    "programs": "प्रोग्राम देखें",
+    "whatsapp": "WhatsApp पर पूछें",
+    "whatsappText": "नमस्ते Susmit, मैंने हिप या नी रिप्लेसमेंट के बाद स्ट्रेंथ ट्रेनिंग वाला लेख पढ़ा और परामर्श बुक करना चाहता/चाहती हूँ",
+    "skip": "सामग्री पर जाएँ",
+    "crumb": "हिप या नी रिप्लेसमेंट के बाद स्ट्रेंथ ट्रेनिंग"
+   },
+   "authorLine": "लेखक: सुस्मित जालान, Online Fitness Worldwide में स्ट्रेंथ और कंडीशनिंग कोच।"
+  },
+  "es": {
+   "metaTitle": "Entrenamiento de fuerza tras prótesis de cadera o rodilla",
+   "metaDescription": "Entrenamiento de fuerza tras prótesis de cadera o rodilla: metaanálisis, ensayos en adultos de 60+ años y lo que indican las guías NICE NG157 y APTA 2020.",
+   "h1": "Entrenamiento de fuerza tras prótesis de cadera o rodilla: qué muestran los estudios",
+   "dek": "Entrenamiento de resistencia progresiva y fuerza máxima frente a rehabilitación estándar o de baja intensidad tras artroplastia de rodilla o cadera, y qué indican las guías NICE NG157 y APTA 2020.",
+   "intro": [
+    "Esta página reúne ensayos clínicos aleatorizados, revisiones sistemáticas, metaanálisis y guías clínicas que evaluaron el entrenamiento de resistencia progresiva o de fuerza tras una artroplastia total primaria de rodilla (ATR) o de cadera (ATC).{1}{2}{3}{4}{5}{6}{7}{8}",
+    "Ninguno de los ensayos o revisiones citados incluyó solo mujeres; las cohortes estudiadas fueron adultos mayores de ambos sexos. En los dos ensayos que informaron el reparto por sexo y edad, las mujeres representaron más de la mitad: 89 de 162 adultos (edad media 63 años) en Bade y colaboradores, y 32 de 60 adultos (edades medias 61 y 66 años) en Winther y colaboradores.{5}{7} Los resúmenes de los demás ensayos y revisiones no informan resultados por separado para mujeres. La última sección cita las guías NICE NG157 (2020) y APTA (2020).{1}{2}{3}{4}{6}{8}"
+   ],
+   "sections": [
+    {
+     "heading": "Metaanálisis y revisiones sistemáticas",
+     "paras": [
+      "Liu y colaboradores (Archives of Physical Medicine and Rehabilitation, 2021) agruparon 7 ensayos aleatorizados sobre ejercicio de resistencia progresiva (PRE) de miembros inferiores tras artroplastia total de rodilla. Frente a la rehabilitación sin PRE, la fisioterapia con PRE se asoció a mayor fuerza de extensión de rodilla (diferencia media estandarizada [SMD] 0,72; IC 95% 0,47 a 0,96; P < 0,001) y de flexión de rodilla (SMD 0,47; IC 95% 0,19 a 0,74; P < 0,001). También mostró mejora en la prueba de marcha de 6 minutos (diferencia media ponderada [WMD] 19,22 m; IC 95% 0,48 a 37,95; P = 0,04), aunque al omitir 1 estudio con rehabilitación preoperatoria el resultado dejó de ser estadísticamente significativo (WMD 15,15 m; P = 0,16). No hubo cambios significativos en velocidad máxima de marcha (WMD 0,05 m/s; P = 0,05), función física autoinformada (SMD −0,17; P = 0,10) ni dolor (SMD 0,11; P = 0,40).{3}",
+      "Chen y colaboradores (Asian Journal of Surgery, 2021) analizaron 15 estudios (6 de ATC y 8 de ATR; 1.021 adultos) sobre entrenamiento de resistencia progresiva (PRT) temprano tras cirugía de recuperación rápida frente a rehabilitación estándar. Tras ATR no hubo diferencias estadísticamente significativas en la marcha de 6 minutos al mes (IC 95% −0,41 a 1,53), a los 3 meses (IC 95% −0,27 a 0,76) ni a los 12 meses (IC 95% −0,29 a 0,66), ni en subida de escaleras, potencia de extensión de pierna, prueba Timed Up and Go o sentarse y levantarse en 30 segundos. Tras ATC tampoco se observaron diferencias claras entre ambos grupos en esas pruebas.{4}",
+      "Konnyu y colaboradores (American Journal of Physical Medicine & Rehabilitation, 2023) revisaron 15 estudios de programas de rehabilitación tras ATC unilateral electiva por artrosis primaria. La gran heterogeneidad limitó las conclusiones; la evidencia de los 15 estudios sugirió que distintos programas pueden no diferir en riesgo de daños ni en dolor, fuerza, actividades de la vida diaria o calidad de vida (evidencia de certeza baja).{8}"
+     ]
+    },
+    {
+     "heading": "Ensayos aleatorizados tras prótesis de rodilla o cadera",
+     "paras": [
+      "Bade y colaboradores (Arthritis Care & Research, 2017) asignaron al azar a 162 adultos tras ATR (edad media 63 ± 7 años; 89 mujeres) a rehabilitación progresiva de alta intensidad o de baja intensidad, iniciada 4 días tras la cirugía, 2 a 3 veces por semana durante 11 semanas (26 sesiones). A los 3 meses (criterio principal) y a los 12 meses no hubo diferencias estadísticamente significativas entre grupos en subida de escaleras, Timed Up and Go, marcha de 6 minutos, puntuaciones WOMAC, rango de movimiento de rodilla ni fuerza de cuádriceps o isquiotibiales. A los 12 meses ambos grupos superaron los valores preoperatorios en marcha de 6 minutos, Timed Up and Go, WOMAC, SF-12 y fuerza muscular.{5}",
+      "Jakobsen y colaboradores (Arthritis Care & Research, 2014) asignaron al azar a 82 adultos tras ATR unilateral de recuperación rápida a 7 semanas de rehabilitación supervisada con entrenamiento de fuerza progresiva o sin él. En el resultado principal (cambio en la marcha de 6 minutos desde el inicio hasta las 8 semanas) no hubo diferencia estadísticamente significativa (diferencia media −11,3 m; IC 95% −45,4 a 22,7; P = 0,51). Tampoco hubo diferencias significativas en resultados secundarios (fuerza, potencia, derrame, rango de movimiento, dolor, discapacidad o calidad de vida) a las 4, 8 o 26 semanas, y la fuerza de extensión de rodilla no alcanzó el nivel preoperatorio en ningún grupo.{6}",
+      "Winther y colaboradores (Acta Orthopaedica, 2018) asignaron al azar a 60 pacientes con ATC primaria (32 mujeres y 28 hombres; edad media 61 años en el grupo de fuerza máxima [MST] y 66 años en fisioterapia convencional [CP]; 27 por grupo completaron) a MST o CP hasta 3 meses tras la cirugía. El grupo MST comenzó a una media de 15 días postoperatorios realizando prensa de pierna y abducción de cadera de la pierna operada al 85%–90% de su capacidad máxima (4 × 5 repeticiones), 3 veces por semana; el grupo CP realizó ejercicios con carga baja o sin carga externa. El grupo MST fue más fuerte en prensa de pierna y abducción a los 3 meses (+43 kg y +3 kg) y a los 6 meses (+30 kg y +3 kg; P ≤ 0,002). A los 12 meses no hubo diferencias entre grupos, ni tampoco en dolor, marcha de 6 minutos, Harris Hip Score o HOOS-PS.{7}"
+     ]
+    }
+   ],
+   "listHeading": "Comparaciones y resultados de las fuentes citadas",
+   "items": [
+    {
+     "name": "Resistencia progresiva de miembros inferiores tras ATR, 7 ensayos",
+     "why": "Mejoró la fuerza de extensión (SMD 0,72) y flexión de rodilla (SMD 0,47); sin diferencia significativa en dolor, función autoinformada o eventos adversos (RR 1,19).{3}"
+    },
+    {
+     "name": "Resistencia progresiva temprana tras ATC o ATR, 15 estudios (1.021 adultos)",
+     "why": "Sin diferencia significativa frente a rehabilitación estándar en marcha, escaleras, sentarse y levantarse, potencia de pierna o eventos adversos.{4}"
+    },
+    {
+     "name": "Rehabilitación de alta vs baja intensidad tras ATR, 162 adultos (89 mujeres)",
+     "why": "Sin diferencia significativa a los 3 o 12 meses en escaleras, marcha, fuerza o eventos adversos; ambos grupos superaron el nivel basal a los 12 meses.{5}"
+    },
+    {
+     "name": "Rehabilitación supervisada con vs sin fuerza progresiva tras ATR, 82 adultos",
+     "why": "Sin diferencia significativa en marcha de 6 minutos a las 8 semanas (−11,3 m; P = 0,51) ni en fuerza o dolor hasta las 26 semanas.{6}"
+    },
+    {
+     "name": "Fuerza máxima vs fisioterapia convencional tras ATC, 60 adultos (32 mujeres)",
+     "why": "Mayor fuerza en prensa de pierna y abducción a los 3 meses (+43 kg, +3 kg) y 6 meses (+30 kg, +3 kg; P ≤ 0,002); sin diferencia a los 12 meses.{7}"
+    },
+    {
+     "name": "Programas de rehabilitación tras ATC unilateral electiva, 15 estudios",
+     "why": "Sin diferencias claras entre programas en dolor, fuerza, actividades diarias, calidad de vida o riesgo de daños (certeza baja).{8}"
+    }
+   ],
+   "enoughHeading": "Quién participó y límites de la evidencia",
+   "enough": [
+    "Todos los ensayos y revisiones citados estudiaron cohortes mixtas de adultos y no solo mujeres. En los dos ensayos que detallaron el sexo, las mujeres fueron mayoría: 89 de 162 participantes (55%, edad media 63 ± 7 años) en Bade y colaboradores, y 32 de 60 (53%, edades medias 61 y 66 años) en Winther y colaboradores.{5}{7} Los resúmenes de Liu 2021, Chen 2021, Jakobsen 2014 y Konnyu 2023 no desglosan los resultados por mujeres.{3}{4}{6}{8}",
+    "Los resultados variaron según la medida y el seguimiento: Liu y colaboradores hallaron mayor fuerza de extensión y flexión de rodilla tras ATR con resistencia progresiva, mientras que Chen, Bade y Jakobsen no hallaron ventaja significativa sobre la rehabilitación estándar o de baja intensidad en pruebas de marcha o función.{3}{4}{5}{6} Tras ATC, Winther observó mejoras de fuerza a 3 y 6 meses que desaparecieron a los 12 meses, y Konnyu señaló gran heterogeneidad y baja certeza de la evidencia.{7}{8}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "Qué indican las guías NICE NG157 y APTA 2020",
+     "paras": [
+      "La guía NICE NG157 (Joint replacement (primary): hip, knee and shoulder, 2020) indica en la recomendación 1.10.1 que un fisioterapeuta o terapeuta ocupacional debe ofrecer rehabilitación el mismo día de la cirugía si es posible y en no más de 24 horas tras una prótesis primaria electiva de cadera, rodilla o hombro. La recomendación 1.10.2 establece ofrecer orientación sobre rehabilitación autodirigida antes del alta hospitalaria, y la 1.10.5 ofrecer rehabilitación ambulatoria supervisada (en grupo o individual) a quienes tengan dificultades en actividades diarias, limitación funcional persistente o no alcancen sus objetivos con rehabilitación autodirigida.{1}",
+      "La guía de práctica clínica de la Asociación Estadounidense de Fisioterapia (APTA; Jette y colaboradores, Physical Therapy, 2020) sobre manejo fisioterapéutico tras ATR incluye una recomendación moderada indicando que los fisioterapeutas deben diseñar, implementar, enseñar y progresar programas de entrenamiento de fuerza de alta intensidad durante el periodo postagudo temprano (dentro de los 7 días tras la cirugía) para mejorar función, fuerza y rango de movimiento, además de una recomendación fuerte de incluir entrenamiento de función motora (equilibrio, marcha y simetría) y un consenso de basar la progresión en seguridad, tolerancia funcional y respuesta fisiológica.{2}"
+     ]
+    }
+   ],
+   "safety": [
+    "En el metaanálisis de 7 ensayos tras ATR de Liu y colaboradores, el ejercicio de resistencia progresiva no aumentó el riesgo de eventos adversos (razón de riesgo 1,19; IC 95% 0,52 a 2,71; P = 0,68).{3} En el metaanálisis de 15 estudios de Chen y colaboradores tampoco hubo diferencia en la incidencia de eventos adversos (IC 95% −0,01 a 0,10).{4} Bade y colaboradores tampoco hallaron diferencias significativas en eventos adversos entre alta y baja intensidad.{5}",
+    "La guía NICE NG157 (recomendación 1.11.1) señala que los profesionales de atención primaria deben derivar a un servicio de cirugía ortopédica a las personas que desarrollen dolor nuevo o creciente, cojera o pérdida de función relacionada con su prótesis articular.{1}"
+   ],
+   "faq": [
+    {
+     "q": "¿El entrenamiento de resistencia progresiva mejora la fuerza tras una prótesis de rodilla?",
+     "a": "En un metaanálisis de 7 ensayos aleatorizados (Liu 2021), la fisioterapia con resistencia progresiva mejoró la fuerza de extensión (SMD 0,72; P < 0,001) y flexión de rodilla (SMD 0,47; P < 0,001), sin diferencias significativas en dolor ni función autoinformada.{3}"
+    },
+    {
+     "q": "¿Fue mejor la rehabilitación de alta intensidad que la de baja intensidad tras prótesis de rodilla?",
+     "a": "En un ensayo con 162 adultos (89 mujeres, edad media 63 años; Bade 2017) no hubo diferencias significativas a los 3 ni a los 12 meses en escaleras, marcha, fuerza o eventos adversos; ambos grupos superaron el nivel preoperatorio a los 12 meses.{5}"
+    },
+    {
+     "q": "¿Qué hallaron los estudios sobre entrenamiento de fuerza tras prótesis de cadera?",
+     "a": "En un ensayo de 60 pacientes con ATC (32 mujeres; Winther 2018), el entrenamiento de fuerza máxima logró mayor fuerza en prensa de pierna y abducción a los 3 y 6 meses (P ≤ 0,002), sin diferencia a los 12 meses. Una revisión de 15 estudios (Konnyu 2023) no halló diferencias claras entre programas (evidencia baja).{7}{8}"
+    },
+    {
+     "q": "¿Aumentó el entrenamiento de resistencia progresiva los eventos adversos?",
+     "a": "No se observó aumento de eventos adversos en Liu 2021 (RR 1,19; P = 0,68), Chen 2021 ni Bade 2017. NICE NG157 indica derivar a cirugía ortopédica ante dolor nuevo o creciente, cojera o pérdida de función ligada a la prótesis.{1}{3}{4}{5}"
+    }
+   ],
+   "updated": "20 de diciembre de 2026",
+   "credentialsNote": "ASCA Level 1 (fuerza y acondicionamiento) y ACE (anatomía y biomecánica). Son credenciales del entrenador; ninguna es una titulación médica ni de fisioterapia. Ninguno de los dos organismos respalda este negocio ni este artículo. Las revistas, los autores y las organizaciones citados en esta página se citan solo como fuentes y no respaldan a OnlineFitnessWorldwide ni este artículo.",
+   "labels": {
+    "home": "Inicio",
+    "blog": "Blog",
+    "why": "Por qué",
+    "how": "Cómo",
+    "dose": "Dosis",
+    "sources": "Fuentes",
+    "readIn": "Leer en",
+    "programs": "Ver los programas",
+    "whatsapp": "Pregunta por WhatsApp",
+    "whatsappText": "Hola Susmit, leí el artículo sobre entrenamiento de fuerza tras prótesis de cadera o rodilla y me gustaría reservar una consulta",
+    "skip": "Saltar al contenido",
+    "crumb": "Fuerza tras prótesis de cadera o rodilla"
+   },
+   "authorLine": "Por Susmit Jalan, entrenador de fuerza y acondicionamiento en Online Fitness Worldwide."
+  },
+  "zh": {
+   "metaTitle": "髋关节或膝关节置换术后的力量训练：研究证据",
+   "metaDescription": "髋关节或膝关节置换术后力量训练：荟萃分析、60岁以上成人的随机对照试验，以及NICE NG157与APTA 2020指南的表述。",
+   "h1": "髋关节或膝关节置换术后的力量训练：研究报告了什么",
+   "dek": "全膝或全髋关节置换术后渐进抗阻与最大力量训练对比常规或低强度康复的研究结果，以及NICE NG157与APTA 2020指南的表述。",
+   "intro": [
+    "本页汇集了评估初次全膝关节置换术（TKA）或全髋关节置换术（THA）后渐进抗阻或力量训练的随机对照试验、系统综述、荟萃分析及临床指南。{1}{2}{3}{4}{5}{6}{7}{8}",
+    "所引用的试验和综述均未仅纳入女性，研究对象均为混合性别的中老年人群。在报告了性别和年龄构成的两项试验中，女性均占半数以上：Bade等人的研究为162名成人中的89名女性（平均年龄63岁），Winther等人的研究为60名成人中的32名女性（平均年龄61岁和66岁）。{5}{7}其余试验和综述的摘要未单独报告女性结果。最后一节摘录了NICE NG157（2020）和APTA（2020）指南。{1}{2}{3}{4}{6}{8}"
+   ],
+   "sections": [
+    {
+     "heading": "荟萃分析与系统综述",
+     "paras": [
+      "Liu等人（Archives of Physical Medicine and Rehabilitation，2021）汇总了7项TKA术后下肢渐进抗阻运动（PRE）的随机对照试验。与不含PRE的康复相比，包含PRE的物理治疗与更高的伸膝肌力（标准化均数差SMD 0.72，95% CI 0.47至0.96；P < 0.001）和屈膝肌力（SMD 0.47，95% CI 0.19至0.74；P < 0.001）相关。6分钟步行试验有所改善（加权均数差WMD 19.22米，95% CI 0.48至37.95；P = 0.04），但剔除1项含术前康复的研究后敏感性分析无统计学意义（WMD 15.15米；P = 0.16）。最大步行速度（WMD 0.05米/秒；P = 0.05）、自评身体功能（SMD −0.17；P = 0.10）和疼痛评分（SMD 0.11；P = 0.40）均无显著差异。{3}",
+      "Chen等人（Asian Journal of Surgery，2021）汇总了15项研究（6项THA、8项TKA，共1,021名成人），比较快速康复关节置换术后早期渐进抗阻训练（PRT）与常规康复。TKA术后1个月内（95% CI −0.41至1.53）、3个月内（−0.27至0.76）和12个月内（−0.29至0.66）的6分钟步行试验均无统计学差异，爬楼梯表现、伸腿爆发力、起立行走计时测试和30秒坐站测试亦无显著差异。THA术后在6分钟步行、爬楼梯、伸腿爆发力和30秒坐站测试中同样未见明显组间差异。{4}",
+      "Konnyu等人（American Journal of Physical Medicine & Rehabilitation，2023）系统综述了15项因原发性骨关节炎行单侧择期THA后的康复研究。各康复方案异质性较大，15项研究的证据提示不同康复方案在不良风险、疼痛、肌力、日常活动或生活质量方面可能无差异（均为低质量证据）。{8}"
+     ]
+    },
+    {
+     "heading": "膝或髋关节置换术后的随机对照试验",
+     "paras": [
+      "Bade等人（Arthritis Care & Research，2017）将162名TKA术后成人（平均年龄63 ± 7岁；89名女性）随机分为高强度渐进抗阻康复组或低强度康复组，术后第4天开始，每周2至3次，持续11周（共26次门诊治疗）。在3个月（主要终点）和12个月时，两组在爬楼梯测试（主要结局）、起立行走计时、6分钟步行、WOMAC评分、膝关节活动度以及股四头肌与腘绳肌肌力方面均无统计学差异。到12个月时，两组在6分钟步行、起立行走计时、WOMAC、SF-12及肌力方面均优于术前基线。{5}",
+      "Jakobsen等人（Arthritis Care & Research，2014）将82名快速康复单侧初次TKA成人随机分为7周监督康复加渐进力量训练组或不加渐进力量训练组。主要结局（基线至术后8周的6分钟步行距离变化）组间无统计学差异（均数差−11.3米，95% CI −45.4至22.7；P = 0.51）。在4、8和26周时，次要结局（下肢肌力与爆发力、积液、活动度、疼痛、残障或生活质量）均无显著差异，两组伸膝肌力均未恢复至术前水平。{6}",
+      "Winther等人（Acta Orthopaedica，2018）将60名初次THA患者（32名女性、28名男性；最大力量训练[MST]组平均年龄61岁，常规物理治疗[CP]组66岁；每组27人完成）随机分为MST组或CP组，持续至术后3个月。MST组平均于术后15天开始，每周3次对手术侧下肢进行85%至90%最大能力的腿举和髋外展（4 × 5次）；CP组进行低负荷或无外加负荷练习。术后3个月（分别高出43公斤和3公斤）和6个月（分别高出30公斤和3公斤；P ≤ 0.002）时，MST组手术侧腿举和髋外展肌力显著高于CP组；12个月时组间无差异。疼痛、6分钟步行、Harris髋关节评分及HOOS-PS在各时间点均无统计学差异。{7}"
+     ]
+    }
+   ],
+   "listHeading": "对比与所引用来源的发现",
+   "items": [
+    {
+     "name": "TKA术后下肢渐进抗阻运动，7项试验",
+     "why": "伸膝（SMD 0.72）与屈膝（SMD 0.47）肌力提高；疼痛、自评功能及不良事件（RR 1.19）无显著差异。{3}"
+    },
+    {
+     "name": "快速康复THA或TKA术后早期渐进抗阻训练，15项研究（1,021名成人）",
+     "why": "与常规康复相比，步行、爬楼梯、坐站、伸腿爆发力及不良事件均无显著差异。{4}"
+    },
+    {
+     "name": "TKA高强度与低强度康复对比，162名成人（89名女性）",
+     "why": "3个月和12个月时爬楼梯、步行、肌力及不良事件无显著差异；12个月时两组均优于术前基线。{5}"
+    },
+    {
+     "name": "TKA监督康复加与不加渐进力量训练，82名成人",
+     "why": "8周时6分钟步行距离无显著差异（−11.3米；P = 0.51），26周内肌力和疼痛亦无显著差异。{6}"
+    },
+    {
+     "name": "THA术后最大力量训练与常规物理治疗，60名成人（32名女性）",
+     "why": "3个月（+43公斤、+3公斤）和6个月（+30公斤、+3公斤；P ≤ 0.002）肌力更高；12个月时无差异。{7}"
+    },
+    {
+     "name": "单侧择期THA术后康复方案，15项研究",
+     "why": "不同康复方案在疼痛、肌力、日常活动、生活质量或风险方面无明显差异（低质量证据）。{8}"
+    }
+   ],
+   "enoughHeading": "研究对象与局限性",
+   "enough": [
+    "所有引用的试验和综述均纳入男女混合的成人队列，而非仅女性。在报告性别的两项试验中，女性占多数：Bade等人为162人中的89人（55%，平均63 ± 7岁），Winther等人为60人中的32人（53%，平均61岁和66岁）。{5}{7}Liu 2021、Chen 2021、Jakobsen 2014和Konnyu 2023的摘要未单独报告女性结局。{3}{4}{6}{8}",
+    "结果因指标和随访时间而异：Liu等人发现TKA术后渐进抗阻运动提高了伸膝和屈膝肌力，但Chen、Bade和Jakobsen均未在步行或功能测试中发现其显著优于常规或低强度康复。{3}{4}{5}{6}THA术后Winther在3和6个月观察到的肌力优势在12个月时不再存在，Konnyu则指出各方案异质性大且所有结果证据等级较低。{7}{8}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "NICE NG157与APTA 2020指南的表述",
+     "paras": [
+      "英国NICE指南NG157（初次髋、膝、肩关节置换，2020）第1.10.1条指出，物理治疗师或作业治疗师应在手术当天（如可能）且不超过术后24小时，为初次择期髋、膝或肩关节置换患者提供康复。第1.10.2条指出，出院前应提供自我导向康复指导；第1.10.5条指出，对日常生活困难、持续功能受限或自我导向康复未达目标者，应提供有监督的团体或个体门诊康复。{1}",
+      "美国物理治疗协会（APTA）TKA临床实践指南（Jette等人，Physical Therapy，2020）提出中等强度推荐：物理治疗师应在急性后期早期（术后7天内）设计、实施、教授并推进高强度力量训练和运动方案，以改善功能、肌力和活动度；同时强烈推荐纳入运动功能训练（平衡、步行与动作对称性），并达成共识认为活动推进应基于安全性、功能耐受度与生理反应。{2}"
+     ]
+    }
+   ],
+   "safety": [
+    "在Liu等人的7项TKA试验荟萃分析中，渐进抗阻运动未增加不良事件风险（风险比1.19，95% CI 0.52至2.71；P = 0.68）。{3}Chen等人的15项研究荟萃分析同样未见不良事件发生率差异（95% CI −0.01至0.10）。{4}Bade等人也报告高强度与低强度TKA康复的不良事件率无统计学差异。{5}",
+    "NICE指南NG157（第1.11.1条）指出，初级保健医生应将出现与人工关节相关的新发或加重疼痛、跛行或功能丧失的患者转诊至骨科手术服务机构。{1}"
+   ],
+   "faq": [
+    {
+     "q": "膝关节置换术后渐进抗阻训练能提高肌力吗？",
+     "a": "在7项随机试验的荟萃分析（Liu 2021）中，包含渐进抗阻运动的物理治疗提高了伸膝肌力（SMD 0.72；P < 0.001）和屈膝肌力（SMD 0.47；P < 0.001），疼痛与自评功能无显著差异。{3}"
+    },
+    {
+     "q": "膝关节置换术后高强度康复优于低强度康复吗？",
+     "a": "在162名成人（89名女性，平均63岁；Bade 2017）的随机试验中，3个月和12个月时爬楼梯、步行、肌力和不良事件均无统计学差异，12个月时两组均优于术前基线。{5}"
+    },
+    {
+     "q": "关于髋关节置换术后力量训练，研究发现了什么？",
+     "a": "在60名THA患者（32名女性；Winther 2018）的试验中，最大力量训练在3和6个月时腿举与髋外展肌力更高（P ≤ 0.002），12个月时无差异。15项研究综述（Konnyu 2023）未发现不同康复方案间存在明确差异（低质量证据）。{7}{8}"
+    },
+    {
+     "q": "髋或膝关节置换术后渐进抗阻训练会增加不良事件吗？",
+     "a": "Liu 2021（RR 1.19；P = 0.68）、Chen 2021和Bade 2017均未发现不良事件增加。NICE NG157指出，如出现与置换关节相关的新发或加重疼痛、跛行或功能丧失，应转诊骨科手术服务。{1}{3}{4}{5}"
+    }
+   ],
+   "updated": "2026年12月20日",
+   "credentialsNote": "ASCA Level 1（力量与体能）和 ACE（解剖学与生物力学）。这些是教练持有的资格证书，均不是医学或物理治疗资质。两家机构均不为本业务或本文背书。本页引用的期刊、作者和机构仅作为来源引用，不为 OnlineFitnessWorldwide 或本文背书。",
+   "labels": {
+    "home": "首页",
+    "blog": "博客",
+    "why": "为什么",
+    "how": "怎么做",
+    "dose": "训练量",
+    "sources": "参考来源",
+    "readIn": "其他语言版本",
+    "programs": "查看课程",
+    "whatsapp": "通过WhatsApp咨询",
+    "whatsappText": "你好 Susmit，我阅读了关于髋关节或膝关节置换术后力量训练的文章，想预约一次咨询",
+    "skip": "跳到正文",
+    "crumb": "髋或膝关节置换术后力量训练"
+   },
+   "authorLine": "作者：Susmit Jalan，Online Fitness Worldwide 力量与体能教练。"
+  },
+  "ja": {
+   "metaTitle": "人工股関節・膝関節置換術後の筋力トレーニング：研究エビデンス",
+   "metaDescription": "人工股関節・膝関節置換術後の筋力トレーニング：メタ解析、60歳以上の成人を対象とした無作為化試験、NICE NG157とAPTA 2020ガイドラインの記述。",
+   "h1": "人工股関節・膝関節置換術後の筋力トレーニング：研究報告の内容",
+   "dek": "人工膝関節・股関節全置換術後における漸進的レジスタンス・最大筋力トレーニングと通常または低強度リハビリの比較、およびNICE NG157・APTA 2020ガイドラインの記述。",
+   "intro": [
+    "本ページでは、初回人工膝関節全置換術（TKA）または人工股関節全置換術（THA）後の漸進的レジスタンスまたは筋力トレーニングを検証した無作為化比較試験、系統的レビュー、メタ解析、診療ガイドラインをまとめています。{1}{2}{3}{4}{5}{6}{7}{8}",
+    "引用した試験・レビューはいずれも女性のみを対象としたものではなく、男女混合の中高齢成人が対象でした。性別と年齢が報告された2試験では女性が過半数を占め、Badeらの試験では162名中89名（平均63歳）、Wintherらの試験では60名中32名（平均61歳および66歳）でした。{5}{7}その他の試験・レビューの抄録では女性別の結果は報告されていません。最後の節にNICE NG157（2020）およびAPTA（2020）ガイドラインの記述を引用しています。{1}{2}{3}{4}{6}{8}"
+   ],
+   "sections": [
+    {
+     "heading": "メタ解析と系統的レビュー",
+     "paras": [
+      "Liuら（Archives of Physical Medicine and Rehabilitation、2021）は、TKA後の下肢漸進的レジスタンス運動（PRE）に関する7件の無作為化試験を統合しました。PREを含まないリハビリと比較して、PREを含む理学療法は膝伸展筋力（SMD 0.72、95% CI 0.47〜0.96；P < 0.001）と膝屈曲筋力（SMD 0.47、95% CI 0.19〜0.74；P < 0.001）の有意な向上と関連しました。6分間歩行試験でも改善がみられましたが（WMD 19.22 m、95% CI 0.48〜37.95；P = 0.04）、術前リハビリを含む1試験を除外した感度分析では有意差がなくなりました（WMD 15.15 m；P = 0.16）。最大歩行速度（WMD 0.05 m/s；P = 0.05）、自己報告身体機能（SMD −0.17；P = 0.10）、疼痛スコア（SMD 0.11；P = 0.40）には有意差がありませんでした。{3}",
+      "Chenら（Asian Journal of Surgery、2021）は、ファストトラックTHAまたはTKA後の早期漸進的レジスタンストレーニング（PRT）と標準リハビリを比較した15研究（THA 6件、TKA 8件、成人1,021名）を解析しました。TKA後では1か月以内（95% CI −0.41〜1.53）、3か月以内（−0.27〜0.76）、12か月以内（−0.29〜0.66）の6分間歩行試験に有意差はなく、階段昇降、下肢伸展パワー、Timed Up and Go、30秒立ち上がりテストでも有意差はありませんでした。THA後でも同様にこれらの項目で明確な群間差は認められませんでした。{4}",
+      "Konnyuら（American Journal of Physical Medicine & Rehabilitation、2023）は、一次性変形性股関節症に対する片側待機的THA後のリハビリプログラム15研究を系統的にレビューしました。プログラム間の大きな異質性により結論は限定的であり、多様なリハビリ間で有害事象リスク、疼痛、筋力、日常生活動作、生活の質に差がない可能性が示されました（いずれもエビデンスの強さは低）。{8}"
+     ]
+    },
+    {
+     "heading": "人工膝関節・股関節置換術後の無作為化試験",
+     "paras": [
+      "Badeら（Arthritis Care & Research、2017）は、TKA後の成人162名（平均63 ± 7歳、女性89名）を、術後4日目から開始し11週間（週2〜3回、計26回）行う高強度漸進的レジスタンスリハビリ群と低強度リハビリ群に無作為割り付けしました。3か月（主要評価時点）および12か月時点で、階段昇降テスト（主要評価項目）、Timed Up and Go、6分間歩行、WOMACスコア、膝可動域、大腿四頭筋・ハムストリングス筋力に有意差はありませんでした。12か月時点では両群とも6分間歩行、Timed Up and Go、WOMAC、SF-12、筋力で術前ベースラインを上回りました。{5}",
+      "Jakobsenら（Arthritis Care & Research、2014）は、ファストトラック初回片側TKA後の成人82名を、漸進的筋力トレーニングを併用する7週間の監視下リハビリ群と併用しない群に無作為割り付けしました。主要評価項目である術前から8週後の6分間歩行距離の変化に有意差はありませんでした（平均差 −11.3 m、95% CI −45.4〜22.7；P = 0.51）。4・8・26週時点の副次評価項目（下肢筋力・パワー、関節水腫、可動域、疼痛、障害度、生活の質）にも有意差はなく、いずれの群でも膝伸展筋力は術前水準に達しませんでした。{6}",
+      "Wintherら（Acta Orthopaedica、2018）は、初回THA患者60名（女性32名、男性28名；最大筋力トレーニング[MST]群平均61歳、従来理学療法[CP]群66歳；各群27名完遂）を術後3か月までMST群またはCP群に割り付けました。MST群は術後平均15日から週3回、術側下肢のレッグプレスと股関節外転を最大能力の85〜90%で実施（4×5回）し、CP群は低負荷または無負荷の運動を行いました。MST群は3か月（+43 kg、+3 kg）および6か月（+30 kg、+3 kg；P ≤ 0.002）で術側のレッグプレスおよび股関節外転筋力が有意に高く、12か月時点では群間差がありませんでした。疼痛、6分間歩行、Harris Hip Score、HOOS-PSには有意差がありませんでした。{7}"
+     ]
+    }
+   ],
+   "listHeading": "比較と引用文献の主な結果",
+   "items": [
+    {
+     "name": "TKA後の下肢漸進的レジスタンス運動（7試験）",
+     "why": "膝伸展（SMD 0.72）・屈曲（SMD 0.47）筋力が向上；疼痛、自己報告機能、有害事象（RR 1.19）に有意差なし。{3}"
+    },
+    {
+     "name": "ファストトラックTHA・TKA後の早期漸進的レジスタンス訓練（15研究、1,021名）",
+     "why": "標準リハビリと比較し、歩行、階段昇降、立ち上がり、下肢伸展パワー、有害事象に有意差なし。{4}"
+    },
+    {
+     "name": "TKA後の高強度 vs 低強度リハビリ（162名、うち女性89名）",
+     "why": "3・12か月時点で階段昇降、歩行、筋力、有害事象に有意差なし；12か月で両群とも術前水準を上回る。{5}"
+    },
+    {
+     "name": "TKA後の監視下リハビリ：漸進的筋力訓練あり vs なし（82名）",
+     "why": "8週時点の6分間歩行距離（−11.3 m；P = 0.51）および26週までの筋力・疼痛に有意差なし。{6}"
+    },
+    {
+     "name": "THA後の最大筋力トレーニング vs 従来理学療法（60名、うち女性32名）",
+     "why": "3か月（+43 kg、+3 kg）および6か月（+30 kg、+3 kg；P ≤ 0.002）で筋力高値；12か月で群間差なし。{7}"
+    },
+    {
+     "name": "片側待機的THA後のリハビリプログラム（15研究）",
+     "why": "多様なプログラム間で疼痛、筋力、日常動作、生活の質、有害リスクに明確な差なし（低エビデンス）。{8}"
+    }
+   ],
+   "enoughHeading": "対象者と研究の限界",
+   "enough": [
+    "引用した全試験・レビューは女性のみではなく男女混合の成人を対象としています。性別内訳を報告した2試験では女性が過半数でした（Badeら：162名中89名［55%、平均63 ± 7歳］、Wintherら：60名中32名［53%、平均61歳・66歳］）。{5}{7}Liu 2021、Chen 2021、Jakobsen 2014、Konnyu 2023の抄録では女性別の結果は示されていません。{3}{4}{6}{8}",
+    "結果は評価項目や追跡期間で異なりました。LiuらはTKA後の漸進的レジスタンス運動による膝筋力向上を報告した一方、Chen、Bade、Jakobsenは歩行や機能テストで標準または低強度リハビリに対する有意な優位性を認めませんでした。{3}{4}{5}{6}THA後ではWintherの3・6か月時点の筋力差が12か月で消失し、Konnyuはプログラムの異質性と低いエビデンス強度を指摘しています。{7}{8}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "NICE NG157およびAPTA 2020ガイドラインの記述",
+     "paras": [
+      "英国NICEガイドラインNG157（初回股関節・膝関節・肩関節置換術、2020）の推奨1.10.1は、理学療法士または作業療法士が初回待機的置換術を受けた患者に対し、可能なら手術当日、遅くとも術後24時間以内にリハビリを提供すべきと述べています。推奨1.10.2は退院前に自己主導リハビリの助言を行うこと、推奨1.10.5は日常生活動作の困難、持続的な機能障害、または自己主導リハビリで目標を達成できない場合に監視下の集団または個別外来リハビリを提供することを述べています。{1}",
+      "米国理学療法士協会（APTA）のTKA診療ガイドライン（Jetteら、Physical Therapy、2020）は、中等度の推奨として、機能・筋力・可動域の改善のため急性期後早期（術後7日以内）に高強度筋力トレーニングと運動プログラムを設計・実施・指導・漸増することを掲げています。また運動機能訓練（バランス、歩行、動作の対称性）を強く推奨し、身体活動の漸増は安全性・機能的耐性・生理学的反応に基づくという合意声明を示しています。{2}"
+     ]
+    }
+   ],
+   "safety": [
+    "LiuらによるTKA 7試験のメタ解析では、漸進的レジスタンス運動は有害事象リスクを増加させませんでした（リスク比1.19、95% CI 0.52〜2.71；P = 0.68）。{3}Chenらの15研究メタ解析でも有害事象発生率に差はなく（95% CI −0.01〜0.10）、Badeらも高強度と低強度の間で有害事象率に有意差を認めませんでした。{4}{5}",
+    "NICEガイドラインNG157（推奨1.11.1）は、人工関節に関連する新規または悪化する疼痛、跛行、機能低下が生じた場合、プライマリケア医は整形外科手術部門へ紹介すべきと述べています。{1}"
+   ],
+   "faq": [
+    {
+     "q": "人工膝関節置換術後の漸進的レジスタンストレーニングで筋力は向上しますか？",
+     "a": "7件の無作為化試験のメタ解析（Liu 2021）では、漸進的レジスタンス運動を含む理学療法により膝伸展筋力（SMD 0.72；P < 0.001）と膝屈曲筋力（SMD 0.47；P < 0.001）が向上し、疼痛や自己報告機能に有意差はありませんでした。{3}"
+    },
+    {
+     "q": "人工膝関節置換術後は高強度リハビリが低強度より優れていましたか？",
+     "a": "162名（女性89名、平均63歳；Bade 2017）の無作為化試験では、3・12か月時点の階段昇降、歩行、筋力、有害事象に有意差はなく、12か月時点で両群とも術前ベースラインを上回りました。{5}"
+    },
+    {
+     "q": "人工股関節置換術後の筋力トレーニングについて研究は何を報告していますか？",
+     "a": "THA患者60名（女性32名；Winther 2018）の試験では、最大筋力トレーニングが3・6か月時点でレッグプレスと股関節外転筋力を有意に高めましたが（P ≤ 0.002）、12か月では差がありませんでした。15研究のレビュー（Konnyu 2023）では多様なプログラム間に明確な差はありませんでした（低エビデンス）。{7}{8}"
+    },
+    {
+     "q": "漸進的レジスタンストレーニングは有害事象を増やしましたか？",
+     "a": "Liu 2021（RR 1.19；P = 0.68）、Chen 2021、Bade 2017のいずれでも有害事象の増加は認められませんでした。NICE NG157は人工関節に関連する新規・悪化痛、跛行、機能低下時の整形外科紹介を規定しています。{1}{3}{4}{5}"
+    }
+   ],
+   "updated": "2026年12月20日",
+   "credentialsNote": "ASCA Level 1（ストレングス＆コンディショニング）と ACE（解剖学とバイオメカニクス）。これらはコーチが保有する資格であり、いずれも医療資格や理学療法の資格ではありません。いずれの団体もこの事業やこの記事を推奨していません。このページで引用している学術誌、著者、団体は情報源として引用しているだけであり、OnlineFitnessWorldwide やこの記事を推奨するものではありません。",
+   "labels": {
+    "home": "ホーム",
+    "blog": "ブログ",
+    "why": "なぜ",
+    "how": "やり方",
+    "dose": "回数・量",
+    "sources": "出典",
+    "readIn": "他の言語で読む",
+    "programs": "プログラムを見る",
+    "whatsapp": "WhatsAppで質問する",
+    "whatsappText": "こんにちは Susmit さん、人工股関節・膝関節置換術後の筋力トレーニングの記事を読みました。相談を予約したいです",
+    "skip": "本文へスキップ",
+    "crumb": "人工股関節・膝関節置換術後の筋トレ"
+   },
+   "authorLine": "執筆：Susmit Jalan、Online Fitness Worldwide のストレングス＆コンディショニングコーチ。"
+  },
+  "gu": {
+   "metaTitle": "હિપ કે ની રિપ્લેસમેન્ટ પછી સ્ટ્રેન્થ ટ્રેનિંગ: સંશોધન પુરાવા",
+   "metaDescription": "હિપ કે ની રિપ્લેસમેન્ટ પછી સ્ટ્રેન્થ ટ્રેનિંગ: મેટા-એનાલિસિસ, 60+ પુખ્તોમાં રેન્ડમાઇઝ્ડ ટ્રાયલ્સ અને NICE NG157 તથા APTA 2020 માર્ગદર્શિકા.",
+   "h1": "હિપ કે ની રિપ્લેસમેન્ટ પછી સ્ટ્રેન્થ ટ્રેનિંગ: અભ્યાસો શું દર્શાવે છે",
+   "dek": "ટોટલ ની કે હિપ આર્થ્રોપ્લાસ્ટી પછી પ્રોગ્રેસિવ રેઝિસ્ટન્સ અને મેક્સિમલ સ્ટ્રેન્થ ટ્રેનિંગની સામાન્ય કે ઓછી-તીવ્રતાના રિહેબિલિટેશન સાથે તુલના અને NICE NG157 તથા APTA 2020 માર્ગદર્શિકા.",
+   "intro": [
+    "આ પાનું પ્રાઇમરી ટોટલ ની આર્થ્રોપ્લાસ્ટી (TKA) અથવા ટોટલ હિપ આર્થ્રોપ્લાસ્ટી (THA) પછી પ્રોગ્રેસિવ રેઝિસ્ટન્સ અથવા સ્ટ્રેન્થ ટ્રેનિંગનો અભ્યાસ કરનારા રેન્ડમાઇઝ્ડ કંટ્રોલ્ડ ટ્રાયલ્સ, સિસ્ટમેટિક રિવ્યુ, મેટા-એનાલિસિસ અને ક્લિનિકલ માર્ગદર્શિકાઓ રજૂ કરે છે.{1}{2}{3}{4}{5}{6}{7}{8}",
+    "ટાંકેલા કોઈપણ ટ્રાયલ કે રિવ્યુમાં માત્ર મહિલાઓને સામેલ કરવામાં આવી ન હતી; આ અભ્યાસોમાં મિશ્ર લિંગના મોટી ઉંમરના પુખ્તો હતા. લિંગ અને ઉંમરની વિગત આપનારા બે ટ્રાયલમાં અડધાથી વધુ સહભાગી મહિલાઓ હતી: બેડ અને સાથીદારોના અભ્યાસમાં 162 પુખ્તોમાંથી 89 મહિલાઓ (સરેરાશ ઉંમર 63 વર્ષ), અને વિન્થર અને સાથીદારોમાં 60 પુખ્તોમાંથી 32 મહિલાઓ (સરેરાશ ઉંમર 61 અને 66 વર્ષ).{5}{7} અન્ય અભ્યાસોના સારાંશમાં મહિલાઓના પરિણામો અલગથી અપાયા નથી. અંતિમ વિભાગમાં NICE NG157 (2020) અને APTA (2020) માર્ગદર્શિકાના નિવેદનો ટાંકેલા છે.{1}{2}{3}{4}{6}{8}"
+   ],
+   "sections": [
+    {
+     "heading": "મેટા-એનાલિસિસ અને સિસ્ટમેટિક રિવ્યુ",
+     "paras": [
+      "લિઉ અને સાથીદારોએ (Archives of Physical Medicine and Rehabilitation, 2021) TKA પછી લોઅર-લિમ્બ પ્રોગ્રેસિવ રેઝિસ્ટન્સ એક્સરસાઇઝ (PRE) ના 7 રેન્ડમાઇઝ્ડ ટ્રાયલ્સનું મેટા-એનાલિસિસ કર્યું. PRE વિનાના રિહેબિલિટેશનની તુલનામાં PRE સાથેની ફિઝિયોથેરાપીમાં ઘૂંટણના એક્સટેન્શનની તાકાત (SMD 0.72, 95% CI 0.47 થી 0.96; P < 0.001) અને ફ્લેક્શનની તાકાત (SMD 0.47, 95% CI 0.19 થી 0.74; P < 0.001) વધુ હતી. 6-મિનિટ વોક ટેસ્ટમાં સુધારો નોંધાયો (WMD 19.22 મીટર, 95% CI 0.48 થી 37.95; P = 0.04), પરંતુ સર્જરી-પૂર્વ રિહેબિલિટેશન ધરાવતા એક અભ્યાસને બાદ કરતાં આ તફાવત આંકડાકીય રીતે નોંધપાત્ર રહ્યો નહીં (WMD 15.15 મીટર; P = 0.16). મહત્તમ ચાલવાની ઝડપ (WMD 0.05 મી/સે; P = 0.05), સ્વ-નોંધાયેલ કાર્યક્ષમતા (SMD −0.17; P = 0.10) કે દુખાવાના સ્કોર (SMD 0.11; P = 0.40) માં નોંધપાત્ર તફાવત ન હતો.{3}",
+      "ચેન અને સાથીદારોએ (Asian Journal of Surgery, 2021) ફાસ્ટ-ટ્રેક THA અથવા TKA પછી પ્રારંભિક પ્રોગ્રેસિવ રેઝિસ્ટન્સ ટ્રેનિંગ (PRT) અને સામાન્ય રિહેબિલિટેશનની તુલના કરતા 15 અભ્યાસો (6 THA, 8 TKA; 1,021 પુખ્તો) નું વિશ્લેષણ કર્યું. TKA પછી 1 મહિના (95% CI −0.41 થી 1.53), 3 મહિના (−0.27 થી 0.76) કે 12 મહિના (−0.29 થી 0.66) માં 6-મિનિટ વોક ટેસ્ટમાં કોઈ નોંધપાત્ર તફાવત ન હતો; સીડી ચઢવી, લેગ એક્સટેન્શન પાવર, ટાઇમ્ડ અપ-એન્ડ-ગો કે 30-સેકન્ડ સિટ-ટુ-સ્ટેન્ડમાં પણ કોઈ નોંધપાત્ર તફાવત ન હતો. THA પછી પણ આ પરીક્ષણોમાં બંને જૂથો વચ્ચે સ્પષ્ટ તફાવત જોવા મળ્યો ન હતો.{4}",
+      "કોન્યુ અને સાથીદારોએ (American Journal of Physical Medicine & Rehabilitation, 2023) પ્રાઇમરી ઓસ્ટિઓઆર્થરાઇટિસ માટે એકતરફી THA પછીના રિહેબિલિટેશન કાર્યક્રમોના 15 અભ્યાસોની સમીક્ષા કરી. કાર્યક્રમોની મોટી વિવિધતાને કારણે તારણો મર્યાદિત રહ્યા; 15 અભ્યાસોના પુરાવા સૂચવે છે કે વિવિધ કાર્યક્રમો વચ્ચે નુકસાનનું જોખમ, દુખાવો, તાકાત, દૈનિક પ્રવૃત્તિઓ કે જીવનની ગુણવત્તામાં કોઈ સ્પષ્ટ તફાવત ન હોઈ શકે (બધા નીચા સ્તરના પુરાવા).{8}"
+     ]
+    },
+    {
+     "heading": "ની અથવા હિપ રિપ્લેસમેન્ટ પછીના રેન્ડમાઇઝ્ડ ટ્રાયલ્સ",
+     "paras": [
+      "બેડ અને સાથીદારોએ (Arthritis Care & Research, 2017) TKA પછી 162 પુખ્તો (સરેરાશ ઉંમર 63 ± 7 વર્ષ; 89 મહિલાઓ) ને સર્જરીના 4 દિવસ પછી શરૂ થતા હાઈ-ઇન્ટેન્સિટી પ્રોગ્રેસિવ રેઝિસ્ટન્સ રિહેબિલિટેશન અથવા લો-ઇન્ટેન્સિટી રિહેબિલિટેશન (11 અઠવાડિયા સુધી અઠવાડિયે 2–3 વખત, 26 સત્ર) માં વહેંચ્યા. 3 મહિના (પ્રાથમિક સમયબિંદુ) અને 12 મહિનામાં સીડી ચઢવાના પરીક્ષણ, ટાઇમ્ડ અપ-એન્ડ-ગો, 6-મિનિટ વોક, WOMAC સ્કોર, ઘૂંટણની ગતિ સીમા કે ક્વાડ્રિસેપ્સ અને હેમસ્ટ્રિંગની તાકાતમાં બંને જૂથો વચ્ચે કોઈ આંકડાકીય તફાવત ન હતો. 12 મહિના સુધીમાં બંને જૂથો 6-મિનિટ વોક, ટાઇમ્ડ અપ-એન્ડ-ગો, WOMAC, SF-12 અને તાકાતમાં સર્જરી-પૂર્વ સ્તરથી વધુ સુધર્યા.{5}",
+      "યાકોબ્સન અને સાથીદારોએ (Arthritis Care & Research, 2014) ફાસ્ટ-ટ્રેક TKA પછી 82 પુખ્તોને પ્રોગ્રેસિવ સ્ટ્રેન્થ ટ્રેનિંગ સાથે અથવા તેના વિના 7 અઠવાડિયાના નિરીક્ષિત રિહેબિલિટેશનમાં વહેંચ્યા. 8 અઠવાડિયે 6-મિનિટ વોક અંતરમાં ફેરફાર (પ્રાથમિક પરિણામ) માં બંને જૂથો વચ્ચે કોઈ આંકડાકીય તફાવત ન હતો (સરેરાશ તફાવત −11.3 મીટર, 95% CI −45.4 થી 22.7; P = 0.51). 4, 8 કે 26 અઠવાડિયે તાકાત, પાવર, સોજો, ગતિ સીમા, દુખાવો કે જીવનની ગુણવત્તામાં કોઈ નોંધપાત્ર તફાવત ન હતો, અને કોઈપણ જૂથમાં ઘૂંટણના એક્સટેન્શનની તાકાત સર્જરી-પૂર્વ સ્તર સુધી પહોંચી નહીં.{6}",
+      "વિન્થર અને સાથીદારોએ (Acta Orthopaedica, 2018) પ્રાઇમરી THA ના 60 દર્દીઓ (32 મહિલાઓ, 28 પુરુષો; મેક્સિમલ સ્ટ્રેન્થ ટ્રેનિંગ [MST] જૂથમાં સરેરાશ ઉંમર 61 વર્ષ અને પરંપરાગત ફિઝિયોથેરાપી [CP] જૂથમાં 66 વર્ષ; દરેક જૂથમાં 27 એ પૂર્ણ કર્યું) ને 3 મહિના સુધી MST અથવા CP માં વહેંચ્યા. MST જૂથે સર્જરીના સરેરાશ 15 દિવસ પછી અઠવાડિયે 3 વખત ઓપરેટેડ પગ માટે 85%–90% મહત્તમ ક્ષમતા પર લેગ પ્રેસ અને હિપ એબ્ડક્શન (4 × 5 પુનરાવર્તન) કર્યું, જ્યારે CP જૂથે ઓછા કે ભાર વિનાના વ્યાયામ કર્યા. MST જૂથ 3 મહિને (+43 કિગ્રા અને +3 કિગ્રા) અને 6 મહિને (+30 કિગ્રા અને +3 કિગ્રા; P ≤ 0.002) નોંધપાત્ર રીતે વધુ મજબૂત હતું. 12 મહિને બંને જૂથોમાં કોઈ તફાવત ન હતો, અને દુખાવો, 6-મિનિટ વોક, Harris Hip Score કે HOOS-PS માં કોઈ નોંધપાત્ર તફાવત ન હતો.{7}"
+     ]
+    }
+   ],
+   "listHeading": "તુલનાઓ અને ટાંકેલા સ્રોતોનાં તારણો",
+   "items": [
+    {
+     "name": "TKA પછી લોઅર-લિમ્બ પ્રોગ્રેસિવ રેઝિસ્ટન્સ એક્સરસાઇઝ, 7 ટ્રાયલ્સ",
+     "why": "ઘૂંટણના એક્સટેન્શન (SMD 0.72) અને ફ્લેક્શન (SMD 0.47) ની તાકાતમાં સુધારો; દુખાવો, સ્વ-નોંધાયેલ કાર્યક્ષમતા કે પ્રતિકૂળ ઘટનાઓ (RR 1.19) માં તફાવત નહીં.{3}"
+    },
+    {
+     "name": "ફાસ્ટ-ટ્રેક THA કે TKA પછી પ્રારંભિક પ્રોગ્રેસિવ રેઝિસ્ટન્સ ટ્રેનિંગ, 15 અભ્યાસો (1,021 પુખ્તો)",
+     "why": "સામાન્ય રિહેબિલિટેશનની તુલનામાં ચાલવું, સીડી ચઢવી, સિટ-ટુ-સ્ટેન્ડ, લેગ પાવર કે પ્રતિકૂળ ઘટનાઓમાં કોઈ નોંધપાત્ર તફાવત નહીં.{4}"
+    },
+    {
+     "name": "TKA માં હાઈ-ઇન્ટેન્સિટી વિરુદ્ધ લો-ઇન્ટેન્સિટી રિહેબિલિટેશન, 162 પુખ્તો (89 મહિલાઓ)",
+     "why": "3 કે 12 મહિને સીડી ચઢવી, ચાલવું, તાકાત કે પ્રતિકૂળ ઘટનાઓમાં તફાવત નહીં; 12 મહિને બંને જૂથો બેઝલાઇનથી ઉપર સુધર્યા.{5}"
+    },
+    {
+     "name": "TKA પછી પ્રોગ્રેસિવ સ્ટ્રેન્થ ટ્રેનિંગ સાથે વિરુદ્ધ વિના નિરીક્ષિત રિહેબિલિટેશન, 82 પુખ્તો",
+     "why": "8 અઠવાડિયે 6-મિનિટ વોક અંતર (−11.3 મીટર; P = 0.51) કે 26 અઠવાડિયા સુધી તાકાત અને દુખાવામાં કોઈ નોંધપાત્ર તફાવત નહીં.{6}"
+    },
+    {
+     "name": "THA પછી મેક્સિમલ સ્ટ્રેન્થ ટ્રેનિંગ વિરુદ્ધ પરંપરાગત ફિઝિયોથેરાપી, 60 પુખ્તો (32 મહિલાઓ)",
+     "why": "3 મહિને (+43 કિગ્રા, +3 કિગ્રા) અને 6 મહિને (+30 કિગ્રા, +3 કિગ્રા; P ≤ 0.002) વધુ તાકાત; 12 મહિને કોઈ તફાવત નહીં.{7}"
+    },
+    {
+     "name": "એકતરફી THA પછીના રિહેબિલિટેશન કાર્યક્રમો, 15 અભ્યાસો",
+     "why": "વિવિધ કાર્યક્રમો વચ્ચે દુખાવો, તાકાત, દૈનિક પ્રવૃત્તિઓ, જીવનની ગુણવત્તા કે જોખમમાં કોઈ સ્પષ્ટ તફાવત નહીં (નીચા સ્તરના પુરાવા).{8}"
+    }
+   ],
+   "enoughHeading": "કોનો અભ્યાસ થયો અને મર્યાદાઓ",
+   "enough": [
+    "બધા ટાંકેલા ટ્રાયલ્સ અને રિવ્યુમાં માત્ર મહિલાઓ નહીં પરંતુ મિશ્ર લિંગના પુખ્તોનો અભ્યાસ થયો હતો. લિંગની વિગત આપનારા બે ટ્રાયલમાં મહિલાઓ બહુમતીમાં હતી: બેડ અને સાથીદારોમાં 162 માંથી 89 (55%, સરેરાશ 63 ± 7 વર્ષ) અને વિન્થર અને સાથીદારોમાં 60 માંથી 32 (53%, સરેરાશ 61 અને 66 વર્ષ).{5}{7} લિઉ 2021, ચેન 2021, યાકોબ્સન 2014 અને કોન્યુ 2023 ના સારાંશમાં મહિલાઓના પરિણામો અલગથી અપાયા નથી.{3}{4}{6}{8}",
+    "પરિણામો માપદંડ અને ફોલો-અપ સમય મુજબ અલગ રહ્યા: લિઉ અને સાથીદારોએ TKA પછી પ્રોગ્રેસિવ રેઝિસ્ટન્સ એક્સરસાઇઝથી ઘૂંટણની તાકાતમાં વધારો નોંધ્યો, જ્યારે ચેન, બેડ અને યાકોબ્સનના અભ્યાસોમાં ચાલવા કે કાર્યાત્મક પરીક્ષણોમાં સામાન્ય કે ઓછી-તીવ્રતાના રિહેબિલિટેશન પર કોઈ નોંધપાત્ર લાભ મળ્યો નહીં.{3}{4}{5}{6} THA પછી વિન્થરના અભ્યાસમાં 3 અને 6 મહિને મળેલી તાકાતની બઢત 12 મહિને રહી નહીં, અને કોન્યુએ કાર્યક્રમોની વિવિધતા તથા નીચા સ્તરના પુરાવા નોંધ્યા.{7}{8}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "NICE NG157 અને APTA 2020 માર્ગદર્શિકા શું કહે છે",
+     "paras": [
+      "NICE માર્ગદર્શિકા NG157 (Joint replacement (primary): hip, knee and shoulder, 2020) ની ભલામણ 1.10.1 જણાવે છે કે પ્રાઇમરી ઇલેક્ટિવ હિપ, ની કે શોલ્ડર રિપ્લેસમેન્ટ પછી ફિઝિયોથેરાપિસ્ટ કે ઓક્યુપેશનલ થેરાપિસ્ટે શક્ય હોય તો સર્જરીના દિવસે જ અને 24 કલાકની અંદર રિહેબિલિટેશન આપવું જોઈએ. ભલામણ 1.10.2 મુજબ હોસ્પિટલ છોડતા પહેલાં સ્વ-નિર્દેશિત રિહેબિલિટેશનની સલાહ આપવી જોઈએ, અને 1.10.5 મુજબ દૈનિક પ્રવૃત્તિઓમાં મુશ્કેલી, સતત કાર્યાત્મક મર્યાદા અથવા સ્વ-નિર્દેશિત રિહેબિલિટેશનથી લક્ષ્યો પૂરા ન થતાં હોય તેમને નિરીક્ષિત જૂથ કે વ્યક્તિગત આઉટપેશન્ટ રિહેબિલિટેશન આપવું જોઈએ.{1}",
+      "અમેરિકન ફિઝિકલ થેરાપી એસોસિએશન (APTA) ની TKA ક્લિનિકલ પ્રેક્ટિસ માર્ગદર્શિકા (જેટ્ટે અને સાથીદારો, Physical Therapy, 2020) મધ્યમ-મજબૂતીની ભલામણ આપે છે કે કાર્યક્ષમતા, તાકાત અને ગતિ સીમા સુધારવા માટે ફિઝિયોથેરાપિસ્ટે પ્રારંભિક પોસ્ટ-એક્યુટ સમયગાળામાં (સર્જરીના 7 દિવસની અંદર) હાઈ-ઇન્ટેન્સિટી સ્ટ્રેન્થ ટ્રેનિંગ અને વ્યાયામ કાર્યક્રમો ડિઝાઇન, અમલ અને આગળ વધારવા જોઈએ. તેમાં મોટર ફંક્શન ટ્રેનિંગ (સંતુલન, ચાલવું, ગતિ સમરૂપતા) માટે મજબૂત ભલામણ અને સલામતી, કાર્યાત્મક સહનશીલતા તથા શારીરિક પ્રતિસાદના આધારે પ્રવૃત્તિ વધારવાનું સર્વસંમતિ નિવેદન છે.{2}"
+     ]
+    }
+   ],
+   "safety": [
+    "લિઉ અને સાથીદારોના 7 TKA ટ્રાયલ્સના મેટા-એનાલિસિસમાં પ્રોગ્રેસિવ રેઝિસ્ટન્સ એક્સરસાઇઝથી પ્રતિકૂળ ઘટનાઓનું જોખમ વધ્યું ન હતું (રિસ્ક રેશિયો 1.19, 95% CI 0.52 થી 2.71; P = 0.68).{3} ચેન અને સાથીદારોના 15 અભ્યાસોમાં પણ પ્રતિકૂળ ઘટનાઓના દરમાં કોઈ તફાવત ન હતો (95% CI −0.01 થી 0.10).{4} બેડ અને સાથીદારોએ પણ હાઈ-ઇન્ટેન્સિટી અને લો-ઇન્ટેન્સિટી TKA રિહેબિલિટેશન વચ્ચે પ્રતિકૂળ ઘટનાઓમાં કોઈ નોંધપાત્ર તફાવત નોંધ્યો ન હતો.{5}",
+    "NICE માર્ગદર્શિકા NG157 (ભલામણ 1.11.1) જણાવે છે કે પ્રાઇમરી કેર ચિકિત્સકોએ એવા લોકોને ઓર્થોપેડિક સર્જિકલ સેવામાં રિફર કરવા જોઈએ જેમને તેમના જોઇન્ટ રિપ્લેસમેન્ટ સંબંધિત નવો કે વધતો દુખાવો, લંગડાપણું અથવા કાર્યક્ષમતાનું નુકસાન થાય.{1}"
+   ],
+   "faq": [
+    {
+     "q": "શું ની રિપ્લેસમેન્ટ પછી પ્રોગ્રેસિવ રેઝિસ્ટન્સ ટ્રેનિંગથી તાકાત વધે છે?",
+     "a": "7 રેન્ડમાઇઝ્ડ ટ્રાયલ્સના મેટા-એનાલિસિસ (લિઉ 2021) માં પ્રોગ્રેસિવ રેઝિસ્ટન્સ એક્સરસાઇઝ સાથેની ફિઝિયોથેરાપીથી ઘૂંટણના એક્સટેન્શન (SMD 0.72; P < 0.001) અને ફ્લેક્શન (SMD 0.47; P < 0.001) ની તાકાતમાં સુધારો થયો, જ્યારે દુખાવો કે સ્વ-નોંધાયેલ કાર્યક્ષમતામાં તફાવત ન હતો.{3}"
+    },
+    {
+     "q": "શું ની રિપ્લેસમેન્ટ પછી હાઈ-ઇન્ટેન્સિટી રિહેબિલિટેશન લો-ઇન્ટેન્સિટી કરતાં વધુ સારું હતું?",
+     "a": "162 પુખ્તો (89 મહિલાઓ, સરેરાશ 63 વર્ષ; બેડ 2017) ના ટ્રાયલમાં 3 કે 12 મહિને સીડી ચઢવી, ચાલવું, તાકાત કે પ્રતિકૂળ ઘટનાઓમાં કોઈ આંકડાકીય તફાવત ન હતો; 12 મહિને બંને જૂથો સર્જરી-પૂર્વ સ્તરથી ઉપર સુધર્યા.{5}"
+    },
+    {
+     "q": "હિપ રિપ્લેસમેન્ટ પછી સ્ટ્રેન્થ ટ્રેનિંગ અંગે અભ્યાસોમાં શું મળ્યું?",
+     "a": "60 THA દર્દીઓ (32 મહિલાઓ; વિન્થર 2018) ના ટ્રાયલમાં મેક્સિમલ સ્ટ્રેન્થ ટ્રેનિંગથી 3 અને 6 મહિને લેગ પ્રેસ અને હિપ એબ્ડક્શનની તાકાત વધુ હતી (P ≤ 0.002), પરંતુ 12 મહિને તફાવત ન હતો. 15 અભ્યાસોના રિવ્યુ (કોન્યુ 2023) માં વિવિધ કાર્યક્રમો વચ્ચે સ્પષ્ટ તફાવત ન મળ્યો (નીચા સ્તરના પુરાવા).{7}{8}"
+    },
+    {
+     "q": "શું હિપ કે ની રિપ્લેસમેન્ટ પછી પ્રોગ્રેસિવ રેઝિસ્ટન્સ ટ્રેનિંગથી પ્રતિકૂળ ઘટનાઓ વધી?",
+     "a": "લિઉ 2021 (RR 1.19; P = 0.68), ચેન 2021 કે બેડ 2017 માં પ્રતિકૂળ ઘટનાઓમાં વધારો જોવા મળ્યો નહીં. NICE NG157 મુજબ જોઇન્ટ રિપ્લેસમેન્ટ સંબંધિત નવો કે વધતો દુખાવો, લંગડાપણું કે કાર્યક્ષમતા ઘટવા પર ઓર્થોપેડિક સર્જિકલ સેવામાં રિફર કરવું જોઈએ.{1}{3}{4}{5}"
+    }
+   ],
+   "updated": "20 ડિસેમ્બર 2026",
+   "credentialsNote": "ASCA Level 1 (સ્ટ્રેન્થ અને કન્ડિશનિંગ) અને ACE (એનાટોમી અને બાયોમિકેનિક્સ). આ કોચ પાસેનાં પ્રમાણપત્રો છે; તેમાંથી કોઈ પણ તબીબી કે ફિઝિયોથેરાપી લાયકાત નથી. આમાંની કોઈ પણ સંસ્થા આ વ્યવસાય કે આ લેખને સમર્થન આપતી નથી. આ પાના પર ટાંકેલાં જર્નલ્સ, લેખકો અને સંસ્થાઓ ફક્ત સ્રોત તરીકે ટાંકવામાં આવ્યાં છે અને OnlineFitnessWorldwide કે આ લેખને સમર્થન આપતાં નથી.",
+   "labels": {
+    "home": "હોમ",
+    "blog": "બ્લોગ",
+    "why": "શા માટે",
+    "how": "કેવી રીતે",
+    "dose": "ડોઝ",
+    "sources": "સ્રોતો",
+    "readIn": "આ ભાષામાં વાંચો",
+    "programs": "પ્રોગ્રામ જુઓ",
+    "whatsapp": "WhatsApp પર પૂછો",
+    "whatsappText": "નમસ્તે Susmit, મેં હિપ કે ની રિપ્લેસમેન્ટ પછી સ્ટ્રેન્થ ટ્રેનિંગ વિશેનો લેખ વાંચ્યો અને પરામર્શ બુક કરવા માંગુ છું",
+    "skip": "સામગ્રી પર જાઓ",
+    "crumb": "હિપ કે ની રિપ્લેસમેન્ટ પછી સ્ટ્રેન્થ ટ્રેનિંગ"
+   },
+   "authorLine": "લેખક: સુસ્મિત જાલાન, Online Fitness Worldwide માં સ્ટ્રેન્થ અને કન્ડિશનિંગ કોચ."
+  }
+ }
+}
