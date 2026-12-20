@@ -1,0 +1,44 @@
+# Online Fitness Worldwide – daily update, Sun 20 Dec 2026 (IST)
+
+Hi Jennifer, here is today's update for you as our Collab. Reply to this email with any feedback, ideas or changes you'd like, and we'll use your replies to shape product updates.
+
+## Blog
+- 1 new post (Batch 61) in 7 languages (en, ar, hi, es, zh, ja, gu): Strength training after hip or knee replacement: what the studies report (slug strength-training-after-hip-or-knee-replacement), 8 sources (NICE guideline NG157 on joint replacement, the APTA 2020 knee replacement guideline, two meta-analyses, three randomised trials and a hip replacement rehab review), aimed at our main audience of women 50 and 60+. It has a new cover image and a mid-post call to action to book a consultation. No ebook block (the ebooks map is null for this post, same as Batches 57 to 60).
+- Preview (source HTML; live URL only after cPanel upload): https://github.com/susmitjalan0-design/online-fitness-worldwide/blob/grokbot/blog-on-latest/cpanel-overlay/blog/strength-training-after-hip-or-knee-replacement/index.html
+- Design unchanged (no changes under src or public on the branch).
+- Worth a clinician review, because it covers rehab after hip or knee replacement, including early and high-intensity strength training, and quotes NICE guidance on referral for new or worsening pain.
+- Research: knowledge-base entry 40 (Google Books) at research/knowledge-base/2026-12-20.md, 13 books on healthy aging and menopause, muscular strength, kettlebells, sport physiology, shoulder and orthopaedic physio, group exercise instruction, and B2B marketing, SEO and prospecting. No skill gaps found, so no new bot today.
+
+## Carousels
+- 1 carousel, 10 slides, on the hip or knee replacement post: /workspace/carousel/2026-12-20 (caption, alt text and sources are in the zip; the PNG slides stay on the box in carousel/2026-12-20/ofw-carousel-2026-12-20.zip).
+
+## Other deliverables
+- Cover image for the hip or knee replacement post (blog-covers folder, on the box).
+
+## Site deploys
+- None today. Checked tonight: the live hip or knee replacement and cognition post URLs return 404, the live blog index does not list them, and the live sitemap was last updated 4 Dec. Batch 47 to 61 and the covers are not on the live host yet.
+
+## Outreach
+- Cold emails sent today from sydneysoutreach@gmail.com: 0 (Gmail Sent has nothing sent today; no entry for today in the outreach sent log; last entry 20 Oct 2026).
+- Outreach is still on hold, waiting on the group size, session slots and booking link from Susmit before Sydney restarts (up to 8/day).
+
+## GitHub (never main)
+- Branch grokbot/blog-on-latest, head 33148fd: https://github.com/susmitjalan0-design/online-fitness-worldwide/commit/33148fd675c50589e66806d6ee32db02ecb2af29
+- Today's commits: Batch 61, 6 commits (d9fb7c4 to 33148fd), pushed 09:10 IST. The local Batch 61 files match the branch, so nothing from today is left unpushed. The website bot works on this same branch.
+- History: https://github.com/susmitjalan0-design/online-fitness-worldwide/commits/grokbot/blog-on-latest
+- Backup branch daily-backup, folder 2026-12-20: https://github.com/susmitjalan0-design/online-fitness-worldwide/tree/daily-backup/2026-12-20
+- Outreach logs, contacts and credentials are not pushed (public repo).
+
+## Pending
+- Upload the Batch 47 to 61 cPanel overlay (with covers) to the live host and check the live pages.
+- Restart cold outreach once Susmit gives the group size, slots and booking link.
+- Add the ebook block to recent posts (Batches 57 to 61 have none).
+- Clinician review of the Pilates, cognition and hip or knee replacement posts.
+
+## Where your input helps most
+- Hip or knee replacement post and carousel: some trials found strength gains but no clear edge over standard rehab. Is that balance clear and reassuring enough for women 50 and 60+ recovering from surgery, or would you word it differently?
+- Ebook block: which of our Kindle ebooks would you put beside the hip or knee replacement, cognition and Pilates posts?
+- Next blog topic: would a corporate or office team session post be worth trying alongside the women 50+ posts?
+
+## Your feedback in action
+- No new reply from you since the last update.
