@@ -1,0 +1,97 @@
+TITLE: Creatine and strength training for women over 50: the evidence
+CANONICAL: https://onlinefitnessworldwide.com/blog/creatine-and-strength-training-for-women-over-50
+META_DESC: Creatine and strength training for women over 50: meta-analyses, 12-week to 2-year trials in postmenopausal women, and the ISSN 2017 position stand.
+============================================================
+Blog
+
+[H1] Creatine and strength training for women over 50: what the studies report
+Muscle strength, lean mass, bone density, and safety findings from meta-analyses, postmenopausal randomized trials, and the ISSN 2017 position stand.
+By Susmit Jalan, strength and conditioning coach at Online Fitness Worldwide. 21 December 2026
+This page collects systematic reviews, meta-analyses, randomized controlled trials, and a sports-nutrition position stand on creatine monohydrate supplementation combined with resistance training in postmenopausal and older women. [ 1 ] [ 2 ] [ 3 ] [ 4 ] [ 5 ] [ 6 ] [ 7 ] [ 8 ]
+Five of the cited studies enrolled older or postmenopausal women specifically: Dos Santos and colleagues (10 randomized trials, 211 older females), Chilibeck and colleagues (237 postmenopausal women, mean age 59 years; and 47 postmenopausal women, mean age 57 years), Gualano and colleagues (60 vulnerable older women), and Aguiar and colleagues (18 healthy older women, mean age 64.9 years). [ 1 ] [ 3 ] [ 4 ] [ 5 ] [ 6 ] One meta-analysis pooled both men and women aged 57 to 70 years on average (Chilibeck 2017), and the International Society of Sports Nutrition (ISSN) position stand reviewed safety and efficacy across healthy individuals and patient populations from infants to older adults. [ 2 ] [ 7 ]
+See also: Protein and strength training: what position statements and meta-analyses report · Strength training for women over 50 and over 60: what WHO and the studies report · Sarcopenia (muscle loss with age) in women: what the definitions and studies report · Strength training and bone density: what the research shows · Strength training and menopause: what the research shows
+
+[H2] Meta-analyses in older women and older adults
+Dos Santos and colleagues (Nutrients, 2021) pooled 10 randomized controlled trials (N = 211 older females) comparing creatine supplementation plus resistance training against placebo plus resistance training. Overall, creatine significantly increased upper-body strength (7 studies, n = 142; P = 0.04), with no statistically significant overall effect on lower-body strength or measures of muscle mass. In sub-analyses of trials lasting at least 24 weeks, both upper-body strength (4 studies, n = 97; P = 0.05) and lower-body strength (4 studies, n = 100; P = 0.03) increased with creatine compared with placebo. [ 1 ]
+Chilibeck and colleagues (Open Access Journal of Sports Medicine, 2017) pooled 22 randomized controlled trials (721 older adults, both men and women; study mean ages 57 to 70 years) combining creatine or placebo with resistance training 2 to 3 days per week for 7 to 52 weeks. Across this mixed-sex sample, creatine produced greater gains in lean tissue mass (mean difference 1.37 kg, 95% CI 0.97 to 1.76; P < 0.00001), chest press strength (standardized mean difference [SMD] 0.35, 95% CI 0.16 to 0.53; P = 0.0002), and leg press strength (SMD 0.24, 95% CI 0.05 to 0.43; P = 0.01). [ 2 ]
+
+[H2] Randomized trials in postmenopausal and older women
+Chilibeck and colleagues (Medicine & Science in Sports & Exercise, 2023) randomized 237 postmenopausal women (mean age 59 years) to creatine monohydrate (0.14 g/kg/day) or placebo during a 2-year program of resistance training (3 days/week) and walking (6 days/week). Compared with placebo, creatine had no statistically significant effect on bone mineral density (BMD) at the femoral neck (0.725 ± 0.110 to 0.712 ± 0.100 vs 0.721 ± 0.102 to 0.706 ± 0.097 g/cm²), total hip, or lumbar spine, and no effect on 1RM bench press or hack squat strength. Creatine significantly maintained femoral neck section modulus (1.35 ± 0.29 to 1.34 ± 0.26 vs 1.34 ± 0.25 to 1.28 ± 0.23 cm³; P = 0.0011) and buckling ratio (10.8 ± 2.6 to 11.1 ± 2.2 vs 11.0 ± 2.6 to 11.6 ± 2.7; P = 0.011), and reduced 80-meter walking time (48.6 ± 5.6 to 47.1 ± 5.4 s vs 48.3 ± 4.5 to 48.2 ± 4.9 s; P = 0.0008). In a sub-analysis of valid completers, creatine increased lean tissue mass compared with placebo (40.8 ± 5.7 to 43.1 ± 5.9 kg vs 40.4 ± 5.3 to 42.0 ± 5.2 kg; P = 0.046). [ 3 ]
+In an earlier 12-month double-blind trial, Chilibeck and colleagues (Medicine & Science in Sports & Exercise, 2015) randomized 47 postmenopausal women (mean age 57 ± 6 years; 33 analyzed: 15 creatine, 18 placebo) to 0.1 g/kg/day creatine or placebo during supervised resistance training 3 days/week. Creatine attenuated femoral neck BMD loss (−1.2%, −0.01 g/cm² [95% CI −0.025 to 0.005] vs −3.9%, −0.03 g/cm² [95% CI −0.044 to −0.017]; P < 0.05), increased femoral shaft subperiosteal width (0.04 cm vs −0.12 cm; P < 0.05), and increased relative bench press strength more than placebo (64% vs 34%; P < 0.05), with no between-group differences in lumbar spine, total hip, or whole-body BMD, lean tissue mass, or hack squat strength. [ 4 ]
+Gualano and colleagues (Experimental Gerontology, 2014) conducted a 24-week, 4-arm double-blind trial in 60 vulnerable older women assigned to placebo, creatine alone, placebo plus resistance training, or creatine plus resistance training. Creatine plus resistance training increased 1RM leg press (+19.9%) more than placebo (+2.4%; P = 0.002) and creatine alone (+3.7%; P = 0.002), but not significantly more than placebo plus resistance training (+15%; P = 0.357). Creatine plus resistance training produced greater gains than all other groups in 1RM bench press (+10%; P ≤ 0.05) and appendicular lean mass (+1.31% vs −1.2% placebo, +0.3% creatine alone, −0.2% placebo plus training; P ≤ 0.05). Fat mass, bone mass, and serum bone markers did not differ significantly between groups (P > 0.05). [ 5 ]
+Aguiar and colleagues (European Journal of Applied Physiology, 2013) randomized 18 healthy older women (mean age 64.9 ± 5.0 years; 9 per group) to 5.0 g/day creatine or maltodextrin placebo during 12 weeks of resistance training (3 days/week). Compared with placebo, the creatine group had greater percentage gains in training volume (+164.2%), 1RM bench press (+5.1%), knee extension (+3.9%), biceps curl (+8.8%), fat-free mass (+3.2%), muscle mass (+2.8%), and submaximal functional tests (30-second chair stand, arm curl, and rising from the floor; all P < 0.05), with no significant change in body mass or body-fat percentage in either group. [ 6 ]
+
+[H2] Comparisons and what the cited sources found
+- 1 Creatine + resistance training in older females, 10 RCTs (N = 211) In the sources Increased upper-body strength overall (P = 0.04) with no overall effect on lower-body strength or muscle mass; in trials ≥ 24 weeks, both upper-body (P = 0.05) and lower-body strength (P = 0.03) increased. [ 1 ]
+
+[H3] 1 Creatine + resistance training in older females, 10 RCTs (N = 211)
+In the sources
+Increased upper-body strength overall (P = 0.04) with no overall effect on lower-body strength or muscle mass; in trials ≥ 24 weeks, both upper-body (P = 0.05) and lower-body strength (P = 0.03) increased. [ 1 ]
+- 2 Creatine + resistance training in older adults, 22 RCTs (N = 721, men and women) In the sources Greater gains in lean tissue mass (+1.37 kg; P < 0.00001), chest press strength (SMD 0.35; P = 0.0002), and leg press strength (SMD 0.24; P = 0.01). [ 2 ]
+
+[H3] 2 Creatine + resistance training in older adults, 22 RCTs (N = 721, men and women)
+In the sources
+Greater gains in lean tissue mass (+1.37 kg; P < 0.00001), chest press strength (SMD 0.35; P = 0.0002), and leg press strength (SMD 0.24; P = 0.01). [ 2 ]
+- 3 2-year trial in postmenopausal women (n = 237, mean age 59) In the sources No effect on femoral neck, total hip, or lumbar spine BMD or 1RM strength; maintained femoral neck section modulus (P = 0.0011) and buckling ratio (P = 0.011), reduced 80 m walk time (P = 0.0008), and increased lean mass in completers (P = 0.046). [ 3 ]
+
+[H3] 3 2-year trial in postmenopausal women (n = 237, mean age 59)
+In the sources
+No effect on femoral neck, total hip, or lumbar spine BMD or 1RM strength; maintained femoral neck section modulus (P = 0.0011) and buckling ratio (P = 0.011), reduced 80 m walk time (P = 0.0008), and increased lean mass in completers (P = 0.046). [ 3 ]
+- 4 12-month trial in postmenopausal women (n = 47 randomized, 33 analyzed) In the sources Attenuated femoral neck BMD loss (−1.2% vs −3.9%; P < 0.05), increased femoral shaft subperiosteal width, and raised relative bench press strength (64% vs 34%; P < 0.05); no effect on other BMD sites or lean mass. [ 4 ]
+
+[H3] 4 12-month trial in postmenopausal women (n = 47 randomized, 33 analyzed)
+In the sources
+Attenuated femoral neck BMD loss (−1.2% vs −3.9%; P < 0.05), increased femoral shaft subperiosteal width, and raised relative bench press strength (64% vs 34%; P < 0.05); no effect on other BMD sites or lean mass. [ 4 ]
+- 5 24-week 4-arm trial in vulnerable older women (n = 60) In the sources Creatine + training outperformed all groups in 1RM bench press (+10%) and appendicular lean mass (+1.31%; P ≤ 0.05); leg press (+19.9%) did not differ from placebo + training (+15%; P = 0.357); no effect on bone mass. [ 5 ]
+
+[H3] 5 24-week 4-arm trial in vulnerable older women (n = 60)
+In the sources
+Creatine + training outperformed all groups in 1RM bench press (+10%) and appendicular lean mass (+1.31%; P ≤ 0.05); leg press (+19.9%) did not differ from placebo + training (+15%; P = 0.357); no effect on bone mass. [ 5 ]
+- 6 12-week trial in healthy older women (n = 18, mean age 64.9) In the sources 5.0 g/day creatine + training produced greater gains in 1RM bench press (+5.1%), knee extension (+3.9%), biceps curl (+8.8%), fat-free mass (+3.2%), muscle mass (+2.8%), and functional tests (P < 0.05). [ 6 ]
+
+[H3] 6 12-week trial in healthy older women (n = 18, mean age 64.9)
+In the sources
+5.0 g/day creatine + training produced greater gains in 1RM bench press (+5.1%), knee extension (+3.9%), biceps curl (+8.8%), fat-free mass (+3.2%), muscle mass (+2.8%), and functional tests (P < 0.05). [ 6 ]
+
+[H2] About OnlineFitnessWorldwide
+OnlineFitnessWorldwide runs live 1:1 and small-group strength and conditioning coaching online by video call (Google Meet, Zoom or FaceTime). Session times are agreed when you book.
+Programs: Iron Hour, 60 minutes, 1:1. Lean Reset, 20 sessions a month, 1:1. Return, 45 minutes, 12 alternate-day sessions a month. Open Floor, small group. The Consultation is 30 minutes and is not a training session. A booking holds a time; the fee is agreed directly.
+The coach is not a doctor or physiotherapist.
+
+[H2] Who was studied and the limits
+Female-specific evidence remains smaller than mixed-sex evidence: Smith-Ryan and colleagues (Nutrients, 2021) note that creatine research in females is understudied and that females exhibit 70% to 80% lower endogenous creatine stores than males. [ 8 ] In Dos Santos and colleagues' female-only meta-analysis (211 older females across 10 trials), upper-body strength improved overall, while lower-body strength gains reached statistical significance only in trials lasting at least 24 weeks, and overall muscle-mass changes were not statistically significant; the authors noted that further high-quality studies are needed. [ 1 ]
+Bone density findings differed between the two postmenopausal trials from the same research group: the 12-month trial (33 analyzed) reported attenuated femoral neck BMD loss, whereas the larger 2-year trial (237 randomized) found no effect on femoral neck, total hip, or lumbar spine BMD, while reporting preserved proximal femur geometric properties (section modulus and buckling ratio). [ 3 ] [ 4 ] Chilibeck 2017 pooled men and women together and did not isolate female-only effect sizes in its abstract. [ 2 ]
+
+[H2] What the ISSN 2017 position stand and lifespan review state
+The International Society of Sports Nutrition (ISSN) position stand (Kreider and colleagues, Journal of the International Society of Sports Nutrition, 2017) states that short- and long-term creatine supplementation (up to 30 g/day for 5 years) is safe and well-tolerated in healthy individuals and in a number of patient populations ranging from infants to the elderly. It also states that significant health benefits may be provided by ensuring habitual low dietary creatine ingestion (e.g., 3 g/day) throughout the lifespan. [ 7 ]
+Smith-Ryan and colleagues (Nutrients, 2021) summarize evidence across the female lifespan, reporting that postmenopausal females may experience benefits in skeletal muscle size and function when consuming high doses of creatine (0.3 g/kg/day) and favorable effects on bone when combined with resistance training, while emphasizing that creatine research in women remains understudied. [ 8 ]
+
+[H2] What the guidelines and sources state on safety
+In the 12-month randomized trial in postmenopausal women (Chilibeck 2015, 0.1 g/kg/day), the authors reported no differences between the creatine and placebo groups for reports of serum liver enzyme abnormalities, and creatinine clearance remained normal for creatine participants throughout the 12-month intervention. [ 4 ]
+The ISSN 2017 position stand (Kreider and colleagues) states that short- and long-term supplementation (up to 30 g/day for 5 years) is safe and well-tolerated in healthy individuals and in a number of patient populations ranging from infants to the elderly. [ 7 ]
+This page reports what the cited sources found and state. It gives no advice and recommends no course of action. It is not medical advice.
+ASCA Level 1 (strength and conditioning) and ACE (anatomy and biomechanics). These are credentials held by the coach; neither is a medical or dietetic qualification. Neither body endorses this business or this article. The journals, authors and organisations cited on this page are cited only as sources and do not endorse OnlineFitnessWorldwide or this article.
+
+[H2] Frequently asked questions
+
+[H3] Does creatine add to strength training gains in older women?
+In a meta-analysis of 10 randomized trials in 211 older females (Dos Santos 2021), creatine plus resistance training increased upper-body strength overall (P = 0.04) compared with placebo plus training, while both upper-body (P = 0.05) and lower-body strength (P = 0.03) increased in trials lasting 24 weeks or longer; overall muscle-mass gains were not statistically significant. [ 1 ]
+
+[H3] What did trials find on creatine and bone density after menopause?
+A 12-month trial in 47 postmenopausal women (33 analyzed; Chilibeck 2015) found less femoral neck BMD loss with creatine (−1.2% vs −3.9%; P < 0.05). A larger 2-year trial in 237 postmenopausal women (Chilibeck 2023) found no effect on femoral neck, total hip, or lumbar spine BMD, while reporting maintained femoral neck section modulus (P = 0.0011) and buckling ratio (P = 0.011). [ 3 ] [ 4 ]
+
+[H3] Did creatine without resistance training match creatine with resistance training?
+In a 24-week 4-arm trial of 60 vulnerable older women (Gualano 2014), creatine plus resistance training produced greater gains in 1RM leg press (+19.9% vs +3.7%; P = 0.002), 1RM bench press (+10%; P ≤ 0.05), and appendicular lean mass (+1.31% vs +0.3%; P ≤ 0.05) than creatine without training. [ 5 ]
+
+[H3] What do the cited sources report on safety and kidney or liver markers?
+In Chilibeck 2015 (12 months, postmenopausal women), serum liver enzyme abnormalities did not differ from placebo and creatinine clearance remained normal throughout. The ISSN 2017 position stand states that short- and long-term supplementation (up to 30 g/day for 5 years) is safe and well-tolerated in healthy individuals and in several patient populations from infants to the elderly. [ 4 ] [ 7 ]
+
+[H2] Sources
+- [ 1 ] Dos Santos EEP, de Araújo RC, Candow DG, Forbes SC, Guijo JA, de Almeida Santana CC, et al. Efficacy of Creatine Supplementation Combined with Resistance Training on Muscle Strength and Muscle Mass in Older Females: A Systematic Review and Meta-Analysis. Nutrients. 2021;13(11):3757. https://doi.org/10.3390/nu13113757 (opens in a new tab) (https://doi.org/10.3390/nu13113757)
+- [ 2 ] Chilibeck PD, Kaviani M, Candow DG, Zello GA. Effect of creatine supplementation during resistance training on lean tissue mass and muscular strength in older adults: a meta-analysis. Open Access J Sports Med. 2017;8:213–226. https://doi.org/10.2147/OAJSM.S123529 (opens in a new tab) (https://doi.org/10.2147/OAJSM.S123529)
+- [ 3 ] Chilibeck PD, Candow DG, Gordon JJ, Duff WRD, Mason R, Shaw K, et al. A 2-yr Randomized Controlled Trial on Creatine Supplementation during Exercise for Postmenopausal Bone Health. Med Sci Sports Exerc. 2023;55(10):1750–1760. https://doi.org/10.1249/MSS.0000000000003202 (opens in a new tab) (https://doi.org/10.1249/MSS.0000000000003202)
+- [ 4 ] Chilibeck PD, Candow DG, Landeryou T, Kaviani M, Paus-Jenssen L. Effects of Creatine and Resistance Training on Bone Health in Postmenopausal Women. Med Sci Sports Exerc. 2015;47(8):1587–1595. https://doi.org/10.1249/MSS.0000000000000571 (opens in a new tab) (https://doi.org/10.1249/MSS.0000000000000571)
+- [ 5 ] Gualano B, Macedo AR, Alves CR, Roschel H, Benatti FB, Takayama L, et al. Creatine supplementation and resistance training in vulnerable older women: a randomized double-blind placebo-controlled clinical trial. Exp Gerontol. 2014;53:7–15. https://doi.org/10.1016/j.exger.2014.02.003 (opens in a new tab) (https://doi.org/10.1016/j.exger.2014.02.003)
+- [ 6 ] Aguiar AF, Januário RS, Junior RP, Gerage AM, Pina FL, do Nascimento MA, et al. Long-term creatine supplementation improves muscular performance during resistance training in older women. Eur J Appl Physiol. 2013;113(4):987–996. https://doi.org/10.1007/s00421-012-2514-6 (opens in a new tab) (https://doi.org/10.1007/s00421-012-2514-6)
+- [ 7 ] Kreider RB, Kalman DS, Antonio J, Ziegenfuss TN, Wildman R, Collins R, et al. International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine. J Int Soc Sports Nutr. 2017;14:18. https://doi.org/10.1186/s12970-017-0173-z (opens in a new tab) (https://doi.org/10.1186/s12970-017-0173-z)
+- [ 8 ] Smith-Ryan AE, Cabre HE, Eckerson JM, Candow DG. Creatine Supplementation in Women's Health: A Lifespan Perspective. Nutrients. 2021;13(3):877. https://doi.org/10.3390/nu13030877 (opens in a new tab) (https://doi.org/10.3390/nu13030877)

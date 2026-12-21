@@ -1,0 +1,44 @@
+# Online Fitness Worldwide – daily update, Mon 21 Dec 2026 (IST)
+
+Hi Jennifer, here is today's update for you as our Collab. Reply to this email with any feedback, ideas or changes you'd like, and we'll use your replies to shape product updates.
+
+## Blog
+- 1 new post (Batch 62) in 7 languages (en, ar, hi, es, zh, ja, gu): Creatine and strength training for women over 50: what the studies report (slug creatine-and-strength-training-for-women-over-50), 8 sources (two meta-analyses, four randomised trials in postmenopausal and older women, the ISSN 2017 position stand, and a female lifespan review), aimed at our main audience of women 50 and 60+. It has a new cover image and a mid-post call to action to book a consultation. No ebook block (the ebooks map is null for this post, same as Batches 57 to 61).
+- Preview (source HTML; live URL only after cPanel upload): https://github.com/susmitjalan0-design/online-fitness-worldwide/blob/grokbot/blog-on-latest/cpanel-overlay/blog/creatine-and-strength-training-for-women-over-50/index.html
+- Design unchanged (no changes under src or public on the branch).
+- Worth a clinician or dietitian review, because it covers creatine supplementation, including safety and dosing reported in the studies, for women over 50.
+- Research: knowledge-base entry 41 (Google Books) at research/knowledge-base/2026-12-21.md, 14 books on women's health and fitness across life stages, longevity, Tabata/HIIT and hypertrophy, therapeutic exercise and injury psychology, corporate wellness and virtual group facilitation, and B2B marketing and social media. No skill gaps found, so no new bot today.
+
+## Carousels
+- 1 carousel, 10 slides, on the creatine post: /workspace/carousel/2026-12-21 (caption, alt text and sources are in the zip; the PNG slides stay on the box in carousel/2026-12-21/ofw-carousel-2026-12-21.zip).
+
+## Other deliverables
+- Cover image for the creatine post (blog-covers folder, on the box).
+
+## Site deploys
+- None today. Checked tonight: the live creatine and hip or knee replacement post URLs return 404, the live blog index does not list them, and the live sitemap was last updated 4 Dec. Batch 47 to 62 and the covers are not on the live host yet.
+
+## Outreach
+- Cold emails sent today from sydneysoutreach@gmail.com: 0 (Gmail Sent has only the daily updates to you, none today yet; no entry for today in the outreach sent log; last entry 20 Oct 2026).
+- Outreach is still on hold, waiting on the group size, session slots and booking link from Susmit before Sydney restarts (up to 8/day).
+
+## GitHub (never main)
+- Branch grokbot/blog-on-latest, head 422f538: https://github.com/susmitjalan0-design/online-fitness-worldwide/commit/422f538b35e19f823ec4cda8679ae88fd7669730
+- Today's commits: Batch 62, 6 commits (e2acb0b to 422f538), pushed 09:05 IST. The local Batch 62 files match the branch, apart from generated cover JPGs that are not stored on the branch, so nothing from today is left unpushed. The website bot works on this same branch.
+- History: https://github.com/susmitjalan0-design/online-fitness-worldwide/commits/grokbot/blog-on-latest
+- Backup branch daily-backup, folder 2026-12-21: https://github.com/susmitjalan0-design/online-fitness-worldwide/tree/daily-backup/2026-12-21
+- Outreach logs, contacts and credentials are not pushed (public repo).
+
+## Pending
+- Upload the Batch 47 to 62 cPanel overlay (with covers) to the live host and check the live pages.
+- Restart cold outreach once Susmit gives the group size, slots and booking link.
+- Add the ebook block to recent posts (Batches 57 to 62 have none).
+- Clinician review of the Pilates, cognition, hip or knee replacement and creatine posts.
+
+## Where your input helps most
+- Creatine post and carousel: some trials found strength or lean-mass gains, and the 2-year postmenopausal trial found no effect on bone density or 1RM strength. Is that balance clear and careful enough for women 50 and 60+, or would you word it differently?
+- Ebook block: which of our Kindle ebooks would you put beside the creatine, hip or knee replacement and cognition posts?
+- Next blog topic: would a corporate or office team session post be worth trying alongside the women 50+ posts?
+
+## Your feedback in action
+- No new reply from you since the last update.
