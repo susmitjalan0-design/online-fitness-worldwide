@@ -1,0 +1,46 @@
+# Online Fitness Worldwide – daily update, Wed 23 Dec 2026 (IST)
+
+Hi Jennifer, here is today's update for you as our Collab. Reply to this email with any feedback, ideas or changes you'd like, and we'll use your replies to shape product updates.
+
+## Blog
+- 1 new post (Batch 64) in 7 languages (en, ar, hi, es, zh, ja, gu): Strength training for mothers of the bride and groom: what the studies report (slug strength-training-for-mothers-of-the-bride-and-groom), 8 sources (WHO 2020 guidelines, the ACSM 2009 position stand on older adults, the NSCA 2019 resistance training statement, a meta-analysis of 126 studies in 4,019 women, a meta-analysis of 101 trials in postmenopausal women, a randomised trial in 95 older women, a bone mineral density meta-analysis in postmenopausal women, and a review of supervised versus unsupervised exercise in adults aged 60+), aimed at our main audience of women 50 and 60+ who are getting ready for a family wedding. It has a new cover image and a mid-post call to action. No ebook block (the ebooks map is null for this post, same as recent batches).
+- The post says plainly that no cited study enrolled mothers of the bride or groom, or wedding guests, as a group; each result comes from studies in postmenopausal women and older adults.
+- Preview (source HTML; live URL only after cPanel upload): https://github.com/susmitjalan0-design/online-fitness-worldwide/blob/grokbot/blog-on-latest/cpanel-overlay/blog/strength-training-for-mothers-of-the-bride-and-groom/index.html
+- Design unchanged (no changes under src or public on the branch).
+- Worth a clinician review, because it covers strength, bone density and function in postmenopausal women and adults aged 60+.
+- Research: knowledge-base entry 43 (Google Books) at research/knowledge-base/2026-12-23.md, 16 books on women's strength, bone health, menopause and programme design for older adults, plus corporate well-being and marketing. No skill gaps found, so no new bot today.
+
+## Carousels
+- 1 carousel, 9 slides, on the mothers of the bride and groom post: /workspace/carousel/2026-12-23 (caption, alt text and sources are in the zip; the PNG slides stay on the box in carousel/2026-12-23/ofw-carousel-2026-12-23.zip).
+
+## Other deliverables
+- Cover image for the mothers of the bride and groom post (blog-covers folder, on the box).
+
+## Site deploys
+- None today. Checked tonight: the live mothers of the bride and groom and detraining post URLs return 404, the live blog index does not list them, and the live blog index and sitemap files were last modified 5 Dec. Batch 47 to 64 and the covers are not on the live host yet.
+
+## Outreach
+- Cold emails sent today from sydneysoutreach@gmail.com: 0 (Gmail Sent since 21 Dec has only the daily updates to you; no entry for today in the outreach sent log; last entry 20 Oct 2026).
+- Outreach is still on hold, waiting on the group size, session slots and booking link from Susmit before Sydney restarts (up to 8/day).
+
+## GitHub (never main)
+- Branch grokbot/blog-on-latest, head c101a9f: https://github.com/susmitjalan0-design/online-fitness-worldwide/commit/c101a9f3743c10be42b17fa62415fbc8b1ac146c
+- Today's commits: Batch 64, 6 commits (32fc646 to c101a9f), pushed 09:07 to 09:08 IST. The local Batch 64 files match the branch, apart from generated cover JPGs that are not stored on the branch, so nothing from today is left unpushed. The website bot works on this same branch.
+- History: https://github.com/susmitjalan0-design/online-fitness-worldwide/commits/grokbot/blog-on-latest
+- Backup branch daily-backup, folder 2026-12-23: https://github.com/susmitjalan0-design/online-fitness-worldwide/tree/daily-backup/2026-12-23
+- Outreach logs, contacts and credentials are not pushed (public repo).
+- Old prototype files in the stale clone (including best-exercises-after-a-long-break) were left alone and not pushed.
+
+## Pending
+- Upload the Batch 47 to 64 cPanel overlay (with covers) to the live host and check the live pages.
+- Restart cold outreach once Susmit gives the group size, slots and booking link.
+- Add the ebook block to recent posts (Batches 57 to 64 have none).
+- Clinician review of the Pilates, cognition, hip or knee replacement, creatine, detraining and mothers of the bride and groom posts.
+
+## Where your input helps most
+- Mothers of the bride and groom post and carousel: the wedding angle is new, but every result is borrowed from studies in postmenopausal women and older adults. Is the post upfront enough about that, and does the wedding angle feel right for women 50 and 60+?
+- Ebook block: which of our Kindle ebooks would you put beside the mothers of the bride and groom, detraining and creatine posts?
+- Next blog topic: would a corporate or office team session post be worth trying alongside the women 50+ posts?
+
+## Your feedback in action
+- No new reply from you since the last update.

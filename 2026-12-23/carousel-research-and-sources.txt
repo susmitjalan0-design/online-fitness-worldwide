@@ -1,0 +1,110 @@
+TITLE: Strength training for mothers of the bride and groom: the evidence
+CANONICAL: https://onlinefitnessworldwide.com/blog/strength-training-for-mothers-of-the-bride-and-groom
+META_DESC: Strength training in postmenopausal women and adults aged 60+: strength, body composition, function, bone density, falls and supervision. Sources cited.
+============================================================
+- Home
+- /
+- Blog
+- /
+- Strength training for mothers of the bride and groom
+Blog
+
+[H1] Strength training for mothers of the bride and groom: what the studies report
+Muscle strength, body composition, chair-stand and walking tests, bone mineral density and falls in postmenopausal women and older adults, supervised compared with unsupervised training, and what the WHO, ACSM and NSCA state.
+By Susmit Jalan, strength and conditioning coach at Online Fitness Worldwide. 23 December 2026
+Read this in
+- English
+- العربية
+- हिन्दी
+- Español
+- 中文
+- 日本語
+- ગુજરાતી
+This page reports what named sources found about strength (resistance) training in postmenopausal women and in older adults, groups that include many mothers of the bride and groom and older female guests at weddings. No cited study enrolled wedding guests, or mothers of the bride or groom, as a group. The group studied is given beside each result. [ 1 ] [ 2 ] [ 3 ] [ 4 ] [ 5 ] [ 6 ] [ 7 ] [ 8 ]
+The WHO 2020 guidelines state for adults aged 18 to 64: "Adults should also do muscle-strengthening activities at moderate or greater intensity that involve all major muscle groups on 2 or more days a week, as these provide additional health benefits." For adults aged 65 and older, the guidelines apply the adult recommendations and add: "As part of their weekly physical activity, older adults should do varied multicomponent physical activity that emphasises functional balance and strength training at moderate or greater intensity on 3 or more days a week, to enhance functional capacity and to prevent falls." [ 1 ]
+See also: Strength training for women over 50 and over 60: what WHO and the studies report · Strength training and menopause: what the research shows · Walking for women over 50: what the studies report · Exercise for balance and fall prevention: what the research shows · Sticking with exercise after 50: what the studies report
+
+[H2] Muscle strength and body composition in women
+Isenmann and colleagues (Journal of Science and Medicine in Sport, 2026) pooled 126 studies of resistance training in 4,019 healthy women aged 18 and older; 66.2% were postmenopausal, and the mean age was 50.9 ± 19.2 years. Strength increased in postmenopausal women (standardised mean difference 1.46, 95% CI 1.26 to 1.67) and in premenopausal women (1.50, 95% CI 1.28 to 1.73), with no difference between the two groups (p = 0.520). "Functional mass" increased (SMD 0.27, 95% CI 0.18 to 0.35) and fat mass decreased (SMD 0.30, 95% CI 0.25 to 0.35) in both groups. Meta-regressions found no association between the outcomes and age, training duration, frequency or total sessions. [ 4 ]
+Khalafi and colleagues (Frontiers in Endocrinology, 2023) pooled 101 randomised trials of exercise compared with control in 5,697 postmenopausal women. In the resistance training subgroups, fat-free mass increased by 0.90 kg, muscle mass increased (SMD 0.27), muscle and fibre cross-sectional area increased (SMD 0.57) and body fat percentage fell by 1.20 percentage points (all p = 0.001). The authors report that resistance training had a small effect on fat mass (−0.45 kg) that did not reach statistical significance (p = 0.06). Across all exercise types, waist circumference fell by 1.45 cm (95% CI −2.05 to −0.83); the waist reduction was significant with aerobic training (−2.30 cm) and combined training (−1.66 cm), which the authors state "was not the case for resistance training with regard to waist circumference". [ 5 ]
+
+[H2] Chair-stand, walking and other function tests in older women
+Filho and colleagues (Journal of Strength and Conditioning Research, 2022) randomly divided 95 older women into four resistance training groups (strength endurance, power, absolute strength and relative strength) and a control group, and measured them after 20 weeks of training. Muscle strength, lower- and upper-limb power, 30-second arm curl, 30-second chair stand, 8-foot up-and-go, 6-minute walk (all p < 0.001 for the functional tests) and lower-limb flexibility (p = 0.002) improved in all four training groups; the control group showed no differences. After 4 weeks without training, strength, power and functional capacity were lower than at the end of training, but functional capacity remained higher than at baseline. [ 6 ]
+
+[H2] Bone mineral density in postmenopausal women
+Shojaa and colleagues (Osteoporosis International, 2020) pooled controlled trials of dynamic resistance exercise lasting at least 6 months in postmenopausal women: 17 articles with 20 exercise and 18 control groups. Compared with control, bone mineral density changes favoured exercise at the lumbar spine (SMD 0.54, 95% CI 0.22 to 0.87), femoral neck (0.22, 95% CI 0.07 to 0.38) and total hip (0.48, 95% CI 0.22 to 0.75). The authors describe the effects as "significant, albeit only low-moderate" and state that their subgroup analyses "did not allow meaningful exercise recommendations to be derived". [ 7 ]
+
+[H2] Comparisons and what the cited sources found
+- 1 Resistance training in postmenopausal women (126 studies, 4,019 women)
+- 2 Resistance training compared with control in postmenopausal women (101 trials, 5,697 women, all exercise types)
+- 3 20 weeks of resistance training (95 older women)
+- 4 Dynamic resistance exercise for at least 6 months (postmenopausal women)
+- 5 Supervised compared with unsupervised exercise (34 trials, 2,830 adults aged 60+)
+- 1 Resistance training in postmenopausal women (126 studies, 4,019 women) In the sources Strength increased (SMD 1.46); "functional mass" increased (SMD 0.27) and fat mass decreased (SMD 0.30). [ 4 ]
+- 2 Resistance training compared with control in postmenopausal women (101 trials, 5,697 women, all exercise types) In the sources In the resistance training subgroups, fat-free mass rose by 0.90 kg and body fat percentage fell by 1.20 percentage points. [ 5 ]
+- 3 20 weeks of resistance training (95 older women) In the sources 30-second chair stand, 30-second arm curl, 8-foot up-and-go and 6-minute walk improved in all four training groups. [ 6 ]
+- 4 Dynamic resistance exercise for at least 6 months (postmenopausal women) In the sources Bone mineral density changes favoured exercise at the lumbar spine (SMD 0.54), femoral neck (0.22) and total hip (0.48). [ 7 ]
+- 5 Supervised compared with unsupervised exercise (34 trials, 2,830 adults aged 60+) In the sources Attendance averaged 81% in both; supervised exercise gave higher knee extension strength (SMD 0.18). [ 8 ]
+
+[H2] About OnlineFitnessWorldwide
+OnlineFitnessWorldwide runs live 1:1 and small-group strength and conditioning coaching online by video call (Google Meet, Zoom or FaceTime). Session times are agreed when you book.
+Programs: Iron Hour, 60 minutes, 1:1. Lean Reset, 20 sessions a month, 1:1. Return, 45 minutes, 12 alternate-day sessions a month. Open Floor, small group. The Consultation is 30 minutes and is not a training session. A booking holds a time; the fee is agreed directly.
+The coach is not a doctor or physiotherapist.
+Ask on WhatsApp (opens in a new tab) Who was studied and the limits None of the cited studies enrolled mothers of the bride or groom, or wedding guests, as a group, and none measured standing, walking or sitting through a multi-day wedding. The results describe the groups named beside them. [ 4 ] [ 5 ] [ 6 ] [ 7 ] [ 8 ]
+The Isenmann meta-analysis included healthy women across the lifespan, of whom 66.2% were postmenopausal. The Khalafi meta-analysis pooled aerobic, resistance and combined exercise in postmenopausal women, and its resistance training figures come from subgroups. The Filho trial enrolled 95 older women. [ 4 ] [ 5 ] [ 6 ]
+The supervised versus unsupervised review and the WHO, ACSM and NSCA statements cover older adults of both sexes and do not report results for women separately. [ 1 ] [ 2 ] [ 3 ] [ 8 ]
+
+[H2] Supervised and unsupervised exercise in adults aged 60 and older
+Gómez-Redondo and colleagues (Sports Medicine, 2024) reviewed 34 randomised trials (2,830 adults aged 60 and older) comparing supervised with unsupervised exercise. No serious adverse events were reported, and attendance averaged 81% in both supervised and unsupervised programmes. Compared with unsupervised exercise, supervised exercise showed greater benefits for knee extension strength (SMD 0.18, p = 0.002), sit-to-stand (SMD 0.25, p = 0.050), timed up-and-go (SMD 0.21, p = 0.035), usual gait speed (SMD 0.29, p = 0.026), lean mass (mean difference 1.05 kg, p < 0.001) and health-related quality of life (SMD 0.21, p = 0.035); only knee extension strength remained significant in sensitivity analyses. The authors conclude that both supervised and unsupervised programmes "are safe and could exert benefits" and that supervised programmes "might offer some additional benefits", while further high-quality research is needed. [ 8 ]
+
+[H2] What the ACSM and NSCA statements state
+The American College of Sports Medicine's 2009 position stand on exercise and physical activity for older adults (Chodzko-Zajko and colleagues) states: "Ideally, exercise prescription for older adults should include aerobic exercise, muscle strengthening exercises, and flexibility exercises." It also states: "All older adults should engage in regular physical activity and avoid an inactive lifestyle." [ 2 ]
+The National Strength and Conditioning Association's 2019 position statement on resistance training for older adults (Fragala and colleagues) states that "current research has demonstrated that countering muscle disuse through resistance training is a powerful intervention to combat the loss of muscle strength and muscle mass, physiological vulnerability, and their debilitating consequences on physical functioning, mobility, independence, chronic disease management, psychological well-being, quality of life, and healthy life expectancy." It covers program design variables, physiological adaptations, functional benefits, and frailty, sarcopenia and other chronic conditions. [ 3 ]
+
+[H2] About OnlineFitnessWorldwide
+OnlineFitnessWorldwide offers live online 1:1 and small-group coaching, including host-sponsored online fitness for wedding guests, with consultation via WhatsApp. None of the studies cited on this page tested its sessions.
+
+[H2] What the guidelines and sources state on safety
+The WHO 2020 guidelines state: "Pre-exercise medical clearance is generally unnecessary for individuals without contraindications prior to beginning light-intensity or moderate-intensity physical activity not exceeding the demands of brisk walking or everyday living." They also state: "Those who develop new symptoms when increasing their levels of activity should consult a healthcare provider." [ 1 ]
+The WHO 2020 guidelines state that in older adults physical activity "also helps prevent falls and falls-related injuries and declines in bone health and functional ability", and that "Older adults should be as physically active as their functional ability allows and adjust their level of effort for physical activity relative to their level of fitness." [ 1 ]
+This page reports what the cited sources found and state. It gives no advice and recommends no course of action. It is not medical advice.
+ASCA Level 1 (strength and conditioning) and ACE (anatomy and biomechanics). These are credentials held by the coach; neither is a medical or dietetic qualification. Neither body endorses this business or this article. The journals, authors and organisations cited on this page are cited only as sources and do not endorse OnlineFitnessWorldwide or this article.
+
+[H2] Frequently asked questions
+
+[H3] Does strength training increase strength in postmenopausal women?
+A 2026 meta-analysis of 126 studies in 4,019 women (66.2% postmenopausal) found increased strength in postmenopausal women (SMD 1.46, 95% CI 1.26 to 1.67), similar to premenopausal women. [ 4 ]
+
+[H3] What did studies measure for body composition?
+In postmenopausal women, resistance training subgroups showed 0.90 kg more fat-free mass and 1.20 percentage points lower body fat; the waist circumference reduction was significant with aerobic and combined training, which the authors state was not the case for resistance training. [ 5 ]
+
+[H3] Did older women improve on chair-stand and walking tests?
+In a trial of 95 older women, 30-second chair stand, 30-second arm curl, 8-foot up-and-go and 6-minute walk results improved in all four resistance training groups after 20 weeks. [ 6 ]
+
+[H3] What did studies report on bone density?
+Dynamic resistance exercise lasting at least 6 months was associated with low-to-moderate effects on lumbar spine, femoral neck and total hip bone mineral density in postmenopausal women, compared with control. [ 7 ]
+
+[H3] Did supervised and unsupervised exercise differ in older adults?
+In 34 trials in adults aged 60 and older, attendance averaged 81% in both; supervised exercise showed greater knee extension strength, and differences in other outcomes did not remain significant in sensitivity analyses. [ 8 ]
+
+[H3] What do the guidelines state for older adults?
+The WHO 2020 guidelines state that older adults should do varied multicomponent physical activity that emphasises functional balance and strength training at moderate or greater intensity on 3 or more days a week, to enhance functional capacity and to prevent falls. [ 1 ]
+
+[H2] Sources
+- [ 1 ] Bull FC, Al-Ansari SS, Biddle S, et al. World Health Organization 2020 guidelines on physical activity and sedentary behaviour. Br J Sports Med. 2020;54(24):1451–1462. https://doi.org/10.1136/bjsports-2020-102955 (opens in a new tab) https://doi.org/10.1136/bjsports-2020-102955
+- [ 2 ] Chodzko-Zajko WJ, Proctor DN, Fiatarone Singh MA, et al. American College of Sports Medicine position stand. Exercise and physical activity for older adults. Med Sci Sports Exerc. 2009;41(7):1510–1530. https://doi.org/10.1249/MSS.0b013e3181a0c95c (opens in a new tab) https://doi.org/10.1249/MSS.0b013e3181a0c95c
+- [ 3 ] Fragala MS, Cadore EL, Dorgo S, Izquierdo M, Kraemer WJ, Peterson MD, Ryan ED. Resistance training for older adults: position statement from the National Strength and Conditioning Association. J Strength Cond Res. 2019;33(8):2019–2052. https://doi.org/10.1519/JSC.0000000000003230 (opens in a new tab) https://doi.org/10.1519/JSC.0000000000003230
+- [ 4 ] Isenmann E, Geisler S, Havers T, Siegert F, Hemke F, Held S. It's never too late: The impact of resistance training on strength and body composition in females across the lifespan – A systematic review and meta-analysis. J Sci Med Sport. 2026;29(10):1174–1185. https://doi.org/10.1016/j.jsams.2026.03.002 (opens in a new tab) https://doi.org/10.1016/j.jsams.2026.03.002
+- [ 5 ] Khalafi M, Habibi Maleki A, Sakhaei MH, Rosenkranz SK, Pourvaghar MJ, Ehsanifar M, et al. The effects of exercise training on body composition in postmenopausal women: a systematic review and meta-analysis. Front Endocrinol (Lausanne). 2023;14:1183765. https://doi.org/10.3389/fendo.2023.1183765 (opens in a new tab) https://doi.org/10.3389/fendo.2023.1183765
+- [ 6 ] Filho MM, Venturini GRO, Moreira OC, Leitão L, Mira PAC, de Castro JBP, et al. Effects of Different Types of Resistance Training and Detraining on Functional Capacity, Muscle Strength, and Power in Older Women: A Randomized Controlled Study. J Strength Cond Res. 2022;36(4):984–990. https://doi.org/10.1519/JSC.0000000000004195 (opens in a new tab) https://doi.org/10.1519/JSC.0000000000004195
+- [ 7 ] Shojaa M, von Stengel S, Kohl M, Schoene D, Kemmler W. Effects of dynamic resistance exercise on bone mineral density in postmenopausal women: a systematic review and meta-analysis with special emphasis on exercise parameters. Osteoporos Int. 2020;31(8):1427–1444. https://doi.org/10.1007/s00198-020-05441-w (opens in a new tab) https://doi.org/10.1007/s00198-020-05441-w
+- [ 8 ] Gómez-Redondo P, Valenzuela PL, Morales JS, Ara I, Mañas A. Supervised Versus Unsupervised Exercise for the Improvement of Physical Function and Well-Being Outcomes in Older Adults: A Systematic Review and Meta-analysis of Randomized Controlled Trials. Sports Med. 2024;54(7):1877–1906. https://doi.org/10.1007/s40279-024-02024-1 (opens in a new tab) https://doi.org/10.1007/s40279-024-02024-1
+
+[H2] More from the blog
+- Taking a break from strength training after 50: what the studies report
+- Creatine and strength training for women over 50: what the studies report
+- Strength training after hip or knee replacement: what the studies report
+- Strength training and cognition in women over 50: what the studies report
+- Pilates for women over 50: what the studies report
+- Power training for women over 60: what the studies report
+Blog
