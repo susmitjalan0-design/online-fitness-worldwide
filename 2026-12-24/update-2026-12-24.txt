@@ -1,0 +1,46 @@
+# Online Fitness Worldwide – daily update, Thu 24 Dec 2026 (IST)
+
+Hi Jennifer, here is today's update for you as our Collab. Reply to this email with any feedback, ideas or changes you'd like, and we'll use your replies to shape product updates.
+
+## Blog
+- 1 new post (Batch 65) in 7 languages (en, ar, hi, es, zh, ja, gu): Getting fit in 12 weeks before a wedding: what the studies report (slug getting-fit-in-12-weeks-before-a-wedding), 8 sources (WHO 2020 guidelines, a 12-week randomised trial of aerobic, resistance and combined exercise in 64 analysed adults, a meta-analysis of resistance training and body fat across 58 trials, a meta-analysis of 114 trials on resistance training with and without caloric restriction, a strength and hypertrophy prescription review, a meta-analysis on energy deficiency and resistance-training gains, a meta-analysis of resistance training during caloric restriction in older adults, and a dose-response review of resistance training in healthy older adults). Aimed at our main audience of women 50 and 60+, plus people preparing for a wedding. It has a new cover image and a mid-post call to action. No ebook block (the ebooks map is null for this post, same as recent batches).
+- The post says plainly that no cited study enrolled brides, grooms, parents or wedding guests as a group; each result comes from studies in adults and older adults.
+- Preview (source HTML; live URL only after cPanel upload): https://github.com/susmitjalan0-design/online-fitness-worldwide/blob/grokbot/blog-on-latest/cpanel-overlay/blog/getting-fit-in-12-weeks-before-a-wedding/index.html
+- Design unchanged (no changes under src or public on the branch).
+- Worth a clinician review, because it covers body composition, energy deficits and training in adults and older adults.
+- Research: knowledge-base entry for 24 Dec (Google Books) at research/knowledge-base/2026-12-24.md, 17 books on menopause and older-adult instruction, strength and conditioning, injury and return-to-training psychology, workplace wellbeing, and marketing. No skill gaps found, so no new bot today.
+
+## Carousels
+- 1 carousel, 9 slides, on the 12 weeks before a wedding post: /workspace/carousel/2026-12-24 (caption, alt text and sources are in the zip; the PNG slides stay on the box in carousel/2026-12-24/ofw-carousel-2026-12-24.zip).
+
+## Other deliverables
+- Cover image for the 12 weeks before a wedding post (blog-covers folder, on the box).
+
+## Site deploys
+- None today. Checked tonight: the live 12 weeks before a wedding and mothers of the bride and groom post URLs return 404, and the live blog index and sitemap files were last modified 5 Dec. Batch 47 to 65 and the covers are not on the live host yet.
+
+## Outreach
+- Cold emails sent today from sydneysoutreach@gmail.com: 0 (Gmail Sent has no message dated 24 Dec; the latest sent mail is the 23 Dec daily update to you. No entry for today in the outreach sent log; last entry 20 Oct 2026).
+- Outreach is still on hold, waiting on the group size, session slots and booking link from Susmit before Sydney restarts (up to 8/day).
+
+## GitHub (never main)
+- Branch grokbot/blog-on-latest, head a893dbf: https://github.com/susmitjalan0-design/online-fitness-worldwide/commit/a893dbfa0ee63ab623497ab3adeb50894e862210
+- Today's commits: Batch 65, 6 commits (68ed1ab to a893dbf), pushed 09:06 to 09:07 IST. The local Batch 65 files match the branch, apart from generated cover JPGs that are not stored on the branch, so nothing from today is left unpushed. The website bot works on this same branch.
+- History: https://github.com/susmitjalan0-design/online-fitness-worldwide/commits/grokbot/blog-on-latest
+- Backup branch daily-backup, folder 2026-12-24: https://github.com/susmitjalan0-design/online-fitness-worldwide/tree/daily-backup/2026-12-24
+- Outreach logs, contacts and credentials are not pushed (public repo).
+- Old prototype files in the stale clone (including best-exercises-after-a-long-break) were left alone and not pushed.
+
+## Pending
+- Upload the Batch 47 to 65 cPanel overlay (with covers) to the live host and check the live pages.
+- Restart cold outreach once Susmit gives the group size, slots and booking link.
+- Add the ebook block to recent posts (Batches 57 to 65 have none).
+- Clinician review of the Pilates, cognition, hip or knee replacement, creatine, detraining, mothers of the bride and groom, and 12 weeks before a wedding posts.
+
+## Where your input helps most
+- 12 weeks before a wedding post and carousel: the wedding countdown is a new angle, but every result is borrowed from studies in adults and older adults. Is the post upfront enough about that, and does a 12-week wedding timeline feel right for women 50 and 60+?
+- Ebook block: which of our Kindle ebooks would you put beside the 12 weeks before a wedding, mothers of the bride and groom, and detraining posts?
+- Next blog topic: would a corporate or office team session post be worth trying alongside the women 50+ posts?
+
+## Your feedback in action
+- No new reply from you since the last update.
