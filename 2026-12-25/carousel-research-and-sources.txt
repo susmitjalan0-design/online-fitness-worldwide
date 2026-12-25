@@ -1,0 +1,100 @@
+Title: Group online fitness for wedding guests and parties: what adherence studies report
+URL: https://onlinefitnessworldwide.com/blog/group-online-fitness-for-wedding-guests-and-parties
+Published: 2026-12-25 | Updated: 25 December 2026
+Author: By Susmit Jalan, strength and conditioning coach at Online Fitness Worldwide.
+Summary: Group online fitness for wedding guests and wedding parties: adherence, dropout and functional outcomes from a meta-analysis of live videoconference exercise (Toledano-Shubi 2025, 28 RCTs, n = 2,086), a 12-week live online group vs pre-recorded video trial (Granet 2023, n = 83, 82% women), an 8-week online group vs solo home pilot RCT (Baez 2017, n = 37 analysed), a group vs individual meta-analysis across 18 countries (Kritz 2026, 71 studies), a scoping review of real-time digital group exercise (Wing 2025, 23 studies), a systematic review of psychosocial adherence predictors in adult group fitness classes (Gao 2026, 21 studies), and WHO 2020 guidelines
+
+=== DEK ===
+Attendance, dropout rates, physical function and social factors in live videoconference, online group and in-person group exercise studies across adults, including women aged 50 and 60+, plus what the WHO 2020 guidelines state.
+
+=== INTRO ===
+This page reports what named systematic reviews, meta-analyses, randomised trials and guidelines found about adherence, dropouts and physical outcomes in live online and group-based exercise among adults across ages, including women and older adults. No cited study enrolled wedding guests, wedding parties or host-sponsored wedding groups as a cohort. The population, delivery format and duration studied are stated beside each finding.{1}{2}{3}{4}{5}{6}{7}
+
+The WHO 2020 guidelines state for adults: "Adults should do at least 150–300 min of moderate-intensity aerobic physical activity, or at least 75–150 min of vigorous-intensity aerobic physical activity, or an equivalent combination of moderate-intensity and vigorous-intensity activity throughout the week for substantial health benefits; Adults should also do muscle-strengthening activities at moderate or greater intensity that involve all major muscle groups on 2 or more days a week, as these provide additional health benefits." For older adults aged 65 and older, they add: "As part of their weekly physical activity, older adults should do varied multicomponent physical activity that emphasises functional balance and strength training at moderate or greater intensity on 3 or more days a week, to enhance functional capacity and to prevent falls."{1}
+
+=== Live videoconference exercise: attendance, completion and outcomes ===
+Toledano-Shubi and colleagues (Age and Ageing, 2025) conducted a systematic review and meta-analysis of 28 randomised controlled trials (n = 2,086 home-dwelling adults over 65; trial sample sizes 15 to 283; 23 of 28 published between 2021 and 2025) examining remotely supervised exercise delivered via videoconference with real-time interaction with human professionals, either in groups or individually. Across the 18 higher-quality trials (7 low and 11 moderate risk of bias), average attendance was 79.7% (range 60.7% to 100% across 11 trials reporting attendance) and average completion was 92.8%.{2}
+
+Compared with no-intervention control in the Toledano-Shubi meta-analysis, live videoconference exercise produced statistically significant improvements in physical function (SMD = 0.82, 95% CI 0.46 to 1.19, p < 0.00001), muscle strength (SMD = 0.86, 95% CI 0.46 to 1.26, p < 0.0001), emotional status (SMD = 0.72, 95% CI 0.35 to 1.09, p = 0.0001) and quality of life (SMD = 0.61, 95% CI 0.19 to 1.03, p = 0.004). Compared with alternative exercise delivery methods (face-to-face, pre-recorded or home exercise), high-quality studies showed comparable effectiveness across all measures; for muscle strength across 7 studies (140 videoconference vs 157 alternative participants), the pooled difference was not statistically significant (SMD = 0.05, 95% CI −0.40 to 0.51, p = 0.82, I² = 72%).{2}
+
+Wing and colleagues (Journal of Medical Internet Research, 2025) published a scoping review of 23 studies (12 randomised trials, 5 non-randomised trials and 6 single-arm pilot studies) lasting at least 6 weeks that delivered real-time, instructor-led digital group exercise (not pre-recorded) to presumptively healthy older adults. Among 17 studies reporting acceptability or usability, more than 80% adherence appeared in 5 of 8 studies reporting adherence (63%) and more than 80% attendance in 5 of 8 studies reporting attendance (63%). Eighteen of 23 studies (78%) reported physical outcomes, with 14 reporting clinically meaningful improvements, most commonly in strength and balance on the 30-second chair stand and timed up and go tests.{6}
+
+=== Live online groups versus recorded videos and solo home training ===
+Granet and colleagues (Journals of Gerontology: Series A, 2023) randomised 83 inactive community-dwelling older adults aged 60 and older (68 women and 15 men) to a 12-week web-based physical activity programme (36 sessions) delivered either as a live interactive group (LG, n = 38; 30 women, 8 men) or as a pre-recorded group (RG, n = 45; 38 women, 7 men). Dropout was 16% in the live group (32 completers: 26 women, 6 men) versus 46% in the recorded group (24 completers: 20 women, 4 men). Dropouts were attributed mainly to lack of interest (LG 11% vs RG 33%) or health problems (LG 5% vs RG 13%).{3}
+
+Among completers in the Granet trial, average attendance was 30 of 36 sessions (85% overall): 89% in the live group (range 17 to 36 sessions) versus 81% in the recorded group (range 16 to 36 sessions). Satisfaction (LG 77% vs RG 64%) and enjoyment (LG 68% vs RG 62%) did not differ significantly between groups (p ≥ 0.05). Only the live group showed statistically significant within-group gains in fast-walking speed (p = 0.022) and total Short Physical Performance Battery score (p = 0.010). Percentage gains were larger in the live group for 30-second sit-to-stand (+37.6 ± 34.1% vs +8.6 ± 60.0%, p < 0.001, d = 0.925) and 5-repetition sit-to-stand time (−45.0 ± 39.8% vs −28.0 ± 18.7%, p = 0.023, d = 0.552).{3}
+
+Baez and colleagues (PeerJ, 2017) recruited 40 older adults aged 65 to 87 (29 women and 11 men; mean age 71 ± 5.7 years) and analysed 37 participants (7.5% attrition) in an 8-week tablet-based OTAGO exercise randomised pilot trial comparing an online Social group (exercising together online) with an individual home-based Control group. Persistence across available sessions was 85.4% (SD 16.1%) in the Social group versus 64.2% (SD 24.1%) in the Control group (F(1, 23) = 13.151, p = 0.001, partial η² = 0.364; overall 76%, SD 22.6%). Session completeness once started was 91.75% versus 88.63% (non-significant). In the individual Control group, participants with higher baseline leg muscle strength persisted more, whereas in the online Social group initial leg muscle strength had no effect on persistence.{5}
+
+=== Group versus individual exercise and psychosocial predictors across adults ===
+Kritz and colleagues (Nature Human Behaviour, 2026) meta-analysed 71 studies (57 experimental, 7 quasi-experimental, 7 observational; 523 effect sizes) across 18 countries comparing group-based and individual physical activity interventions. Over half of the studies (55%, n = 39) targeted adults aged 50 and older, 59% (n = 42) enrolled healthy adults, 36.6% (n = 26) enrolled clinical populations, and 10% (n = 7) enrolled women exclusively. Most interventions lasted 8 to 16 weeks (range 4 to 112 weeks); 79% (n = 56) were delivered face-to-face and 20% (n = 14) online.{4}
+
+In Kritz and colleagues' three-level random-effects model, group-based interventions showed small, non-significant advantages over individual interventions for physical activity (n = 22,042, k = 125, g = 0.086, 95% CI −0.061 to 0.233, p = 0.249, I² = 90.7%), psychosocial outcomes (n = 18,223, g = 0.292, 95% CI −0.171 to 0.755, p = 0.214) and health outcomes (n = 31,607, g = 0.125, 95% CI −0.023 to 0.272, p = 0.096). For functional outcomes such as strength and flexibility, a statistically significant advantage for group-based interventions emerged after outlier removal (n = 14,429, g = 0.164, 95% CI 0.032 to 0.297, p = 0.015). Moderation analyses found that trained group exercise leaders produced larger group-favouring effects, and "true groups" (20% of studies, n = 14, where leaders actively applied group-dynamics principles such as shared goals and peer interaction) were associated with a larger effect size for health outcomes.{4}
+
+=== Comparisons and what the cited sources found ===
+- Live videoconference exercise meta-analysis (28 RCTs, n = 2,086, aged >65): Across 18 high-quality trials, mean attendance was 79.7% and completion 92.8%. Videoconference exercise improved physical function (SMD 0.82), muscle strength (SMD 0.86), emotional status (SMD 0.72) and quality of life (SMD 0.61) versus no intervention, and matched alternative delivery formats.{2}
+- Live online group vs pre-recorded video (12-week RCT, n = 83, 82% women, aged 60+): Dropout was 16% in the live interactive group versus 46% in the pre-recorded group. Completer attendance was 89% versus 81%, and live-group percentage gains were larger on 30-second sit-to-stand (+37.6% vs +8.6%, p < 0.001) and 5-repetition sit-to-stand (−45.0% vs −28.0%, p = 0.023).{3}
+- Online group vs solo home training (8-week pilot RCT, n = 37 analysed, aged 65–87): Session persistence was 85.4% in the online Social group versus 64.2% in the individual home Control group (p = 0.001). Baseline leg strength predicted persistence in the solo Control group, but not in the online Social group.{5}
+- Group vs individual physical activity meta-analysis (71 studies, 18 countries): Group-based programmes showed a significant advantage for functional outcomes after outlier removal (g = 0.164, p = 0.015), with non-significant overall differences for physical activity (g = 0.086), psychosocial (g = 0.292) and health (g = 0.125) outcomes. Trained leaders and "true groups" moderated outcomes favourably.{4}
+- Real-time digital group exercise scoping review (23 studies, ≥6 weeks, older adults): Among studies reporting acceptability metrics, over 80% adherence and over 80% attendance appeared in 5 of 8 studies each (63%). Fourteen of 18 studies measuring physical outcomes reported clinically meaningful strength or balance gains.{6}
+- Psychosocial predictors in adult group fitness classes (21 studies, adults 18+): Self-efficacy (perceived capability) showed the most consistent small-to-moderate positive associations with attendance-based adherence. Social attraction, social cohesion, group identification and selected instructor behaviours showed more consistent links than generic social support or enjoyment.{7}
+
+=== Who was studied and the limits ===
+None of the cited studies enrolled wedding guests, wedding parties, brides, grooms or host-sponsored wedding cohorts, and none measured wedding-specific outcomes or multi-time-zone guest scheduling.{2}{3}{4}{5}{6}{7}
+
+Four of the six empirical sources (Toledano-Shubi 2025, Granet 2023, Baez 2017 and Wing 2025) studied community-dwelling older adults aged 60+ or 65+, with high representation of women (for example 82% women in Granet and 70–75% women in Baez). Kritz 2026 (55% of studies aged 50+) and Gao 2026 covered broader adult populations aged 18 and older.{2}{3}{4}{5}{6}{7}
+
+Methodological limits noted by the authors include high heterogeneity (I² = 90.7% for physical activity in Kritz 2026; I² = 72% for strength vs alternative delivery in Toledano-Shubi 2025), small pilot sample size in Baez 2017 (n = 37 analysed), predominantly observational designs in Gao 2026, and inconsistent adverse-event reporting (19 of 28 studies in Toledano-Shubi 2025 and 13 of 23 in Wing 2025 did not report adverse events).{2}{4}{5}{6}{7}
+
+=== Psychosocial predictors of attendance in adult group fitness ===
+Gao and colleagues (Behavioral Sciences, 2026) systematically reviewed 21 quantitative studies of adults aged 18 and older in instructor-led group fitness classes (predominantly prospective cohort or longitudinal observational designs, alongside two secondary RCT adherence analyses, one cross-sectional mediation study and two non-randomised intervention studies).{7}
+
+Self-efficacy (perceived capability) was the most consistently supported predictor, with several behaviour-specific efficacy measures showing small-to-moderate positive associations with attendance-based adherence, though null findings also occurred when measures were less temporally aligned or when outcomes shifted to post-programme continuation. Social attraction, social cohesion, reliable alliance, group identification and selected instructor behaviours showed more consistent favourable associations than generic social support or broad cohesion measures, while enjoyment and affective response showed the weakest independent evidence.{7}
+
+=== About OnlineFitnessWorldwide ===
+OnlineFitnessWorldwide offers live online 1:1 and small-group coaching—including host-sponsored online fitness for wedding guests, where wedding hosts provide complimentary live online sessions for their guests—with consultation via WhatsApp. None of the studies cited on this page tested its sessions.
+
+=== SAFETY ===
+In Toledano-Shubi and colleagues (2025), 9 of 28 videoconference trials reported adverse events: 7 reported no adverse events and 2 reported falls at rates comparable to control groups, with no severe adverse events reported across reviewed trials. In Wing and colleagues (2025), 10 of 23 digital group studies reported safety data: 4 reported no adverse events, and most reporting studies noted no injuries or only minor injuries.{2}{6}
+
+The WHO 2020 guidelines state: "Pre-exercise medical clearance is generally unnecessary for individuals without contraindications prior to beginning light-intensity or moderate-intensity physical activity not exceeding the demands of brisk walking or everyday living." They also state: "Those who develop new symptoms when increasing their levels of activity should consult a healthcare provider."{1}
+
+For older adults, the WHO 2020 guidelines state: "Older adults should be as physically active as their functional ability allows and adjust their level of effort for physical activity relative to their level of fitness."{1}
+
+=== FAQ ===
+Q: What attendance and completion rates are reported in live videoconference exercise trials?
+A: In Toledano-Shubi and colleagues' 2025 meta-analysis of 28 RCTs (n = 2,086 older adults), the 18 higher-quality studies reported an average attendance rate of 79.7% (range 60.7% to 100% across 11 reporting studies) and an average completion rate of 92.8%.{2}
+
+Q: How did live online group sessions compare with pre-recorded exercise videos?
+A: In Granet and colleagues' 12-week randomised trial of 83 inactive older adults aged 60+ (68 women, 15 men), dropout was 16% in the live interactive group versus 46% in the pre-recorded group. Among completers, attendance was 89% versus 81%, and percentage gains on 30-second sit-to-stand (+37.6% vs +8.6%, p < 0.001) and 5-repetition sit-to-stand (−45.0% vs −28.0%, p = 0.023) were larger in the live group.{3}
+
+Q: Did baseline fitness affect adherence in online group versus individual home exercise?
+A: In Baez and colleagues' 8-week pilot RCT of 37 analysed older adults aged 65 to 87, overall session persistence was 85.4% in the online Social group versus 64.2% in the individual home Control group (p = 0.001). Higher baseline leg muscle strength predicted higher persistence in the individual Control group, whereas initial leg muscle strength had no effect on persistence in the online Social group.{5}
+
+Q: Do group-based programmes always outperform individual programmes in meta-analyses?
+A: No. In Kritz and colleagues' 2026 meta-analysis of 71 studies across 18 countries, group-based programmes showed a statistically significant advantage for functional outcomes after outlier removal (g = 0.164, p = 0.015), while overall differences for physical activity (g = 0.086, p = 0.249), psychosocial outcomes (g = 0.292, p = 0.214) and health outcomes (g = 0.125, p = 0.096) were not statistically significant. Trained group leaders and "true groups" applying group-dynamics principles moderated outcomes favourably.{4}
+
+Q: What psychosocial factors were most consistently linked to adult group fitness attendance?
+A: In Gao and colleagues' 2026 systematic review of 21 quantitative studies of adults aged 18+ in instructor-led group fitness classes, self-efficacy (perceived capability) showed the most consistent small-to-moderate positive associations with attendance-based adherence, followed by context-dependent links for social attraction, social cohesion, group identification and selected instructor behaviours.{7}
+
+Q: What do the WHO 2020 guidelines state about weekly aerobic and strength activity?
+A: They state that adults should do 150–300 minutes of moderate-intensity aerobic activity (or 75–150 minutes vigorous, or equivalent) per week, plus muscle-strengthening activities involving all major muscle groups on 2 or more days a week. Adults aged 65+ should add multicomponent balance and strength training on 3 or more days a week.{1}
+
+=== CREDENTIALS NOTE ===
+ASCA Level 1 (strength and conditioning) and ACE (anatomy and biomechanics). These are credentials held by the coach; neither is a medical or dietetic qualification. Neither body endorses this business or this article. The journals, authors and organisations cited on this page are cited only as sources and do not endorse OnlineFitnessWorldwide or this article.
+
+=== CITED SOURCES ===
+[1] Bull FC, Al-Ansari SS, Biddle S, et al. World Health Organization 2020 guidelines on physical activity and sedentary behaviour. Br J Sports Med. 2020;54(24):1451–1462.
+    https://doi.org/10.1136/bjsports-2020-102955
+[2] Toledano-Shubi A, Shapira AL, Fuchsman R, Sarig Bahat H. Feasibility and effectiveness of physical exercise for older adults delivered remotely via videoconferencing—systematic review and meta analysis. Age Ageing. 2025;54(6):afaf171.
+    https://doi.org/10.1093/ageing/afaf171
+[3] Granet J, Peyrusqué E, Ruiz F, Ben Abdelkader L, et al. Web-Based Physical Activity Interventions Are Feasible and Beneficial Solutions to Prevent Physical and Mental Health Declines in Community-Dwelling Older Adults During Isolation Periods. J Gerontol A Biol Sci Med Sci. 2023;78(3):535–544.
+    https://doi.org/10.1093/gerona/glac127
+[4] Kritz M, Riddell H, Olsen D, Harden SM, Thøgersen-Ntoumani C. Individual versus group-based interventions: a systematic review and meta-analysis of physical activity, functional, psychosocial and health outcomes. Nat Hum Behav. 2026;10(6):1109–1121.
+    https://doi.org/10.1038/s41562-026-02429-0
+[5] Baez M, Khaghani Far I, Ibarra F, et al. Effects of online group exercises for older adults on physical, psychological and social wellbeing: a randomized pilot trial. PeerJ. 2017;5:e3150.
+    https://doi.org/10.7717/peerj.3150
+[6] Wing D, et al. Digitally Delivered, Group-Based Exercise Interventions for Older Adults: Scoping Review. J Med Internet Res. 2025;27:e73578.
+    https://doi.org/10.2196/73578
+[7] Gao X, Song Y-G, Shu Y, Silva AF, Greco G. Perceived Capability, Social Belonging, and Behavioral Adherence in Adult Group Fitness Classes: A Systematic Review of Psychosocial Predictors. Behav Sci (Basel). 2026;16(6):882.
+    https://doi.org/10.3390/bs16060882

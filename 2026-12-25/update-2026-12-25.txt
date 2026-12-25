@@ -1,0 +1,45 @@
+# Online Fitness Worldwide – daily update, Fri 25 Dec 2026 (IST)
+
+Hi Jennifer, here is today's update for you as our Collab. Reply to this email with any feedback, ideas or changes you'd like, and we'll use your replies to shape product updates.
+
+## Blog
+- 1 new post (Batch 66) in 7 languages (en, ar, hi, es, zh, ja, gu): Group online fitness for wedding guests and parties: what adherence studies report (slug group-online-fitness-for-wedding-guests-and-parties), 7 sources (WHO 2020 guidelines, a meta-analysis of live videoconference exercise in older adults across 28 RCTs, a 12-week live online group vs pre-recorded video trial in adults aged 60+, a group vs individual meta-analysis across 18 countries, an 8-week online group vs solo home pilot RCT, a scoping review of digitally delivered group exercise for older adults, and a systematic review of psychosocial predictors of attendance in adult group fitness). Aimed at our main audience of women 50 and 60+, plus wedding guests and parties, including offices and host-sponsored groups. It has a new cover image and a mid-post call to action. No ebook block (the ebooks map is null for this post, same as recent batches).
+- The post says plainly that no cited study enrolled wedding guests, wedding parties or host-sponsored wedding groups as a cohort; each result comes from studies of live online and group exercise in adults, including older adults.
+- Preview (source HTML; live URL only after cPanel upload): https://github.com/susmitjalan0-design/online-fitness-worldwide/blob/grokbot/blog-on-latest/cpanel-overlay/blog/group-online-fitness-for-wedding-guests-and-parties/index.html
+- Design unchanged (no changes under src or public on the branch).
+- Research: knowledge-base entry for 25 Dec (Google Books) at research/knowledge-base/2026-12-25.md, 18 books on postmenopausal bone health and sarcopenia, strength and multisport programming, geriatric rehabilitation, workplace wellbeing, and digital marketing and CRM. No skill gaps found, so no new bot today.
+
+## Carousels
+- 1 carousel, 9 slides, on the group online fitness for wedding guests and parties post: /workspace/carousel/2026-12-25 (caption, alt text and sources are in the zip; the PNG slides stay on the box in carousel/2026-12-25/ofw-carousel-2026-12-25.zip).
+
+## Other deliverables
+- Cover image for the wedding guests and parties post (blog-covers folder, on the box).
+
+## Site deploys
+- None today. Checked tonight: the live wedding guests and parties and 12 weeks before a wedding post URLs return 404, and the live blog index and sitemap files were last modified 5 Dec. Batch 47 to 66 and the covers are not on the live host yet.
+
+## Outreach
+- Cold emails sent today from sydneysoutreach@gmail.com: 0 (Gmail Sent has no message dated 25 Dec; the latest sent mail is the 24 Dec daily update to you. No entry for today in the outreach sent log; last entry 20 Oct 2026).
+- Outreach is still on hold, waiting on the group size, session slots and booking link from Susmit before Sydney restarts (up to 8/day).
+
+## GitHub (never main)
+- Branch grokbot/blog-on-latest, head 9f87787: https://github.com/susmitjalan0-design/online-fitness-worldwide/commit/9f87787960f800e2d6d0e361546267700af22c28
+- Today's commits: Batch 66, 6 commits (fae8c98 to 9f87787), pushed 09:12 IST. The local Batch 66 files match the branch, apart from generated cover JPGs that are not stored on the branch, so nothing from today is left unpushed. The website bot works on this same branch.
+- History: https://github.com/susmitjalan0-design/online-fitness-worldwide/commits/grokbot/blog-on-latest
+- Backup branch daily-backup, folder 2026-12-25: https://github.com/susmitjalan0-design/online-fitness-worldwide/tree/daily-backup/2026-12-25
+- Outreach logs, contacts and credentials are not pushed (public repo).
+- Old prototype files in the stale clone (including best-exercises-after-a-long-break) were left alone and not pushed.
+
+## Pending
+- Upload the Batch 47 to 66 cPanel overlay (with covers) to the live host and check the live pages.
+- Restart cold outreach once Susmit gives the group size, slots and booking link.
+- Add the ebook block to recent posts (Batches 57 to 66 have none).
+- Clinician review of the Pilates, cognition, hip or knee replacement, creatine, detraining, mothers of the bride and groom, 12 weeks before a wedding, and wedding guests and parties posts.
+
+## Where your input helps most
+- Wedding guests and parties post and carousel: this is the group and events angle. Is it clear enough that the adherence findings come from older-adult and group studies, not from wedding parties, and does the host-sponsored group offer feel right beside the women 50 and 60+ posts?
+- Ebook block: which of our Kindle ebooks would you put beside the wedding guests and parties, 12 weeks before a wedding, and mothers of the bride and groom posts?
+- Next blog topic: should the next post stay with wedding and group events, or go back to a women 50 and 60+ training topic?
+
+## Your feedback in action
+- No new reply from you since the last update.
