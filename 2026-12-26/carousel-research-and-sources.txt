@@ -1,0 +1,147 @@
+SOURCE BLOG POST & CITED RESEARCH
+Date: 2026-12-26
+Title: Upper-body and posture strength training before a wedding: what trials and reviews report
+URL: https://onlinefitnessworldwide.com/blog/upper-body-and-posture-strength-training-before-a-wedding
+Repository: susmitjalan0-design/online-fitness-worldwide (branch grokbot/blog-on-latest)
+Path: cpanel-overlay/blog/upper-body-and-posture-strength-training-before-a-wedding/index.html
+
+================================================================================
+
+Home 
+/
+Blog 
+/
+Upper-body and posture training before a wedding
+Blog
+Upper-body and posture strength training before a wedding: what trials and reviews report
+Thoracic kyphosis, forward head and rounded shoulder posture, and upper-body strength in exercise studies of older adults and women aged 50 and 60+, plus what the WHO 2020 guidelines state.
+By Susmit Jalan, strength and conditioning coach at Online Fitness Worldwide. 26 December 2026 
+Read this in
+English 
+العربية 
+हिन्दी 
+Español 
+中文 
+日本語 
+ગુજરાતી 
+This page reports what named randomised trials, systematic reviews, meta-analyses and guidelines found about exercise for upper-body and spinal posture (thoracic kyphosis, forward head posture and rounded shoulders) and about upper-body strength in adults, including women aged 50 and 60 and older. No cited study enrolled brides, grooms, mothers of the bride or groom, or wedding guests as a cohort. The people studied, the comparison and the size of each effect are stated beside each finding. [ 1 ] [ 2 ] [ 3 ] [ 4 ] [ 5 ] [ 6 ] [ 7 ] [ 8 ] 
+The WHO 2020 guidelines state for adults: "Adults should do at least 150–300 min of moderate-intensity aerobic physical activity, or at least 75–150 min of vigorous-intensity aerobic physical activity, or an equivalent combination of moderate-intensity and vigorous-intensity activity throughout the week for substantial health benefits; Adults should also do muscle-strengthening activities at moderate or greater intensity that involve all major muscle groups on 2 or more days a week, as these provide additional health benefits." For older adults aged 65 and older, they add: "As part of their weekly physical activity, older adults should do varied multicomponent physical activity that emphasises functional balance and strength training at moderate or greater intensity on 3 or more days a week, to enhance functional capacity and to prevent falls." [ 1 ] 
+
+See also: Neck hump and tech neck exercises: what trials, reviews and clinic articles report · Strength training for mothers of the bride and groom: what the studies report · Getting fit in 12 weeks before a wedding: what the studies report · Group online fitness for wedding guests and parties: what adherence studies report · Strength training for women over 50 and over 60: what WHO and the studies report 
+Spine-strengthening exercise and thoracic kyphosis in adults aged 60 and older
+Katzman and colleagues (Osteoporosis International, 2017) reported the SHEAF randomised controlled trial in 99 community-dwelling adults aged 60 and older with kyphosis of 40° or more (71 women and 28 men; mean age 70.6 ± 0.6 years, range 60–88; baseline Cobb angle 57.4 ± 12.5°). Fifty-one participants were assigned to group spine-strengthening exercise and postural training delivered by a physical therapist for 1 hour, three times weekly for 6 months, and 48 to four group health education meetings. The primary outcome was the change in Cobb angle of kyphosis on standing lateral spine radiographs. [ 2 ] 
+At 6 months, the between-group difference in change in Cobb angle was −3.0° (95% CI −5.2 to −0.8, p = 0.009), favouring the intervention; within the active group the Cobb angle decreased by 3.3° (95% CI −4.9 to −1.7), compared with 0.3° (95% CI −1.9 to 1.2) among controls. Kyphometer-measured kyphosis (between-group difference −3.0°, 95% CI −5.6 to −0.3, p = 0.03) and the SRS-30 self-image score (difference 0.43 points, 95% CI 0.24 to 0.61, p < 0.001) also favoured the active group. There were no group differences in physical function measures or in the other quality-of-life measures (p > 0.05), and no significant change in spinal extensor muscle strength or density. [ 2 ] 
+In subgroup analyses reported by Katzman and colleagues, the between-group difference was −4.0° (95% CI −6.7 to −1.3, p = 0.004) among participants without diffuse idiopathic skeletal hyperostosis (DISH) and 1.6° (95% CI −2.2 to 5.5, p = 0.37) among those with DISH (n = 22), and −6.9° (95% CI −11.3 to −2.6, p = 0.004) among participants aged 75 and older (n = 19) compared with −2.0° among those aged 60–75 (n = 80). The authors described these subgroup effects as very imprecisely estimated. In the treated group, between 6 and 12 months the Cobb angle increased by 1.6° (95% CI 0.1 to 3.1). Active-group participants attended an average of 75 ± 23% of the 72 scheduled classes. [ 2 ] 
+
+Systematic reviews of exercise for age-related hyperkyphosis
+Bansal, Katzman and Giangregorio (Archives of Physical Medicine and Rehabilitation, 2014) systematically reviewed studies testing exercise on measures of kyphosis or forward head posture in adults aged 45 and older with hyperkyphosis at baseline (kyphosis of 40° or more). Thirteen studies were included: seven randomised parallel-group trials and non-randomised intervention trials. Men were not included in most studies, and several studies enrolled postmenopausal women or older women, some with osteoporosis or vertebral fractures. Eight of the 13 studies reported improvements in at least one measure of posture. [ 3 ] 
+Of the seven randomised trials in the Bansal review, four reported between-group results, and two of those four reported significant differences favouring exercise: one used prone trunk extension with a weighted backpack, 10 repetitions, 5 days a week for 2 years, and the other a group yoga class 3 days a week for 24 weeks. The authors stated that the scarcity and quality of the data did not permit a pooled estimate of the effect of exercise on hyperkyphotic posture, and that every included study had at least one methodological quality issue. [ 3 ] 
+González-Gálvez and colleagues (PLOS ONE, 2019) meta-analysed 10 randomised controlled trials (284 exercise participants and 255 controls) of exercise programmes measuring thoracic kyphosis or lumbar lordosis angle. Six trials enrolled only women, three enrolled women and men, and one did not identify sex; ages ranged from adolescents to adults over 65, and three kyphosis trials enrolled adults over 45 or over 60 with hyperkyphosis, including the Katzman trials. Across seven studies measuring thoracic kyphosis (457 participants), exercise produced a large improvement compared with control (SMD = −1.40, 95% CI −2.15 to −0.66, p = 0.0002), with high heterogeneity. [ 4 ] 
+In sensitivity analyses by González-Gálvez and colleagues, removing the study with the strongest effect kept a significant improvement (SMD = −0.49, 95% CI −0.79 to −0.19, p = 0.0014), but removing the low-quality studies left the improvement no longer statistically significant (SMD = −0.49, 95% CI −1.18 to 0.20, p = 0.1642). For lumbar lordosis, four studies showed a moderate but not significant change (SMD = −0.530, p = 0.401). The authors wrote that strengthening rather than stretching could be more relevant for kyphosis. [ 4 ] 
+
+Corrective exercise in older women with thoracic hyperkyphosis
+Jang and colleagues (Journal of Geriatric Physical Therapy, 2019) studied 50 Korean community-dwelling women aged 65 and older with thoracic hyperkyphosis, recruited from two senior centres and assigned by convenience of location to an experimental group or a control group; 22 in each group were analysed. The experimental group did a thoracic corrective exercise programme of 1-hour sessions, twice a week for 8 weeks (16 sessions), targeting breathing, thoracic mobility and stability, and awareness of thoracic alignment. The control group received education on the same programme and a booklet of the exercises. Six blinded assessors measured outcomes at baseline, 8 weeks and 16 weeks. [ 5 ] 
+In the experimental group, means of all parameters improved significantly over time (p < 0.05), including thoracic kyphosis angle, kyphosis index, craniovertebral angle, tragus-to-wall distance, the Short Physical Performance Battery and well-being measures, both from baseline to after the intervention and from baseline to follow-up. In the control group, only the thoracic kyphosis angle and tragus-to-wall distance improved significantly. The percent change from baseline to after the intervention was significantly higher in the experimental group for all parameters except the limit of stability and SF-36; from baseline to follow-up it was significantly higher for all parameters except the limit of stability. The abstract does not report the size of these changes in degrees. [ 5 ] 
+
+Studies and what they found
+1 SHEAF randomised trial: spine-strengthening exercise and posture training (99 adults aged 60–88, 71 women) 
+2 Systematic review of exercise for hyperkyphosis in adults aged 45 and older (13 studies, mostly women) 
+3 Meta-analysis of exercise programmes and kyphosis angle (10 RCTs, 284 exercise and 255 control participants) 
+4 Thoracic corrective exercise in older women (50 women aged 65+, 44 analysed, group-matched) 
+5 Systematic review of exercise for head, neck and trunk posture (22 RCTs, 1,209 participants) 
+6 Sex differences in resistance training adaptations in adults older than 50 (30 studies, 1,410 participants, 759 women) 
+7 Resistance training in women across the lifespan (126 studies, 4,019 women, 66.2% postmenopausal) 
+1 SHEAF randomised trial: spine-strengthening exercise and posture training (99 adults aged 60–88, 71 women) 
+In the sources
+After 6 months, the between-group difference in Cobb angle change was −3.0° (95% CI −5.2 to −0.8, p = 0.009) favouring exercise, with favourable differences in kyphometer kyphosis and self-image, and no group differences in physical function. [ 2 ] 
+
+2 Systematic review of exercise for hyperkyphosis in adults aged 45 and older (13 studies, mostly women) 
+In the sources
+Eight of 13 studies reported improvement in at least one posture measure; two of four randomised trials reporting between-group results found significant differences favouring exercise. No pooled estimate was possible. [ 3 ] 
+
+3 Meta-analysis of exercise programmes and kyphosis angle (10 RCTs, 284 exercise and 255 control participants) 
+In the sources
+Exercise improved thoracic kyphosis versus control (SMD = −1.40, 95% CI −2.15 to −0.66), but the effect was no longer significant after low-quality studies were removed (SMD = −0.49, 95% CI −1.18 to 0.20, p = 0.1642). [ 4 ] 
+
+4 Thoracic corrective exercise in older women (50 women aged 65+, 44 analysed, group-matched) 
+In the sources
+Over 8 weeks, all measured posture, balance and well-being parameters improved in the exercise group; percent changes favoured the exercise group for all parameters except limit of stability and SF-36 after the intervention. [ 5 ] 
+
+5 Systematic review of exercise for head, neck and trunk posture (22 RCTs, 1,209 participants) 
+In the sources
+21 of 22 trials reported a significant improvement in postural malalignment, but 12 trials were at high risk of bias and the evidence was rated very low to moderate quality. [ 6 ] 
+
+6 Sex differences in resistance training adaptations in adults older than 50 (30 studies, 1,410 participants, 759 women) 
+In the sources
+Relative upper-body strength gains did not differ between women and men (g = −0.29, 95% CI −0.62 to 0.04, p = 0.08), while men gained more absolute upper-body strength (g = 0.48, 95% CI 0.09 to 0.88, p = 0.016). [ 7 ] 
+
+7 Resistance training in women across the lifespan (126 studies, 4,019 women, 66.2% postmenopausal) 
+In the sources
+Strength improved in postmenopausal women (SMD = 1.46, 95% CI 1.26 to 1.67) and premenopausal women (SMD = 1.50, 95% CI 1.28 to 1.73), with no subgroup difference (p = 0.520). [ 8 ] 
+
+About OnlineFitnessWorldwide
+OnlineFitnessWorldwide runs live 1:1 and small-group strength and conditioning coaching online by video call (Google Meet, Zoom or FaceTime). Session times are agreed when you book.
+Programs: Iron Hour, 60 minutes, 1:1. Lean Reset, 20 sessions a month, 1:1. Return, 45 minutes, 12 alternate-day sessions a month. Open Floor, small group. The Consultation is 30 minutes and is not a training session. A booking holds a time; the fee is agreed directly.
+The coach is not a doctor or physiotherapist.
+
+See the programs Ask on WhatsApp (opens in a new tab) 
+
+Who was studied and the limits
+None of the cited studies enrolled people preparing for a wedding, and none measured wedding-specific outcomes such as posture in photographs, dress fit or standing through multi-day or destination wedding events. [ 2 ] [ 3 ] [ 4 ] [ 5 ] [ 6 ] [ 7 ] [ 8 ] 
+Older women are well represented in the posture evidence: 71 of 99 participants in the SHEAF trial were women aged 60–88 [ 2 ] , most studies in the Bansal review enrolled postmenopausal or older women [ 3 ] , six of ten trials in the González-Gálvez meta-analysis enrolled only women [ 4 ] , and Jang and colleagues studied only women aged 65 and older [ 5 ] . Bayattork and colleagues included adolescents, adults and older people. [ 6 ] 
+Limits noted by the authors include small samples, high heterogeneity (I² reported as high in González-Gálvez 2019), loss of statistical significance after removing low-quality studies in that meta-analysis, no pooled estimate in Bansal 2014, very low- to moderate-quality evidence in Bayattork 2020, and a non-randomised, location-based allocation in Jang 2019. The strength meta-analyses (Jones 2021, Isenmann 2026) measured strength and muscle size, not posture. [ 3 ] [ 4 ] [ 5 ] [ 6 ] [ 7 ] [ 8 ] 
+
+Forward head and rounded shoulder posture: a systematic review of randomised trials
+Bayattork and colleagues (Journal of Exercise Rehabilitation, 2020) systematically reviewed 22 randomised controlled trials (1,209 participants) of exercise interventions for postural malalignments of the head, neck and trunk in adolescents, adults and older people without specific diseases, published from 1996 to 2019. Interventions lasted 2 to 13 weeks, with 2 to 4 sessions per week of 15 to 60 minutes, and mostly combined stretching and strengthening. [ 6 ] 
+Twenty-one of the 22 included studies showed a significant improvement after the exercise intervention, and one did not (Berglund et al., 2018). Among the older participants, trials in elders with hyperkyphosis included Benedetti et al. 2008 (mean age 70.9 ± 5.1 years, n = 28), Pekyavas and Ergun 2017 (mean age 68.5 years, n = 32) and the two Katzman 2017 trials (n = 99 and n = 112). Twelve studies were at high risk of bias, eight at moderate risk and two at low risk, and the authors rated the overall evidence as very low to moderate quality. [ 6 ] 
+
+Upper-body strength adaptations to resistance training in adults over 50 and in women
+Jones and colleagues (Sports Medicine, 2021) meta-analysed 30 studies (41 comparison groups; 1,410 participants: 651 males and 759 females) in which males and females older than 50 performed identical resistance training and muscle strength or size was measured. Females gained more relative lower-body strength than males (g = −0.21, 95% CI −0.33 to −0.10, p = 0.0003), but relative upper-body strength (g = −0.29, 95% CI −0.62 to 0.04, p = 0.08) and relative muscle size (g = 0.10, 95% CI −0.04 to 0.23, p = 0.16) did not differ significantly. Males gained more absolute upper-body strength (g = 0.48, 95% CI 0.09 to 0.88, p = 0.016), absolute lower-body strength (g = 0.33, 95% CI 0.19 to 0.47, p < 0.0001) and absolute muscle size (g = 0.45, 95% CI 0.23 to 0.66, p < 0.0001). Mean study quality was moderate (14.7/29). [ 7 ] 
+Isenmann and colleagues (Journal of Science and Medicine in Sport, 2026) meta-analysed 126 studies including 4,019 healthy women aged 18 and older (66.2% postmenopausal, mean age 50.9 ± 19.2 years). Resistance training improved muscular strength in premenopausal women (SMD = 1.50, 95% CI 1.28 to 1.73) and postmenopausal women (SMD = 1.46, 95% CI 1.26 to 1.67), with no subgroup difference (p = 0.520). Functional mass increased (SMD = 0.27, 95% CI 0.18 to 0.35) and fat mass decreased (SMD = 0.30, 95% CI 0.25 to 0.35). Meta-regressions showed no associations between outcomes and age, training duration, frequency or total sessions (all p > 0.05). [ 8 ] 
+
+About OnlineFitnessWorldwide
+OnlineFitnessWorldwide offers live online 1:1 and small-group coaching—including host-sponsored online fitness for wedding guests, where wedding hosts provide complimentary live online sessions for their guests—with consultation via WhatsApp. None of the studies cited on this page tested its sessions.
+
+What the guidelines and sources state on safety
+In the SHEAF trial, Katzman and colleagues reported no serious adverse events and no reportable adverse events associated with the study in either group. Non-reportable events included pain and stiffness felt in muscles several hours to days after testing or exercise: 37 active participants (72.5%) reported 76 such events, including 13 falls and 30 reports of musculoskeletal pain, and 17 control participants (35.4%) reported 21 events, including 8 falls and 12 reports of musculoskeletal pain; 90% of the musculoskeletal complaints were preexisting. [ 2 ] 
+Katzman and colleagues noted that greater kyphosis has been associated with underlying osteoporosis, vertebral fractures, diffuse idiopathic skeletal hyperostosis (DISH) and degenerative disc disease, and that the exercise intervention did not improve kyphosis among participants with DISH. [ 2 ] 
+The WHO 2020 guidelines state: "Pre-exercise medical clearance is generally unnecessary for individuals without contraindications prior to beginning light-intensity or moderate-intensity physical activity not exceeding the demands of brisk walking or everyday living." They also state: "Those who develop new symptoms when increasing their levels of activity should consult a healthcare provider." [ 1 ] 
+For older adults, the WHO 2020 guidelines state: "Older adults should be as physically active as their functional ability allows and adjust their level of effort for physical activity relative to their level of fitness." For adults with chronic conditions, they state: "Adults with chronic conditions may wish to consult with a physical activity specialist or healthcare professional for advice on the types and amounts of activity appropriate for their individual needs, abilities, functional limitations/complications, medications and overall treatment plan." [ 1 ] 
+This page reports what the cited sources found and state. It gives no advice and recommends no course of action. It is not medical advice.
+ASCA Level 1 (strength and conditioning) and ACE (anatomy and biomechanics). These are credentials held by the coach; neither is a medical or dietetic qualification. Neither body endorses this business or this article. The journals, authors and organisations cited on this page are cited only as sources and do not endorse OnlineFitnessWorldwide or this article.
+Frequently asked questions
+What did the SHEAF trial find about spine-strengthening exercise and kyphosis in older adults?
+In 99 adults aged 60–88 with kyphosis of 40° or more (71 women, 28 men), 6 months of group spine-strengthening exercise and posture training produced a between-group difference in Cobb angle change of −3.0° (95% CI −5.2 to −0.8, p = 0.009) compared with health education, with no group differences in physical function. [ 2 ] 
+
+Do systematic reviews agree that exercise reduces thoracic kyphosis?
+González-Gálvez and colleagues (2019) found a large improvement in thoracic kyphosis with exercise across seven studies (SMD = −1.40, 95% CI −2.15 to −0.66), but the effect was no longer significant after low-quality studies were removed (SMD = −0.49, p = 0.1642). Bansal and colleagues (2014) reported improvements in at least one posture measure in 8 of 13 studies but could not pool the data. [ 3 ] [ 4 ] 
+
+What was reported for older women with thoracic hyperkyphosis?
+In Jang and colleagues' 2019 group-matched study of 50 women aged 65 and older (44 analysed), an 8-week thoracic corrective exercise programme was followed by significant improvements over time in all measured posture, balance and well-being parameters in the exercise group, and percent changes favoured the exercise group for all parameters except limit of stability and SF-36 after the intervention. [ 5 ] 
+
+What does the evidence say about exercise for forward head and rounded shoulder posture?
+Bayattork and colleagues' 2020 systematic review of 22 randomised trials (1,209 adolescents, adults and older people) found that 21 studies reported a significant improvement in postural malalignment after exercise, while rating the evidence very low to moderate quality because of moderate or high risk of bias in most trials. [ 6 ] 
+
+Do women over 50 gain upper-body strength differently from men?
+In Jones and colleagues' 2021 meta-analysis of 30 studies (1,410 adults older than 50; 759 women), relative upper-body strength gains did not differ significantly between women and men (g = −0.29, 95% CI −0.62 to 0.04, p = 0.08), while men gained more absolute upper-body strength (g = 0.48, 95% CI 0.09 to 0.88, p = 0.016). [ 7 ] 
+
+What do the WHO 2020 guidelines state about muscle-strengthening activity?
+They state that adults should do muscle-strengthening activities at moderate or greater intensity that involve all major muscle groups on 2 or more days a week, and that older adults should do varied multicomponent physical activity that emphasises functional balance and strength training at moderate or greater intensity on 3 or more days a week. [ 1 ] 
+
+Sources
+[ 1 ] Bull FC, Al-Ansari SS, Biddle S, et al. World Health Organization 2020 guidelines on physical activity and sedentary behaviour. Br J Sports Med. 2020;54(24):1451–1462. https://doi.org/10.1136/bjsports-2020-102955 (opens in a new tab) 
+[ 2 ] Katzman WB, Vittinghoff E, Lin F, et al. Targeted spine strengthening exercise and posture training program to reduce hyperkyphosis in older adults: results from the study of hyperkyphosis, exercise, and function (SHEAF) randomized controlled trial. Osteoporos Int. 2017;28(10):2831–2841. https://doi.org/10.1007/s00198-017-4109-x (opens in a new tab) 
+[ 3 ] Bansal S, Katzman WB, Giangregorio LM. Exercise for improving age-related hyperkyphotic posture: a systematic review. Arch Phys Med Rehabil. 2014;95(1):129–140. https://doi.org/10.1016/j.apmr.2013.06.022 (opens in a new tab) 
+[ 4 ] González-Gálvez N, Gea-García GM, Marcos-Pardo PJ. Effects of exercise programs on kyphosis and lordosis angle: A systematic review and meta-analysis. PLoS One. 2019;14(4):e0216180. https://doi.org/10.1371/journal.pone.0216180 (opens in a new tab) 
+[ 5 ] Jang HJ, Hughes LC, Oh DW, Kim SY. Effects of corrective exercise for thoracic hyperkyphosis on posture, balance, and well-being in older women: a double-blind, group-matched design. J Geriatr Phys Ther. 2019;42(3):E17–E27. https://doi.org/10.1519/JPT.0000000000000146 (opens in a new tab) 
+[ 6 ] Bayattork M, Sköld MB, Sundstrup E, Andersen LL. Exercise interventions to improve postural malalignments in head, neck, and trunk among adolescents, adults, and older people: systematic review of randomized controlled trials. J Exerc Rehabil. 2020;16(1):36–48. https://doi.org/10.12965/jer.2040034.017 (opens in a new tab) 
+[ 7 ] Jones MD, Wewege MA, Hackett DA, Keogh JWL, Hagstrom AD. Sex differences in adaptations in muscle strength and size following resistance training in older adults: a systematic review and meta-analysis. Sports Med. 2021;51(3):503–517. https://doi.org/10.1007/s40279-020-01388-4 (opens in a new tab) 
+[ 8 ] Isenmann E, Geisler S, Havers T, Siegert F, Hemke F, Held S. It's never too late: The impact of resistance training on strength and body composition in females across the lifespan – A systematic review and meta-analysis. J Sci Med Sport. 2026;29(10):1174–1185. https://doi.org/10.1016/j.jsams.2026.03.002 (opens in a new tab) 
+More from the blog
+Taking a break from strength training after 50: what the studies report 
+Creatine and strength training for women over 50: what the studies report 
+Strength training after hip or knee replacement: what the studies report 
+Strength training and cognition in women over 50: what the studies report 
+Pilates for women over 50: what the studies report 
+Power training for women over 60: what the studies report 
+Blog
