@@ -1,0 +1,117 @@
+{
+ "metaTitle": "Pre-wedding stress, sleep and exercise: the evidence",
+ "metaDescription": "What trials, reviews and WHO 2020 report on exercise, perceived stress, anxiety and sleep quality in adults, including middle-aged and older women.",
+ "h1": "Pre-wedding stress, sleep and exercise: what trials, reviews and guidelines report",
+ "dek": "Perceived stress, anxiety and sleep quality in exercise studies of adults, including middle-aged and older women, plus what the WHO 2020 guidelines state about physical activity, mental health and sleep.",
+ "intro": [
+  "This page reports what named randomised trials, systematic reviews, meta-analyses and guidelines found about exercise and perceived stress, anxiety and sleep quality in adults, including middle-aged and older women. No cited study enrolled brides, grooms, mothers of the bride or groom, or wedding guests as a cohort, and none measured stress or sleep in the weeks before a wedding. The people studied, the comparison and the size of each effect are stated beside each finding.{1}{2}{3}{4}{5}{6}{7}{8}",
+  "The WHO 2020 guidelines state that in adults, physical activity confers benefits for the following health outcomes: \"all-cause mortality, cardiovascular disease mortality, incident hypertension, incident type 2 diabetes, incident site-specific cancers, mental health (reduced symptoms of anxiety and depression), cognitive health and sleep; measures of adiposity may also improve.\" For adults they state: \"Adults should do at least 150–300 min of moderate-intensity aerobic physical activity, or at least 75–150 min of vigorous-intensity aerobic physical activity, or an equivalent combination of moderate-intensity and vigorous-intensity activity throughout the week for substantial health benefits; Adults should also do muscle-strengthening activities at moderate or greater intensity that involve all major muscle groups on 2 or more days a week, as these provide additional health benefits.\" For older adults aged 65 and older, they add: \"As part of their weekly physical activity, older adults should do varied multicomponent physical activity that emphasises functional balance and strength training at moderate or greater intensity on 3 or more days a week, to enhance functional capacity and to prevent falls.\"{1}"
+ ],
+ "sections": [
+  {
+   "heading": "Exercise and perceived stress in middle-aged and older women",
+   "paras": [
+    "Nigdelis and colleagues (Maturitas, 2018) meta-analysed randomised controlled trials of programmed exercise lasting at least six weeks and perceived stress in middle-aged and older women. Five RCTs were included, with mean ages ranging from 47.0 ± 1.7 years at minimum to 71.8 ± 5.6 years at maximum. Changes in perceived stress scores, assessed with different questionnaires, were pooled as standardised mean differences with a random-effects model.{2}",
+    "There was no significant effect of programmed exercise on perceived stress score (SMD −0.16; 95% CI −0.43 to 0.11). In subgroup analyses, there was no significant effect with mid-term interventions (mean duration 6 months; SMD −0.17; 95% CI −0.59 to 0.25) or with long-term interventions (mean duration 12 months; SMD −0.02; 95% CI −0.42 to 0.38) compared with controls. The authors concluded that programmed exercise of low to moderate intensity does not improve perceived stress in midlife and older women.{2}"
+   ]
+  },
+  {
+   "heading": "Yoga and perceived stress in stressed adults",
+   "paras": [
+    "Schleinzer and colleagues (Frontiers in Psychiatry, 2024) systematically reviewed randomised controlled trials of yoga for adults from the general population who self-reported being stressed, with perceived stress as the primary outcome. Thirteen RCTs with 1,026 participants were included in the qualitative analysis and nine in the quantitative analysis. Mean ages ranged from 33.5 to 55.5 years (median 45 years), and between 73% and 100% of participants in each study were female (median 91.5%). Three studies included only adult women.{3}",
+    "Compared with passive control groups, yoga had a statistically significant short-term effect on perceived stress (SMD −0.69, 95% CI −1.12 to −0.25; 7 RCTs), with substantial heterogeneity (I² = 60%); the quality of evidence was rated low because of inconsistency and a high likelihood of bias. Compared with active control groups, there was no statistically significant short-term difference (SMD 0.27, 95% CI −1.31 to 1.85; 2 RCTs; very low-quality evidence), and long-term effects favoured the active control groups (SMD 0.23, 95% CI 0.06 to 0.40; 2 RCTs; low-quality evidence). Only one RCT reported long-term effects compared with a passive control group and found no statistically significant long-term effect on stress. Short-term quality of life improved with yoga compared with passive controls (SMD 0.86, 95% CI 0.72 to 1.00; 4 RCTs; moderate-quality evidence).{3}"
+   ]
+  }
+ ],
+ "listHeading": "Studies and what they found",
+ "items": [
+  {
+   "name": "Programmed exercise and perceived stress in middle-aged and older women (5 RCTs; mean ages 47.0 to 71.8 years)",
+   "why": "No significant effect on perceived stress score (SMD −0.16; 95% CI −0.43 to 0.11), and no significant effect in mid-term or long-term subgroups.{2}"
+  },
+  {
+   "name": "Yoga and perceived stress in stressed adults (13 RCTs, 1,026 participants; median 91.5% female)",
+   "why": "Short-term perceived stress was lower with yoga than with passive controls (SMD −0.69, 95% CI −1.12 to −0.25; 7 RCTs; low-quality evidence); compared with active controls, short-term effects did not differ and long-term effects favoured the active controls.{3}"
+  },
+  {
+   "name": "Physical activity, depression and anxiety in non-clinical adult populations (meta-meta-analysis; 10,755 participants for anxiety)",
+   "why": "Physical activity reduced anxiety by a small effect (SMD −0.38; 95% CI −0.66 to −0.11) and depression by a medium effect (SMD −0.50; 95% CI −0.93 to −0.06).{4}"
+  },
+  {
+   "name": "Physical activity and anxiety symptoms in adults aged 65 and older (8 RCTs and 5 non-randomised studies)",
+   "why": "Meta-analysis of the RCTs favoured physical activity (SMD −0.41; 95% CI −0.58 to −0.24; p < .00001).{5}"
+  },
+  {
+   "name": "Exercise, sleep quality and insomnia in middle-aged women (4 RCTs, 660 women)",
+   "why": "Low-to-moderate exercise lowered the PSQI score (MD −1.34; 95% CI −2.67 to 0.00; p = 0.05); moderate aerobic exercise MD −1.85 (95% CI −3.62 to −0.07), yoga MD −0.46 (95% CI −1.79 to 0.88); insomnia severity was not significantly changed (MD −1.44; 95% CI −3.28 to 0.44).{6}"
+  },
+  {
+   "name": "Exercise training and sleep quality in adults over 40 with sleep problems (6 trials, 305 participants, 241 female)",
+   "why": "Exercise groups had a better global PSQI score (SMD 0.47, 95% CI 0.08 to 0.86), shorter sleep latency (SMD 0.58) and less medication use (SMD 0.44); sleep duration, efficiency, disturbance and daytime functioning did not differ.{7}"
+  },
+  {
+   "name": "Resistance training, sleep quality and anxiety in older women (160 women, 69.2 ± 5.7 years)",
+   "why": "In the poor-sleep resistance training group, PSQI scores fell from 7.26 ± 2.89 to 4.61 ± 2.83 (P < 0.001); Beck Anxiety Inventory scores fell in both resistance training groups, for example from 6.40 ± 4.00 to 2.65 ± 4.19 in the poor-sleep group.{8}"
+  }
+ ],
+ "enoughHeading": "Who was studied and the limits",
+ "enough": [
+  "None of the cited studies enrolled people preparing for a wedding, and none measured wedding-specific stress, anxiety or sleep in brides, grooms, mothers of the bride or groom, or wedding guests.{2}{3}{4}{5}{6}{7}{8}",
+  "Women are well represented in several of the cited sources: Nigdelis and colleagues studied only middle-aged and older women{2}, Rubio-Arias and colleagues only middle-aged women{6}, and Cunha and colleagues only older women (mean age 69.2 ± 5.7 years){8}; 241 of 305 participants in Yang and colleagues' review were female{7}, and a median of 91.5% of participants in each study in Schleinzer and colleagues' review were female{3}. Ofosu and colleagues studied adults aged 65 and older of both sexes{5}, and Rebar and colleagues aggregated findings for non-clinical adult populations.{4}",
+  "Findings on perceived stress were not uniform: programmed exercise showed no significant effect in middle-aged and older women{2}, while yoga showed a short-term effect against passive controls but not against active controls in stressed adults{3}. Limits noted by the authors include low-quality evidence and substantial heterogeneity for yoga{3}, moderate-to-high heterogeneity among sleep studies in middle-aged women{6}, and small numbers of trials in the stress and sleep reviews of women (five and four RCTs).{2}{6}"
+ ],
+ "sectionsAfter": [
+  {
+   "heading": "Physical activity and anxiety in non-clinical adults and in older adults",
+   "paras": [
+    "Rebar and colleagues (Health Psychology Review, 2015) aggregated high-quality meta-analytic findings from randomised trials on physical activity, depression and anxiety in non-clinical adult populations. Eight meta-analytic outcomes were identified; the analyses covered 92 studies with 4,310 participants for depression and 306 study effects with 10,755 participants for anxiety. Physical activity reduced depression by a medium effect (SMD −0.50; 95% CI −0.93 to −0.06) and anxiety by a small effect (SMD −0.38; 95% CI −0.66 to −0.11), and neither effect showed significant heterogeneity across meta-analyses.{4}",
+    "Ofosu and colleagues (Journal of Aging and Physical Activity, 2023) reviewed physical activity and anxiety symptoms in older adults aged 65 years and above, including eight randomised controlled trials and five non-randomised studies. Meta-analysis of the RCTs gave an SMD of −0.41 (95% CI −0.58 to −0.24; p < .00001). Subgroup analyses found significant effects for all physical activity types, session times, frequencies and intervention periods compared with control groups, with different magnitudes of effect; the authors stated that the intensity and mode of physical activity required to maximise effects remain unclear.{5}"
+   ]
+  },
+  {
+   "heading": "Exercise and sleep quality in middle-aged and older adults, including older women",
+   "paras": [
+    "Rubio-Arias and colleagues (Maturitas, 2017) meta-analysed randomised trials of programmed exercise lasting at least 8 weeks versus a non-exercising control in middle-aged women. Four RCTs (five publications), with interventions of 12–16 weeks, included 660 middle-aged women. Low-to-moderate levels of exercise significantly lowered the Pittsburgh Sleep Quality Index (PSQI) score (MD −1.34; 95% CI −2.67 to 0.00; p = 0.05). In subgroup analysis, moderate aerobic exercise had an effect on sleep quality (MD −1.85; 95% CI −3.62 to −0.07; p = 0.04), while low levels of physical activity (yoga) did not (MD −0.46; 95% CI −1.79 to 0.88; p = 0.50). In three studies, insomnia severity measured with the Insomnia Severity Index was not significantly reduced (MD −1.44; 95% CI −3.28 to 0.44; p = 0.13). Heterogeneity was moderate to high.{6}",
+    "Yang and colleagues (Journal of Physiotherapy, 2012) reviewed randomised trials of aerobic or resistance exercise training in adults aged over 40 years with sleep problems: six trials with 305 participants (241 female), most lasting 10 to 16 weeks. Compared with controls, exercise groups had a better global PSQI score (SMD 0.47, 95% CI 0.08 to 0.86), reduced sleep latency (SMD 0.58, 95% CI 0.08 to 1.08) and reduced medication use (SMD 0.44, 95% CI 0.14 to 0.74), with no significant differences in sleep duration, sleep efficiency, sleep disturbance or daytime functioning.{7}",
+    "Cunha and colleagues (Psychology of Sport and Exercise, 2025) randomised 160 older women (69.2 ± 5.7 years) to 12 weeks of supervised resistance training (eight exercises, 8–12 repetitions, progressive loading) or a control group, with each group further divided by initial subjective sleep quality into poor-sleep and good-sleep subgroups. Interaction effects were observed for sleep quality and specific mental health outcomes (P < 0.05). In the poor-sleep resistance training group, PSQI scores decreased from 7.26 ± 2.89 to 4.61 ± 2.83 (P < 0.001), with post-training values lower than in both control groups. Beck Anxiety Inventory scores declined in both resistance training groups, for example from 6.40 ± 4.00 to 2.65 ± 4.19 in the poor-sleep group, and depressive symptoms (PHQ-9) decreased in both resistance training groups, with lower values than controls.{8}"
+   ]
+  },
+  {
+   "heading": "About OnlineFitnessWorldwide",
+   "paras": [
+    "OnlineFitnessWorldwide offers live online 1:1 and small-group coaching—including host-sponsored online fitness for wedding guests, where wedding hosts provide complimentary live online sessions for their guests—with consultation via WhatsApp. None of the studies cited on this page tested its sessions."
+   ]
+  }
+ ],
+ "safety": [
+  "In Schleinzer and colleagues' review of yoga for stressed adults, only three of the 13 studies reported on safety by reporting adverse events, and no adverse events occurred in any of these studies.{3}",
+  "The WHO 2020 guidelines state: \"Pre-exercise medical clearance is generally unnecessary for individuals without contraindications prior to beginning light-intensity or moderate-intensity physical activity not exceeding the demands of brisk walking or everyday living.\" They also state: \"Those who develop new symptoms when increasing their levels of activity should consult a healthcare provider.\"{1}",
+  "For older adults, the WHO 2020 guidelines state: \"Older adults should be as physically active as their functional ability allows and adjust their level of effort for physical activity relative to their level of fitness.\" For adults with chronic conditions, they state: \"Adults with chronic conditions may wish to consult with a physical activity specialist or healthcare professional for advice on the types and amounts of activity appropriate for their individual needs, abilities, functional limitations/complications, medications and overall treatment plan.\"{1}"
+ ],
+ "faq": [
+  {
+   "q": "Does exercise reduce perceived stress in middle-aged and older women?",
+   "a": "In Nigdelis and colleagues' 2018 meta-analysis of five randomised trials in middle-aged and older women (mean ages 47.0 to 71.8 years), programmed exercise had no significant effect on perceived stress (SMD −0.16; 95% CI −0.43 to 0.11), including in mid-term and long-term subgroups.{2}"
+  },
+  {
+   "q": "What did studies of yoga report about perceived stress?",
+   "a": "Schleinzer and colleagues (2024) found low-quality evidence that yoga lowered perceived stress in the short term compared with passive controls in stressed adults (SMD −0.69, 95% CI −1.12 to −0.25; 7 RCTs); compared with active controls, short-term effects did not differ significantly, and long-term effects favoured the active controls.{3}"
+  },
+  {
+   "q": "What has been reported about physical activity and anxiety?",
+   "a": "Rebar and colleagues (2015) found that physical activity reduced anxiety by a small effect (SMD −0.38; 95% CI −0.66 to −0.11) in non-clinical adult populations. Ofosu and colleagues (2023) found an SMD of −0.41 (95% CI −0.58 to −0.24) for anxiety symptoms in randomised trials in adults aged 65 and older.{4}{5}"
+  },
+  {
+   "q": "What did studies of middle-aged women report about exercise and sleep quality?",
+   "a": "Rubio-Arias and colleagues (2017) found that low-to-moderate exercise lowered PSQI scores in 660 middle-aged women (MD −1.34; 95% CI −2.67 to 0.00; p = 0.05), with an effect for moderate aerobic exercise (MD −1.85) but not for yoga (MD −0.46), and no significant effect on insomnia severity.{6}"
+  },
+  {
+   "q": "What did resistance training studies report for sleep and anxiety in older women?",
+   "a": "In Cunha and colleagues' 2025 trial of 160 older women, 12 weeks of resistance training was followed by a fall in PSQI scores from 7.26 ± 2.89 to 4.61 ± 2.83 in the poor-sleep training group, and Beck Anxiety Inventory scores declined in both training groups.{8}"
+  },
+  {
+   "q": "What do the WHO 2020 guidelines state about physical activity, mental health and sleep?",
+   "a": "They state that in adults, physical activity confers benefits that include \"mental health (reduced symptoms of anxiety and depression), cognitive health and sleep\", and that adults should do at least 150–300 minutes of moderate-intensity or 75–150 minutes of vigorous-intensity aerobic activity a week, plus muscle-strengthening activities on 2 or more days a week.{1}"
+  }
+ ]
+}

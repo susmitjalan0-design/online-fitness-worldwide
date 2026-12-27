@@ -1,0 +1,45 @@
+# Online Fitness Worldwide – daily update, Sun 27 Dec 2026 (IST)
+
+Hi Jennifer, here is today's update for you as our Collab. Reply to this email with any feedback, ideas or changes you'd like, and we'll use your replies to shape product updates.
+
+## Blog
+- 1 new post (Batch 68) in 7 languages (en, ar, hi, es, zh, ja, gu): Pre-wedding stress, sleep and exercise: what trials, reviews and guidelines report (slug pre-wedding-stress-sleep-and-exercise), 8 sources (WHO 2020 guidelines on physical activity and sedentary behaviour; Nigdelis et al. 2018 meta-analysis of programmed exercise and perceived stress in middle-aged and older women; Schleinzer et al. 2024 systematic review and meta-analysis of yoga and stress in stressed adults; Rebar et al. 2015 meta-meta-analysis of physical activity, depression and anxiety in non-clinical adults; Ofosu et al. 2023 systematic review and meta-analysis of physical activity and anxiety in adults 65+; Rubio-Arias et al. 2017 systematic review and meta-analysis of exercise and sleep quality in middle-aged women; Yang et al. 2012 systematic review of exercise and sleep quality in adults over 40 with sleep problems; Cunha et al. 2025 randomised trial of resistance training, sleep quality and anxiety in older women). Aimed at our main audience of women 50 and 60+, with a pre-wedding stress and sleep angle. It has a new cover image and a mid-post call to action. No ebook block (the ebooks map is null for this post, same as recent batches).
+- The post says plainly that none of the cited studies enrolled brides, grooms, mothers of the bride or groom, or wedding guests, and none measured stress or sleep in the weeks before a wedding. It also notes that findings on perceived stress were not uniform: programmed exercise showed no significant effect in middle-aged and older women, while yoga lowered short-term stress versus passive controls but not versus active controls.
+- Preview (source HTML; live URL only after cPanel upload): https://github.com/susmitjalan0-design/online-fitness-worldwide/blob/grokbot/blog-on-latest/cpanel-overlay/blog/pre-wedding-stress-sleep-and-exercise/index.html
+- Design unchanged (no changes under src or public on the branch).
+- Research: knowledge-base entry for 27 Dec (Google Books) at research/knowledge-base/2026-12-27.md, 10 books on women 50 and 60+, menopause and falls, functional training, geriatric physiotherapy and frozen shoulder, and referrals, online communities, content and UX writing. No skill gaps found, so no new bot today.
+
+## Carousels
+- 1 carousel, 10 slides, on the pre-wedding stress, sleep and exercise post: /workspace/carousel/2026-12-27 (caption, alt text and sources are in the zip; the PNG slides stay on the box in carousel/2026-12-27/ofw-carousel-2026-12-27.zip).
+
+## Other deliverables
+- Cover image for the pre-wedding stress, sleep and exercise post (blog-covers folder, on the box).
+
+## Site deploys
+- None today. Checked tonight: the live pre-wedding stress post and the upper-body and posture post both return 404, and the live blog index and sitemap were last modified 5 Dec. Batch 47 to 68 and the covers are not on the live host yet.
+
+## Outreach
+- Cold emails sent today from sydneysoutreach@gmail.com: 0 (Gmail Sent has no cold email dated 27 Dec; the latest sent mail is the 26 Dec daily update to you. No entry for today in the outreach sent log; last entry 20 Oct 2026).
+- Outreach is still on hold, waiting on the group size, session slots and booking link from Susmit before Sydney restarts (up to 8/day). The outreach send config still has ready_to_send false, with group size, session slots and booking link empty.
+
+## GitHub (never main)
+- Branch grokbot/blog-on-latest, head cf8a042: https://github.com/susmitjalan0-design/online-fitness-worldwide/commit/cf8a0425e9aa90fe19ac1766a4275a311fedf704
+- Today's commits: Batch 68, 6 commits (46c7ece to cf8a042), pushed 09:03 IST. The local Batch 68 English copy matches the branch. The website bot works on this same branch.
+- History: https://github.com/susmitjalan0-design/online-fitness-worldwide/commits/grokbot/blog-on-latest
+- Backup branch daily-backup, folder 2026-12-27: https://github.com/susmitjalan0-design/online-fitness-worldwide/tree/daily-backup/2026-12-27
+- Outreach logs, contacts and credentials are not pushed (public repo).
+- Old prototype files in the stale clone (including best-exercises-after-a-long-break) were left alone and not pushed.
+
+## Pending
+- Upload the Batch 47 to 68 cPanel overlay (with covers) to the live host and check the live pages.
+- Restart cold outreach once Susmit gives the group size, slots and booking link.
+- Add the ebook block to recent posts (Batches 57 to 68 have none).
+- Clinician review of the Pilates, cognition, hip or knee replacement, creatine, detraining, mothers of the bride and groom, 12 weeks before a wedding, wedding guests and parties, upper-body and posture, and pre-wedding stress and sleep posts.
+
+## Where your input helps most
+- Pre-wedding stress, sleep and exercise post and carousel: is it clear enough that the stress, anxiety and sleep findings come from adult, middle-aged and older-women studies, not from people preparing for a wedding? The carousel also leads with the finding that programmed exercise did not significantly lower perceived stress.
+- Ebook block: which of our Kindle ebooks would you put beside the pre-wedding stress and sleep, upper-body and posture, and wedding guests and parties posts?
+- Next blog topic: should the next post stay with the wedding angle, or go back to a women 50 and 60+ training topic?
+
+## Your feedback in action
+- No new reply from you since the last update.
