@@ -1,0 +1,120 @@
+{
+ "metaTitle": "Footwear, heels and dance balance for older wedding guests: the evidence",
+ "metaDescription": "Studies of high heels, footwear and balance in women and older adults, and of dance and exercise for falls, alongside WHO and international guidelines.",
+ "h1": "Footwear, heels and dance balance for older wedding guests: the evidence",
+ "dek": "What laboratory studies, observational research, reviews and international guidelines report on high heels, shoe design, dancing and balance in women and older adults.",
+ "intro": [
+  "This page reports what named studies found on footwear, balance and falls, and what named guidelines state. The settings of the cited studies were walking and balance laboratories, everyday life and structured exercise programmes. No cited study enrolled wedding guests or measured outcomes during single-day, multi-day or destination weddings in any culture.{3}{4}{5}{6}{7}{8}",
+  "The World Health Organization (WHO) 2020 guidelines state for adults aged 65 years and older: \"As part of their weekly physical activity, older adults should do varied multicomponent physical activity that emphasises functional balance and strength training at moderate or greater intensity on 3 or more days a week, to enhance functional capacity and to prevent falls.\" In its table of terms, WHO notes: \"Dancing also combines aerobic and balance components.\"{1}"
+ ],
+ "sections": [
+  {
+   "heading": "High-heeled shoes compared with flat shoes or bare feet",
+   "paras": [
+    "Zeng and colleagues (BMC Public Health, 2023) reviewed 81 studies with 1501 healthy women, comparing high-heeled shoes with flat shoes or bare feet during standing and level walking. The meta-analyses included heels of 3 cm or more. The mean age of participants was 25.08 years in the studies included in the review and 24.74 years in the studies included in the meta-analysis; three studies included older women.{3}",
+    "Compared with flat shoes or bare feet, high heels were associated with shorter steps, slower walking and narrower steps. The standardised mean differences (SMD), expressed here as absolute values, were 1.49 for step length, 0.75 for walking velocity and 0.85 for step width. The authors noted significant funnel-plot asymmetry for step length and step width, an indication of bias.{3}",
+    "In high heels, time on the timed up-and-go test and forward-backward sway during standing increased, with absolute SMDs of 0.60 and 0.88. Functional reach scores and the time participants stood on one leg decreased, with absolute SMDs of 0.55 and 2.52. Side-to-side sway during standing did not differ significantly.{3}"
+   ]
+  },
+  {
+   "heading": "Heel height and sole hardness in young and older adults",
+   "paras": [
+    "Menant and colleagues (Archives of Physical Medicine and Rehabilitation, 2008) tested 11 young adults and 15 community-dwelling older adults walking on even and uneven surfaces in a gait laboratory. Each participant walked in different shoes that varied in sole hardness, heel height, collar height around the heel or tread pattern.{4}",
+    "Compared with standard shoes, elevated-heel shoes reduced the margin between the centre of mass and the back of the base of support (p = 0.001). Soft-soled shoes increased the lateral margin between the centre of mass and the base of support (p < 0.001). Participants rated elevated-heel shoes as less comfortable and less stable than standard shoes (both p < 0.001). Only the young participants perceived soft-soled shoes as less stable than standard shoes (p = 0.003). Harder soles, treaded soles and higher collars did not improve walking stability in either age group.{4}"
+   ]
+  },
+  {
+   "heading": "Socks, backless slippers and enclosed slippers in older women",
+   "paras": [
+    "Menz and colleagues (Gerontology, 2017) studied 30 community-dwelling women aged 65 to 83 years (mean age 74.4). Each woman completed laboratory tests of balance and walking while wearing socks, backless slippers with a soft sole, and enclosed slippers with a firm sole and a Velcro fastening.{5}",
+    "Footwear had significant overall effects on postural sway, directional control, tandem walking and walking patterns. The authors reported that results on the affected measures were better with enclosed slippers than with socks, and better with socks than with backless slippers. No footwear effect was found for maximum reaching distance in the limits-of-stability test or for speed during tandem walking.{5}"
+   ]
+  }
+ ],
+ "listHeading": "Comparisons and what the cited sources found",
+ "items": [
+  {
+   "name": "High heels vs flat shoes or bare feet (81 studies, 1501 healthy women)",
+   "why": "In high heels, walking was slower and several measures of standing and moving balance were poorer.{3}"
+  },
+  {
+   "name": "Elevated heels vs standard shoes (11 young and 15 older adults)",
+   "why": "Participants rated elevated-heel shoes as less comfortable and less stable.{4}"
+  },
+  {
+   "name": "Socks vs backless slippers vs enclosed slippers (30 women aged 65–83)",
+   "why": "On the balance and walking measures affected by footwear, results were better with enclosed slippers than with backless slippers.{5}"
+  },
+  {
+   "name": "Barefoot or stocking feet (adults aged 65 and older)",
+   "why": "The adjusted odds ratio for a fall was 11.2 (95% CI 2.4–51.8).{6}"
+  },
+  {
+   "name": "Dance vs usual care (adults aged 50 and older)",
+   "why": "Pooled differences in timed up-and-go and Berg Balance Scale scores were not statistically significant.{7}"
+  },
+  {
+   "name": "Exercise vs control in adults aged 60 and older",
+   "why": "Exercise reduced the rate of falls by 23% (rate ratio 0.77, 95% CI 0.71–0.83).{8}"
+  }
+ ],
+ "enoughHeading": "Who was studied and the limits",
+ "enough": [
+  "None of the cited studies examined wedding ceremonies or receptions, and none compared footwear while participants danced.{3}{4}{5}{6}{7}{8} The women in the high-heel review by Zeng and colleagues were mainly young adults, and most of its meta-analyses had high heterogeneity; the authors did not analyse different heel types or heights separately.{3}",
+  "The studies by Menant and colleagues and by Menz and colleagues were small laboratory studies of 26 and 30 adults.{4}{5} Menz and colleagues studied only women aged 65 to 83.{5} The study by Koepsell and colleagues was observational and recorded which footwear older adults were wearing; it did not assign footwear.{6}",
+  "Lazo Green and colleagues rated the certainty of all their comparisons and outcomes as very low and reported that all included randomised trials had a high risk of bias in one or more domains.{7}"
+ ],
+ "sectionsAfter": [
+  {
+   "heading": "Footwear and falls in adults aged 65 and older",
+   "paras": [
+    "Koepsell and colleagues (Journal of the American Geriatrics Society, 2004) monitored 1371 adults aged 65 and older in a health maintenance organisation in Washington state for falls over 2 years. They compared 327 fall cases with 327 controls matched on age and sex. Athletic and canvas shoes were the footwear styles associated with the lowest risk of a fall.{6}",
+    "Going barefoot or wearing only stockings was associated with an adjusted odds ratio of 11.2 for a fall (95% CI 2.4–51.8), after controlling for health status. For other footwear relative to athletic or canvas shoes, the reported estimate was 1.3 (95% CI 0.9–1.9), and this confidence interval included 1.{6}"
+   ]
+  },
+  {
+   "heading": "Dance programmes and balance in adults aged 50 and older",
+   "paras": [
+    "Lazo Green and colleagues (Age and Ageing, 2024) reviewed 41 studies with 2451 participants on dance for adults aged 50 and older; 19 were randomised controlled trials. The programmes included ballroom and Latin dance, dance exercise, cultural dance, dance therapy and low-impact dance, and 5 studies included only women. Interventions lasted from 3 weeks to 14 months.{7}",
+    "Compared with usual care, dance differed by −1.36 seconds on the timed up-and-go test (95% CI −3.57 to 0.85; 4 randomised trials, 139 participants) and by 0.61 points on the Berg Balance Scale (95% CI −4.26 to 5.47; 2 randomised trials, 69 participants). The authors found no significant differences between dance and control groups.{7}",
+    "Only one randomised trial in that review reported post-intervention fall data. In 522 community-dwelling older adults, a ballroom and Latin dance programme over 52 weeks was associated with a higher risk of falling (risk ratio 1.23, 95% CI 1.14–1.33). The review authors wrote that they were uncertain about the effect of dance interventions on reducing falls.{7}"
+   ]
+  },
+  {
+   "heading": "Exercise and falls in community-dwelling adults aged 60 and older",
+   "paras": [
+    "Sherrington and colleagues (Cochrane Database of Systematic Reviews, 2019) reviewed 108 randomised controlled trials with 23407 adults aged 60 and older living in the community in 25 countries. On average, participants were 76 years old and 77% were women. Compared with control interventions, balance and functional exercises reduced the rate of falls by 24% (rate ratio 0.76, 95% CI 0.70–0.81; 39 studies, 7920 participants; high-certainty evidence).{8}",
+    "Multiple types of exercise, most commonly balance and functional exercises plus resistance exercises, probably reduced the rate of falls by 34% (rate ratio 0.66, 95% CI 0.50–0.88; 11 studies, 1374 participants; moderate-certainty evidence). The Cochrane authors were uncertain about the effects of programmes consisting primarily of dance on the rate of falls and on the number of people who fall.{8}"
+   ]
+  },
+  {
+   "heading": "About OnlineFitnessWorldwide",
+   "paras": [
+    "OnlineFitnessWorldwide offers live online 1:1 and small-group coaching—including host-sponsored online fitness for wedding guests, where wedding hosts provide complimentary live online sessions for their guests—with consultation via WhatsApp. None of the studies cited on this page tested its sessions."
+   ]
+  }
+ ],
+ "safety": [
+  "The 2022 World guidelines for falls prevention and management for older adults, by Montero-Odasso and colleagues, list footwear and foot problems among the domains of a multifactorial falls risk assessment for older adults at high risk of falling. Under that domain, the guidelines state: \"Screen for potential inappropriate footwear (including bare footedness). Assess for potential foot problems. Consider referral to podiatrist.\" For low- and middle-income countries, the same guidelines state: \"Footwear and environmental issues differ in LMIC, and hence, assessment and educational interventions should consider the cultural differences in footwear practices as well as in environmental safety.\"{2}",
+  "The WHO 2020 guidelines state: \"Those who develop new symptoms when increasing their levels of activity should consult a healthcare provider.\" For older adults, WHO states: \"Older adults should be as physically active as their functional ability allows and adjust their level of effort for physical activity relative to their level of fitness.\"{1}",
+  "In the Cochrane review of adults aged 60 and older, Sherrington and colleagues reported that adverse events, where reported, were predominantly non-serious.{8}"
+ ],
+ "faq": [
+  {
+   "q": "What did research find on high heels and balance in women?",
+   "a": "A 2023 meta-analysis of studies in healthy women, most of whom were young adults, found slower walking, shorter steps and poorer results on several balance tests with high heels than with flat shoes or bare feet.{3}"
+  },
+  {
+   "q": "What differences between types of slippers were reported in older women?",
+   "a": "Among 30 women aged 65 to 83, balance and walking performance on the measures affected by footwear was better with firm-soled enclosed slippers than with socks, and better with socks than with soft-soled backless slippers.{5}"
+  },
+  {
+   "q": "What did reviews find on dance and falls in older adults?",
+   "a": "A 2024 review of 41 studies found very low certainty evidence and reported uncertainty about whether dance interventions reduce falls.{7} A 2019 Cochrane review also reported uncertainty about dance programmes.{8}"
+  },
+  {
+   "q": "Has footwear been studied at weddings?",
+   "a": "None of the cited studies enrolled wedding guests or measured footwear, balance or falls during wedding celebrations.{3}{4}{5}{6}{7}{8}"
+  }
+ ]
+}

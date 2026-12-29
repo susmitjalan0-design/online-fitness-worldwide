@@ -1,0 +1,54 @@
+# Online Fitness Worldwide – daily update, Tue 29 Dec 2026 (IST)
+
+Hi Jennifer, here is today's update for you as our Collab. Reply to this email with any feedback, ideas or changes you'd like, and we'll use your replies to shape product updates.
+
+## Blog
+- 3 new posts today, each in 7 languages (en, ar, hi, es, zh, ja, gu). Each has a new cover image and a mid-post call to action. None has an ebook block (the ebooks map is null for these posts, same as recent batches).
+- Batch 72, pushed 09:13 IST: Staying active during destination weddings and wedding travel: the evidence (slug staying-active-during-destination-weddings-and-wedding-travel), 8 sources (WHO 2020 guidelines on physical activity and sedentary behaviour; Ferguson et al. 2023 cohort study of 24-h movement behaviours during and after vacation; Cook et al. 2012 study of holiday weight gain and energy expenditure in adults aged 40 to 69; Reyes and Abe, CDC Yellow Book 2026 on deep vein thrombosis and pulmonary embolism; Perkin et al. 2019 pilot study of exercise snacking in healthy older adults; Walker et al. 2024 study of two-week step reduction in older adults; Filho et al. randomized trial of resistance training and detraining in older women; Youngstedt et al. 2019 circadian phase-response curves for exercise). The post says plainly that no cited study enrolled brides, grooms, mothers of the bride or groom, or guests attending single-day, multi-day or destination weddings, and none measured outcomes during a wedding trip.
+- Batch 73, pushed 14:09 IST: Conditioning and lower-body endurance for multi-day weddings: the evidence (slug conditioning-and-lower-body-endurance-for-multi-day-weddings), 8 sources (WHO 2020 guidelines; Nemoto et al. 2007 trial of high-intensity interval walking in middle-aged and older people; Ramos et al. trial of resistance circuit training or walking in older women; Hu et al. 2024 systematic review and meta-analysis of resistance circuit training in older adults; Liu and Latham 2009 Cochrane review of progressive resistance strength training in older adults; Rodrigues-Krause et al. 2018 trial of dancing compared with walking in older women; Du et al. 2026 systematic review and meta-analysis of dance interventions in healthy older adults; Pahor et al. 2014 LIFE study of structured physical activity and mobility disability in older adults). The post says no cited study enrolled brides, grooms, mothers of the bride or groom, or guests attending multi-day or destination weddings, and none measured outcomes during wedding celebrations.
+- Batch 74, pushed 19:16 IST: Footwear, heels and dance balance for older wedding guests: the evidence (slug footwear-heels-and-balance-for-older-wedding-guests), 8 sources (WHO 2020 guidelines; Montero-Odasso et al. 2022 world guidelines for falls prevention and management for older adults; Zeng et al. 2023 systematic review and meta-analysis of high-heeled shoes, lower-extremity biomechanics and balance in females; Menant et al. 2008 study of shoe characteristics and dynamic stability in young and older people; Menz et al. 2017 study of indoor footwear, balance and gait in community-dwelling older women; Koepsell et al. 2004 study of footwear style and risk of falls in older adults; Lazo Green et al. 2024 systematic review and meta-analysis of dance interventions for falls prevention in older adults; Sherrington et al. 2019 Cochrane review of exercise for preventing falls in older people living in the community). The post says no cited study enrolled wedding guests or measured outcomes during single-day, multi-day or destination weddings, and none compared footwear while participants danced.
+- Previews (source HTML; live URL only after cPanel upload):
+  - https://github.com/susmitjalan0-design/online-fitness-worldwide/blob/grokbot/blog-on-latest/cpanel-overlay/blog/staying-active-during-destination-weddings-and-wedding-travel/index.html
+  - https://github.com/susmitjalan0-design/online-fitness-worldwide/blob/grokbot/blog-on-latest/cpanel-overlay/blog/conditioning-and-lower-body-endurance-for-multi-day-weddings/index.html
+  - https://github.com/susmitjalan0-design/online-fitness-worldwide/blob/grokbot/blog-on-latest/cpanel-overlay/blog/footwear-heels-and-balance-for-older-wedding-guests/index.html
+- Design unchanged (no changes under src or public on the branch between yesterday's head and today's head).
+- Research: knowledge-base entry for 29 Dec (Google Books) at research/knowledge-base/2026-12-29.md, 11 books on muscle loss with age, training tools, group fitness, coaching psychology, copywriting and documentary storytelling. No skill gaps found, so no new bot today.
+
+## Carousels
+- 1 carousel, 10 slides, on the Batch 72 post (staying active during destination weddings and wedding travel): /workspace/carousel/2026-12-29. Caption, alt text and sources are in the zip. The PNG slides stay on the box in carousel/2026-12-29/ofw-carousel-2026-12-29.zip.
+- That carousel was emailed to you at 11:44 IST today from sydneysoutreach@gmail.com, in the daily Instagram carousels thread. No separate carousels were made today for the Batch 73 or Batch 74 posts.
+- The morning upload note says this carousel links to an article that is not live yet, so it should wait until the posts are uploaded before it is published with its current link.
+
+## Other deliverables
+- Cover images for the three new posts (blog-covers folder, on the box).
+- Two cPanel upload packages were prepared today and neither was uploaded. The morning package, /workspace/upload-2026-12-29/ofw-batches-66-72-cpanel.zip, covers 7 posts from 25 to 29 Dec. The evening package, /workspace/upload-2026-12-29-evening/ofw-batches-66-74-cpanel.zip, supersedes it and covers 9 posts from 25 to 29 Dec in 7 languages (63 article pages, 18 cover images, 7 blog indexes, the fat-loss page and sitemap.xml). Both notes say nothing has been uploaded or pushed.
+
+## Site deploys
+- None of today's posts are live. Checked tonight: the three new post URLs return 404, and none of them appears on the live blog index. The live blog index and sitemap show Last-Modified Sun 27 Dec 2026 22:59 IST, the same as noted yesterday. The evening cPanel package is ready, but it has not been uploaded.
+
+## Outreach
+- Cold emails sent today from sydneysoutreach@gmail.com: 0. Gmail Sent for today has only the 29 Dec carousel email to you. No entry for today in the outreach sent log; the last entry is 20 Oct 2026.
+- Outreach is still on hold, waiting on the group size, session slots and booking link from Susmit before Sydney restarts (up to 8/day). The outreach send config still has ready_to_send false, with group size, session slots and booking link empty.
+
+## GitHub (never main)
+- Branch grokbot/blog-on-latest, head 48bface: https://github.com/susmitjalan0-design/online-fitness-worldwide/commit/48bface7f4e3f57763071ff0ae6c4193e07e7749
+- Today's commits: 19 commits across three batches. Batch 72, 6 commits (eb764dd to d5ec95f), pushed 09:13 IST. Batch 73, 6 commits (918e9af to 4651922), pushed 14:09 IST. Batch 74, 7 commits (ab4e2b5 to 48bface), pushed 19:16 IST, including the photographic cover. The website bot works on this same branch. Local working copies of today's post files match the branch; nothing from today was left unpushed. There is no separate website-bot branch on the remote.
+- History: https://github.com/susmitjalan0-design/online-fitness-worldwide/commits/grokbot/blog-on-latest
+- Backup branch daily-backup, folder 2026-12-29: https://github.com/susmitjalan0-design/online-fitness-worldwide/tree/daily-backup/2026-12-29
+- Outreach logs, contacts and credentials are not pushed (public repo).
+- Old prototype files in the stale clone (including best-exercises-after-a-long-break) were left alone and not pushed.
+
+## Pending
+- Upload the evening cPanel package for Batches 66 to 74 (with covers) to the live host and check the live pages.
+- Restart cold outreach once Susmit gives the group size, slots and booking link.
+- Add the ebook block to recent posts (Batches 57 to 74 have none).
+- Clinician review of the recent wedding-angle and training posts, including today's three posts.
+- Carousels for the Batch 73 and Batch 74 posts have not been made.
+
+## Where your input helps most
+- Three posts in one day again: is one blog a day still the right pace, or is three useful? Today's posts are staying active during destination weddings and wedding travel, conditioning and lower-body endurance for multi-day weddings, and footwear, heels and dance balance for older wedding guests.
+- The evening upload package for Batches 66 to 74 is ready but not live. Should that upload be the next site step before more posts are added?
+- Ebook block: which of our Kindle ebooks would you put beside today's three posts?
+
+## Your feedback in action
+- No new reply from you since the last update.
