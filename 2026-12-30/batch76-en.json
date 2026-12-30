@@ -1,0 +1,103 @@
+{
+ "metaTitle": "Floor sitting and rising for older wedding guests: the evidence",
+ "metaDescription": "Studies of sitting on the floor, squatting and rising from the floor in older women and other adults, including exercise trials and knee osteoarthritis.",
+ "h1": "Floor sitting and rising for older wedding guests: the evidence",
+ "dek": "What observational studies, a systematic review and randomised trials found on sitting down to and getting up from the floor, with the adults studied and the knee findings from different countries.",
+ "intro": [
+  "This page reports research on floor sitting, squatting and rising from the floor, movements that can occur at single-day, multi-day and destination weddings where guests sit at floor level. The cited studies were not conducted at weddings. Each section below names the adults who were studied.{1}{2}{7}{8}",
+  "Moffett and colleagues (Journal of Geriatric Physical Therapy, 2021) examined 52 apparently healthy community-dwelling women aged 55 years and older with the Timed Up From Floor test. The mean time on the first day, across all testers, was 5.8 seconds (standard deviation 2.9).{1}"
+ ],
+ "sections": [
+  {
+   "heading": "Rising from the floor in women aged 55 and older",
+   "paras": [
+    "In the study by Moffett and colleagues, longer times on the Timed Up From Floor test were correlated with lower scores for physical functioning on the Short Form 36 health survey (Spearman correlation −0.69), slower usual walking speed (−0.48), slower fast walking speed (−0.74) and fewer repetitions on the 30-second sit-to-stand test (−0.46); all four correlations had p < 0.001. Test times differed significantly between two age groups (p = 0.02) and between two fall-risk groups (p < 0.001).{1}"
+   ]
+  },
+  {
+   "heading": "Sitting down to and rising from the floor at ages 51–80",
+   "paras": [
+    "Brito and colleagues (European Journal of Preventive Cardiology, 2014) studied 2,002 adults aged 51 to 80 years, 68% of them men, in a retrospective cohort. Sitting on the floor and rising from it were each scored from 0 to 5, with one point subtracted for each support used (hand or knee), giving a total from 0 to 10. During a median follow-up of 6.3 years, 159 participants (7.9%) died.{2}",
+    "Compared with participants scoring 8 to 10, the hazard ratios for death, adjusted for age, sex and body mass index, were 5.44 (95% CI 3.1–9.5) for scores of 0 to 3, 3.44 (95% CI 2.0–5.9) for scores of 3.5 to 5.5 and 1.84 (95% CI 1.1–3.0) for scores of 6 to 7.5. The authors noted that the test is influenced by muscular strength and flexibility.{2}"
+   ]
+  },
+  {
+   "heading": "Interventions for getting up from the floor at age 60 and older",
+   "paras": [
+    "Burton and colleagues (Disability and Rehabilitation, 2020) reviewed 41 studies concerning people aged 60 and older and their ability to get up from the floor independently. In each of the randomised controlled trials that used resistance training, teaching of the skill, or both, a reduction in the time taken to get up from the floor was reported.{3}",
+    "The pooled meta-analysis of all randomised trial interventions found no significant change in time (mean difference −0.43 [−1.38 to 0.51]). For the subgroup of interventions using resistance training, the mean difference was −0.81 [−1.72 to 0.09]. The authors reported high heterogeneity between studies.{3}"
+   ]
+  },
+  {
+   "heading": "Floor-rise practice compared with a video demonstration",
+   "paras": [
+    "Seeley and colleagues (Age and Ageing, 2026) conducted a pilot cluster randomised trial in five community Otago exercise classes. They randomised 61 community-dwelling adults aged 65 and older: 27 to five weekly 20-minute floor-rise training sessions and 34 to a 20-minute video demonstration and discussion without physical practice. Of these, 49 completed follow-up and were analysed (22 and 27, respectively).{4}",
+    "Compared with controls, the floor-rise training group had a significantly greater reduction in rising time. In that group, time decreased from 13.1 to 7.1 seconds starting from lying on the back (p = 0.001), from 8.0 to 4.6 seconds from side-sitting (p = 0.046) and from 3.9 to 1.5 seconds from half-kneeling (p < 0.001). After the intervention, 100% of the training group and 63% of controls could rise from lying on the back (p = 0.007). There were no significant differences in fear-of-falling measures or activity avoidance.{4}"
+   ]
+  }
+ ],
+ "listHeading": "Comparisons and what the cited sources found",
+ "items": [
+  {
+   "name": "Floor-rise training vs video demonstration (adults aged 65 and older)",
+   "why": "After the intervention, 100% of the training group and 63% of controls could rise from lying on the back.{4}"
+  },
+  {
+   "name": "Trunk exercises plus walking and balance vs walking and balance (adults aged 60 and older)",
+   "why": "The difference in sitting-and-rising test scores was 1.23 points in favour of the group that added trunk exercises.{5}"
+  },
+  {
+   "name": "Strength training on unstable surfaces vs no active intervention (58 women and 6 men)",
+   "why": "The unstable-surface group had a sitting-and-rising score 1.12 points higher than the control group.{6}"
+  },
+  {
+   "name": "Prolonged squatting and sitting on the floor (adults in Tehran)",
+   "why": "Prolonged squatting was associated with clinical knee osteoarthritis; sitting on the floor was not identified as a risk factor.{7}"
+  }
+ ],
+ "enoughHeading": "Who was studied and the limits",
+ "enough": [
+  "The study by Moffett and colleagues was observational and included 52 apparently healthy women aged 55 and older.{1} The cohort studied by Brito and colleagues was retrospective and 68% male; it measured an association between floor sitting-and-rising scores and mortality.{2} Burton and colleagues stated that their results should be viewed with some caution because of high heterogeneity.{3}",
+  "Seeley and colleagues described their trial as a pilot; its participants were already attending weekly exercise classes.{4} Shahtahmassebi and colleagues compared two exercise programmes without a non-exercise group.{5} The trials by Pirauá and colleagues and Shahtahmassebi and colleagues each randomised 64 adults.{5}{6} The studies in Tehran and Beijing were observational and relied on participants' reports of daily or past activities.{7}{8}"
+ ],
+ "sectionsAfter": [
+  {
+   "heading": "Trunk exercises and strength training on stable and unstable surfaces",
+   "paras": [
+    "Shahtahmassebi and colleagues (Scandinavian Journal of Medicine & Science in Sports, 2019) randomised 64 adults aged 60 and older (mean age 69.8 years; 59.4% women) to 12 weeks of walking and balance exercises, with or without trunk strengthening and motor control exercises. The difference in Sitting and Rising Test scores was 1.23 points (95% CI 0.24–2.23) in favour of the trunk exercise group. After a further 6 weeks of walking only, some measures declined, but all outcomes remained significantly improved compared with before training.{5}",
+    "Pirauá and colleagues (Scandinavian Journal of Medicine & Science in Sports, 2019) randomised 64 healthy older adults younger than 70, consisting of 58 women and 6 men, to strength training on stable surfaces, strength training on unstable surfaces, or no active intervention. The training groups trained three times a week for 24 weeks. Compared with the control group, only the unstable-surface group improved its sitting-and-rising test score (+1.12; 95% CI 0.08–2.17). The same group had a change of −4.41 (95% CI −9.30 to −0.27) on the Falls Efficacy Scale-International, with decreased concern about falling.{6}"
+   ]
+  },
+  {
+   "heading": "Floor sitting, squatting and knee osteoarthritis in Tehran and Beijing",
+   "paras": [
+    "Dahaghin and colleagues (Arthritis and Rheumatism, 2009) compared 480 adults with clinical knee osteoarthritis and 490 controls from a community-based study in Tehran, Iran. The mean age was 57 years in the osteoarthritis group (69.8% women) and 46.8 years in the control group (64.1% women). After adjustment for age, sex and body mass index, prolonged squatting was associated with knee osteoarthritis (odds ratio 1.51; 95% CI 1.12–2.04). Sitting on the floor was not identified as a risk factor.{7}",
+    "Zhang and colleagues (Arthritis and Rheumatism, 2004) studied a random sample of Beijing residents aged 60 and older, who recalled how much time they spent squatting each day at age 25. Approximately 68% of women and 40% of men reported squatting for at least 1 hour per day at that age. Compared with women who had squatted less than 30 minutes per day, women who had squatted 120 minutes or more per day had an adjusted odds ratio of 2.4 for radiographic tibiofemoral knee osteoarthritis; the corresponding odds ratio in men was 2.0. The tests for trend across squatting categories were not statistically significant (p = 0.077 in women and p = 0.074 in men).{8}"
+   ]
+  },
+  {
+   "heading": "About OnlineFitnessWorldwide",
+   "paras": [
+    "OnlineFitnessWorldwide offers live online 1:1 and small-group coaching—including host-sponsored online fitness for wedding guests, where wedding hosts provide complimentary live online sessions for their guests—with consultation via WhatsApp. None of the studies cited on this page tested its sessions."
+   ]
+  }
+ ],
+ "safety": [
+  "Seeley and colleagues reported that no adverse events occurred in their pilot trial of floor-rise training among community-dwelling adults aged 65 and older attending exercise classes.{4}",
+  "Brito and colleagues described the sitting-and-rising test they used with adults aged 51 to 80 years as a simple and safe assessment tool.{2}"
+ ],
+ "faq": [
+  {
+   "q": "How long did it take older women to get up from the floor?",
+   "a": "Among 52 apparently healthy community-dwelling women aged 55 and older, Moffett and colleagues recorded a mean time of 5.8 seconds.{1}"
+  },
+  {
+   "q": "Was sitting on the floor associated with knee osteoarthritis?",
+   "a": "In the Tehran study by Dahaghin and colleagues, sitting on the floor was not identified as a risk factor for clinical knee osteoarthritis, whereas prolonged squatting was associated with it.{7}"
+  },
+  {
+   "q": "Did the pooled trials find a shorter time to rise from the floor?",
+   "a": "The 2020 meta-analysis by Burton and colleagues, covering studies of people aged 60 and older, found no significant change in time across all randomised trial interventions.{3}"
+  }
+ ]
+}

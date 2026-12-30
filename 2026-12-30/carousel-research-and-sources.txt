@@ -1,0 +1,76 @@
+Urinary incontinence and exercise in women over 50: the evidence
+URL: https://onlinefitnessworldwide.com/blog/urinary-incontinence-and-exercise-in-women-over-50
+Published: 2026-12-30
+By Susmit Jalan, strength and conditioning coach at Online Fitness Worldwide.
+
+What systematic reviews and randomised trials found on urinary incontinence in older, postmenopausal and middle-aged women, and what the UK NICE guideline states.
+
+This page reports what named studies found on urinary incontinence and exercise in women, and what the National Institute for Health and Care Excellence (NICE) states. Stress urinary incontinence, urgency urinary incontinence and mixed urinary incontinence were studied in women of different age groups; the participants of each study are given below.{1}{2}{3}
+Batmani and colleagues (BMC Geriatrics, 2021) pooled 29 observational studies with 518465 women aged 55 to 106 years from around the world. The estimated prevalence of urinary incontinence was 37.1% (95% CI 29.6–45.4%). The highest prevalence was in older women in Asia, at 45.1% (95% CI 36.9–53.5%). Age, obesity, diabetes and several other factors were associated with urinary incontinence.{1}
+
+## Pelvic floor muscle training compared with no treatment
+Dumoulin and colleagues (Cochrane Database of Systematic Reviews, 2018) reviewed 31 randomised or quasi-randomised trials involving 1817 women with urinary incontinence from 14 countries. The review was not limited to women over 50. The trials compared pelvic floor muscle training with no treatment, placebo, sham treatment or other inactive controls.{2}
+At the end of treatment, 56% of women with stress urinary incontinence in pelvic floor training groups reported cure, compared with 6% in control groups (risk ratio 8.38, 95% CI 3.68–19.07; 4 trials, 165 women; high-quality evidence). Among women with any type of urinary incontinence, cure was reported by 35% and 6%, respectively (risk ratio 5.34, 95% CI 2.78–10.26; 3 trials, 290 women; moderate-quality evidence).{2}
+Women with stress urinary incontinence in pelvic floor training groups had 1.23 fewer leakage episodes in 24 hours than controls (95% CI 1.78 to 0.68 fewer; 7 trials, 432 women; moderate-quality evidence).{2}
+
+## Pelvic floor muscle training in postmenopausal women
+Marcellou and colleagues (European Journal of Obstetrics & Gynecology and Reproductive Biology, 2025) reviewed five randomised controlled trials in postmenopausal women with urinary incontinence. Pelvic floor muscle training, alone or combined with other physical therapy, was compared with control groups.{3}
+The standardised mean difference in the level of urinary incontinence between intervention and control groups was −1.30 (95% CI −1.97 to −0.62), favouring pelvic floor training. Heterogeneity was high (I² = 88.5%). The result was similar after the authors removed studies that combined pelvic floor training with electrostimulation or biofeedback.{3}
+
+## Group and individual pelvic floor training in women aged 60 and older
+Dumoulin and colleagues (JAMA Internal Medicine, 2020) randomised 362 community-dwelling women aged 60 years or older at two research centres in Canada. Their mean age was 67.9 years, and all had symptoms of stress or mixed urinary incontinence. After one individual session on contracting the pelvic floor muscles, 178 women trained for 12 weeks in groups of 8, and 184 trained individually.{4}
+At 1 year, 319 women (88%) had completed follow-up and were included in the per-protocol analysis. The median reduction in incontinence episodes was 74% (95% CI 46–86%) with group training and 70% (95% CI 44–89%) with individual training. The difference was 4% (95% CI −10% to 7%; p = 0.58). Its upper confidence limit was below the prespecified noninferiority margin of 10%, and the trial found group training noninferior to individual training.{4}
+
+## Comparisons and what the cited sources found
+- Pelvic floor muscle training vs inactive controls (women with stress urinary incontinence): Dumoulin and colleagues (2018) found reported cure rates of 56% and 6%, respectively.{2}
+- Group vs individual pelvic floor muscle training (362 women aged 60 and older): Median reductions in incontinence episodes at 1 year were 74% and 70%, respectively.{4}
+- Pelvic yoga vs general stretching and strengthening (240 women aged 45–90): Huang and colleagues concluded that pelvic yoga was not superior to general muscle stretching and strengthening.{7}
+- Weight-loss programme with diet, exercise and behaviour modification vs education (338 women): Weekly incontinence episodes decreased by 47% and 28%, respectively, over 6 months.{6}
+
+## Who was studied and the limits
+The prevalence review by Batmani and colleagues was based on observational studies.{1} In the 2018 Cochrane review, trials were small to moderate in size, follow-up was generally less than 12 months, and many trials had a moderate risk of bias. Only one trial studied mixed urinary incontinence and only one studied urgency urinary incontinence alone.{2}
+The review in postmenopausal women by Marcellou and colleagues included five trials with high heterogeneity.{3} The 2020 trial in older women by Dumoulin and colleagues compared two forms of pelvic floor training and had no untreated group.{4} The weight-loss trial by Subak and colleagues included overweight and obese women with a mean age of 53 years; it combined diet, exercise and behaviour modification, so it did not separate the effect of exercise.{6} The yoga trial by Huang and colleagues included women from age 45 and had no comparison with no treatment or other clinical treatments.{7}
+
+## Behavioural treatment, medication and placebo in women aged 55–92
+Burgio and colleagues (JAMA, 1998) randomised 197 community-dwelling women aged 55 to 92 years with urge urinary incontinence or mixed incontinence in which urgency predominated. The women received four sessions of biofeedback-assisted behavioural treatment over 8 weeks, the drug oxybutynin, or a placebo.{5}
+The mean reduction in incontinence episodes, recorded in bladder diaries, was 80.7% with behavioural treatment, 68.5% with drug treatment and 39.4% with placebo. Behavioural treatment was more effective than drug treatment (p = 0.04), and both were more effective than placebo (p < 0.001 and p = 0.009).{5}
+
+## A weight-loss programme in women with overweight or obesity
+Subak and colleagues (New England Journal of Medicine, 2009) randomised 338 overweight and obese women who had at least 10 incontinence episodes per week. Their mean age was 53 years. Of these, 226 took part in an intensive 6-month weight-loss programme of diet, exercise and behaviour modification, and 112 took part in a structured education programme.{6}
+After 6 months, mean weight loss was 8.0% (7.8 kg) in the weight-loss group and 1.6% (1.5 kg) in the control group. Weekly incontinence episodes decreased by 47% and 28%, respectively (p = 0.01). The weight-loss group had a greater decrease in stress-incontinence episodes (p = 0.02), but the difference for urge-incontinence episodes was not statistically significant (p = 0.14).{6}
+
+## Pelvic yoga compared with general stretching and strengthening
+Huang and colleagues (Annals of Internal Medicine, 2024) randomised 240 ambulatory women aged 45 to 90 years with daily urinary incontinence at three sites in California. For 12 weeks, one group practised pelvic floor-specific Hatha yoga and the other practised general muscle stretching and strengthening, for an equivalent amount of time. Both included twice-weekly group instruction and once-weekly self-directed practice.{7}
+Total incontinence decreased by an average of 2.3 episodes per day with pelvic yoga and 1.9 with physical conditioning. The between-group difference was −0.3 episodes per day (95% CI −0.7 to 0.0). The authors concluded that the 12-week pelvic yoga programme was not superior to the general programme in reducing clinically important urinary incontinence in midlife and older women with daily incontinence.{7}
+
+## What the NICE guideline states
+The UK NICE guideline NG123 on urinary incontinence and pelvic organ prolapse in women states: "Offer a trial of supervised pelvic floor muscle training of at least 3 months' duration as first-line treatment to women with stress or mixed urinary incontinence." It also states: "Pelvic floor muscle training programmes should comprise at least 8 contractions performed 3 times per day."{8}
+For urgency or mixed urinary incontinence, NICE states: "Offer bladder training lasting for a minimum of 6 weeks as first-line treatment to women with urgency or mixed urinary incontinence." On body weight, NICE states: "Advise women with urinary incontinence or overactive bladder who have a BMI greater than 30 to lose weight."{8}
+
+## About OnlineFitnessWorldwide
+OnlineFitnessWorldwide offers live online 1:1 and small-group coaching—including host-sponsored online fitness for wedding guests, where wedding hosts provide complimentary live online sessions for their guests—with consultation via WhatsApp. None of the studies cited on this page tested its sessions.
+
+## Safety
+NICE lists indications for consideration for referral to a specialist service in women with urinary incontinence. These include persisting bladder or urethral pain, associated faecal incontinence, suspected neurological disease, symptoms of voiding difficulty, previous continence surgery and previous pelvic cancer surgery.{8}
+NICE also states: "Follow the recommendations on referral for urinary tract cancer in the NICE guideline on suspected cancer, for women with haematuria or recurrent or persistent unexplained UTI."{8}
+Dumoulin and colleagues (2018) reported that adverse events were rare and, in the two trials that reported any, were minor.{2} In the 2020 trial by Dumoulin and colleagues, adverse events were minor and uncommon.{4}
+
+## FAQ
+Q: How common was urinary incontinence among older women worldwide?
+A: In a 2021 review of women aged 55 to 106 years, Batmani and colleagues estimated that 37.1% had urinary incontinence.{1}
+Q: What did studies find on group pelvic floor training for women aged 60 and older?
+A: In a 2020 Canadian trial, group training was noninferior to individual training in reducing incontinence episodes at 1 year.{4}
+Q: What does NICE state as first-line treatment for stress or mixed urinary incontinence?
+A: NICE states: "Offer a trial of supervised pelvic floor muscle training of at least 3 months' duration as first-line treatment to women with stress or mixed urinary incontinence."{8}
+
+Credentials note: ASCA Level 1 (strength and conditioning) and ACE (anatomy and biomechanics). These are credentials held by the coach; neither is a medical or dietetic qualification. Neither body endorses this business or this article. The journals, authors and organisations cited on this page are cited only as sources and do not endorse OnlineFitnessWorldwide or this article.
+
+## Sources (numbers match {n} markers above)
+{1} Batmani S, Jalali R, Mohammadi M, Bokaee S. Prevalence and factors related to urinary incontinence in older adults women worldwide: a comprehensive systematic review and meta-analysis of observational studies. BMC Geriatr. 2021;21(1):212. https://doi.org/10.1186/s12877-021-02135-8
+{2} Dumoulin C, Cacciari LP, Hay-Smith EJC. Pelvic floor muscle training versus no treatment, or inactive control treatments, for urinary incontinence in women. Cochrane Database Syst Rev. 2018;10:CD005654. https://doi.org/10.1002/14651858.CD005654.pub4
+{3} Marcellou EG, Stasi S, Giannopapas V, et al. Effect of pelvic floor muscle training on urinary incontinence symptoms in postmenopausal women: A systematic review and meta-analysis. Eur J Obstet Gynecol Reprod Biol. 2025;304:134–140. https://doi.org/10.1016/j.ejogrb.2024.11.040
+{4} Dumoulin C, Morin M, Danieli C, et al. Group-Based vs Individual Pelvic Floor Muscle Training to Treat Urinary Incontinence in Older Women: A Randomized Clinical Trial. JAMA Intern Med. 2020;180(10):1284–1293. https://doi.org/10.1001/jamainternmed.2020.2993
+{5} Burgio KL, Locher JL, Goode PS, et al. Behavioral vs drug treatment for urge urinary incontinence in older women: a randomized controlled trial. JAMA. 1998;280(23):1995–2000. https://doi.org/10.1001/jama.280.23.1995
+{6} Subak LL, Wing R, West DS, et al. Weight loss to treat urinary incontinence in overweight and obese women. N Engl J Med. 2009;360(5):481–490. https://doi.org/10.1056/nejmoa0806375
+{7} Huang AJ, Chesney M, Schembri M, et al. Efficacy of a Therapeutic Pelvic Yoga Program Versus a Physical Conditioning Program on Urinary Incontinence in Women: A Randomized Trial. Ann Intern Med. 2024;177(10):1339–1349. https://doi.org/10.7326/m23-3051
+{8} National Institute for Health and Care Excellence (NICE). Urinary incontinence and pelvic organ prolapse in women: management. NICE guideline NG123. Recommendations 1.3.20–1.3.21 and 1.4.3–1.4.5, 1.4.11. https://www.nice.org.uk/guidance/ng123/chapter/Recommendations

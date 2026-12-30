@@ -1,0 +1,111 @@
+{
+ "metaTitle": "Exercise, loneliness and social connection after 50: the evidence",
+ "metaDescription": "Studies from several countries on physical activity, exercise, loneliness and social isolation in older women and other adults aged 50 and over.",
+ "h1": "Exercise, loneliness and social connection after 50: the evidence",
+ "dek": "What the World Health Organization states and what surveys, a meta-analysis and randomised trials found on physical activity, loneliness and social isolation in later life.",
+ "intro": [
+  "This page reports research on physical activity and social connection among adults in midlife and later life, the age groups that include many mothers of the bride or groom and other older guests at single-day, multi-day and destination weddings. None of the cited studies was conducted at a wedding.{1}{2}{6}",
+  "The World Health Organization (WHO, 2025) distinguishes loneliness from social isolation. WHO states: \"Social isolation, a form of social disconnection, is the objective state of having too few roles, relationships, and interactions with others.\" It describes loneliness as \"a subjective, distressing feeling that arises when there is a gap between the social connections one has and those one wants or needs.\" WHO reported that approximately 1 in 6 people globally (15.8%) report feeling lonely, across all regions and age groups, and that rates are similar for males and females.{1}"
+ ],
+ "sections": [
+  {
+   "heading": "Physical activity and loneliness in six countries",
+   "paras": [
+    "Vancampfort and colleagues (International Journal of Geriatric Psychiatry, 2019) analysed data from the Study on Global Ageing and Adult Health for 34,129 people aged 50 or older in China, Ghana, India, Mexico, Russia and South Africa. Participants reported their physical activity and whether they had felt lonely for much of the previous day. The percentage reporting loneliness ranged from 5.5% in China to 17.8% in India.{2}",
+    "In all six countries, loneliness was more prevalent among people below 150 minutes of moderate-to-vigorous physical activity per week than among those meeting that level; the difference was not significant in Mexico and South Africa. After adjustment, not meeting the activity level was associated with loneliness in the pooled estimate (odds ratio 1.31; 95% CI 1.07–1.61). Among individual countries, only Ghana reached statistical significance (odds ratio 1.89; 95% CI 1.44–2.49).{2}"
+   ]
+  },
+  {
+   "heading": "Differences between older women and men",
+   "paras": [
+    "Nakajima and colleagues (Psychogeriatrics, 2025) analysed 10,152 older adults in a cross-sectional study. Participants recorded which of 14 types of exercise they had done during the year. A score of 44 or more on the University of California Los Angeles Loneliness Scale was defined as loneliness. Overall, 3,591 people (35.4%) met this definition: 43.9% of men and 28.3% of women (p < 0.05).{3}",
+    "Among men, golf, gymnastics, an exercise circle and team games were associated with lower odds of loneliness, with odds ratios from 0.76 to 0.86 (p < 0.05). Among women, the study found no association between exercise habits and loneliness (p > 0.05).{3}"
+   ]
+  },
+  {
+   "heading": "Social isolation and measured daily activity in England",
+   "paras": [
+    "Schrempft and colleagues (BMC Public Health, 2019) studied 267 community-based adults aged 50 to 81 years (131 women and 136 men; mean age 66) from the English Longitudinal Study of Ageing. Participants wore wrist accelerometers over 7 days. Of the 267, 107 were classified as socially isolated and 160 as not isolated.{4}",
+    "After adjustment for age, sex, health and other factors, isolated participants had lower total activity counts (β = −0.130, p = 0.028), more sedentary time (β = 0.143, p = 0.013) and less light physical activity (β = −0.143, p = 0.015) than non-isolated participants. The association with moderate or vigorous activity was not statistically significant (β = −0.112, p = 0.051). Loneliness was not associated with physical activity or sedentary behaviour in the multivariable analysis.{4}"
+   ]
+  },
+  {
+   "heading": "Square dance and loneliness among women in China",
+   "paras": [
+    "Li and colleagues (Frontiers in Public Health, 2025) analysed a cross-sectional survey of 4,819 middle-aged and older women in China who took part in square dance exercise. Of these women, 52.2% were aged 45 to 59 and 47.8% were over 60. The study reported that square dance exercise positively predicted attitude toward aging.{5}",
+    "In the authors' model, the path from square dance exercise through loneliness to attitude toward aging had an indirect effect of 0.0016 (95% CI 0.0001–0.0041), or 0.99% of the total effect. The path through quality of life had an indirect effect of 0.0533 (95% CI 0.0429–0.0642), or 32.84% of the total effect. All participants in the survey took part in square dance.{5}"
+   ]
+  }
+ ],
+ "listHeading": "Comparisons and what the cited sources found",
+ "items": [
+  {
+   "name": "Below versus at or above 150 minutes of moderate-to-vigorous activity per week (adults aged 50 and older)",
+   "why": "In six countries, being below that level was associated with loneliness, with a pooled odds ratio of 1.31 after adjustment.{2}"
+  },
+  {
+   "name": "Socially isolated versus non-isolated adults aged 50 to 81",
+   "why": "Socially isolated adults had fewer accelerometer-measured activity counts and more sedentary time.{4}"
+  },
+  {
+   "name": "Exercise versus comparison groups in community and long-term care settings",
+   "why": "The pooled effect on loneliness was −0.15 in community settings and −0.53 in long-term care settings.{6}"
+  },
+  {
+   "name": "Weekly group programme versus an exercise booklet (adults aged 60 and older in Japan)",
+   "why": "Loneliness scores changed from 4.4 to 3.8 in the programme group and from 3.9 to 4.1 in the booklet group over eight weeks.{8}"
+  }
+ ],
+ "enoughHeading": "Who was studied and the limits",
+ "enough": [
+  "The studies by Vancampfort and colleagues, Nakajima and colleagues, Schrempft and colleagues and Li and colleagues measured associations; only the survey by Li and colleagues was limited to women.{2}{3}{4}{5} Vancampfort and colleagues stated that longitudinal studies are required to confirm their findings.{2}",
+  "Hoang and colleagues rated the overall quality of evidence in their meta-analysis as very low.{6} All four groups in the trial analysed by Ehlers and colleagues exercised.{7} The trial by Gen and colleagues included 64 adults in one area of Osaka and combined exercise with health education and self-monitoring.{8}"
+ ],
+ "sectionsAfter": [
+  {
+   "heading": "Exercise trials pooled in a meta-analysis",
+   "paras": [
+    "Hoang and colleagues (JAMA Network Open, 2022) reviewed 70 randomised trials with 8,259 participants aged 55 to 100 years; participants were predominantly female. The trials tested several kinds of intervention for loneliness or social isolation in community and long-term care settings. Eight trials of exercise were included in the exercise meta-analysis, five in the community and three in long-term care. All but one were conducted in a group setting and included dance, yoga, Tai Chi, and strength and balance training.{6}",
+    "For loneliness, the pooled effect size for exercise was −0.15 (95% CI −0.44 to 0.15) in community settings, where the confidence interval included no difference, and −0.53 (95% CI −0.86 to −0.20) in long-term care settings, where negative values indicate less loneliness. The authors noted that the long-term care exercise studies were multicomponent, so the outcomes of exercise could not be isolated there.{6}"
+   ]
+  },
+  {
+   "heading": "Four group exercise programmes over six months",
+   "paras": [
+    "Ehlers and colleagues (Frontiers in Aging Neuroscience, 2017) studied 247 community-dwelling adults aged 60 to 79 years (mean age 65.4; 68.4% women) who had low activity or were inactive. They were randomised to dance (69), strength, stretching and stability exercise (70), walking (54) or walking plus a nutritional supplement (54). All groups met for 1 hour, three times a week, for 6 months.{7}",
+    "Over the intervention, perceived social support increased (p = 0.003), while stress (p < 0.001) and loneliness (p = 0.001) decreased. Increased social support predicted decreased loneliness directly (coefficient −0.63, p < 0.01) and indirectly through decreased stress (coefficient −0.10, p = 0.02). The authors observed no differences between the four groups in these pathways.{7}"
+   ]
+  },
+  {
+   "heading": "An eight-week programme in Osaka compared with an exercise booklet",
+   "paras": [
+    "Gen and colleagues (Clinical Interventions in Aging, 2025) randomised 64 adults aged 60 and older in Osaka, Japan, 46 of them women (71.9%), who had social frailty or social pre-frailty. The intervention group (34) attended a weekly 60-minute programme of health education, exercise and self-monitoring for eight weeks; the control group (30) received an exercise booklet.{8}",
+    "The intervention did not affect physical activity measured by accelerometer. Mean daily steps were 6,478.8 before and 6,649.1 after in the intervention group, and 4,850.8 before and 5,371.7 after in the control group. Mean loneliness scores on a three-item scale changed from 4.4 to 3.8 in the intervention group and from 3.9 to 4.1 in the control group. The difference in change between groups was significant, with a medium effect size (p < 0.05).{8}"
+   ]
+  },
+  {
+   "heading": "About OnlineFitnessWorldwide",
+   "paras": [
+    "OnlineFitnessWorldwide offers live online 1:1 and small-group coaching—including host-sponsored online fitness for wedding guests, where wedding hosts provide complimentary live online sessions for their guests—with consultation via WhatsApp. None of the studies cited on this page tested its sessions."
+   ]
+  }
+ ],
+ "safety": [
+  "WHO (2025), writing about the general population worldwide, states that social isolation and loneliness harm physical health (for example, a higher risk of heart disease and type 2 diabetes) and mental health (for example, increased depression and anxiety).{1}",
+  "Gen and colleagues reported no adverse events in their eight-week trial of 64 adults aged 60 and older with social frailty or social pre-frailty.{8}"
+ ],
+ "faq": [
+  {
+   "q": "Did exercise habits relate to loneliness in older women?",
+   "a": "In the study by Nakajima and colleagues of 10,152 older adults, no association was found between exercise habits and loneliness among women. Among men, four of the 14 exercise types were associated with lower odds of loneliness.{3}"
+  },
+  {
+   "q": "What did pooled exercise trials find on loneliness?",
+   "a": "Hoang and colleagues found a pooled effect of −0.15 (95% CI −0.44 to 0.15) for exercise in community settings and −0.53 (95% CI −0.86 to −0.20) in long-term care settings.{6}"
+  },
+  {
+   "q": "Were different types of group exercise associated with different changes?",
+   "a": "Ehlers and colleagues observed no group differences in the pathways between social support, stress and loneliness across four exercise groups of adults aged 60 to 79.{7}"
+  }
+ ]
+}
