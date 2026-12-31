@@ -1,0 +1,947 @@
+{
+ "slug": "exercise-for-family-caregivers-in-later-life",
+ "published": "2026-12-31",
+ "modified": "2026-12-31",
+ "about": "Exercise for family caregivers in later life: global caregiving figures (WHO 2026); meta-analysis (Ahn 2025); brisk walking (King 2002); physiotherapist-led exercise in Spain (Montero-Cuadrado 2020); supervised home exercise in Spain (Prieto-Prieto 2022); telephone-supported exercise (Connell and Janevic 2009); sitting Tai Chi in Hong Kong (Chan 2020); moderate exercise in Japan (Hirano 2011)",
+ "sources": [
+  {
+   "cite": "World Health Organization. Dementia. Fact sheet. 26 October 2026.",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/dementia"
+  },
+  {
+   "cite": "Ahn S, Cobb SJ, Butler R, et al. Effects of Physical Activity on Health Among Informal Caregivers of People With Cognitive Decline: A Systematic Review and Meta-Analysis. West J Nurs Res. 2025;47(8):770–785.",
+   "url": "https://doi.org/10.1177/01939459251341197"
+  },
+  {
+   "cite": "King AC, Baumann K, O'Sullivan P, Wilcox S, Castro C. Effects of moderate-intensity exercise on physiological, behavioral, and emotional responses to family caregiving: a randomized controlled trial. J Gerontol A Biol Sci Med Sci. 2002;57(1):M26–M36.",
+   "url": "https://doi.org/10.1093/gerona/57.1.m26"
+  },
+  {
+   "cite": "Montero-Cuadrado F, Galán-Martín MÁ, Sánchez-Sánchez J, Lluch E, Mayo-Iscar A, Cuesta-Vargas Á. Effectiveness of a Physical Therapeutic Exercise Programme for Caregivers of Dependent Patients: A Pragmatic Randomised Controlled Trial from Spanish Primary Care. Int J Environ Res Public Health. 2020;17(20):7359.",
+   "url": "https://doi.org/10.3390/ijerph17207359"
+  },
+  {
+   "cite": "Prieto-Prieto J, Madruga M, Adsuar JC, González-Guerrero JL, Gusi N. Effects of a Home-Based Exercise Program on Health-Related Quality of Life and Physical Fitness in Dementia Caregivers: A Randomized Controlled Trial. Int J Environ Res Public Health. 2022;19(15):9319.",
+   "url": "https://doi.org/10.3390/ijerph19159319"
+  },
+  {
+   "cite": "Connell CM, Janevic MR. Effects of a Telephone-Based Exercise Intervention for Dementia Caregiving Wives: A Randomized Controlled Trial. J Appl Gerontol. 2009;28(2):171–194.",
+   "url": "https://doi.org/10.1177/0733464808326951"
+  },
+  {
+   "cite": "Chan WC, Lam LCW, Lautenschlager N, Dow B, Ma SL. Home-based exercise intervention for caregivers of persons with dementia: a randomised controlled trial: abridged secondary publication. Hong Kong Med J. 2020;26(Suppl 7):S13–S16.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33229611/"
+  },
+  {
+   "cite": "Hirano A, Suzuki Y, Kuzuya M, Onishi J, Ban N, Umegaki H. Influence of regular exercise on subjective sense of burden and physical symptoms in community-dwelling caregivers of dementia patients: a randomized controlled trial. Arch Gerontol Geriatr. 2011;53(2):e158–63.",
+   "url": "https://doi.org/10.1016/j.archger.2010.08.004"
+  }
+ ],
+ "seeAlso": [
+  "exercise-loneliness-and-social-connection-after-50",
+  "taking-a-break-from-strength-training-after-50",
+  "chair-exercise-for-women-over-60",
+  "tai-chi-for-women-over-60",
+  "strength-training-for-mothers-of-the-bride-and-groom"
+ ],
+ "ctaMid": true,
+ "format": "evidence",
+ "copy": {
+  "en": {
+   "metaTitle": "Exercise for family caregivers in later life: the evidence",
+   "metaDescription": "WHO figures and randomised trials from several countries on exercise for women and other adults caring for relatives, mostly people living with dementia.",
+   "h1": "Exercise for family caregivers in later life: the evidence",
+   "dek": "What randomised trials and a meta-analysis found when family caregivers did walking, strength exercise, Tai Chi or other physical activity.",
+   "intro": [
+    "The World Health Organization (WHO, 2026) states that informal carers, such as family members and close friends, provide on average 5 hours of care and supervision per day for people living with dementia. WHO also states that women provide 70% of care hours for people living with dementia worldwide, and that providing care can affect the carer's own health and well-being.{1}",
+    "The studies below enrolled family caregivers of adults; four of the trials enrolled only women.{3}{4}{5}{6}"
+   ],
+   "sections": [
+    {
+     "heading": "Twelve randomised trials combined in a meta-analysis",
+     "paras": [
+      "Ahn and colleagues (Western Journal of Nursing Research, 2025) reviewed 12 randomised trials with 1,163 informal caregivers of people with Alzheimer's disease and related dementias. The mean age was 64 years. The trials took place in the United States (7), Spain (2), China (1), Japan (1) and the United Kingdom (1); 5 of the 12 enrolled only women. Activities included walking, Tai Chi and programmes combining aerobic, strengthening, stretching or balance activities, compared with standard care or another intervention without physical activity.{2}",
+      "Compared with controls, physical activity improved static balance (2 studies; standardised mean difference 0.45, 95% CI 0.15 to 0.76) and psychological well-being (2 studies; 0.46, 95% CI 0.18 to 0.75). The pooled differences were not statistically significant for perceived stress (5 studies; 0.22, 95% CI −0.10 to 0.55), depressive symptoms (6 studies; 0.26, 95% CI −0.23 to 0.76) or subjective caregiver burden (8 studies; −0.24, 95% CI −1.06 to 0.57).{2}",
+      "In the studies of women only, Ahn and colleagues likewise found no significant pooled effect on perceived stress, depressive symptoms or subjective caregiver burden (3 studies each). In one study of women only, a control condition recommending a heart-healthy diet had a favourable effect on anxiety compared with physical activity.{2}"
+     ]
+    },
+    {
+     "heading": "Brisk walking at home for women caring for a relative with dementia",
+     "paras": [
+      "King and colleagues (The Journals of Gerontology: Series A, 2002) randomised 100 women aged 49 to 82 years who were sedentary, free of cardiovascular disease and caring for a relative with dementia. Over 12 months, one group received a prescription for home-based brisk walking, supervised by telephone: four sessions of 30 to 40 minutes per week. The comparison group received nutrition education.{3}",
+      "Systolic blood pressure reactivity to stress changed from 21.6 to 12.4 mm Hg in the exercise group and from 17.9 to 17.7 mm Hg in the nutrition group (p < .024). Rated sleep quality also improved more with exercise (p < .05). Both groups reported improvements in psychological distress.{3}"
+     ]
+    },
+    {
+     "heading": "Physiotherapist-led exercise for women over 50 in Spain",
+     "paras": [
+      "Montero-Cuadrado and colleagues (International Journal of Environmental Research and Public Health, 2020) recruited 68 women over 50 years of age at two primary care centres in Valladolid, Spain. The women were caring for a dependent relative and had their own health problems; their average age was 64.35 years. Both groups received the usual caregiver programme of four 90-minute sessions. The exercise group also did 36 sessions of therapeutic exercise led by a physiotherapist over 12 weeks, while the control group received six telephone calls.{4}",
+      "The abstract reported results favouring the exercise group for the physical component of quality of life (d = 1.17), subjective burden (d = 2.38), anxiety (d = 1.52), depression (d = 1.37) and endurance (d = 2.44), with differences between groups at p < 0.05. No significant between-group differences were found for family function, fat-free mass, fat mass, waist–hip ratio or waist circumference. Of the 68 women, 62 were retained (91.17%).{4}"
+     ]
+    },
+    {
+     "heading": "Nine months of supervised home exercise for women in Spain",
+     "paras": [
+      "Prieto-Prieto and colleagues (International Journal of Environmental Research and Public Health, 2022) studied women aged 50 or older in Extremadura, Spain, who were the primary caregivers of a relative with dementia and provided at least 20 hours of in-person care per week. Data from 48 women (mean age 60.17 years) were analysed. For 9 months, 25 women did two 60-minute sessions per week at home with a personal trainer, including aerobic exercise and body-weight mobility and strength exercises; 23 continued their usual activities.{5}",
+      "On a scale from 0 to 100, vitality scores changed from 54.80 to 63.20 in the exercise group and from 50.22 to 50.43 in the control group. General health scores changed from 57.16 to 64.12 and from 57.39 to 55.65, respectively. The unadjusted between-group difference in vitality was 8.18 (95% CI 0.29 to 16.07). The overall physical and mental component scores of quality of life did not differ significantly.{5}"
+     ]
+    }
+   ],
+   "listHeading": "Comparisons and what the cited sources found",
+   "items": [
+    {
+     "name": "Brisk walking versus nutrition education (women aged 49 to 82)",
+     "why": "Over 12 months, the walking group had a larger reduction in the rise of systolic blood pressure under stress and a greater improvement in rated sleep quality.{3}"
+    },
+    {
+     "name": "Exercise added to a caregiver programme versus the caregiver programme alone (women over 50)",
+     "why": "After 12 weeks, quality of life, subjective burden, anxiety and depression favoured the group that also exercised.{4}"
+    },
+    {
+     "name": "Sitting Tai Chi together with the person receiving care versus social visits (caregivers aged 50 and older)",
+     "why": "At 12 weeks, depression scores fell by at least half in 49.1% of the Tai Chi group and 29.6% of the social-contact group.{7}"
+    },
+    {
+     "name": "Moderate exercise versus no exercise prescription (elderly caregivers)",
+     "why": "Over 12 weeks, caregiver burden and fatigue decreased and sleep quality improved within the exercise group, with no such changes in the control group.{8}"
+    }
+   ],
+   "enoughHeading": "Who was studied and the limits",
+   "enough": [
+    "Ahn and colleagues rated 2 of their 12 trials as strong in methodological quality, 9 as moderate and 1 as weak. All 12 were in developed countries in Asia, Europe and North America, and the review included the trials by King and colleagues, Connell and Janevic, Prieto-Prieto and colleagues, Chan and colleagues, and Hirano and colleagues described here.{2}",
+    "The two Spanish trials analysed 62 and 48 women. In the first, neither the physiotherapist nor the women could be blinded to their group.{4}{5} Prieto-Prieto and colleagues stated that their conclusions apply with caution to men and to people of other ages or with different caregiving circumstances.{5} None of the cited studies measured exercise during single-day, multi-day or destination weddings.{2}{3}{4}{5}{6}{7}{8}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "Telephone-supported exercise for wives caring for husbands with dementia",
+     "paras": [
+      "Connell and Janevic (Journal of Applied Gerontology, 2009) randomised 157 women in Michigan and Ohio who were the primary caregivers of their husbands with dementia and lived with them at home: 86 to a six-month programme and 71 to a control group. The analysed group at 6 months was 137 women, average age 66.8 years. The programme included 14 telephone counselling calls and exercise videos, with goals for aerobic exercise, stretching and strength training; controls received written materials after the study.{6}",
+      "At 6 months, weekly exercise scores were 7.0 in the programme group and 5.8 in the control group. After adjustment, perceived stress had decreased by 0.16 points more in the programme group (p < .05). At 12 months, six months after the programme ended, there was no significant difference between groups in the change in total weekly exercise, perceived stress or depression; exercise self-efficacy remained higher relative to baseline in the programme group. Caregiving burden did not differ at either follow-up.{6}"
+     ]
+    },
+    {
+     "heading": "Sitting Tai Chi for caregivers and people with dementia in Hong Kong",
+     "paras": [
+      "Chan and colleagues (Hong Kong Medical Journal, 2020) randomised 137 pairs of informal caregivers aged 50 or older and people with dementia in Hong Kong; most caregivers were women, and their mean age was 68.2 years. In 69 pairs, both people received eight one-hour home sessions of sitting Tai Chi over 12 weeks. In 68 pairs, a research assistant made eight home visits for conversation unrelated to exercise. Both groups also received telephone calls.{7}",
+      "At week 12, 49.1% of caregivers in the Tai Chi group and 29.6% in the control group had a reduction of at least 50% in depression scores. Adjusted for age, sex, education and baseline depression, the odds ratio was 2.55 (95% CI 1.09–5.97). The authors reported that the beneficial effect on depression was not sustained at week 24.{7}"
+     ]
+    },
+    {
+     "heading": "Moderate exercise for elderly caregivers in Japan",
+     "paras": [
+      "Hirano and colleagues (Archives of Gerontology and Geriatrics, 2011) randomly assigned 31 elderly caregivers living with older patients with Alzheimer's-type dementia either to prescribed moderate-intensity exercise three times per week for 12 weeks or to a control group with no prescription. In the exercise group, scores on the Zarit Burden Interview and the frequency of feeling fatigued decreased, and sleep quality improved (p < 0.05). The control group showed no such changes.{8}"
+     ]
+    },
+    {
+     "heading": "About OnlineFitnessWorldwide",
+     "paras": [
+      "OnlineFitnessWorldwide offers live online 1:1 and small-group coaching—including host-sponsored online fitness for wedding guests, where wedding hosts provide complimentary live online sessions for their guests—with consultation via WhatsApp. None of the studies cited on this page tested its sessions."
+     ]
+    }
+   ],
+   "safety": [
+    "Montero-Cuadrado and colleagues recorded no adverse effects in either group of women over 50 during their 12-week trial.{4} Prieto-Prieto and colleagues reported no adverse events during their 9-month home-based intervention with women aged 50 or older.{5}",
+    "The trial by Chan and colleagues excluded caregivers and people with dementia who had conditions that made physical training unsuitable, such as significant orthopaedic problems or unstable medical conditions.{7} WHO states: \"It is important to recognize that providing care and support for a person living with dementia can be challenging, impacting the carer’s own health and well-being.\"{1}"
+   ],
+   "faq": [
+    {
+     "q": "Did physical activity reduce caregiver burden?",
+     "a": "In the meta-analysis by Ahn and colleagues, the pooled difference in subjective caregiver burden across 8 trials was not statistically significant.{2} The Spanish trial by Montero-Cuadrado and colleagues found lower subjective burden in the exercise group than in the control group (d = 2.38).{4}"
+    },
+    {
+     "q": "Did the results last after the exercise programme ended?",
+     "a": "Connell and Janevic found no significant difference in changes in weekly exercise or perceived stress six months after their programme ended.{6} Chan and colleagues reported that the benefit for depression was not sustained 12 weeks after the intervention ended.{7}"
+    },
+    {
+     "q": "How many of the studied caregivers were women?",
+     "a": "Four of the trials described here enrolled only women: King and colleagues, Montero-Cuadrado and colleagues, Prieto-Prieto and colleagues, and Connell and Janevic.{3}{4}{5}{6} Most caregivers in the Hong Kong trial were women.{7}"
+    }
+   ],
+   "updated": "31 December 2026",
+   "credentialsNote": "ASCA Level 1 (strength and conditioning) and ACE (anatomy and biomechanics). These are credentials held by the coach; neither is a medical or dietetic qualification. Neither body endorses this business or this article. The journals, authors and organisations cited on this page are cited only as sources and do not endorse OnlineFitnessWorldwide or this article.",
+   "labels": {
+    "home": "Home",
+    "blog": "Blog",
+    "why": "Why",
+    "how": "How",
+    "dose": "Dose",
+    "sources": "Sources",
+    "readIn": "Read this in",
+    "programs": "See the programs",
+    "whatsapp": "Ask on WhatsApp",
+    "whatsappText": "Hi Susmit, I read the post on exercise for family caregivers in later life and would like to book a consultation",
+    "skip": "Skip to content",
+    "crumb": "Exercise for family caregivers in later life"
+   },
+   "authorLine": "By Susmit Jalan, strength and conditioning coach at Online Fitness Worldwide."
+  },
+  "ar": {
+   "metaTitle": "التمارين لمقدمي الرعاية من أفراد الأسرة في مراحل العمر المتقدمة: الأدلة",
+   "metaDescription": "بيانات منظمة الصحة العالمية وتجارب عشوائية من عدة بلدان حول التمارين للنساء وبالغين آخرين يرعون أقارب لهم، معظمهم مصابون بالخرف.",
+   "h1": "التمارين لمقدمي الرعاية من أفراد الأسرة في مراحل العمر المتقدمة: الأدلة",
+   "dek": "ما وجدته التجارب العشوائية وتحليل تلوي عندما مارس مقدمو الرعاية من أفراد الأسرة المشي أو تمارين القوة أو التاي تشي أو أنشطة بدنية أخرى.",
+   "intro": [
+    "تذكر منظمة الصحة العالمية (2026) أن مقدمي الرعاية غير الرسميين، مثل أفراد الأسرة والأصدقاء المقربين، يقدمون في المتوسط 5 ساعات يوميًا من الرعاية والإشراف للمصابين بالخرف. وتذكر المنظمة أيضًا أن النساء يقدمن 70% من ساعات رعاية المصابين بالخرف حول العالم، وأن تقديم الرعاية يمكن أن يؤثر في صحة مقدم الرعاية نفسه ورفاهه.{1}",
+    "شملت الدراسات أدناه مقدمي الرعاية من أفراد الأسرة لأشخاص بالغين؛ واقتصرت أربع من هذه التجارب على النساء.{3}{4}{5}{6}"
+   ],
+   "sections": [
+    {
+     "heading": "اثنتا عشرة تجربة عشوائية جُمعت في تحليل تلوي",
+     "paras": [
+      "راجع Ahn وزملاؤه (Western Journal of Nursing Research، 2025) 12 تجربة عشوائية شملت 1,163 من مقدمي الرعاية غير الرسميين للمصابين بمرض ألزهايمر وأنواع الخرف المرتبطة به. كان متوسط العمر 64 عامًا. أُجريت التجارب في الولايات المتحدة (7) وإسبانيا (2) والصين (1) واليابان (1) والمملكة المتحدة (1)؛ واقتصرت 5 من أصل 12 تجربة على النساء. شملت الأنشطة المشي والتاي تشي وبرامج تجمع بين الأنشطة الهوائية وأنشطة التقوية أو الإطالة أو التوازن، مقارنة بالرعاية المعتادة أو بتدخل آخر لا يتضمن نشاطًا بدنيًا.{2}",
+      "مقارنة بالمجموعات الضابطة، حسّن النشاط البدني التوازن الثابت (دراستان؛ فرق المتوسطات المعياري 0.45، فاصل الثقة 95% من 0.15 إلى 0.76) والرفاه النفسي (دراستان؛ 0.46، فاصل الثقة 95% من 0.18 إلى 0.75). ولم تكن الفروق المجمعة ذات دلالة إحصائية بالنسبة إلى التوتر المُدرَك (5 دراسات؛ 0.22، فاصل الثقة 95% من −0.10 إلى 0.55)، أو أعراض الاكتئاب (6 دراسات؛ 0.26، فاصل الثقة 95% من −0.23 إلى 0.76)، أو العبء الذاتي لمقدم الرعاية (8 دراسات؛ −0.24، فاصل الثقة 95% من −1.06 إلى 0.57).{2}",
+      "في الدراسات التي اقتصرت على النساء، لم يجد Ahn وزملاؤه أيضًا تأثيرًا مجمعًا ذا دلالة على التوتر المُدرَك أو أعراض الاكتئاب أو العبء الذاتي لمقدم الرعاية (3 دراسات لكل منها). وفي دراسة واحدة اقتصرت على النساء، كان للحالة الضابطة التي أوصت بنظام غذائي صحي للقلب تأثير إيجابي على القلق مقارنة بالنشاط البدني.{2}"
+     ]
+    },
+    {
+     "heading": "المشي السريع من المنزل لنساء يرعين قريبًا مصابًا بالخرف",
+     "paras": [
+      "وزّع King وزملاؤه (The Journals of Gerontology: Series A، 2002) عشوائيًا 100 امرأة تتراوح أعمارهن بين 49 و82 عامًا، كنّ قليلات النشاط وخاليات من أمراض القلب والأوعية الدموية ويرعين قريبًا مصابًا بالخرف. على مدى 12 شهرًا، وُصف لإحدى المجموعتين المشي السريع في المنزل تحت إشراف هاتفي: أربع جلسات مدة كل منها من 30 إلى 40 دقيقة أسبوعيًا. وتلقت مجموعة المقارنة تثقيفًا غذائيًا.{3}",
+      "تغيرت استجابة ضغط الدم الانقباضي للتوتر من 21.6 إلى 12.4 ملم زئبق في مجموعة التمارين، ومن 17.9 إلى 17.7 ملم زئبق في مجموعة التغذية (p < .024). كما تحسنت جودة النوم المُقيَّمة بدرجة أكبر مع التمارين (p < .05). وأبلغت كلتا المجموعتين عن تحسن في الضيق النفسي.{3}"
+     ]
+    },
+    {
+     "heading": "تمارين يقودها أخصائي علاج طبيعي لنساء فوق سن 50 في إسبانيا",
+     "paras": [
+      "ضمّ Montero-Cuadrado وزملاؤه (International Journal of Environmental Research and Public Health، 2020) إلى دراستهم 68 امرأة تجاوزت أعمارهن 50 عامًا في مركزين للرعاية الأولية في بلد الوليد بإسبانيا. كانت النساء يرعين قريبًا يعتمد على غيره، ولديهن مشكلات صحية خاصة بهن؛ وكان متوسط أعمارهن 64.35 عامًا. تلقت كلتا المجموعتين البرنامج المعتاد لمقدمي الرعاية، المكون من أربع جلسات مدة كل منها 90 دقيقة. وأدت مجموعة التمارين أيضًا 36 جلسة من التمارين العلاجية بقيادة أخصائي علاج طبيعي على مدى 12 أسبوعًا، بينما تلقت المجموعة الضابطة ست مكالمات هاتفية.{4}",
+      "أورد ملخص الدراسة نتائج لصالح مجموعة التمارين في الجانب البدني من جودة الحياة (d = 1.17)، والعبء الذاتي (d = 2.38)، والقلق (d = 1.52)، والاكتئاب (d = 1.37)، والتحمل (d = 2.44)، مع فروق بين المجموعات عند p < 0.05. ولم توجد فروق ذات دلالة بين المجموعتين في وظائف الأسرة أو الكتلة الخالية من الدهون أو كتلة الدهون أو نسبة الخصر إلى الوركين أو محيط الخصر. واستمرت 62 من أصل 68 امرأة في الدراسة (91.17%).{4}"
+     ]
+    },
+    {
+     "heading": "تسعة أشهر من التمارين المنزلية تحت الإشراف لنساء في إسبانيا",
+     "paras": [
+      "درس Prieto-Prieto وزملاؤه (International Journal of Environmental Research and Public Health، 2022) نساءً في سن 50 عامًا فأكثر في إكستريمادورا بإسبانيا، كنّ مقدمات الرعاية الأساسيات لقريب مصاب بالخرف ويقدمن 20 ساعة على الأقل من الرعاية المباشرة أسبوعيًا. حُللت بيانات 48 امرأة (متوسط العمر 60.17 عامًا). على مدى 9 أشهر، أدت 25 امرأة جلستين مدة كل منهما 60 دقيقة أسبوعيًا في المنزل مع مدرب شخصي، شملتا تمارين هوائية وتمارين للحركة والقوة بوزن الجسم؛ واستمرت 23 امرأة في أنشطتهن المعتادة.{5}",
+      "على مقياس من 0 إلى 100، تغيرت درجات الحيوية من 54.80 إلى 63.20 في مجموعة التمارين ومن 50.22 إلى 50.43 في المجموعة الضابطة. وتغيرت درجات الصحة العامة من 57.16 إلى 64.12 ومن 57.39 إلى 55.65 على التوالي. وكان الفرق غير المعدّل بين المجموعتين في الحيوية 8.18 (فاصل الثقة 95% من 0.29 إلى 16.07). ولم تختلف الدرجات الإجمالية للجانبين البدني والنفسي من جودة الحياة اختلافًا ذا دلالة.{5}"
+     ]
+    }
+   ],
+   "listHeading": "المقارنات وما وجدته المصادر المستشهد بها",
+   "items": [
+    {
+     "name": "المشي السريع مقابل التثقيف الغذائي (نساء بين 49 و82 عامًا)",
+     "why": "على مدى 12 شهرًا، شهدت مجموعة المشي انخفاضًا أكبر في ارتفاع ضغط الدم الانقباضي تحت التوتر وتحسنًا أكبر في جودة النوم المُقيَّمة.{3}"
+    },
+    {
+     "name": "إضافة التمارين إلى برنامج لمقدمي الرعاية مقابل البرنامج وحده (نساء فوق سن 50)",
+     "why": "بعد 12 أسبوعًا، كانت جودة الحياة والعبء الذاتي والقلق والاكتئاب أفضل لدى المجموعة التي مارست التمارين أيضًا.{4}"
+    },
+    {
+     "name": "التاي تشي جلوسًا مع الشخص متلقي الرعاية مقابل الزيارات الاجتماعية (مقدمو رعاية في سن 50 عامًا فأكثر)",
+     "why": "عند 12 أسبوعًا، انخفضت درجات الاكتئاب إلى النصف على الأقل لدى 49.1% من مجموعة التاي تشي و29.6% من مجموعة التواصل الاجتماعي.{7}"
+    },
+    {
+     "name": "تمارين متوسطة مقابل عدم وصف أي تمارين (مقدمو رعاية مسنون)",
+     "why": "على مدى 12 أسبوعًا، انخفض عبء مقدم الرعاية والتعب وتحسنت جودة النوم داخل مجموعة التمارين، دون حدوث مثل هذه التغيرات في المجموعة الضابطة.{8}"
+    }
+   ],
+   "enoughHeading": "من شملتهم الدراسات والقيود",
+   "enough": [
+    "قيّم Ahn وزملاؤه 2 من أصل 12 تجربة بأنها قوية من حيث الجودة المنهجية، و9 بأنها متوسطة، و1 بأنها ضعيفة. وأُجريت التجارب الـ12 كلها في بلدان متقدمة في آسيا وأوروبا وأمريكا الشمالية، وشملت المراجعة تجارب King وزملائه، وConnell وJanevic، وPrieto-Prieto وزملائه، وChan وزملائه، وHirano وزملائه المذكورة هنا.{2}",
+    "حلّلت التجربتان الإسبانيتان بيانات 62 و48 امرأة. في التجربة الأولى، لم يكن ممكنًا إخفاء المجموعة المخصصة عن أخصائي العلاج الطبيعي أو عن النساء.{4}{5} وذكر Prieto-Prieto وزملاؤه أن استنتاجاتهم تنطبق بحذر على الرجال وعلى الأشخاص من أعمار أخرى أو ممن لديهم ظروف رعاية مختلفة.{5} ولم تقس أي من الدراسات المستشهد بها التمارين خلال حفلات الزفاف التي تستمر يومًا واحدًا أو عدة أيام أو حفلات الزفاف التي تُقام في وجهة سفر.{2}{3}{4}{5}{6}{7}{8}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "تمارين مدعومة بالهاتف لزوجات يرعين أزواجهن المصابين بالخرف",
+     "paras": [
+      "وزّع Connell وJanevic (Journal of Applied Gerontology، 2009) عشوائيًا 157 امرأة في ميشيغان وأوهايو كنّ مقدمات الرعاية الأساسيات لأزواجهن المصابين بالخرف ويعيشن معهم في المنزل: 86 إلى برنامج مدته ستة أشهر و71 إلى مجموعة ضابطة. كانت المجموعة التي حُللت عند 6 أشهر تضم 137 امرأة، متوسط أعمارهن 66.8 عامًا. شمل البرنامج 14 مكالمة إرشاد هاتفي ومقاطع فيديو للتمارين، مع أهداف للتمارين الهوائية والإطالة وتدريبات القوة؛ وتلقت المجموعة الضابطة مواد مكتوبة بعد انتهاء الدراسة.{6}",
+      "عند 6 أشهر، كانت درجات التمارين الأسبوعية 7.0 في مجموعة البرنامج و5.8 في المجموعة الضابطة. وبعد التعديل، انخفض التوتر المُدرَك بمقدار 0.16 نقطة إضافية في مجموعة البرنامج (p < .05). وعند 12 شهرًا، أي بعد ستة أشهر من انتهاء البرنامج، لم يكن هناك فرق ذو دلالة بين المجموعتين في التغير في إجمالي التمارين الأسبوعية أو التوتر المُدرَك أو الاكتئاب؛ وظلت الكفاءة الذاتية للتمارين أعلى مقارنة بخط الأساس في مجموعة البرنامج. ولم يختلف عبء الرعاية في أي من متابعتَي الدراسة.{6}"
+     ]
+    },
+    {
+     "heading": "التاي تشي جلوسًا لمقدمي الرعاية والمصابين بالخرف في هونغ كونغ",
+     "paras": [
+      "وزّع Chan وزملاؤه (Hong Kong Medical Journal، 2020) عشوائيًا 137 ثنائيًا مكونًا من مقدمي رعاية غير رسميين في سن 50 عامًا فأكثر ومن مصابين بالخرف في هونغ كونغ؛ وكان معظم مقدمي الرعاية من النساء، ومتوسط أعمارهم 68.2 عامًا. في 69 ثنائيًا، تلقى الشخصان ثماني جلسات منزلية مدة كل منها ساعة واحدة من التاي تشي جلوسًا على مدى 12 أسبوعًا. وفي 68 ثنائيًا، قام مساعد بحث بثماني زيارات منزلية لمحادثات لا تتعلق بالتمارين. وتلقت كلتا المجموعتين أيضًا مكالمات هاتفية.{7}",
+      "في الأسبوع 12، انخفضت درجات الاكتئاب بنسبة 50% على الأقل لدى 49.1% من مقدمي الرعاية في مجموعة التاي تشي و29.6% في المجموعة الضابطة. وبعد التعديل حسب العمر والجنس والتعليم ومستوى الاكتئاب عند خط الأساس، بلغت نسبة الأرجحية 2.55 (فاصل الثقة 95% 1.09–5.97). وأفاد الباحثون بأن التأثير المفيد على الاكتئاب لم يستمر حتى الأسبوع 24.{7}"
+     ]
+    },
+    {
+     "heading": "تمارين متوسطة لمقدمي الرعاية المسنين في اليابان",
+     "paras": [
+      "وزّع Hirano وزملاؤه (Archives of Gerontology and Geriatrics، 2011) عشوائيًا 31 من مقدمي الرعاية المسنين الذين يعيشون مع مرضى مسنين مصابين بخرف من نوع ألزهايمر، إما إلى تمارين موصوفة متوسطة الشدة ثلاث مرات أسبوعيًا لمدة 12 أسبوعًا، أو إلى مجموعة ضابطة لم تتلق أي وصفة. في مجموعة التمارين، انخفضت الدرجات على مقياس زاريت لعبء الرعاية وتكرار الشعور بالتعب، وتحسنت جودة النوم (p < 0.05). ولم تظهر على المجموعة الضابطة مثل هذه التغيرات.{8}"
+     ]
+    },
+    {
+     "heading": "حول OnlineFitnessWorldwide",
+     "paras": [
+      "تقدم OnlineFitnessWorldwide تدريبًا مباشرًا عبر الإنترنت فرديًا (1:1) وفي مجموعات صغيرة—بما في ذلك اللياقة المباشرة عبر الإنترنت لضيوف الزفاف برعاية المضيف، حيث يوفر مضيفو الزفاف جلسات مباشرة مجانية لضيوفهم—مع حجز الاستشارة عبر واتساب. لم تختبر أي من الدراسات المستشهد بها في هذه الصفحة جلساتها."
+     ]
+    }
+   ],
+   "safety": [
+    "لم يسجل Montero-Cuadrado وزملاؤه أي آثار سلبية في أي من مجموعتي النساء فوق سن 50 خلال تجربتهم التي استمرت 12 أسبوعًا.{4} وأفاد Prieto-Prieto وزملاؤه بعدم حدوث أحداث سلبية خلال تدخلهم المنزلي الذي استمر 9 أشهر مع نساء في سن 50 عامًا فأكثر.{5}",
+    "استبعدت تجربة Chan وزملائه مقدمي الرعاية والمصابين بالخرف الذين كانت لديهم حالات تجعل التدريب البدني غير مناسب، مثل مشكلات العظام والمفاصل المهمة أو الحالات الطبية غير المستقرة.{7} وتذكر منظمة الصحة العالمية: \"من المهم إدراك أن تقديم الرعاية والدعم لشخص مصاب بالخرف يمكن أن يكون صعبًا، مما يؤثر في صحة مقدم الرعاية نفسه ورفاهه.\"{1}"
+   ],
+   "faq": [
+    {
+     "q": "هل خفّض النشاط البدني عبء مقدمي الرعاية؟",
+     "a": "في التحليل التلوي الذي أجراه Ahn وزملاؤه، لم يكن الفرق المجمع في العبء الذاتي لمقدم الرعاية عبر 8 تجارب ذا دلالة إحصائية.{2} ووجدت التجربة الإسبانية التي أجراها Montero-Cuadrado وزملاؤه أن العبء الذاتي كان أقل في مجموعة التمارين منه في المجموعة الضابطة (d = 2.38).{4}"
+    },
+    {
+     "q": "هل استمرت النتائج بعد انتهاء برنامج التمارين؟",
+     "a": "لم يجد Connell وJanevic فرقًا ذا دلالة في التغيرات في التمارين الأسبوعية أو التوتر المُدرَك بعد ستة أشهر من انتهاء برنامجهما.{6} وأفاد Chan وزملاؤه بأن الفائدة المتعلقة بالاكتئاب لم تستمر بعد 12 أسبوعًا من انتهاء التدخل.{7}"
+    },
+    {
+     "q": "كم كان عدد النساء بين مقدمي الرعاية الذين شملتهم الدراسات؟",
+     "a": "اقتصرت أربع من التجارب المذكورة هنا على النساء: تجارب King وزملائه، وMontero-Cuadrado وزملائه، وPrieto-Prieto وزملائه، وConnell وJanevic.{3}{4}{5}{6} وكان معظم مقدمي الرعاية في تجربة هونغ كونغ من النساء.{7}"
+    }
+   ],
+   "updated": "31 ديسمبر 2026",
+   "credentialsNote": "ASCA Level 1 (القوة واللياقة البدنية) وACE (التشريح والميكانيكا الحيوية). هذه شهادات يحملها المدرب، وليست أيٌّ منهما مؤهلًا طبيًا أو في التغذية العلاجية. ولا تؤيد أيٌّ من الجهتين هذا النشاط أو هذا المقال. وتُذكر المجلات والمؤلفون والمنظمات المذكورة في هذه الصفحة بوصفها مصادر فقط، ولا تؤيد OnlineFitnessWorldwide أو هذا المقال.",
+   "labels": {
+    "home": "الرئيسية",
+    "blog": "المدونة",
+    "why": "لماذا",
+    "how": "كيف",
+    "dose": "الجرعة",
+    "sources": "المصادر",
+    "readIn": "اقرأ بلغة أخرى",
+    "programs": "اطّلع على البرامج",
+    "whatsapp": "اسأل عبر واتساب",
+    "whatsappText": "مرحبًا Susmit، قرأت المقال عن التمارين لمقدمي الرعاية من أفراد الأسرة في مراحل العمر المتقدمة وأود حجز استشارة",
+    "skip": "انتقل إلى المحتوى",
+    "crumb": "التمارين لمقدمي الرعاية من أفراد الأسرة في مراحل العمر المتقدمة"
+   },
+   "authorLine": "بقلم سوسميت جالان، مدرب القوة واللياقة البدنية في Online Fitness Worldwide."
+  },
+  "hi": {
+   "metaTitle": "अधिक उम्र में परिवार की देखभाल करने वालों के लिए व्यायाम: साक्ष्य",
+   "metaDescription": "रिश्तेदारों, अधिकतर मनोभ्रंश से पीड़ित लोगों, की देखभाल करने वाली महिलाओं और अन्य वयस्कों के व्यायाम पर WHO के आँकड़े और कई देशों के यादृच्छिक परीक्षण।",
+   "h1": "अधिक उम्र में परिवार की देखभाल करने वालों के लिए व्यायाम: साक्ष्य",
+   "dek": "जब परिवार की देखभाल करने वालों ने चलना, शक्ति व्यायाम, ताई ची या अन्य शारीरिक गतिविधि की, तब यादृच्छिक परीक्षणों और एक मेटा-विश्लेषण में क्या पाया गया।",
+   "intro": [
+    "विश्व स्वास्थ्य संगठन (WHO, 2026) बताता है कि परिवार के सदस्यों और करीबी मित्रों जैसे अनौपचारिक देखभालकर्ता मनोभ्रंश से पीड़ित लोगों को प्रतिदिन औसतन 5 घंटे देखभाल और निगरानी प्रदान करते हैं। WHO यह भी बताता है कि दुनिया भर में मनोभ्रंश से पीड़ित लोगों की देखभाल के 70% घंटे महिलाएँ देती हैं, और देखभाल करने से देखभालकर्ता के अपने स्वास्थ्य और कल्याण पर असर पड़ सकता है।{1}",
+    "नीचे दिए गए अध्ययनों में वयस्कों की देखभाल करने वाले परिवार के सदस्य शामिल थे; इनमें से चार परीक्षणों में केवल महिलाएँ शामिल थीं।{3}{4}{5}{6}"
+   ],
+   "sections": [
+    {
+     "heading": "एक मेटा-विश्लेषण में मिलाए गए बारह यादृच्छिक परीक्षण",
+     "paras": [
+      "Ahn और उनके सहयोगियों (Western Journal of Nursing Research, 2025) ने 12 यादृच्छिक परीक्षणों की समीक्षा की, जिनमें अल्जाइमर रोग और संबंधित मनोभ्रंश से पीड़ित लोगों के 1,163 अनौपचारिक देखभालकर्ता थे। औसत आयु 64 वर्ष थी। परीक्षण संयुक्त राज्य अमेरिका (7), स्पेन (2), चीन (1), जापान (1) और यूनाइटेड किंगडम (1) में हुए; 12 में से 5 में केवल महिलाएँ शामिल थीं। गतिविधियों में चलना, ताई ची और एरोबिक, शक्ति, खिंचाव या संतुलन गतिविधियों को मिलाने वाले कार्यक्रम शामिल थे, जिनकी तुलना सामान्य देखभाल या शारीरिक गतिविधि के बिना किसी अन्य हस्तक्षेप से की गई।{2}",
+      "नियंत्रण समूहों की तुलना में, शारीरिक गतिविधि से स्थिर संतुलन (2 अध्ययन; मानकीकृत औसत अंतर 0.45, 95% CI 0.15 से 0.76) और मनोवैज्ञानिक कल्याण (2 अध्ययन; 0.46, 95% CI 0.18 से 0.75) में सुधार हुआ। महसूस किए गए तनाव (5 अध्ययन; 0.22, 95% CI −0.10 से 0.55), अवसाद के लक्षणों (6 अध्ययन; 0.26, 95% CI −0.23 से 0.76) या देखभालकर्ता के व्यक्तिपरक बोझ (8 अध्ययन; −0.24, 95% CI −1.06 से 0.57) के लिए संयुक्त अंतर सांख्यिकीय रूप से महत्वपूर्ण नहीं थे।{2}",
+      "केवल महिलाओं वाले अध्ययनों में भी Ahn और उनके सहयोगियों को महसूस किए गए तनाव, अवसाद के लक्षणों या देखभालकर्ता के व्यक्तिपरक बोझ (प्रत्येक के लिए 3 अध्ययन) पर कोई महत्वपूर्ण संयुक्त प्रभाव नहीं मिला। केवल महिलाओं वाले एक अध्ययन में, शारीरिक गतिविधि की तुलना में हृदय के लिए स्वास्थ्यवर्धक आहार की सलाह देने वाली नियंत्रण स्थिति का चिंता पर अनुकूल प्रभाव पड़ा।{2}"
+     ]
+    },
+    {
+     "heading": "मनोभ्रंश से पीड़ित रिश्तेदार की देखभाल करने वाली महिलाओं के लिए घर से तेज़ चलना",
+     "paras": [
+      "King और उनके सहयोगियों (The Journals of Gerontology: Series A, 2002) ने 49 से 82 वर्ष की 100 महिलाओं को यादृच्छिक रूप से समूहों में बाँटा, जो निष्क्रिय थीं, हृदय-संवहनी रोग से मुक्त थीं और मनोभ्रंश से पीड़ित एक रिश्तेदार की देखभाल कर रही थीं। 12 महीनों तक, एक समूह को टेलीफोन की निगरानी में घर से तेज़ चलने का निर्देश दिया गया: प्रति सप्ताह 30 से 40 मिनट के चार सत्र। तुलना समूह को पोषण संबंधी शिक्षा दी गई।{3}",
+      "तनाव के प्रति सिस्टोलिक रक्तचाप की प्रतिक्रिया व्यायाम समूह में 21.6 से 12.4 mm Hg और पोषण समूह में 17.9 से 17.7 mm Hg हुई (p < .024)। व्यायाम के साथ आँकी गई नींद की गुणवत्ता में भी अधिक सुधार हुआ (p < .05)। दोनों समूहों ने मनोवैज्ञानिक परेशानी में सुधार की सूचना दी।{3}"
+     ]
+    },
+    {
+     "heading": "स्पेन में 50 वर्ष से अधिक आयु की महिलाओं के लिए फिजियोथेरेपिस्ट के नेतृत्व में व्यायाम",
+     "paras": [
+      "Montero-Cuadrado और उनके सहयोगियों (International Journal of Environmental Research and Public Health, 2020) ने स्पेन के वैलाडोलिड के दो प्राथमिक देखभाल केंद्रों में 50 वर्ष से अधिक आयु की 68 महिलाओं को शामिल किया। ये महिलाएँ अपने ऊपर निर्भर एक रिश्तेदार की देखभाल कर रही थीं और स्वयं भी स्वास्थ्य समस्याओं से ग्रस्त थीं; उनकी औसत आयु 64.35 वर्ष थी। दोनों समूहों को देखभालकर्ताओं का सामान्य कार्यक्रम मिला, जिसमें 90 मिनट के चार सत्र थे। व्यायाम समूह ने 12 सप्ताहों में फिजियोथेरेपिस्ट के नेतृत्व में चिकित्सीय व्यायाम के 36 सत्र भी किए, जबकि नियंत्रण समूह को छह टेलीफोन कॉल मिले।{4}",
+      "सार में जीवन की गुणवत्ता के शारीरिक घटक (d = 1.17), व्यक्तिपरक बोझ (d = 2.38), चिंता (d = 1.52), अवसाद (d = 1.37) और सहनशक्ति (d = 2.44) के लिए व्यायाम समूह के पक्ष में परिणाम बताए गए, और समूहों के बीच अंतर p < 0.05 था। पारिवारिक कार्य, वसा-रहित द्रव्यमान, वसा द्रव्यमान, कमर-कूल्हे के अनुपात या कमर की परिधि में समूहों के बीच कोई महत्वपूर्ण अंतर नहीं मिला। 68 में से 62 महिलाएँ अध्ययन में बनी रहीं (91.17%)।{4}"
+     ]
+    },
+    {
+     "heading": "स्पेन में महिलाओं के लिए नौ महीने तक पर्यवेक्षण में घरेलू व्यायाम",
+     "paras": [
+      "Prieto-Prieto और उनके सहयोगियों (International Journal of Environmental Research and Public Health, 2022) ने स्पेन के एक्स्ट्रेमादुरा में 50 वर्ष या उससे अधिक आयु की उन महिलाओं का अध्ययन किया जो मनोभ्रंश से पीड़ित एक रिश्तेदार की मुख्य देखभालकर्ता थीं और प्रति सप्ताह कम से कम 20 घंटे सामने रहकर देखभाल करती थीं। 48 महिलाओं (औसत आयु 60.17 वर्ष) के आँकड़ों का विश्लेषण किया गया। 9 महीनों तक, 25 महिलाओं ने एक व्यक्तिगत प्रशिक्षक के साथ घर पर प्रति सप्ताह 60 मिनट के दो सत्र किए, जिनमें एरोबिक व्यायाम और शरीर के वजन से किए जाने वाले गतिशीलता और शक्ति के व्यायाम शामिल थे; 23 महिलाओं ने अपनी सामान्य गतिविधियाँ जारी रखीं।{5}",
+      "0 से 100 के पैमाने पर, जीवनशक्ति के स्कोर व्यायाम समूह में 54.80 से 63.20 और नियंत्रण समूह में 50.22 से 50.43 हुए। सामान्य स्वास्थ्य के स्कोर क्रमशः 57.16 से 64.12 और 57.39 से 55.65 हुए। जीवनशक्ति में समूहों के बीच असमायोजित अंतर 8.18 था (95% CI 0.29 से 16.07)। जीवन की गुणवत्ता के समग्र शारीरिक और मानसिक घटकों के स्कोर में महत्वपूर्ण अंतर नहीं था।{5}"
+     ]
+    }
+   ],
+   "listHeading": "तुलनाएँ और उद्धृत स्रोतों ने क्या पाया",
+   "items": [
+    {
+     "name": "तेज़ चलना बनाम पोषण संबंधी शिक्षा (49 से 82 वर्ष की महिलाएँ)",
+     "why": "12 महीनों में, चलने वाले समूह में तनाव के दौरान सिस्टोलिक रक्तचाप की वृद्धि में अधिक कमी आई और आँकी गई नींद की गुणवत्ता में अधिक सुधार हुआ।{3}"
+    },
+    {
+     "name": "देखभालकर्ता कार्यक्रम के साथ व्यायाम बनाम केवल देखभालकर्ता कार्यक्रम (50 वर्ष से अधिक आयु की महिलाएँ)",
+     "why": "12 सप्ताह बाद, जीवन की गुणवत्ता, व्यक्तिपरक बोझ, चिंता और अवसाद उस समूह में अधिक अनुकूल थे जिसने व्यायाम भी किया था।{4}"
+    },
+    {
+     "name": "देखभाल पाने वाले व्यक्ति के साथ बैठकर ताई ची बनाम सामाजिक मुलाकातें (50 वर्ष और उससे अधिक आयु के देखभालकर्ता)",
+     "why": "12 सप्ताह में, ताई ची समूह के 49.1% और सामाजिक संपर्क समूह के 29.6% लोगों के अवसाद के स्कोर कम से कम आधे हो गए।{7}"
+    },
+    {
+     "name": "मध्यम व्यायाम बनाम कोई व्यायाम निर्देश नहीं (बुजुर्ग देखभालकर्ता)",
+     "why": "12 सप्ताहों में, व्यायाम समूह के भीतर देखभालकर्ता का बोझ और थकान कम हुई और नींद की गुणवत्ता सुधरी, जबकि नियंत्रण समूह में ऐसे कोई बदलाव नहीं हुए।{8}"
+    }
+   ],
+   "enoughHeading": "किनका अध्ययन हुआ और सीमाएँ",
+   "enough": [
+    "Ahn और उनके सहयोगियों ने अपने 12 परीक्षणों में से 2 को पद्धतिगत गुणवत्ता में मजबूत, 9 को मध्यम और 1 को कमजोर आँका। सभी 12 परीक्षण एशिया, यूरोप और उत्तरी अमेरिका के विकसित देशों में हुए थे, और समीक्षा में यहाँ वर्णित King और उनके सहयोगियों, Connell और Janevic, Prieto-Prieto और उनके सहयोगियों, Chan और उनके सहयोगियों तथा Hirano और उनके सहयोगियों के परीक्षण शामिल थे।{2}",
+    "दो स्पेनिश परीक्षणों में 62 और 48 महिलाओं का विश्लेषण किया गया। पहले परीक्षण में, न तो फिजियोथेरेपिस्ट और न ही महिलाओं से यह छिपाया जा सकता था कि वे किस समूह में हैं।{4}{5} Prieto-Prieto और उनके सहयोगियों ने कहा कि उनके निष्कर्ष पुरुषों और अन्य आयु के लोगों या अलग देखभाल परिस्थितियों वाले लोगों पर सावधानी से लागू होते हैं।{5} उद्धृत अध्ययनों में से किसी ने भी एक दिन की शादियों, कई दिनों की शादियों या दूरस्थ गंतव्य पर होने वाली शादियों के दौरान व्यायाम को नहीं मापा।{2}{3}{4}{5}{6}{7}{8}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "मनोभ्रंश से पीड़ित पतियों की देखभाल करने वाली पत्नियों के लिए टेलीफोन के सहयोग से व्यायाम",
+     "paras": [
+      "Connell और Janevic (Journal of Applied Gerontology, 2009) ने मिशिगन और ओहायो की 157 महिलाओं को यादृच्छिक रूप से बाँटा, जो मनोभ्रंश से पीड़ित अपने पतियों की मुख्य देखभालकर्ता थीं और उनके साथ घर पर रहती थीं: 86 को छह महीने के कार्यक्रम में और 71 को नियंत्रण समूह में। 6 महीने पर विश्लेषण किए गए समूह में 137 महिलाएँ थीं, जिनकी औसत आयु 66.8 वर्ष थी। कार्यक्रम में 14 टेलीफोन परामर्श कॉल और व्यायाम वीडियो शामिल थे, साथ ही एरोबिक व्यायाम, खिंचाव और शक्ति प्रशिक्षण के लक्ष्य थे; नियंत्रण समूह को अध्ययन के बाद लिखित सामग्री मिली।{6}",
+      "6 महीने पर, साप्ताहिक व्यायाम के स्कोर कार्यक्रम समूह में 7.0 और नियंत्रण समूह में 5.8 थे। समायोजन के बाद, कार्यक्रम समूह में महसूस किया गया तनाव 0.16 अंक अधिक कम हुआ था (p < .05)। कार्यक्रम समाप्त होने के छह महीने बाद, 12 महीने पर, कुल साप्ताहिक व्यायाम, महसूस किए गए तनाव या अवसाद में बदलाव के मामले में समूहों के बीच कोई महत्वपूर्ण अंतर नहीं था; कार्यक्रम समूह में व्यायाम के प्रति आत्म-प्रभावकारिता शुरुआती स्तर की तुलना में अधिक बनी रही। दोनों में से किसी भी अनुवर्ती समय पर देखभाल के बोझ में अंतर नहीं था।{6}"
+     ]
+    },
+    {
+     "heading": "हाँगकाँग में देखभालकर्ताओं और मनोभ्रंश से पीड़ित लोगों के लिए बैठकर ताई ची",
+     "paras": [
+      "Chan और उनके सहयोगियों (Hong Kong Medical Journal, 2020) ने हाँगकाँग में 50 वर्ष या उससे अधिक आयु के अनौपचारिक देखभालकर्ताओं और मनोभ्रंश से पीड़ित लोगों के 137 जोड़ों को यादृच्छिक रूप से बाँटा; अधिकांश देखभालकर्ता महिलाएँ थीं और उनकी औसत आयु 68.2 वर्ष थी। 69 जोड़ों में, दोनों लोगों ने 12 सप्ताहों में घर पर एक घंटे के आठ बैठकर ताई ची सत्र किए। 68 जोड़ों में, एक शोध सहायक ने व्यायाम से असंबंधित बातचीत के लिए घर पर आठ मुलाकातें कीं। दोनों समूहों को टेलीफोन कॉल भी मिले।{7}",
+      "सप्ताह 12 में, ताई ची समूह के 49.1% और नियंत्रण समूह के 29.6% देखभालकर्ताओं के अवसाद के स्कोर में कम से कम 50% की कमी आई। आयु, लिंग, शिक्षा और शुरुआती अवसाद के लिए समायोजित ऑड्स अनुपात 2.55 था (95% CI 1.09–5.97)। लेखकों ने बताया कि अवसाद पर लाभकारी प्रभाव सप्ताह 24 तक बना नहीं रहा।{7}"
+     ]
+    },
+    {
+     "heading": "जापान में बुजुर्ग देखभालकर्ताओं के लिए मध्यम व्यायाम",
+     "paras": [
+      "Hirano और उनके सहयोगियों (Archives of Gerontology and Geriatrics, 2011) ने अल्जाइमर प्रकार के मनोभ्रंश से पीड़ित बुजुर्ग रोगियों के साथ रहने वाले 31 बुजुर्ग देखभालकर्ताओं को यादृच्छिक रूप से या तो 12 सप्ताहों तक सप्ताह में तीन बार मध्यम तीव्रता के व्यायाम के निर्देश वाले समूह में या बिना किसी निर्देश वाले नियंत्रण समूह में बाँटा। व्यायाम समूह में, ज़ैरिट देखभालकर्ता बोझ साक्षात्कार के स्कोर और थकान महसूस होने की आवृत्ति कम हुई, और नींद की गुणवत्ता सुधरी (p < 0.05)। नियंत्रण समूह में ऐसे कोई बदलाव नहीं दिखे।{8}"
+     ]
+    },
+    {
+     "heading": "OnlineFitnessWorldwide के बारे में",
+     "paras": [
+      "OnlineFitnessWorldwide लाइव ऑनलाइन 1:1 और छोटे-समूह की कोचिंग प्रदान करता है—जिसमें शादी के मेहमानों के लिए मेजबान-प्रायोजित ऑनलाइन फिटनेस भी शामिल है, जहां मेजबान अपने मेहमानों को निःशुल्क लाइव ऑनलाइन सत्र उपलब्ध कराते हैं—और परामर्श WhatsApp के माध्यम से होता है। इस पृष्ठ पर उद्धृत किसी भी अध्ययन ने इसके सत्रों का परीक्षण नहीं किया है।"
+     ]
+    }
+   ],
+   "safety": [
+    "Montero-Cuadrado और उनके सहयोगियों ने अपने 12 सप्ताह के परीक्षण के दौरान 50 वर्ष से अधिक आयु की महिलाओं के किसी भी समूह में कोई प्रतिकूल प्रभाव दर्ज नहीं किया।{4} Prieto-Prieto और उनके सहयोगियों ने 50 वर्ष या उससे अधिक आयु की महिलाओं के साथ अपने 9 महीने के घरेलू हस्तक्षेप के दौरान कोई प्रतिकूल घटना न होने की सूचना दी।{5}",
+    "Chan और उनके सहयोगियों के परीक्षण से उन देखभालकर्ताओं और मनोभ्रंश से पीड़ित लोगों को बाहर रखा गया जिन्हें ऐसी स्थितियाँ थीं जिनसे शारीरिक प्रशिक्षण अनुपयुक्त हो जाता, जैसे हड्डियों और जोड़ों की गंभीर समस्याएँ या अस्थिर चिकित्सीय स्थितियाँ।{7} WHO बताता है: \"यह पहचानना महत्वपूर्ण है कि मनोभ्रंश से पीड़ित व्यक्ति को देखभाल और सहयोग देना चुनौतीपूर्ण हो सकता है, जिससे देखभालकर्ता के अपने स्वास्थ्य और कल्याण पर असर पड़ता है।\"{1}"
+   ],
+   "faq": [
+    {
+     "q": "क्या शारीरिक गतिविधि से देखभालकर्ता का बोझ कम हुआ?",
+     "a": "Ahn और उनके सहयोगियों के मेटा-विश्लेषण में, 8 परीक्षणों में देखभालकर्ता के व्यक्तिपरक बोझ का संयुक्त अंतर सांख्यिकीय रूप से महत्वपूर्ण नहीं था।{2} Montero-Cuadrado और उनके सहयोगियों के स्पेनिश परीक्षण में व्यायाम समूह का व्यक्तिपरक बोझ नियंत्रण समूह से कम पाया गया (d = 2.38)।{4}"
+    },
+    {
+     "q": "क्या व्यायाम कार्यक्रम समाप्त होने के बाद भी परिणाम बने रहे?",
+     "a": "Connell और Janevic को अपना कार्यक्रम समाप्त होने के छह महीने बाद साप्ताहिक व्यायाम या महसूस किए गए तनाव में बदलाव में कोई महत्वपूर्ण अंतर नहीं मिला।{6} Chan और उनके सहयोगियों ने बताया कि हस्तक्षेप समाप्त होने के 12 सप्ताह बाद अवसाद से संबंधित लाभ बना नहीं रहा।{7}"
+    },
+    {
+     "q": "अध्ययन किए गए देखभालकर्ताओं में कितनी महिलाएँ थीं?",
+     "a": "यहाँ वर्णित परीक्षणों में से चार में केवल महिलाएँ शामिल थीं: King और उनके सहयोगियों, Montero-Cuadrado और उनके सहयोगियों, Prieto-Prieto और उनके सहयोगियों, तथा Connell और Janevic के परीक्षण।{3}{4}{5}{6} हाँगकाँग के परीक्षण में अधिकांश देखभालकर्ता महिलाएँ थीं।{7}"
+    }
+   ],
+   "updated": "31 दिसंबर 2026",
+   "credentialsNote": "ASCA Level 1 (स्ट्रेंथ और कंडीशनिंग) और ACE (एनाटॉमी और बायोमैकेनिक्स)। ये कोच के पास मौजूद प्रमाणपत्र हैं; इनमें से कोई भी चिकित्सा या आहार-विज्ञान योग्यता नहीं है। इनमें से कोई भी संस्था इस व्यवसाय या इस लेख का समर्थन नहीं करती। इस पृष्ठ पर उद्धृत पत्रिकाएँ, लेखक और संगठन केवल स्रोत के रूप में उद्धृत हैं और OnlineFitnessWorldwide या इस लेख का समर्थन नहीं करते।",
+   "labels": {
+    "home": "होम",
+    "blog": "ब्लॉग",
+    "why": "क्यों",
+    "how": "कैसे",
+    "dose": "डोज़",
+    "sources": "स्रोत",
+    "readIn": "इसे इस भाषा में पढ़ें",
+    "programs": "प्रोग्राम देखें",
+    "whatsapp": "WhatsApp पर पूछें",
+    "whatsappText": "नमस्ते Susmit, मैंने अधिक उम्र में परिवार की देखभाल करने वालों के लिए व्यायाम वाला लेख पढ़ा और परामर्श बुक करना चाहती/चाहता हूँ",
+    "skip": "सामग्री पर जाएँ",
+    "crumb": "अधिक उम्र में परिवार की देखभाल करने वालों के लिए व्यायाम"
+   },
+   "authorLine": "लेखक: सुस्मित जालान, Online Fitness Worldwide में स्ट्रेंथ और कंडीशनिंग कोच।"
+  },
+  "es": {
+   "metaTitle": "Ejercicio para cuidadores familiares en edades avanzadas: la evidencia",
+   "metaDescription": "Datos de la OMS y ensayos aleatorizados de varios países sobre ejercicio en mujeres y otros adultos que cuidan a familiares, sobre todo con demencia.",
+   "h1": "Ejercicio para cuidadores familiares en edades avanzadas: la evidencia",
+   "dek": "Lo que encontraron ensayos aleatorizados y un metaanálisis cuando los cuidadores familiares caminaron, hicieron ejercicios de fuerza, Tai Chi u otra actividad física.",
+   "intro": [
+    "La Organización Mundial de la Salud (OMS, 2026) señala que los cuidadores informales, como familiares y amigos cercanos, proporcionan en promedio 5 horas diarias de cuidado y supervisión a las personas que viven con demencia. La OMS también señala que las mujeres proporcionan el 70% de las horas de cuidado de las personas que viven con demencia en todo el mundo, y que cuidar puede afectar a la salud y el bienestar del propio cuidador.{1}",
+    "Los estudios siguientes incluyeron a cuidadores familiares de adultos; cuatro de los ensayos incluyeron solo a mujeres.{3}{4}{5}{6}"
+   ],
+   "sections": [
+    {
+     "heading": "Doce ensayos aleatorizados combinados en un metaanálisis",
+     "paras": [
+      "Ahn y sus colaboradores (Western Journal of Nursing Research, 2025) revisaron 12 ensayos aleatorizados con 1,163 cuidadores informales de personas con enfermedad de Alzheimer y demencias relacionadas. La edad media era de 64 años. Los ensayos se realizaron en Estados Unidos (7), España (2), China (1), Japón (1) y el Reino Unido (1); 5 de los 12 incluyeron solo a mujeres. Las actividades comprendieron caminar, Tai Chi y programas que combinaban actividades aeróbicas, de fortalecimiento, de estiramiento o de equilibrio, en comparación con la atención habitual u otra intervención sin actividad física.{2}",
+      "En comparación con los grupos de control, la actividad física mejoró el equilibrio estático (2 estudios; diferencia de medias estandarizada 0.45, IC del 95% 0.15 a 0.76) y el bienestar psicológico (2 estudios; 0.46, IC del 95% 0.18 a 0.75). Las diferencias combinadas no fueron estadísticamente significativas para el estrés percibido (5 estudios; 0.22, IC del 95% −0.10 a 0.55), los síntomas depresivos (6 estudios; 0.26, IC del 95% −0.23 a 0.76) ni la carga subjetiva del cuidador (8 estudios; −0.24, IC del 95% −1.06 a 0.57).{2}",
+      "En los estudios realizados solo con mujeres, Ahn y sus colaboradores tampoco encontraron un efecto combinado significativo sobre el estrés percibido, los síntomas depresivos ni la carga subjetiva del cuidador (3 estudios en cada caso). En un estudio realizado solo con mujeres, una condición de control que recomendaba una dieta saludable para el corazón tuvo un efecto favorable sobre la ansiedad en comparación con la actividad física.{2}"
+     ]
+    },
+    {
+     "heading": "Caminata rápida en casa para mujeres que cuidaban a un familiar con demencia",
+     "paras": [
+      "King y sus colaboradores (The Journals of Gerontology: Series A, 2002) asignaron al azar a 100 mujeres de 49 a 82 años que eran sedentarias, no tenían enfermedades cardiovasculares y cuidaban a un familiar con demencia. Durante 12 meses, un grupo recibió una prescripción de caminata rápida en casa, supervisada por teléfono: cuatro sesiones de 30 a 40 minutos por semana. El grupo de comparación recibió educación nutricional.{3}",
+      "La reactividad de la presión arterial sistólica ante el estrés cambió de 21.6 a 12.4 mm Hg en el grupo de ejercicio y de 17.9 a 17.7 mm Hg en el grupo de nutrición (p < .024). La calidad del sueño valorada también mejoró más con el ejercicio (p < .05). Ambos grupos informaron de mejoras en el malestar psicológico.{3}"
+     ]
+    },
+    {
+     "heading": "Ejercicio dirigido por fisioterapeutas para mujeres mayores de 50 años en España",
+     "paras": [
+      "Montero-Cuadrado y sus colaboradores (International Journal of Environmental Research and Public Health, 2020) reclutaron a 68 mujeres mayores de 50 años en dos centros de atención primaria de Valladolid, España. Las mujeres cuidaban a un familiar dependiente y tenían problemas de salud propios; su edad media era de 64.35 años. Ambos grupos recibieron el programa habitual para cuidadores, compuesto por cuatro sesiones de 90 minutos. El grupo de ejercicio también realizó 36 sesiones de ejercicio terapéutico dirigidas por un fisioterapeuta durante 12 semanas, mientras que el grupo de control recibió seis llamadas telefónicas.{4}",
+      "El resumen informó de resultados favorables al grupo de ejercicio en el componente físico de la calidad de vida (d = 1.17), la carga subjetiva (d = 2.38), la ansiedad (d = 1.52), la depresión (d = 1.37) y la resistencia (d = 2.44), con diferencias entre grupos de p < 0.05. No se encontraron diferencias significativas entre grupos en la función familiar, la masa libre de grasa, la masa grasa, el índice cintura-cadera ni el perímetro de cintura. De las 68 mujeres, 62 permanecieron en el estudio (91.17%).{4}"
+     ]
+    },
+    {
+     "heading": "Nueve meses de ejercicio supervisado en casa para mujeres en España",
+     "paras": [
+      "Prieto-Prieto y sus colaboradores (International Journal of Environmental Research and Public Health, 2022) estudiaron a mujeres de 50 años o más de Extremadura, España, que eran las cuidadoras principales de un familiar con demencia y proporcionaban al menos 20 horas semanales de cuidado presencial. Se analizaron los datos de 48 mujeres (edad media 60.17 años). Durante 9 meses, 25 mujeres realizaron dos sesiones de 60 minutos por semana en casa con un entrenador personal, que incluían ejercicio aeróbico y ejercicios de movilidad y fuerza con el propio peso corporal; 23 continuaron con sus actividades habituales.{5}",
+      "En una escala de 0 a 100, las puntuaciones de vitalidad cambiaron de 54.80 a 63.20 en el grupo de ejercicio y de 50.22 a 50.43 en el grupo de control. Las puntuaciones de salud general cambiaron de 57.16 a 64.12 y de 57.39 a 55.65, respectivamente. La diferencia no ajustada entre grupos en vitalidad fue de 8.18 (IC del 95% 0.29 a 16.07). Las puntuaciones globales de los componentes físico y mental de la calidad de vida no difirieron significativamente.{5}"
+     ]
+    }
+   ],
+   "listHeading": "Comparaciones y lo que encontraron las fuentes citadas",
+   "items": [
+    {
+     "name": "Caminata rápida frente a educación nutricional (mujeres de 49 a 82 años)",
+     "why": "Durante 12 meses, el grupo que caminó tuvo una mayor reducción del aumento de la presión arterial sistólica bajo estrés y una mayor mejora en la calidad del sueño valorada.{3}"
+    },
+    {
+     "name": "Ejercicio añadido a un programa para cuidadores frente al programa solo (mujeres mayores de 50 años)",
+     "why": "Después de 12 semanas, la calidad de vida, la carga subjetiva, la ansiedad y la depresión fueron más favorables en el grupo que también hizo ejercicio.{4}"
+    },
+    {
+     "name": "Tai Chi sentado junto con la persona cuidada frente a visitas sociales (cuidadores de 50 años o más)",
+     "why": "A las 12 semanas, las puntuaciones de depresión disminuyeron al menos a la mitad en el 49.1% del grupo de Tai Chi y en el 29.6% del grupo de contacto social.{7}"
+    },
+    {
+     "name": "Ejercicio moderado frente a ninguna prescripción de ejercicio (cuidadores de edad avanzada)",
+     "why": "Durante 12 semanas, la carga del cuidador y la fatiga disminuyeron y la calidad del sueño mejoró dentro del grupo de ejercicio, sin cambios de este tipo en el grupo de control.{8}"
+    }
+   ],
+   "enoughHeading": "Quiénes fueron estudiados y las limitaciones",
+   "enough": [
+    "Ahn y sus colaboradores calificaron 2 de sus 12 ensayos como de calidad metodológica alta, 9 como moderada y 1 como baja. Los 12 se realizaron en países desarrollados de Asia, Europa y América del Norte, y la revisión incluyó los ensayos de King y sus colaboradores, Connell y Janevic, Prieto-Prieto y sus colaboradores, Chan y sus colaboradores e Hirano y sus colaboradores descritos aquí.{2}",
+    "Los dos ensayos españoles analizaron a 62 y 48 mujeres. En el primero, ni el fisioterapeuta ni las mujeres podían desconocer a qué grupo pertenecían.{4}{5} Prieto-Prieto y sus colaboradores señalaron que sus conclusiones se aplican con cautela a los hombres y a personas de otras edades o con circunstancias de cuidado diferentes.{5} Ninguno de los estudios citados midió el ejercicio durante bodas de un solo día, bodas de varios días o bodas de destino.{2}{3}{4}{5}{6}{7}{8}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "Ejercicio con apoyo telefónico para esposas que cuidaban a maridos con demencia",
+     "paras": [
+      "Connell y Janevic (Journal of Applied Gerontology, 2009) asignaron al azar a 157 mujeres de Míchigan y Ohio que eran las cuidadoras principales de sus maridos con demencia y vivían con ellos: 86 a un programa de seis meses y 71 a un grupo de control. El grupo analizado a los 6 meses fue de 137 mujeres, con una edad media de 66.8 años. El programa incluyó 14 llamadas de asesoramiento telefónico y vídeos de ejercicio, con objetivos de ejercicio aeróbico, estiramientos y entrenamiento de fuerza; el grupo de control recibió materiales escritos después del estudio.{6}",
+      "A los 6 meses, las puntuaciones semanales de ejercicio fueron de 7.0 en el grupo del programa y de 5.8 en el grupo de control. Tras el ajuste, el estrés percibido había disminuido 0.16 puntos más en el grupo del programa (p < .05). A los 12 meses, seis meses después de finalizar el programa, no hubo diferencias significativas entre los grupos en el cambio del ejercicio semanal total, el estrés percibido ni la depresión; la autoeficacia para el ejercicio siguió siendo mayor respecto al inicio en el grupo del programa. La carga del cuidado no difirió en ninguno de los seguimientos.{6}"
+     ]
+    },
+    {
+     "heading": "Tai Chi sentado para cuidadores y personas con demencia en Hong Kong",
+     "paras": [
+      "Chan y sus colaboradores (Hong Kong Medical Journal, 2020) asignaron al azar a 137 parejas formadas por cuidadores informales de 50 años o más y personas con demencia en Hong Kong; la mayoría de los cuidadores eran mujeres y su edad media era de 68.2 años. En 69 parejas, ambas personas recibieron ocho sesiones domiciliarias de una hora de Tai Chi sentado durante 12 semanas. En 68 parejas, un asistente de investigación realizó ocho visitas domiciliarias para conversar sobre temas ajenos al ejercicio. Ambos grupos también recibieron llamadas telefónicas.{7}",
+      "En la semana 12, el 49.1% de los cuidadores del grupo de Tai Chi y el 29.6% del grupo de control tuvieron una reducción de al menos el 50% en las puntuaciones de depresión. Tras ajustar por edad, sexo, educación y depresión inicial, la razón de momios fue de 2.55 (IC del 95% 1.09–5.97). Los autores informaron de que el efecto beneficioso sobre la depresión no se mantuvo en la semana 24.{7}"
+     ]
+    },
+    {
+     "heading": "Ejercicio moderado para cuidadores de edad avanzada en Japón",
+     "paras": [
+      "Hirano y sus colaboradores (Archives of Gerontology and Geriatrics, 2011) asignaron al azar a 31 cuidadores de edad avanzada que vivían con pacientes mayores con demencia de tipo Alzheimer a una prescripción de ejercicio de intensidad moderada tres veces por semana durante 12 semanas o a un grupo de control sin prescripción. En el grupo de ejercicio disminuyeron las puntuaciones de la entrevista de sobrecarga de Zarit y la frecuencia de sensación de fatiga, y mejoró la calidad del sueño (p < 0.05). El grupo de control no mostró tales cambios.{8}"
+     ]
+    },
+    {
+     "heading": "Sobre OnlineFitnessWorldwide",
+     "paras": [
+      "OnlineFitnessWorldwide ofrece entrenamiento online en vivo 1:1 y en grupos pequeños—incluido fitness online patrocinado por anfitriones para invitados de boda, donde los anfitriones ofrecen sesiones en vivo gratuitas a sus invitados—con consulta por WhatsApp. Ninguno de los estudios citados en esta página evaluó sus sesiones."
+     ]
+    }
+   ],
+   "safety": [
+    "Montero-Cuadrado y sus colaboradores no registraron efectos adversos en ninguno de los grupos de mujeres mayores de 50 años durante su ensayo de 12 semanas.{4} Prieto-Prieto y sus colaboradores no informaron de acontecimientos adversos durante su intervención domiciliaria de 9 meses con mujeres de 50 años o más.{5}",
+    "El ensayo de Chan y sus colaboradores excluyó a los cuidadores y a las personas con demencia que tenían afecciones que hacían inadecuado el entrenamiento físico, como problemas ortopédicos importantes o enfermedades inestables.{7} La OMS afirma: \"Es importante reconocer que proporcionar cuidados y apoyo a una persona que vive con demencia puede ser difícil y afectar a la salud y el bienestar del propio cuidador\".{1}"
+   ],
+   "faq": [
+    {
+     "q": "¿Redujo la actividad física la carga de los cuidadores?",
+     "a": "En el metaanálisis de Ahn y sus colaboradores, la diferencia combinada en la carga subjetiva del cuidador en 8 ensayos no fue estadísticamente significativa.{2} El ensayo español de Montero-Cuadrado y sus colaboradores encontró una menor carga subjetiva en el grupo de ejercicio que en el grupo de control (d = 2.38).{4}"
+    },
+    {
+     "q": "¿Perduraron los resultados después de finalizar el programa de ejercicio?",
+     "a": "Connell y Janevic no encontraron diferencias significativas en los cambios del ejercicio semanal ni del estrés percibido seis meses después de finalizar su programa.{6} Chan y sus colaboradores informaron de que el beneficio sobre la depresión no se mantuvo 12 semanas después de finalizar la intervención.{7}"
+    },
+    {
+     "q": "¿Cuántos de los cuidadores estudiados eran mujeres?",
+     "a": "Cuatro de los ensayos descritos aquí incluyeron solo a mujeres: los de King y sus colaboradores, Montero-Cuadrado y sus colaboradores, Prieto-Prieto y sus colaboradores, y Connell y Janevic.{3}{4}{5}{6} La mayoría de los cuidadores del ensayo de Hong Kong eran mujeres.{7}"
+    }
+   ],
+   "updated": "31 de diciembre de 2026",
+   "credentialsNote": "ASCA Level 1 (fuerza y acondicionamiento) y ACE (anatomía y biomecánica). Son credenciales del entrenador; ninguna es una titulación médica ni de dietética. Ninguno de los dos organismos respalda este negocio ni este artículo. Las revistas, los autores y las organizaciones citados en esta página se citan solo como fuentes y no respaldan a OnlineFitnessWorldwide ni este artículo.",
+   "labels": {
+    "home": "Inicio",
+    "blog": "Blog",
+    "why": "Por qué",
+    "how": "Cómo",
+    "dose": "Dosis",
+    "sources": "Fuentes",
+    "readIn": "Leer en",
+    "programs": "Ver los programas",
+    "whatsapp": "Pregunta por WhatsApp",
+    "whatsappText": "Hola Susmit, leí el artículo sobre ejercicio para cuidadores familiares en edades avanzadas y me gustaría reservar una consulta",
+    "skip": "Saltar al contenido",
+    "crumb": "Ejercicio para cuidadores familiares en edades avanzadas"
+   },
+   "authorLine": "Por Susmit Jalan, entrenador de fuerza y acondicionamiento en Online Fitness Worldwide."
+  },
+  "zh": {
+   "metaTitle": "老年家庭照护者的运动：相关证据",
+   "metaDescription": "世界卫生组织的数据及多个国家的随机试验：为亲属（多为痴呆症患者）提供照护的女性及其他成年人的运动情况。",
+   "h1": "老年家庭照护者的运动：相关证据",
+   "dek": "随机试验和一项荟萃分析对家庭照护者进行步行、力量训练、太极拳或其他身体活动的研究结果。",
+   "intro": [
+    "世界卫生组织（WHO，2026年）指出，家人、亲密朋友等非正式照护者平均每天为痴呆症患者提供5小时的照护和看护。WHO还指出，在全球范围内，痴呆症患者70%的照护时间由女性承担，而提供照护可能影响照护者自身的健康和福祉。{1}",
+    "以下研究纳入了为成年人提供照护的家庭照护者；其中四项试验仅纳入女性。{3}{4}{5}{6}"
+   ],
+   "sections": [
+    {
+     "heading": "荟萃分析中合并的十二项随机试验",
+     "paras": [
+      "Ahn及其同事（Western Journal of Nursing Research，2025年）回顾了12项随机试验，涉及1,163名阿尔茨海默病及相关痴呆症患者的非正式照护者。平均年龄为64岁。试验在美国（7项）、西班牙（2项）、中国（1项）、日本（1项）和英国（1项）进行；12项试验中有5项仅纳入女性。活动包括步行、太极拳，以及结合有氧、力量、拉伸或平衡活动的方案，对照组接受常规照护或不含身体活动的其他干预。{2}",
+      "与对照组相比，身体活动改善了静态平衡（2项研究；标准化均数差0.45，95% CI 0.15至0.76）和心理幸福感（2项研究；0.46，95% CI 0.18至0.75）。在感知压力（5项研究；0.22，95% CI −0.10至0.55）、抑郁症状（6项研究；0.26，95% CI −0.23至0.76）和主观照护负担（8项研究；−0.24，95% CI −1.06至0.57）方面，合并差异无统计学意义。{2}",
+      "在仅纳入女性的研究中，Ahn及其同事同样未发现对感知压力、抑郁症状或主观照护负担有显著的合并效应（各3项研究）。在一项仅纳入女性的研究中，与身体活动相比，建议采用有益心脏健康饮食的对照条件对焦虑有较好的效果。{2}"
+     ]
+    },
+    {
+     "heading": "照护痴呆症亲属的女性在家快走",
+     "paras": [
+      "King及其同事（The Journals of Gerontology: Series A，2002年）将100名49至82岁的女性随机分组，这些女性久坐少动、无心血管疾病，并照护患有痴呆症的亲属。在12个月期间，一组接受电话监督的居家快走处方：每周四次，每次30至40分钟。对照组接受营养教育。{3}",
+      "运动组在压力下的收缩压反应从21.6 mm Hg变为12.4 mm Hg，营养组从17.9 mm Hg变为17.7 mm Hg（p < .024）。运动组的自评睡眠质量改善也更大（p < .05）。两组均报告心理困扰有所改善。{3}"
+     ]
+    },
+    {
+     "heading": "西班牙50岁以上女性由物理治疗师指导的运动",
+     "paras": [
+      "Montero-Cuadrado及其同事（International Journal of Environmental Research and Public Health，2020年）在西班牙巴利亚多利德的两个基层医疗中心招募了68名50岁以上的女性。这些女性照护需要他人照顾的亲属，自身也有健康问题；平均年龄为64.35岁。两组均接受常规照护者方案，共四次课程，每次90分钟。运动组还在12周内完成了36次由物理治疗师指导的治疗性运动，对照组则接听了六次电话。{4}",
+      "摘要报告，运动组在生活质量的生理方面（d = 1.17）、主观负担（d = 2.38）、焦虑（d = 1.52）、抑郁（d = 1.37）和耐力（d = 2.44）方面结果更好，组间差异p < 0.05。家庭功能、去脂体重、脂肪量、腰臀比和腰围均未发现显著的组间差异。68名女性中有62名留在研究中（91.17%）。{4}"
+     ]
+    },
+    {
+     "heading": "西班牙女性为期九个月的有监督居家运动",
+     "paras": [
+      "Prieto-Prieto及其同事（International Journal of Environmental Research and Public Health，2022年）研究了西班牙埃斯特雷马杜拉地区50岁及以上的女性，她们是痴呆症亲属的主要照护者，每周至少提供20小时的当面照护。研究分析了48名女性的数据（平均年龄60.17岁）。在9个月期间，25名女性每周在家中与私人教练进行两次60分钟的训练，包括有氧运动以及利用自身体重的活动度和力量练习；23名女性继续日常活动。{5}",
+      "在0至100分的量表上，运动组的活力评分从54.80变为63.20，对照组从50.22变为50.43。两组的总体健康评分分别从57.16变为64.12，从57.39变为55.65。活力方面未经调整的组间差异为8.18（95% CI 0.29至16.07）。生活质量的生理和心理总体评分无显著差异。{5}"
+     ]
+    }
+   ],
+   "listHeading": "各项比较及所引用资料的发现",
+   "items": [
+    {
+     "name": "快走与营养教育比较（49至82岁女性）",
+     "why": "在12个月期间，步行组在压力下收缩压升幅的降低更多，自评睡眠质量的改善也更大。{3}"
+    },
+    {
+     "name": "照护者方案加运动与仅接受照护者方案比较（50岁以上女性）",
+     "why": "12周后，同时进行运动的一组在生活质量、主观负担、焦虑和抑郁方面表现更好。{4}"
+    },
+    {
+     "name": "与被照护者一起进行坐姿太极拳与社交探访比较（50岁及以上照护者）",
+     "why": "12周时，太极拳组49.1%和社交接触组29.6%的参与者抑郁评分至少下降了一半。{7}"
+    },
+    {
+     "name": "中等强度运动与未开具运动处方比较（老年照护者）",
+     "why": "在12个月期间，运动组的照护负担和疲劳减轻，睡眠质量改善，对照组未出现此类变化。{8}"
+    }
+   ],
+   "enoughHeading": "研究对象与局限",
+   "enough": [
+    "Ahn及其同事评定其12项试验中有2项方法学质量高、9项中等、1项低。12项试验均在亚洲、欧洲和北美的发达国家进行，该综述纳入了本文所述的King及其同事、Connell和Janevic、Prieto-Prieto及其同事、Chan及其同事以及Hirano及其同事的试验。{2}",
+    "两项西班牙试验分别分析了62名和48名女性。在第一项试验中，物理治疗师和参与的女性都无法对分组设盲。{4}{5} Prieto-Prieto及其同事指出，其结论应用于男性、其他年龄段人群或照护情况不同的人群时需要谨慎。{5} 所引用的研究均未测量单日婚礼、多日婚礼或目的地婚礼期间的运动情况。{2}{3}{4}{5}{6}{7}{8}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "照护痴呆症丈夫的妻子接受电话支持的运动",
+     "paras": [
+      "Connell和Janevic（Journal of Applied Gerontology，2009年）将美国密歇根州和俄亥俄州的157名女性随机分组，这些女性是患有痴呆症的丈夫的主要照护者，并与丈夫同住：86名参加为期六个月的方案，71名进入对照组。6个月时的分析对象为137名女性，平均年龄66.8岁。该方案包括14次电话咨询和运动视频，并设定有氧运动、拉伸和力量训练目标；对照组在研究结束后收到书面材料。{6}",
+      "6个月时，方案组的每周运动评分为7.0，对照组为5.8。调整后，方案组的感知压力多下降了0.16分（p < .05）。在方案结束六个月后的12个月时，两组在每周总运动量、感知压力或抑郁的变化方面均无显著差异；与基线相比，方案组的运动自我效能仍较高。两次随访中，照护负担均无差异。{6}"
+     ]
+    },
+    {
+     "heading": "香港照护者与痴呆症患者的坐姿太极拳",
+     "paras": [
+      "Chan及其同事（Hong Kong Medical Journal，2020年）将香港137对50岁及以上的非正式照护者与痴呆症患者随机分组；大多数照护者为女性，平均年龄68.2岁。69对中的两人都在12周内接受了八次一小时的居家坐姿太极拳课程。68对中，一名研究助理进行了八次家访，谈论与运动无关的话题。两组也都接到了电话。{7}",
+      "第12周时，太极拳组49.1%的照护者和对照组29.6%的照护者抑郁评分至少下降了50%。在调整年龄、性别、教育程度和基线抑郁程度后，比值比为2.55（95% CI 1.09–5.97）。作者报告，对抑郁的有益作用在第24周时未能持续。{7}"
+     ]
+    },
+    {
+     "heading": "日本老年照护者的中等强度运动",
+     "paras": [
+      "Hirano及其同事（Archives of Gerontology and Geriatrics，2011年）将31名与老年阿尔茨海默型痴呆患者同住的老年照护者随机分配到运动组或对照组；运动组的处方为每周三次中等强度运动，持续12周，对照组未接受运动处方。运动组的Zarit照护者负担量表评分和感到疲劳的频率下降，睡眠质量改善（p < 0.05）。对照组未出现此类变化。{8}"
+     ]
+    },
+    {
+     "heading": "关于 OnlineFitnessWorldwide",
+     "paras": [
+      "OnlineFitnessWorldwide 提供实时在线一对一及小团体指导——包括由婚礼主办方赞助的婚礼宾客在线健身，即主办方为宾客提供免费实时在线课程——通过 WhatsApp 预约咨询。本页引用的研究均未测试其课程。"
+     ]
+    }
+   ],
+   "safety": [
+    "Montero-Cuadrado及其同事在为期12周的试验中，对50岁以上女性的两个组均未记录到不良反应。{4} Prieto-Prieto及其同事报告，在针对50岁及以上女性的9个月居家干预期间没有不良事件。{5}",
+    "Chan及其同事的试验排除了因某些状况而不适合进行身体训练的照护者和痴呆症患者，例如严重的骨科问题或不稳定的疾病。{7} WHO指出：\"重要的是要认识到，为痴呆症患者提供照护和支持可能具有挑战性，这会影响照护者自身的健康和福祉。\"{1}"
+   ],
+   "faq": [
+    {
+     "q": "身体活动是否减轻了照护负担？",
+     "a": "在Ahn及其同事的荟萃分析中，8项试验合并后的主观照护负担差异无统计学意义。{2} Montero-Cuadrado及其同事的西班牙试验发现，运动组的主观负担低于对照组（d = 2.38）。{4}"
+    },
+    {
+     "q": "运动方案结束后，效果是否持续？",
+     "a": "Connell和Janevic发现，方案结束六个月后，每周运动量或感知压力的变化没有显著差异。{6} Chan及其同事报告，干预结束12周后，对抑郁的益处未能持续。{7}"
+    },
+    {
+     "q": "所研究的照护者中有多少是女性？",
+     "a": "本文所述试验中有四项仅纳入女性：King及其同事、Montero-Cuadrado及其同事、Prieto-Prieto及其同事，以及Connell和Janevic的试验。{3}{4}{5}{6} 香港试验中的大多数照护者是女性。{7}"
+    }
+   ],
+   "updated": "2026年12月31日",
+   "credentialsNote": "ASCA Level 1（力量与体能）和 ACE（解剖学与生物力学）。这些是教练持有的资格证书，均不是医学或营养学资质。两家机构均不为本业务或本文背书。本页引用的期刊、作者和机构仅作为来源引用，不为 OnlineFitnessWorldwide 或本文背书。",
+   "labels": {
+    "home": "首页",
+    "blog": "博客",
+    "why": "为什么",
+    "how": "怎么做",
+    "dose": "训练量",
+    "sources": "参考来源",
+    "readIn": "其他语言版本",
+    "programs": "查看课程",
+    "whatsapp": "通过WhatsApp咨询",
+    "whatsappText": "你好 Susmit，我读了关于老年家庭照护者的运动的文章，想预约咨询",
+    "skip": "跳到正文",
+    "crumb": "老年家庭照护者的运动"
+   },
+   "authorLine": "作者：Susmit Jalan，Online Fitness Worldwide 力量与体能教练。"
+  },
+  "ja": {
+   "metaTitle": "高齢期の家族介護者の運動：エビデンス",
+   "metaDescription": "家族（主に認知症の人）を介護する女性やその他の成人の運動について、WHOのデータと複数の国のランダム化比較試験をまとめた内容。",
+   "h1": "高齢期の家族介護者の運動：エビデンス",
+   "dek": "家族介護者がウォーキング、筋力運動、太極拳、その他の身体活動を行った際に、ランダム化比較試験とメタ分析で得られた結果。",
+   "intro": [
+    "世界保健機関（WHO、2026年）によると、家族や親しい友人などのインフォーマルな介護者は、認知症の人に1日平均5時間の介護と見守りを提供しています。WHOはまた、世界全体で認知症の人の介護時間の70%を女性が担っており、介護はその介護者自身の健康と幸福に影響を及ぼすことがあると述べています。{1}",
+    "以下の研究には成人を介護する家族介護者が参加しており、そのうち4件の試験は女性のみを対象としていました。{3}{4}{5}{6}"
+   ],
+   "sections": [
+    {
+     "heading": "メタ分析で統合された12件のランダム化比較試験",
+     "paras": [
+      "Ahnら（Western Journal of Nursing Research、2025年）は、アルツハイマー病および関連する認知症の人を介護するインフォーマルな介護者1,163人を対象とした12件のランダム化比較試験をレビューしました。平均年齢は64歳でした。試験は米国（7件）、スペイン（2件）、中国（1件）、日本（1件）、英国（1件）で実施され、12件のうち5件は女性のみを対象としていました。活動にはウォーキング、太極拳、有酸素運動・筋力強化・ストレッチ・バランス運動を組み合わせたプログラムが含まれ、通常のケアまたは身体活動を伴わない別の介入と比較されました。{2}",
+      "対照群と比較して、身体活動は静的バランス（2件の研究、標準化平均差0.45、95% CI 0.15～0.76）と心理的ウェルビーイング（2件の研究、0.46、95% CI 0.18～0.75）を改善しました。知覚ストレス（5件の研究、0.22、95% CI −0.10～0.55）、抑うつ症状（6件の研究、0.26、95% CI −0.23～0.76）、主観的な介護負担（8件の研究、−0.24、95% CI −1.06～0.57）については、統合した差は統計的に有意ではありませんでした。{2}",
+      "女性のみを対象とした研究でも、Ahnらは知覚ストレス、抑うつ症状、主観的な介護負担（いずれも3件の研究）に対する有意な統合効果を認めませんでした。女性のみを対象とした1件の研究では、心臓に健康的な食事を推奨する対照条件のほうが、身体活動よりも不安に対して良好な効果を示しました。{2}"
+     ]
+    },
+    {
+     "heading": "認知症の親族を介護する女性の自宅での速歩",
+     "paras": [
+      "Kingら（The Journals of Gerontology: Series A、2002年）は、座りがちな生活を送り、心血管疾患がなく、認知症の親族を介護していた49～82歳の女性100人をランダムに割り付けました。12か月間、一方の群には電話で指導を受ける自宅での速歩が処方され、1回30～40分を週4回行う内容でした。比較群は栄養教育を受けました。{3}",
+      "ストレスに対する収縮期血圧の反応は、運動群で21.6から12.4 mm Hgに、栄養群で17.9から17.7 mm Hgに変化しました（p < .024）。自己評価による睡眠の質も運動群でより大きく改善しました（p < .05）。両群とも心理的苦痛の改善を報告しました。{3}"
+     ]
+    },
+    {
+     "heading": "スペインの50歳超の女性に対する理学療法士指導の運動",
+     "paras": [
+      "Montero-Cuadradoら（International Journal of Environmental Research and Public Health、2020年）は、スペインのバリャドリードにある2か所のプライマリケアセンターで50歳を超える女性68人を募集しました。これらの女性は要介護の親族を介護しており、自身にも健康上の問題がありました。平均年齢は64.35歳でした。両群とも、90分のセッション4回からなる通常の介護者プログラムを受けました。運動群はさらに12週間で理学療法士が指導する治療的運動を36回行い、対照群は電話を6回受けました。{4}",
+      "要旨では、QOLの身体的側面（d = 1.17）、主観的負担（d = 2.38）、不安（d = 1.52）、抑うつ（d = 1.37）、持久力（d = 2.44）について運動群に有利な結果が報告され、群間差はp < 0.05でした。家族機能、除脂肪量、脂肪量、腹囲と臀囲の比、腹囲には有意な群間差は認められませんでした。女性68人のうち62人が試験を継続しました（91.17%）。{4}"
+     ]
+    },
+    {
+     "heading": "スペインの女性に対する指導付きの9か月間の自宅運動",
+     "paras": [
+      "Prieto-Prietoら（International Journal of Environmental Research and Public Health、2022年）は、スペインのエストレマドゥーラ州の50歳以上の女性で、認知症の親族の主介護者として週20時間以上直接介護している人を研究しました。女性48人（平均年齢60.17歳）のデータが分析されました。9か月間、25人はパーソナルトレーナーとともに自宅で週2回、1回60分のセッションを行い、有酸素運動と自重による可動性・筋力運動に取り組みました。23人は普段の活動を続けました。{5}",
+      "0～100の尺度で、活力のスコアは運動群で54.80から63.20に、対照群で50.22から50.43に変化しました。全体的な健康感のスコアは、それぞれ57.16から64.12に、57.39から55.65に変化しました。活力の未調整の群間差は8.18でした（95% CI 0.29～16.07）。QOLの身体的側面と精神的側面の総合スコアには有意差がありませんでした。{5}"
+     ]
+    }
+   ],
+   "listHeading": "比較と引用資料の結果",
+   "items": [
+    {
+     "name": "速歩と栄養教育の比較（49～82歳の女性）",
+     "why": "12か月間で、ウォーキング群はストレス時の収縮期血圧上昇の減少が大きく、自己評価による睡眠の質の改善も大きい結果でした。{3}"
+    },
+    {
+     "name": "介護者プログラムに運動を追加した場合とプログラムのみの比較（50歳超の女性）",
+     "why": "12週間後、QOL、主観的負担、不安、抑うつは、運動も行った群のほうが良好でした。{4}"
+    },
+    {
+     "name": "介護を受ける人との座位の太極拳と交流のための訪問の比較（50歳以上の介護者）",
+     "why": "12週時点で、太極拳群の49.1%、交流群の29.6%で抑うつスコアが半分以下に低下しました。{7}"
+    },
+    {
+     "name": "中等度の運動と運動処方なしの比較（高齢の介護者）",
+     "why": "12週間で、運動群内では介護負担と疲労が減少し、睡眠の質が改善しましたが、対照群ではそのような変化はありませんでした。{8}"
+    }
+   ],
+   "enoughHeading": "研究対象者と限界",
+   "enough": [
+    "Ahnらは、12件の試験のうち方法論的な質が強いものを2件、中等度を9件、弱いものを1件と評価しました。12件すべてがアジア、ヨーロッパ、北米の先進国で実施され、このレビューにはここで紹介したKingら、ConnellとJanevic、Prieto-Prietoら、Chanら、Hiranoらの試験が含まれていました。{2}",
+    "スペインの2件の試験では、それぞれ62人と48人の女性が分析されました。前者では、理学療法士も女性も割り付け群を知らされない状態にすることはできませんでした。{4}{5} Prieto-Prietoらは、男性や他の年齢層、介護状況が異なる人に自分たちの結論を当てはめるには注意が必要だと述べています。{5} 引用した研究のいずれも、1日間の結婚式、複数日にわたる結婚式、遠方で行われる結婚式の期間中の運動は測定していません。{2}{3}{4}{5}{6}{7}{8}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "認知症の夫を介護する妻に対する電話支援付きの運動",
+     "paras": [
+      "ConnellとJanevic（Journal of Applied Gerontology、2009年）は、認知症の夫と同棲して主介護者となっていた米国ミシガン州とオハイオ州の女性157人をランダムに割り付け、86人を6か月間のプログラムに、71人を対照群に分けました。6か月時点の分析対象は137人で、平均年齢は66.8歳でした。プログラムには14回の電話カウンセリングと運動ビデオが含まれ、有酸素運動、ストレッチ、筋力トレーニングの目標が設定されました。対照群は研究終了後に書面の資料を受け取りました。{6}",
+      "6か月時点で、週当たりの運動スコアはプログラム群が7.0、対照群が5.8でした。調整後、知覚ストレスはプログラム群で0.16ポイント多く減少していました（p < .05）。プログラム終了から6か月後の12か月時点では、週当たりの総運動量、知覚ストレス、抑うつ口の変化に群間の有意差はありませんでしたが、運動に対する自己効力感はプログラム群でベースラインと比べて高いままでした。介護負担はどちらの追跡時点でも差がありませんでした。{6}"
+     ]
+    },
+    {
+     "heading": "香港の介護者と認知症の人を対象とした座位の太極拳",
+     "paras": [
+      "Chanら（Hong Kong Medical Journal、2020年）は、香港で50歳以上のインフォーマルな介護者と認知症の人の137組をランダムに割り付けました。介護者の大半は女性で、平均年齢は68.2歳でした。69組では、2人とも12週間にわたり1時間の自宅での座位の太極拳を8回受けました。68組では、研究助手が8回家を訪れ、運動とは関係のない会話をしました。両群とも電話も受けました。{7}",
+      "12週時点で、太極拳群の介護者の49.1%、対照群の29.6%で抑うつスコアが50%以上低下しました。年齢、性別、教育歴、開始時の抑うつを調整したオッズ比は2.55でした（95% CI 1.09–5.97）。著者らは、抑うつに対する有益な効果は24週時点では持続していなかったと報告しています。{7}"
+     ]
+    },
+    {
+     "heading": "日本の高齢介護者の中等度の運動",
+     "paras": [
+      "Hiranoら（Archives of Gerontology and Geriatrics、2011年）は、高齢のアルツハイマー型認知症の患者と同居する高齢の介護者31人を、12週間にわたり週3回の中等度の運動を処方される群と、処方を受けない対照群にランダムに割り付けました。運動群ではZarit介護負担面接のスコアと疲労を感じる頻度が減少し、睡眠の質が改善しました（p < 0.05）。対照群ではそのような変化は見られませんでした。{8}"
+     ]
+    },
+    {
+     "heading": "OnlineFitnessWorldwide について",
+     "paras": [
+      "OnlineFitnessWorldwide は、ライブオンラインの1対1および少人数グループ指導（結婚式の主催者がゲストに無料のライブオンラインセッションを提供するホスト協賛型ゲストフィットネスを含む）を提供しており、相談は WhatsApp で受け付けています。本ページに引用された研究はいずれも同サービスのセッションを検証したものではありません。"
+     ]
+    }
+   ],
+   "safety": [
+    "Montero-Cuadradoらは、12週間の試験中、50歳超の女性のどちらの群にも有害作用を記録しませんでした。{4} Prieto-Prietoらは、50歳以上の女性を対象とした9か月間の自宅での介入中に有害事象はなかったと報告しています。{5}",
+    "Chanらの試験は、重大な整形外科的問題や不安定な病状など、身体トレーニングが適さない状態にある介護者と認知症の人を除外しました。{7} WHOは次のように述べています。「認知症の人に介護と支援を提供することは困難な場合があり、介護者自身の健康と幸福に影響を及ぼすことを認識することが重要です。」{1}"
+   ],
+   "faq": [
+    {
+     "q": "身体活動は介護負担を減らしましたか？",
+     "a": "Ahnらのメタ分析では、8件の試験を統合した主観的な介護負担の差は統計的に有意ではありませんでした。{2} Montero-Cuadradoらによるスペインの試験では、運動群の主観的負担は対照群より低い結果でした（d = 2.38）。{4}"
+    },
+    {
+     "q": "運動プログラムの終了後も結果は続きましたか？",
+     "a": "ConnellとJanevicは、プログラム終了の6か月後に、週当たりの運動量や知覚ストレスの変化に有意差を認めませんでした。{6} Chanらは、抑うつに対する効果は介入終了の12週間後には持続していなかったと報告しています。{7}"
+    },
+    {
+     "q": "研究対象となった介護者のうち女性はどのくらいでしたか？",
+     "a": "ここで紹介した試験のうち、女性のみを対象としたのは、Kingら、Montero-Cuadradoら、Prieto-Prietoら、ConnellとJanevicの4件です。{3}{4}{5}{6} 香港の試験でも介護者の大半は女性でした。{7}"
+    }
+   ],
+   "updated": "2026年12月31日",
+   "credentialsNote": "ASCA Level 1（ストレングス＆コンディショニング）と ACE（解剖学とバイオメカニクス）。これらはコーチが保有する資格であり、いずれも医療資格や管理栄養士資格ではありません。いずれの団体もこの事業やこの記事を推奨していません。このページで引用している学術誌、著者、団体は情報源として引用しているだけであり、OnlineFitnessWorldwide やこの記事を推奨するものではありません。",
+   "labels": {
+    "home": "ホーム",
+    "blog": "ブログ",
+    "why": "なぜ",
+    "how": "やり方",
+    "dose": "回数・量",
+    "sources": "出典",
+    "readIn": "他の言語で読む",
+    "programs": "プログラムを見る",
+    "whatsapp": "WhatsAppで質問する",
+    "whatsappText": "こんにちは、Susmitさん。高齢期の家族介護者の運動についての記事を読みました。相談を予約したいです",
+    "skip": "本文へスキップ",
+    "crumb": "高齢期の家族介護者の運動"
+   },
+   "authorLine": "執筆：Susmit Jalan、Online Fitness Worldwide のストレングス＆コンディショニングコーチ。"
+  },
+  "gu": {
+   "metaTitle": "વધુ ઉંમરે પરિવારની સંભાળ લેનારાઓ માટે વ્યાયામ: પુરાવા",
+   "metaDescription": "સંબંધીઓ, મુખ્યત્વે ડિમેન્શિયા ધરાવતા લોકો, ની સંભાળ લેતી મહિલાઓ અને અન્ય પુખ્તોના વ્યાયામ પર WHOના આંકડા અને અનેક દેશોની રેન્ડમાઇઝ્ડ ટ્રાયલ.",
+   "h1": "વધુ ઉંમરે પરિવારની સંભાળ લેનારાઓ માટે વ્યાયામ: પુરાવા",
+   "dek": "પરિવારની સંભાળ લેનારાઓએ ચાલવું, શક્તિની કસરત, તાઈ ચી અથવા અન્ય શારીરિક પ્રવૃત્તિ કરી ત્યારે રેન્ડમાઇઝ્ડ ટ્રાયલ અને એક મેટા-વિશ્લેષણમાં શું જણાયું.",
+   "intro": [
+    "વિશ્વ આરોગ્ય સંસ્થા (WHO, 2026) જણાવે છે કે પરિવારના સભ્યો અને નજીકના મિત્રો જેવા બિનઔપચારિક સંભાળ રાખનારાઓ ડિમેન્શિયા સાથે જીવતા લોકોને દરરોજ સરેરાશ 5 કલાક સંભાળ અને દેખરેખ પૂરી પાડે છે. WHO એમ પણ જણાવે છે કે વિશ્વભરમાં ડિમેન્શિયા સાથે જીવતા લોકોની સંભાળના 70% કલાક મહિલાઓ આપે છે, અને સંભાળ આપવાથી સંભાળ રાખનારના પોતાના સ્વાસ્થ્ય અને સુખાકારી પર અસર થઈ શકે છે.{1}",
+    "નીચેના અભ્યાસોમાં પુખ્તોની સંભાળ લેતા પરિવારના સભ્યો સામેલ હતા; તેમાંથી ચાર ટ્રાયલમાં માત્ર મહિલાઓ સામેલ હતી.{3}{4}{5}{6}"
+   ],
+   "sections": [
+    {
+     "heading": "મેટા-વિશ્લેષણમાં સંયુક્ત કરાયેલી બાર રેન્ડમાઇઝ્ડ ટ્રાયલ",
+     "paras": [
+      "Ahn અને તેમના સહયોગીઓ (Western Journal of Nursing Research, 2025) એ 12 રેન્ડમાઇઝ્ડ ટ્રાયલની સમીક્ષા કરી, જેમાં અલ્ઝાઇમર રોગ અને સંબંધિત ડિમેન્શિયા ધરાવતા લોકોની સંભાળ લેતા 1,163 બિનઔપચારિક સંભાળ રાખનારાઓ હતા. સરેરાશ ઉંમર 64 વર્ષ હતી. ટ્રાયલ યુનાઇટેડ સ્ટેટ્સ (7), સ્પેન (2), ચીન (1), જાપાન (1) અને યુનાઇટેડ કિંગડમ (1) માં થઈ હતી; 12માંથી 5માં માત્ર મહિલાઓ સામેલ હતી. પ્રવૃત્તિઓમાં ચાલવું, તાઈ ચી અને એરોબિક, સ્નાયુ મજબૂતી, સ્ટ્રેચિંગ અથવા સંતુલનની પ્રવૃત્તિઓને જોડતા કાર્યક્રમોનો સમાવેશ થતો હતો, જેની સરખામણી સામાન્ય સંભાળ અથવા શારીરિક પ્રવૃત્તિ વિનાના અન્ય હસ્તક્ષેપ સાથે કરવામાં આવી હતી.{2}",
+      "નિયંત્રણ જૂથોની સરખામણીમાં, શારીરિક પ્રવૃત્તિથી સ્થિર સંતુલન (2 અભ્યાસ; પ્રમાણિત સરેરાશ તફાવત 0.45, 95% CI 0.15 થી 0.76) અને માનસિક સુખાકારી (2 અભ્યાસ; 0.46, 95% CI 0.18 થી 0.75) માં સુધારો થયો. અનુભવાતા તણાવ (5 અભ્યાસ; 0.22, 95% CI −0.10 થી 0.55), હતાશાના લક્ષણો (6 અભ્યાસ; 0.26, 95% CI −0.23 થી 0.76) અથવા સંભાળ રાખનારના વ્યક્તિલક્ષી બોજ (8 અભ્યાસ; −0.24, 95% CI −1.06 થી 0.57) માટે સંયુક્ત તફાવતો આંકડાકીય રીતે નોંધપાત્ર નહોતા.{2}",
+      "માત્ર મહિલાઓના અભ્યાસોમાં પણ Ahn અને તેમના સહયોગીઓને અનુભવાતા તણાવ, હતાશાના લક્ષણો અથવા સંભાળ રાખનારના વ્યક્તિલક્ષી બોજ (દરેક માટે 3 અભ્યાસ) પર કોઈ નોંધપાત્ર સંયુક્ત અસર મળી નહીં. માત્ર મહિલાઓના એક અભ્યાસમાં, હૃદય માટે સ્વસ્થ આહારની ભલામણ કરતી નિયંત્રણ સ્થિતિની ચિંતા પર શારીરિક પ્રવૃત્તિની સરખામણીમાં અનુકૂળ અસર થઈ.{2}"
+     ]
+    },
+    {
+     "heading": "ડિમેન્શિયા ધરાવતા સંબંધીની સંભાળ લેતી મહિલાઓ માટે ઘરે ઝડપી ચાલ",
+     "paras": [
+      "King અને તેમના સહયોગીઓ (The Journals of Gerontology: Series A, 2002) એ 49 થી 82 વર્ષની 100 મહિલાઓને રેન્ડમ રીતે વિભાજિત કરી, જેઓ નિષ્ક્રિય જીવન જીવતી હતી, હૃદય-રક્તવાહિનીના રોગથી મુક્ત હતી અને ડિમેન્શિયા ધરાવતા સંબંધીની સંભાળ લેતી હતી. 12 મહિના દરમિયાન, એક જૂથને ટેલિફોન દ્વારા દેખરેખ સાથે ઘરે ઝડપી ચાલ ચાલવાનું સૂચન આપવામાં આવ્યું: અઠવાડિયે 30 થી 40 મિનિટનાં ચાર સત્રો. સરખામણીના જૂથને પોષણ વિશે શિક્ષણ આપવામાં આવ્યું.{3}",
+      "તણાવ પ્રત્યે સિસ્ટોલિક બ્લડ પ્રેશરની પ્રતિક્રિયા વ્યાયામ જૂથમાં 21.6 થી 12.4 mm Hg અને પોષણ જૂથમાં 17.9 થી 17.7 mm Hg થઈ (p < .024). વ્યાયામ સાથે મૂલ્યાંકન કરેલી ઊંઘની ગુણવત્તામાં પણ વધુ સુધારો થયો (p < .05). બંને જૂથોએ માનસિક તકલીફમાં સુધારો જણાવ્યો.{3}"
+     ]
+    },
+    {
+     "heading": "સ્પેનમાં 50 વર્ષથી વધુ ઉંમરની મહિલાઓ માટે ફિઝિયોથેરાપિસ્ટના નેતૃત્વમાં વ્યાયામ",
+     "paras": [
+      "Montero-Cuadrado અને તેમના સહયોગીઓ (International Journal of Environmental Research and Public Health, 2020) એ સ્પેનના વાલાડોલિડમાં બે પ્રાથમિક સંભાળ કેન્દ્રોમાંથી 50 વર્ષથી વધુ ઉંમરની 68 મહિલાઓને સામેલ કરી. આ મહિલાઓ પરાવલંબી સંબંધીની સંભાળ લેતી હતી અને તેમને પોતાની પણ સ્વાસ્થ્ય સમસ્યાઓ હતી; તેમની સરેરાશ ઉંમર 64.35 વર્ષ હતી. બંને જૂથોને સંભાળ રાખનારાઓ માટેનો સામાન્ય કાર્યક્રમ મળ્યો, જેમાં 90 મિનિટનાં ચાર સત્રો હતાં. વ્યાયામ જૂથે 12 અઠવાડિયામાં ફિઝિયોથેરાપિસ્ટના નેતૃત્વમાં ચિકિત્સાત્મક વ્યાયામનાં 36 સત્રો પણ કર્યાં, જ્યારે નિયંત્રણ જૂથને છ ટેલિફોન કૉલ મળ્યા.{4}",
+      "સારાંશમાં જીવનની ગુણવત્તાના શારીરિક ઘટક (d = 1.17), વ્યક્તિલક્ષી બોજ (d = 2.38), ચિંતા (d = 1.52), હતાશા (d = 1.37) અને સહનશક્તિ (d = 2.44) માટે વ્યાયામ જૂથની તરફેણમાં પરિણામો જણાવવામાં આવ્યાં હતાં, જેમાં જૂથો વચ્ચેના તફાવત p < 0.05 હતા. પારિવારિક કાર્ય, ચરબી વિનાનું દળ, ચરબીનું દળ, કમર-થાપાના ગુણોત્તર અથવા કમરના પરિઘમાં જૂથો વચ્ચે કોઈ નોંધપાત્ર તફાવત મળ્યો નહીં. 68માંથી 62 મહિલાઓ અભ્યાસમાં રહી (91.17%).{4}"
+     ]
+    },
+    {
+     "heading": "સ્પેનમાં મહિલાઓ માટે નવ મહિના સુધી દેખરેખ હેઠળ ઘરેલુ વ્યાયામ",
+     "paras": [
+      "Prieto-Prieto અને તેમના સહયોગીઓ (International Journal of Environmental Research and Public Health, 2022) એ સ્પેનના એક્સ્ટ્રેમાદુરામાં 50 કે તેથી વધુ વર્ષની એવી મહિલાઓનો અભ્યાસ કર્યો જેઓ ડિમેન્શિયા ધરાવતા સંબંધીની મુખ્ય સંભાળ રાખનાર હતી અને અઠવાડિયે ઓછામાં ઓછા 20 કલાક રૂબરૂ સંભાળ આપતી હતી. 48 મહિલાઓ (સરેરાશ ઉંમર 60.17 વર્ષ) ના ડેટાનું વિશ્લેષણ કરવામાં આવ્યું. 9 મહિના સુધી, 25 મહિલાઓએ ઘરે પર્સનલ ટ્રેનર સાથે અઠવાડિયે 60 મિનિટનાં બે સત્રો કર્યાં, જેમાં એરોબિક વ્યાયામ અને શરીરના વજનથી થતી ગતિશીલતા તથા શક્તિની કસરતોનો સમાવેશ થતો હતો; 23 મહિલાઓએ તેમની સામાન્ય પ્રવૃત્તિઓ ચાલુ રાખી.{5}",
+      "0 થી 100ના માપદંડ પર, જીવંતતાના સ્કોર વ્યાયામ જૂથમાં 54.80 થી 63.20 અને નિયંત્રણ જૂથમાં 50.22 થી 50.43 થયા. સામાન્ય સ્વાસ્થ્યના સ્કોર અનુક્રમે 57.16 થી 64.12 અને 57.39 થી 55.65 થયા. જીવંતતામાં જૂથો વચ્ચેનો અસમાયોજિત તફાવત 8.18 હતો (95% CI 0.29 થી 16.07). જીવનની ગુણવત્તાના એકંદર શારીરિક અને માનસિક ઘટકોના સ્કોરમાં નોંધપાત્ર તફાવત નહોતો.{5}"
+     ]
+    }
+   ],
+   "listHeading": "તુલનાઓ અને ટાંકેલા સ્રોતોએ શું શોધ્યું",
+   "items": [
+    {
+     "name": "ઝડપી ચાલ વિરુદ્ધ પોષણ શિક્ષણ (49 થી 82 વર્ષની મહિલાઓ)",
+     "why": "12 મહિના દરમિયાન, ચાલવાના જૂથમાં તણાવ હેઠળ સિસ્ટોલિક બ્લડ પ્રેશરના વધારામાં વધુ ઘટાડો થયો અને મૂલ્યાંકન કરેલી ઊંઘની ગુણવત્તામાં વધુ સુધારો થયો.{3}"
+    },
+    {
+     "name": "સંભાળ રાખનારાઓના કાર્યક્રમ સાથે વ્યાયામ વિરુદ્ધ માત્ર કાર્યક્રમ (50 વર્ષથી વધુ ઉંમરની મહિલાઓ)",
+     "why": "12 અઠવાડિયા પછી, જે જૂથે વ્યાયામ પણ કર્યો હતો તેમાં જીવનની ગુણવત્તા, વ્યક્તિલક્ષી બોજ, ચિંતા અને હતાશા વધુ અનુકૂળ હતાં.{4}"
+    },
+    {
+     "name": "સંભાળ મેળવતી વ્યક્તિ સાથે બેસીને તાઈ ચી વિરુદ્ધ સામાજિક મુલાકાતો (50 વર્ષ અને તેથી વધુ ઉંમરના સંભાળ રાખનારા)",
+     "why": "12 અઠવાડિયે, તાઈ ચી જૂથના 49.1% અને સામાજિક સંપર્ક જૂથના 29.6% લોકોમાં હતાશાના સ્કોર ઓછામાં ઓછા અડધા થઈ ગયા.{7}"
+    },
+    {
+     "name": "મધ્યમ વ્યાયામ વિરુદ્ધ કોઈ વ્યાયામ સૂચના નહીં (વૃદ્ધ સંભાળ રાખનારા)",
+     "why": "12 અઠવાડિયા દરમિયાન, વ્યાયામ જૂથમાં સંભાળ રાખનારનો બોજ અને થાક ઘટ્યો અને ઊંઘની ગુણવત્તા સુધરી, જ્યારે નિયંત્રણ જૂથમાં આવા કોઈ ફેરફાર થયા નહીં.{8}"
+    }
+   ],
+   "enoughHeading": "કોનો અભ્યાસ થયો અને મર્યાદાઓ",
+   "enough": [
+    "Ahn અને તેમના સહયોગીઓએ તેમની 12 ટ્રાયલમાંથી 2ને પદ્ધતિસરની ગુણવત્તામાં મજબૂત, 9ને મધ્યમ અને 1ને નબળી ગણી. તમામ 12 ટ્રાયલ એશિયા, યુરોપ અને ઉત્તર અમેરિકાના વિકસિત દેશોમાં થઈ હતી, અને સમીક્ષામાં અહીં વર્ણવેલી King અને તેમના સહયોગીઓ, Connell અને Janevic, Prieto-Prieto અને તેમના સહયોગીઓ, Chan અને તેમના સહયોગીઓ તથા Hirano અને તેમના સહયોગીઓની ટ્રાયલ સામેલ હતી.{2}",
+    "બે સ્પેનિશ ટ્રાયલમાં 62 અને 48 મહિલાઓનું વિશ્લેષણ કરવામાં આવ્યું. પ્રથમમાં, ફિઝિયોથેરાપિસ્ટ કે મહિલાઓથી તેમનું જૂથ છુપાવી શકાય તેમ નહોતું.{4}{5} Prieto-Prieto અને તેમના સહયોગીઓએ જણાવ્યું કે તેમનાં તારણો પુરુષોને અને અન્ય ઉંમરના અથવા અલગ સંભાળની પરિસ્થિતિઓ ધરાવતા લોકોને સાવધાનીપૂર્વક લાગુ પડે છે.{5} ટાંકેલા અભ્યાસોમાંથી કોઈએ એક દિવસનાં લગ્ન, ઘણા દિવસનાં લગ્ન અથવા દૂરના સ્થળે થતાં લગ્ન દરમિયાન વ્યાયામ માપ્યો નહોતો.{2}{3}{4}{5}{6}{7}{8}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "ડિમેન્શિયા ધરાવતા પતિઓની સંભાળ લેતી પત્નીઓ માટે ટેલિફોનના સહારે વ્યાયામ",
+     "paras": [
+      "Connell અને Janevic (Journal of Applied Gerontology, 2009) એ મિશિગન અને ઓહિયોની 157 મહિલાઓને રેન્ડમ રીતે વિભાજિત કરી, જેઓ ડિમેન્શિયા ધરાવતા તેમના પતિઓની મુખ્ય સંભાળ રાખનાર હતી અને તેમની સાથે ઘરે રહેતી હતી: 86ને છ મહિનાના કાર્યક્રમમાં અને 71ને નિયંત્રણ જૂથમાં. 6 મહિને વિશ્લેષણ કરાયેલા જૂથમાં 137 મહિલાઓ હતી, જેમની સરેરાશ ઉંમર 66.8 વર્ષ હતી. કાર્યક્રમમાં 14 ટેલિફોન કાઉન્સેલિંગ કૉલ અને વ્યાયામના વીડિયો સામેલ હતા, સાથે એરોબિક વ્યાયામ, સ્ટ્રેચિંગ અને શક્તિ તાલીમનાં લક્ષ્યો હતાં; નિયંત્રણ જૂથને અભ્યાસ પછી લેખિત સામગ્રી મળી.{6}",
+      "6 મહિને, સાપ્તાહિક વ્યાયામના સ્કોર કાર્યક્રમ જૂથમાં 7.0 અને નિયંત્રણ જૂથમાં 5.8 હતા. સમાયોજન પછી, કાર્યક્રમ જૂથમાં અનુભવાતો તણાવ 0.16 પોઇન્ટ વધુ ઘટ્યો હતો (p < .05). કાર્યક્રમ પૂરો થયાના છ મહિના પછી, 12 મહિને, કુલ સાપ્તાહિક વ્યાયામ, અનુભવાતા તણાવ અથવા હતાશામાં થયેલા ફેરફારમાં જૂથો વચ્ચે કોઈ નોંધપાત્ર તફાવત નહોતો; કાર્યક્રમ જૂથમાં વ્યાયામ પ્રત્યેની આત્મ-અસરકારકતા શરૂઆતની સરખામણીમાં વધુ રહી. બેમાંથી કોઈ પણ અનુવર્તી સમયે સંભાળના બોજમાં તફાવત નહોતો.{6}"
+     ]
+    },
+    {
+     "heading": "હોંગકોંગમાં સંભાળ રાખનારાઓ અને ડિમેન્શિયા ધરાવતા લોકો માટે બેસીને તાઈ ચી",
+     "paras": [
+      "Chan અને તેમના સહયોગીઓ (Hong Kong Medical Journal, 2020) એ હોંગકોંગમાં 50 કે તેથી વધુ વર્ષના બિનઔપચારિક સંભાળ રાખનારાઓ અને ડિમેન્શિયા ધરાવતા લોકોની 137 જોડીઓને રેન્ડમ રીતે વિભાજિત કરી; મોટાભાગના સંભાળ રાખનારા મહિલાઓ હતી અને તેમની સરેરાશ ઉંમર 68.2 વર્ષ હતી. 69 જોડીઓમાં, બંને વ્યક્તિઓએ 12 અઠવાડિયામાં ઘરે બેસીને તાઈ ચીનાં એક કલાકનાં આઠ સત્રો મેળવ્યાં. 68 જોડીઓમાં, એક સંશોધન સહાયકે વ્યાયામ સાથે સંબંધ ન ધરાવતી વાતચીત માટે આઠ ઘર મુલાકાતો કરી. બંને જૂથોને ટેલિફોન કૉલ પણ મળ્યા.{7}",
+      "સપ્તાહ 12માં, તાઈ ચી જૂથના 49.1% અને નિયંત્રણ જૂથના 29.6% સંભાળ રાખનારાઓમાં હતાશાના સ્કોરમાં ઓછામાં ઓછો 50% ઘટાડો થયો. ઉંમર, જાતિ, શિક્ષણ અને શરૂઆતની હતાશા માટે સમાયોજિત ઓડ્સ રેશિયો 2.55 હતો (95% CI 1.09–5.97). લેખકોએ જણાવ્યું કે હતાશા પરની લાભદાયી અસર સપ્તાહ 24 સુધી ટકી નહીં.{7}"
+     ]
+    },
+    {
+     "heading": "જાપાનમાં વૃદ્ધ સંભાળ રાખનારાઓ માટે મધ્યમ વ્યાયામ",
+     "paras": [
+      "Hirano અને તેમના સહયોગીઓ (Archives of Gerontology and Geriatrics, 2011) એ અલ્ઝાઇમર પ્રકારના ડિમેન્શિયા ધરાવતા વૃદ્ધ દર્દીઓ સાથે રહેતા 31 વૃદ્ધ સંભાળ રાખનારાઓને રેન્ડમ રીતે કાં તો 12 અઠવાડિયા સુધી અઠવાડિયે ત્રણ વખત મધ્યમ તીવ્રતાના વ્યાયામની સૂચના આપેલા જૂથમાં અથવા કોઈ સૂચના વિનાના નિયંત્રણ જૂથમાં વહેંચ્યા. વ્યાયામ જૂથમાં, ઝેરિટ સંભાળ બોજ ઇન્ટરવ્યૂના સ્કોર અને થાક અનુભવવાની આવૃત્તિ ઘટ્યાં, અને ઊંઘની ગુણવત્તા સુધરી (p < 0.05). નિયંત્રણ જૂથમાં આવા કોઈ ફેરફાર જોવા મળ્યા નહીં.{8}"
+     ]
+    },
+    {
+     "heading": "OnlineFitnessWorldwide વિશે",
+     "paras": [
+      "OnlineFitnessWorldwide લાઇવ ઓનલાઇન 1:1 અને નાના-જૂથનું કોચિંગ આપે છે—જેમાં લગ્નના મહેમાનો માટે યજમાન-પ્રાયોજિત ઓનલાઇન ફિટનેસ પણ સામેલ છે, જ્યાં યજમાનો તેમના મહેમાનોને નિઃશુલ્ક લાઇવ ઓનલાઇન સત્રો ઉપલબ્ધ કરાવે છે—અને કન્સલ્ટેશન WhatsApp દ્વારા થાય છે. આ પૃષ્ઠ પર ટાંકેલા કોઈપણ અભ્યાસે તેના સત્રોનું પરીક્ષણ કર્યું નથી."
+     ]
+    }
+   ],
+   "safety": [
+    "Montero-Cuadrado અને તેમના સહયોગીઓએ તેમની 12 અઠવાડિયાની ટ્રાયલ દરમિયાન 50 વર્ષથી વધુ ઉંમરની મહિલાઓના બેમાંથી કોઈ પણ જૂથમાં પ્રતિકૂળ અસરો નોંધી નહીં.{4} Prieto-Prieto અને તેમના સહયોગીઓએ 50 કે તેથી વધુ વર્ષની મહિલાઓ સાથેના તેમના 9 મહિનાના ઘરેલુ હસ્તક્ષેપ દરમિયાન કોઈ પ્રતિકૂળ ઘટના ન બન્યાનું જણાવ્યું.{5}",
+    "Chan અને તેમના સહયોગીઓની ટ્રાયલમાં એવા સંભાળ રાખનારાઓ અને ડિમેન્શિયા ધરાવતા લોકોને બાકાત રાખવામાં આવ્યા હતા જેમની પરિસ્થિતિઓ શારીરિક તાલીમને અયોગ્ય બનાવતી હતી, જેમ કે હાડકાં અને સાંધાની ગંભીર સમસ્યાઓ અથવા અસ્થિર તબીબી પરિસ્થિતિઓ.{7} WHO જણાવે છે: \"એ સ્વીકારવું મહત્વપૂર્ણ છે કે ડિમેન્શિયા સાથે જીવતી વ્યક્તિને સંભાળ અને સહારો આપવો પડકારજનક હોઈ શકે છે, જે સંભાળ રાખનારના પોતાના સ્વાસ્થ્ય અને સુખાકારીને અસર કરે છે.\"{1}"
+   ],
+   "faq": [
+    {
+     "q": "શું શારીરિક પ્રવૃત્તિથી સંભાળ રાખનારનો બોજ ઘટ્યો?",
+     "a": "Ahn અને તેમના સહયોગીઓના મેટા-વિશ્લેષણમાં, 8 ટ્રાયલમાં સંભાળ રાખનારના વ્યક્તિલક્ષી બોજનો સંયુક્ત તફાવત આંકડાકીય રીતે નોંધપાત્ર નહોતો.{2} Montero-Cuadrado અને તેમના સહયોગીઓની સ્પેનિશ ટ્રાયલમાં વ્યાયામ જૂથમાં નિયંત્રણ જૂથ કરતાં વ્યક્તિલક્ષી બોજ ઓછો જણાયો (d = 2.38).{4}"
+    },
+    {
+     "q": "શું વ્યાયામ કાર્યક્રમ પૂરો થયા પછી પરિણામો ટક્યાં?",
+     "a": "Connell અને Janevic ને તેમનો કાર્યક્રમ પૂરો થયાના છ મહિના પછી સાપ્તાહિક વ્યાયામ અથવા અનુભવાતા તણાવમાં થયેલા ફેરફારોમાં કોઈ નોંધપાત્ર તફાવત મળ્યો નહીં.{6} Chan અને તેમના સહયોગીઓએ જણાવ્યું કે હસ્તક્ષેપ પૂરો થયાના 12 અઠવાડિયા પછી હતાશા સંબંધિત લાભ ટક્યો નહીં.{7}"
+    },
+    {
+     "q": "અભ્યાસ કરાયેલા સંભાળ રાખનારાઓમાં કેટલી મહિલાઓ હતી?",
+     "a": "અહીં વર્ણવેલી ટ્રાયલમાંથી ચારમાં માત્ર મહિલાઓ સામેલ હતી: King અને તેમના સહયોગીઓ, Montero-Cuadrado અને તેમના સહયોગીઓ, Prieto-Prieto અને તેમના સહયોગીઓ, તથા Connell અને Janevic ની ટ્રાયલ.{3}{4}{5}{6} હોંગકોંગની ટ્રાયલમાં મોટાભાગના સંભાળ રાખનારા મહિલાઓ હતી.{7}"
+    }
+   ],
+   "updated": "31 ડિસેમ્બર 2026",
+   "credentialsNote": "ASCA Level 1 (સ્ટ્રેન્થ અને કન્ડિશનિંગ) અને ACE (એનાટોમી અને બાયોમિકેનિક્સ). આ કોચ પાસેનાં પ્રમાણપત્રો છે; તેમાંથી કોઈ પણ તબીબી કે આહારશાસ્ત્ર લાયકાત નથી. આમાંની કોઈ પણ સંસ્થા આ વ્યવસાય કે આ લેખને સમર્થન આપતી નથી. આ પાના પર ટાંકેલાં જર્નલ્સ, લેખકો અને સંસ્થાઓ ફક્ત સ્રોત તરીકે ટાંકવામાં આવ્યાં છે અને OnlineFitnessWorldwide કે આ લેખને સમર્થન આપતાં નથી.",
+   "labels": {
+    "home": "હોમ",
+    "blog": "બ્લોગ",
+    "why": "શા માટે",
+    "how": "કેવી રીતે",
+    "dose": "ડોઝ",
+    "sources": "સ્રોતો",
+    "readIn": "આ ભાષામાં વાંચો",
+    "programs": "પ્રોગ્રામ જુઓ",
+    "whatsapp": "WhatsApp પર પૂછો",
+    "whatsappText": "નમસ્તે Susmit, મેં વધુ ઉંમરે પરિવારની સંભાળ લેનારાઓ માટે વ્યાયામ વિશેનો લેખ વાંચ્યો અને કન્સલ્ટેશન બુક કરવા માગું છું",
+    "skip": "સામગ્રી પર જાઓ",
+    "crumb": "વધુ ઉંમરે પરિવારની સંભાળ લેનારાઓ માટે વ્યાયામ"
+   },
+   "authorLine": "લેખક: સુસ્મિત જાલાન, Online Fitness Worldwide માં સ્ટ્રેન્થ અને કન્ડિશનિંગ કોચ."
+  }
+ }
+}
