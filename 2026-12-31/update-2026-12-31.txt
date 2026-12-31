@@ -1,0 +1,54 @@
+# Online Fitness Worldwide – daily update, Thu 31 Dec 2026 (IST)
+
+Hi Jennifer, here is today's update for you as our Collab. Reply to this email with any feedback, ideas or changes you'd like, and we'll use your replies to shape product updates.
+
+## Blog
+- 3 new posts today, each in 7 languages (en, ar, hi, es, zh, ja, gu). Each has a new cover image and a mid-post call to action. None has an ebook block (none of the three is listed in the ebooks map, and the pages have no Kindle or ebook link).
+- Batch 78, pushed 09:08 IST: Exercise for family caregivers in later life: the evidence (slug exercise-for-family-caregivers-in-later-life), 8 sources (World Health Organization dementia fact sheet, 26 October 2026; Ahn et al. 2025 systematic review and meta-analysis of physical activity among informal caregivers of people with cognitive decline; King et al. 2002 trial of moderate-intensity exercise and responses to family caregiving; Montero-Cuadrado et al. 2020 trial of a physical therapeutic exercise programme for caregivers of dependent patients; Prieto-Prieto et al. 2022 trial of a home-based exercise program for dementia caregivers; Connell and Janevic 2009 trial of a telephone-based exercise intervention for dementia caregiving wives; Chan et al. 2020 home-based exercise intervention for caregivers of persons with dementia; Hirano et al. 2011 trial of regular exercise and subjective burden in caregivers of dementia patients). The post says none of the cited studies measured exercise during weddings, and that none of the studies cited tested OnlineFitnessWorldwide sessions.
+- Batch 79, pushed 14:08 IST: Exercise and blood cholesterol after menopause: the evidence (slug exercise-and-blood-cholesterol-after-menopause), 8 sources (CDC About Cholesterol, 20 May 2025; Bernal et al. 2025 systematic review and meta-analysis of physical exercise and the lipid profile of perimenopausal and postmenopausal women; He et al. 2023 systematic review and meta-analysis of resistance training and lipid profile in postmenopausal women; Asikainen et al. 2003 walking trials in postmenopausal women; Marques et al. 2009 trial of resistance and multicomponent exercise on lipid profiles of older women; Rossi et al. 2016 comparison of combined training with aerobic training on the lipid profile in postmenopausal women; Stefanick et al. 1998 trial of diet and exercise in men and postmenopausal women with low HDL and high LDL cholesterol; Bull et al. WHO 2020 guidelines on physical activity and sedentary behaviour). The post says none of the studies cited tested OnlineFitnessWorldwide sessions.
+- Batch 80, pushed 19:13 IST: Walking after meals and blood glucose: the evidence (slug walking-after-meals-and-blood-glucose), 8 sources (Engeroff et al. 2023 systematic review and meta-analysis of the acute postprandial glycemic response to exercise before and after meals; Nygaard et al. 2009 study of slow postmeal walking and postprandial glycemia in middle-aged women; DiPietro et al. 2013 trial of three 15-minute bouts of postmeal walking in older people at risk for impaired glucose tolerance; Reynolds et al. 2016 trial of advice to walk after meals in type 2 diabetes; Colberg et al. 2009 comparison of postprandial walking with pre-dinner exercise in type 2 diabetes; Diekmann et al. 2019 trial that found moderate postmeal walking had no beneficial effects over resting on postprandial glycemia in older adults with a cardiovascular disease risk phenotype; Kang et al. 2023 systematic review and meta-analysis of postprandial exercise and glycemic responses; NHS page on low blood sugar). The post says none of the studies cited tested OnlineFitnessWorldwide sessions.
+- Previews (source HTML; live URL only after cPanel upload):
+  - https://github.com/susmitjalan0-design/online-fitness-worldwide/blob/grokbot/blog-on-latest/cpanel-overlay/blog/exercise-for-family-caregivers-in-later-life/index.html
+  - https://github.com/susmitjalan0-design/online-fitness-worldwide/blob/grokbot/blog-on-latest/cpanel-overlay/blog/exercise-and-blood-cholesterol-after-menopause/index.html
+  - https://github.com/susmitjalan0-design/online-fitness-worldwide/blob/grokbot/blog-on-latest/cpanel-overlay/blog/walking-after-meals-and-blood-glucose/index.html
+- Design unchanged (no changes under src or public on the branch between yesterday's head and today's head).
+- Research: knowledge-base entry for 31 Dec (Google Books) at research/knowledge-base/2026-12-31.md, 12 books on menopause and healthy ageing, strength and conditioning, corporate teams and events, and marketing. No new bot was added today.
+
+## Carousels
+- 1 carousel, 10 slides, on the Batch 78 post (exercise for family caregivers in later life): /workspace/carousel/2026-12-31. Caption, alt text and sources are in the zip. The PNG slides stay on the box in carousel/2026-12-31/ofw-carousel-2026-12-31.zip.
+- That carousel was emailed to you at 11:44 IST today from sydneysoutreach@gmail.com, in the daily Instagram carousels thread. No separate carousels were made today for the Batch 79 or Batch 80 posts.
+- The carousel links to the Batch 78 article, which is not live yet, so it should wait until that post is uploaded before it is published with its current link.
+
+## Other deliverables
+- Cover images for the three new posts (blog-covers folder, on the box).
+- No new cPanel upload package was prepared today. The latest package is still /workspace/upload-2026-12-29-evening/ofw-batches-66-74-cpanel.zip, which covers 9 posts from 25 to 29 Dec and does not include Batches 75 to 80.
+
+## Site deploys
+- None of today's posts are live. Checked tonight: the three new post URLs return 404, and none of them appears on the live blog index or in sitemap.xml. The live blog index and sitemap show Last-Modified Wed 30 Dec 2026 21:56 IST. That is later than the 27 Dec timestamp noted in yesterday's update, but the posts from 25 Dec onward, including today's three, are still absent from the live index and sitemap. Nothing from today's batches was uploaded.
+
+## Outreach
+- Cold emails sent today from sydneysoutreach@gmail.com: 0. Gmail Sent for today has only the 31 Dec carousel email to you. No entry for today in the outreach sent log; the last entry is 20 Oct 2026.
+- Outreach is still on hold, waiting on the group size, session slots and booking link from Susmit before Sydney restarts (up to 8/day). The outreach send config still has ready_to_send false, with group size, session slots and booking link empty.
+
+## GitHub (never main)
+- Branch grokbot/blog-on-latest, head edaa25f: https://github.com/susmitjalan0-design/online-fitness-worldwide/commit/edaa25fb2d9f7c7095c6445b9161bca9b9ff1be1
+- Today's commits: 18 commits across three batches. Batch 78, 6 commits (4230357 to e13ce52), pushed 09:08 IST. Batch 79, 6 commits (85f3b30 to 9a929fd), pushed 14:08 IST. Batch 80, 6 commits (670095a to edaa25f), pushed 19:13 IST. The website bot works on this same branch. Local working copies of today's post files match the branch; nothing from today was left unpushed. There is no separate website-bot branch on the remote.
+- History: https://github.com/susmitjalan0-design/online-fitness-worldwide/commits/grokbot/blog-on-latest
+- Backup branch daily-backup, folder 2026-12-31: https://github.com/susmitjalan0-design/online-fitness-worldwide/tree/daily-backup/2026-12-31
+- Outreach logs, contacts and credentials are not pushed (public repo).
+- Old prototype files in the stale clone (including best-exercises-after-a-long-break) were left alone and not pushed.
+
+## Pending
+- Upload the cPanel package for the unpublished posts to the live host and check the live pages. The 29 Dec evening package covers Batches 66 to 74; Batches 75 to 80 are not in it yet.
+- Restart cold outreach once Susmit gives the group size, slots and booking link.
+- Add the ebook block to recent posts, including today's three.
+- Clinician review of the recent posts, including today's three, especially the cholesterol and blood-glucose posts.
+- Carousels for the Batch 79 and Batch 80 posts have not been made. Carousels for earlier posts, including Batches 73, 74, 76 and 77, are also still unmade.
+
+## Where your input helps most
+- Three posts in one day again: is one blog a day still the right pace, or is three useful? Today's posts are exercise for family caregivers in later life, exercise and blood cholesterol after menopause, and walking after meals and blood glucose.
+- The unpublished posts from 25 Dec onward are still not live, and today's three are not in the latest upload package. Should the next site step be one upload that includes Batches 66 to 80?
+- Ebook block: which of our Kindle ebooks would you put beside today's three posts?
+
+## Your feedback in action
+- No new reply from you since the last update.

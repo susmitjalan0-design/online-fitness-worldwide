@@ -1,0 +1,111 @@
+{
+ "metaTitle": "Exercise for family caregivers in later life: the evidence",
+ "metaDescription": "WHO figures and randomised trials from several countries on exercise for women and other adults caring for relatives, mostly people living with dementia.",
+ "h1": "Exercise for family caregivers in later life: the evidence",
+ "dek": "What randomised trials and a meta-analysis found when family caregivers did walking, strength exercise, Tai Chi or other physical activity.",
+ "intro": [
+  "The World Health Organization (WHO, 2026) states that informal carers, such as family members and close friends, provide on average 5 hours of care and supervision per day for people living with dementia. WHO also states that women provide 70% of care hours for people living with dementia worldwide, and that providing care can affect the carer's own health and well-being.{1}",
+  "The studies below enrolled family caregivers of adults; four of the trials enrolled only women.{3}{4}{5}{6}"
+ ],
+ "sections": [
+  {
+   "heading": "Twelve randomised trials combined in a meta-analysis",
+   "paras": [
+    "Ahn and colleagues (Western Journal of Nursing Research, 2025) reviewed 12 randomised trials with 1,163 informal caregivers of people with Alzheimer's disease and related dementias. The mean age was 64 years. The trials took place in the United States (7), Spain (2), China (1), Japan (1) and the United Kingdom (1); 5 of the 12 enrolled only women. Activities included walking, Tai Chi and programmes combining aerobic, strengthening, stretching or balance activities, compared with standard care or another intervention without physical activity.{2}",
+    "Compared with controls, physical activity improved static balance (2 studies; standardised mean difference 0.45, 95% CI 0.15 to 0.76) and psychological well-being (2 studies; 0.46, 95% CI 0.18 to 0.75). The pooled differences were not statistically significant for perceived stress (5 studies; 0.22, 95% CI −0.10 to 0.55), depressive symptoms (6 studies; 0.26, 95% CI −0.23 to 0.76) or subjective caregiver burden (8 studies; −0.24, 95% CI −1.06 to 0.57).{2}",
+    "In the studies of women only, Ahn and colleagues likewise found no significant pooled effect on perceived stress, depressive symptoms or subjective caregiver burden (3 studies each). In one study of women only, a control condition recommending a heart-healthy diet had a favourable effect on anxiety compared with physical activity.{2}"
+   ]
+  },
+  {
+   "heading": "Brisk walking at home for women caring for a relative with dementia",
+   "paras": [
+    "King and colleagues (The Journals of Gerontology: Series A, 2002) randomised 100 women aged 49 to 82 years who were sedentary, free of cardiovascular disease and caring for a relative with dementia. Over 12 months, one group received a prescription for home-based brisk walking, supervised by telephone: four sessions of 30 to 40 minutes per week. The comparison group received nutrition education.{3}",
+    "Systolic blood pressure reactivity to stress changed from 21.6 to 12.4 mm Hg in the exercise group and from 17.9 to 17.7 mm Hg in the nutrition group (p < .024). Rated sleep quality also improved more with exercise (p < .05). Both groups reported improvements in psychological distress.{3}"
+   ]
+  },
+  {
+   "heading": "Physiotherapist-led exercise for women over 50 in Spain",
+   "paras": [
+    "Montero-Cuadrado and colleagues (International Journal of Environmental Research and Public Health, 2020) recruited 68 women over 50 years of age at two primary care centres in Valladolid, Spain. The women were caring for a dependent relative and had their own health problems; their average age was 64.35 years. Both groups received the usual caregiver programme of four 90-minute sessions. The exercise group also did 36 sessions of therapeutic exercise led by a physiotherapist over 12 weeks, while the control group received six telephone calls.{4}",
+    "The abstract reported results favouring the exercise group for the physical component of quality of life (d = 1.17), subjective burden (d = 2.38), anxiety (d = 1.52), depression (d = 1.37) and endurance (d = 2.44), with differences between groups at p < 0.05. No significant between-group differences were found for family function, fat-free mass, fat mass, waist–hip ratio or waist circumference. Of the 68 women, 62 were retained (91.17%).{4}"
+   ]
+  },
+  {
+   "heading": "Nine months of supervised home exercise for women in Spain",
+   "paras": [
+    "Prieto-Prieto and colleagues (International Journal of Environmental Research and Public Health, 2022) studied women aged 50 or older in Extremadura, Spain, who were the primary caregivers of a relative with dementia and provided at least 20 hours of in-person care per week. Data from 48 women (mean age 60.17 years) were analysed. For 9 months, 25 women did two 60-minute sessions per week at home with a personal trainer, including aerobic exercise and body-weight mobility and strength exercises; 23 continued their usual activities.{5}",
+    "On a scale from 0 to 100, vitality scores changed from 54.80 to 63.20 in the exercise group and from 50.22 to 50.43 in the control group. General health scores changed from 57.16 to 64.12 and from 57.39 to 55.65, respectively. The unadjusted between-group difference in vitality was 8.18 (95% CI 0.29 to 16.07). The overall physical and mental component scores of quality of life did not differ significantly.{5}"
+   ]
+  }
+ ],
+ "listHeading": "Comparisons and what the cited sources found",
+ "items": [
+  {
+   "name": "Brisk walking versus nutrition education (women aged 49 to 82)",
+   "why": "Over 12 months, the walking group had a larger reduction in the rise of systolic blood pressure under stress and a greater improvement in rated sleep quality.{3}"
+  },
+  {
+   "name": "Exercise added to a caregiver programme versus the caregiver programme alone (women over 50)",
+   "why": "After 12 weeks, quality of life, subjective burden, anxiety and depression favoured the group that also exercised.{4}"
+  },
+  {
+   "name": "Sitting Tai Chi together with the person receiving care versus social visits (caregivers aged 50 and older)",
+   "why": "At 12 weeks, depression scores fell by at least half in 49.1% of the Tai Chi group and 29.6% of the social-contact group.{7}"
+  },
+  {
+   "name": "Moderate exercise versus no exercise prescription (elderly caregivers)",
+   "why": "Over 12 weeks, caregiver burden and fatigue decreased and sleep quality improved within the exercise group, with no such changes in the control group.{8}"
+  }
+ ],
+ "enoughHeading": "Who was studied and the limits",
+ "enough": [
+  "Ahn and colleagues rated 2 of their 12 trials as strong in methodological quality, 9 as moderate and 1 as weak. All 12 were in developed countries in Asia, Europe and North America, and the review included the trials by King and colleagues, Connell and Janevic, Prieto-Prieto and colleagues, Chan and colleagues, and Hirano and colleagues described here.{2}",
+  "The two Spanish trials analysed 62 and 48 women. In the first, neither the physiotherapist nor the women could be blinded to their group.{4}{5} Prieto-Prieto and colleagues stated that their conclusions apply with caution to men and to people of other ages or with different caregiving circumstances.{5} None of the cited studies measured exercise during single-day, multi-day or destination weddings.{2}{3}{4}{5}{6}{7}{8}"
+ ],
+ "sectionsAfter": [
+  {
+   "heading": "Telephone-supported exercise for wives caring for husbands with dementia",
+   "paras": [
+    "Connell and Janevic (Journal of Applied Gerontology, 2009) randomised 157 women in Michigan and Ohio who were the primary caregivers of their husbands with dementia and lived with them at home: 86 to a six-month programme and 71 to a control group. The analysed group at 6 months was 137 women, average age 66.8 years. The programme included 14 telephone counselling calls and exercise videos, with goals for aerobic exercise, stretching and strength training; controls received written materials after the study.{6}",
+    "At 6 months, weekly exercise scores were 7.0 in the programme group and 5.8 in the control group. After adjustment, perceived stress had decreased by 0.16 points more in the programme group (p < .05). At 12 months, six months after the programme ended, there was no significant difference between groups in the change in total weekly exercise, perceived stress or depression; exercise self-efficacy remained higher relative to baseline in the programme group. Caregiving burden did not differ at either follow-up.{6}"
+   ]
+  },
+  {
+   "heading": "Sitting Tai Chi for caregivers and people with dementia in Hong Kong",
+   "paras": [
+    "Chan and colleagues (Hong Kong Medical Journal, 2020) randomised 137 pairs of informal caregivers aged 50 or older and people with dementia in Hong Kong; most caregivers were women, and their mean age was 68.2 years. In 69 pairs, both people received eight one-hour home sessions of sitting Tai Chi over 12 weeks. In 68 pairs, a research assistant made eight home visits for conversation unrelated to exercise. Both groups also received telephone calls.{7}",
+    "At week 12, 49.1% of caregivers in the Tai Chi group and 29.6% in the control group had a reduction of at least 50% in depression scores. Adjusted for age, sex, education and baseline depression, the odds ratio was 2.55 (95% CI 1.09–5.97). The authors reported that the beneficial effect on depression was not sustained at week 24.{7}"
+   ]
+  },
+  {
+   "heading": "Moderate exercise for elderly caregivers in Japan",
+   "paras": [
+    "Hirano and colleagues (Archives of Gerontology and Geriatrics, 2011) randomly assigned 31 elderly caregivers living with older patients with Alzheimer's-type dementia either to prescribed moderate-intensity exercise three times per week for 12 weeks or to a control group with no prescription. In the exercise group, scores on the Zarit Burden Interview and the frequency of feeling fatigued decreased, and sleep quality improved (p < 0.05). The control group showed no such changes.{8}"
+   ]
+  },
+  {
+   "heading": "About OnlineFitnessWorldwide",
+   "paras": [
+    "OnlineFitnessWorldwide offers live online 1:1 and small-group coaching—including host-sponsored online fitness for wedding guests, where wedding hosts provide complimentary live online sessions for their guests—with consultation via WhatsApp. None of the studies cited on this page tested its sessions."
+   ]
+  }
+ ],
+ "safety": [
+  "Montero-Cuadrado and colleagues recorded no adverse effects in either group of women over 50 during their 12-week trial.{4} Prieto-Prieto and colleagues reported no adverse events during their 9-month home-based intervention with women aged 50 or older.{5}",
+  "The trial by Chan and colleagues excluded caregivers and people with dementia who had conditions that made physical training unsuitable, such as significant orthopaedic problems or unstable medical conditions.{7} WHO states: \"It is important to recognize that providing care and support for a person living with dementia can be challenging, impacting the carer’s own health and well-being.\"{1}"
+ ],
+ "faq": [
+  {
+   "q": "Did physical activity reduce caregiver burden?",
+   "a": "In the meta-analysis by Ahn and colleagues, the pooled difference in subjective caregiver burden across 8 trials was not statistically significant.{2} The Spanish trial by Montero-Cuadrado and colleagues found lower subjective burden in the exercise group than in the control group (d = 2.38).{4}"
+  },
+  {
+   "q": "Did the results last after the exercise programme ended?",
+   "a": "Connell and Janevic found no significant difference in changes in weekly exercise or perceived stress six months after their programme ended.{6} Chan and colleagues reported that the benefit for depression was not sustained 12 weeks after the intervention ended.{7}"
+  },
+  {
+   "q": "How many of the studied caregivers were women?",
+   "a": "Four of the trials described here enrolled only women: King and colleagues, Montero-Cuadrado and colleagues, Prieto-Prieto and colleagues, and Connell and Janevic.{3}{4}{5}{6} Most caregivers in the Hong Kong trial were women.{7}"
+  }
+ ]
+}

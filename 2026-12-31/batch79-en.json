@@ -1,0 +1,111 @@
+{
+ "metaTitle": "Exercise and blood cholesterol after menopause: the evidence",
+ "metaDescription": "Meta-analyses and randomised trials of aerobic exercise, walking and resistance training and blood cholesterol and triglycerides in postmenopausal women.",
+ "h1": "Exercise and blood cholesterol after menopause: the evidence",
+ "dek": "What studies of postmenopausal women and older women found when they compared exercise programmes and measured cholesterol and triglycerides.",
+ "intro": [
+  "The US Centers for Disease Control and Prevention (CDC) describes a lipid profile as a test of blood cholesterol and triglycerides. It lists low-density lipoprotein (LDL) cholesterol, high-density lipoprotein (HDL) cholesterol, triglycerides and total cholesterol. According to the CDC, high levels of LDL cholesterol can lead to plaque buildup in the arteries and result in heart disease or stroke.{1}",
+  "Bernal and colleagues (2025) describe postmenopause as the absence of menstruation for more than 12 months and perimenopause as the period of irregular menstrual cycles before the last menstruation.{2}"
+ ],
+ "sections": [
+  {
+   "heading": "Thirty randomised trials in perimenopausal and postmenopausal women",
+   "paras": [
+    "Bernal and colleagues (Brazilian Journal of Medical and Biological Research, 2025) reviewed 30 randomised trials: 27 included only postmenopausal women, 2 only perimenopausal women and 1 both. The analysed trials included 1,474 postmenopausal participants (880 in exercise groups and 594 in control groups) and 98 perimenopausal participants. The review excluded studies involving women using hormone replacement therapy or combined treatments.{2}",
+    "In postmenopausal women with obesity, 16 weeks of aerobic training, compared with control or comparison groups, increased HDL cholesterol (mean difference 3.88 mg/dL, 95% CI 0.56 to 7.20) and reduced total cholesterol (−22.36 mg/dL, 95% CI −29.67 to −15.05) and LDL cholesterol (−17.86 mg/dL, 95% CI −25.97 to −9.75). In the same population, 12 weeks of resistance training increased HDL cholesterol (4.20 mg/dL, 95% CI 1.16 to 7.23) and reduced triglycerides (−14.86 mg/dL, 95% CI −26.62 to −3.09) and LDL cholesterol (−16.36 mg/dL, 95% CI −28.05 to −4.67).{2}",
+    "In the same review, eight weeks of aerobic training in postmenopausal women did not significantly change triglycerides, total cholesterol, LDL cholesterol or HDL cholesterol. Twenty-four weeks of walking in postmenopausal women with metabolic disorders did not significantly change triglycerides (−9.33 mg/dL, 95% CI −31.62 to 12.95) or HDL cholesterol (1.03 mg/dL, 95% CI −2.68 to 4.74). In perimenopausal women, exercise increased HDL cholesterol by 4.89 mg/dL (95% CI 0.97 to 8.81), with low certainty of evidence.{2}"
+   ]
+  },
+  {
+   "heading": "Nineteen randomised trials of resistance training",
+   "paras": [
+    "He and colleagues (European Journal of Obstetrics & Gynecology and Reproductive Biology, 2023) pooled 19 randomised trials of resistance training in postmenopausal women. Resistance training reduced total cholesterol (weighted mean difference −11.47 mg/dL, p = 0.002), LDL cholesterol (−8.48 mg/dL, p = 0.01) and triglycerides (−6.61 mg/dL, p = 0.043).{3}",
+    "He and colleagues reported that the decrease in total cholesterol was −10.77 mg/dL in participants younger than 60 years, −12.36 mg/dL in those with high cholesterol before enrolment and −19.35 mg/dL in those with obesity. HDL cholesterol decreased by 2.97 mg/dL (p = 0.01) in participants with obesity; the authors stated that an effect on HDL cholesterol was observed only in this group.{3}"
+   ]
+  },
+  {
+   "heading": "Two walking trials in healthy postmenopausal women",
+   "paras": [
+    "Asikainen and colleagues (Scandinavian Journal of Medicine & Science in Sports, 2003) conducted two randomised controlled trials in healthy, sedentary postmenopausal women. The trials started with 134 and 121 women; 130 and 116 completed them. The walking groups walked 5 days a week and were compared with control groups. In the first trial, women walked at 65% of maximal aerobic power in one or two daily bouts, expending 300 kcal in total. In the second, intensity was 45% or 55% of maximal aerobic power and each session expended 200 or 300 kcal.{4}",
+    "Systolic blood pressure, serum lipoproteins and insulin levels did not change in either trial. In the first trial, mean diastolic blood pressure in the two combined walking groups declined by 3.0 mm Hg (95% CI −5.5 to −0.4) compared with controls.{4}"
+   ]
+  },
+  {
+   "heading": "Eight months of exercise for women aged 60 to 79 in Portugal",
+   "paras": [
+    "Marques and colleagues (Maturitas, 2009) randomly assigned 77 women from Porto, Portugal, aged 60 to 79 years, to a multicomponent exercise programme or a resistance exercise programme. Both groups trained twice weekly for 8 months. Multicomponent exercise included aerobic exercise, muscular endurance, balance and flexibility; resistance exercise included leg press, leg extensions and curls, chest raises, lateral raises, overhead press and abdominal exercises.{5}",
+    "After 8 months, the multicomponent group had lower triglycerides (−5.1%, p = 0.006) and higher HDL cholesterol (+9.3%, p < 0.001) than at the start. The resistance group had no significant changes in its lipid profile. Distance in the 6-minute walk test increased by 6.4% in the multicomponent group and 6.0% in the resistance group.{5}"
+   ]
+  }
+ ],
+ "listHeading": "Comparisons and what the cited sources found",
+ "items": [
+  {
+   "name": "Walking versus control (healthy postmenopausal women)",
+   "why": "In two randomised trials, serum lipoproteins did not change with walking 5 days a week.{4}"
+  },
+  {
+   "name": "Multicomponent exercise versus resistance exercise (women aged 60 to 79)",
+   "why": "Over 8 months, triglycerides decreased and HDL cholesterol increased within the multicomponent group; the resistance group had no significant lipid changes.{5}"
+  },
+  {
+   "name": "Aerobic exercise versus aerobic plus strength training (postmenopausal women with obesity)",
+   "why": "With equalised training loads, there were no significant differences between the two exercise programmes.{6}"
+  },
+  {
+   "name": "Diet plus aerobic exercise versus no intervention (postmenopausal women aged 45 to 64)",
+   "why": "After one year, LDL cholesterol decreased by 14.5 mg/dL in the combined group and by 2.5 mg/dL in the control group.{7}"
+  }
+ ],
+ "enoughHeading": "Who was studied and the limits",
+ "enough": [
+  "Bernal and colleagues listed as limitations the small number of participants in the trials, the lack of control for factors such as diet, and the moderate methodological quality of the studies. None of the included trials blinded participants or assessors. Their pooled estimates for postmenopausal women were specific to subgroups defined by the type and duration of exercise, and some were limited to women with obesity or metabolic disorders.{2}",
+  "The studies cited here enrolled postmenopausal women, perimenopausal women or older women; the trial by Stefanick and colleagues also enrolled men. They reported organised exercise programmes rather than exercise during weddings or wedding travel.{2}{3}{4}{5}{6}{7}"
+ ],
+ "sectionsAfter": [
+  {
+   "heading": "Aerobic training and combined training for postmenopausal women with obesity",
+   "paras": [
+    "Rossi and colleagues (Journal of Strength and Conditioning Research, 2016) divided 65 postmenopausal women with obesity (mean age 61.0 ± 6.3 years) into three groups: aerobic training (15), combined strength and aerobic training (32) and control (18). The exercise groups had equalised training loads.{6}",
+    "Body fat percentage differed significantly between the combined group (−3.9%) and the control group (+0.31%); the change in the aerobic group was −2.8%. HDL cholesterol increased in the combined group, and the ratio of cholesterol to HDL cholesterol decreased in the aerobic group. The authors found no significant differences between the two exercise programmes.{6}"
+   ]
+  },
+  {
+   "heading": "Exercise and diet over one year in women with abnormal cholesterol levels",
+   "paras": [
+    "Stefanick and colleagues (The New England Journal of Medicine, 1998) studied 180 postmenopausal women aged 45 to 64 years and 197 men aged 30 to 64 years. The women had low HDL cholesterol (59 mg/dL or less) and moderately elevated LDL cholesterol (above 125 but below 210 mg/dL). Participants were randomly assigned to aerobic exercise, a diet moderately low in fat and cholesterol, diet plus exercise, or no intervention, for one year.{7}",
+    "Among the women, LDL cholesterol decreased by 14.5 ± 22.2 mg/dL with diet plus exercise, compared with 2.5 ± 16.6 mg/dL in the control group (p < 0.05). With diet alone, LDL cholesterol in women decreased by 7.3 ± 18.9 mg/dL, which was not a significant difference from controls. Changes in HDL cholesterol and triglycerides did not differ significantly among the groups, in either women or men.{7}"
+   ]
+  },
+  {
+   "heading": "WHO guidelines on physical activity",
+   "paras": [
+    "The World Health Organization (WHO) 2020 guidelines state: \"Adults should do at least 150–300 min of moderate-intensity aerobic physical activity, or at least 75–150 min of vigorous-intensity aerobic physical activity, or an equivalent combination of moderate-intensity and vigorous-intensity activity throughout the week for substantial health benefits.\" The same guidelines state: \"Adults should also do muscle-strengthening activities at moderate or greater intensity that involve all major muscle groups on 2 or more days a week, as these provide additional health benefits.\"{8}"
+   ]
+  },
+  {
+   "heading": "About OnlineFitnessWorldwide",
+   "paras": [
+    "OnlineFitnessWorldwide offers live online 1:1 and small-group coaching—including host-sponsored online fitness for wedding guests, where wedding hosts provide complimentary live online sessions for their guests—with consultation via WhatsApp. None of the studies cited on this page tested its sessions."
+   ]
+  }
+ ],
+ "safety": [
+  "The CDC states: \"The only way to know whether you have high cholesterol is to get your cholesterol checked by your health care team.\"{1}",
+  "The WHO 2020 guidelines state: \"Adults with chronic conditions may wish to consult with a physical activity specialist or healthcare professional for advice on the types and amounts of activity appropriate for their individual needs, abilities, functional limitations/complications, medications and overall treatment plan.\" WHO also states: \"Those who develop new symptoms when increasing their levels of activity should consult a healthcare provider.\"{8}"
+ ],
+ "faq": [
+  {
+   "q": "Did resistance training change cholesterol in postmenopausal women?",
+   "a": "In the 19 trials pooled by He and colleagues, resistance training reduced total cholesterol, LDL cholesterol and triglycerides. HDL cholesterol decreased in the subgroup of participants with obesity.{3}"
+  },
+  {
+   "q": "Did every study of walking or aerobic exercise find lower cholesterol?",
+   "a": "No. Serum lipoproteins did not change in the two walking trials by Asikainen and colleagues.{4} Bernal and colleagues found changes with 16 weeks of aerobic training in postmenopausal women with obesity, but no significant changes with eight weeks of aerobic training in postmenopausal women.{2}"
+  },
+  {
+   "q": "Did the trial of diet and exercise report the same result for diet alone?",
+   "a": "Among postmenopausal women aged 45 to 64, Stefanick and colleagues found a significant reduction in LDL cholesterol compared with controls for diet plus exercise, but not for diet alone.{7}"
+  }
+ ]
+}

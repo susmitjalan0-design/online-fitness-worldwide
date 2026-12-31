@@ -1,0 +1,112 @@
+{
+  "metaTitle": "Walking after meals and blood glucose: the evidence",
+  "metaDescription": "Meta-analyses and trials of walking and exercise before and after meals, and their effects on blood glucose in women over 50 and other adults.",
+  "h1": "Walking after meals and blood glucose: the evidence",
+  "dek": "What studies found when they compared walking after meals with walking before meals, a single daily walk or resting, in women over 50 and other adults.",
+  "intro": [
+    "In the review by Engeroff and colleagues (2023), the postprandial phase is the period after food or drink is consumed; the included trials measured glucose in blood or in the fluid between cells (interstitial glucose).{1}",
+    "Nygaard and colleagues (2009) describe postprandial blood glucose concentration as a risk factor for cardiovascular disease and diabetes, even at levels well below hyperglycaemia.{2}"
+  ],
+  "sections": [
+    {
+      "heading": "Exercise after meals compared with exercise before meals",
+      "paras": [
+        "Engeroff and colleagues (Sports Medicine, 2023) reviewed eight randomised crossover trials with 116 participants: 47 with type 2 diabetes and 69 without it. Of the participants, 40 were female. The trials compared exercise before a meal, exercise after a meal and no exercise. Exercise included treadmill walking and resistance exercise. The authors rated the trials as high risk of bias.{1}",
+        "Post-meal exercise reduced postprandial glucose excursions compared with pre-meal exercise (standardised mean difference 0.47, 95% CI 0.23 to 0.70) and compared with inactive controls (0.55, 95% CI 0.34 to 0.75). Pre-meal exercise did not significantly lower postprandial glucose compared with inactive controls (−0.13, 95% CI −0.42 to 0.17).{1}",
+        "In the same review, the difference between post-meal and pre-meal exercise was statistically significant in participants without type 2 diabetes (0.57, 95% CI 0.30 to 0.83), but not in those with type 2 diabetes (0.24, 95% CI −0.14 to 0.62). The authors found a greater effect for activity immediately after finishing a meal than for activity delayed by up to 60 minutes.{1}"
+      ]
+    },
+    {
+      "heading": "Slow walking after a meal in women over 50",
+      "paras": [
+        "Nygaard and colleagues (Applied Physiology, Nutrition, and Metabolism, 2009) studied 14 healthy women aged over 50 in a randomised crossover trial. After a carbohydrate-rich meal, each woman was either seated or walked slowly for 15 minutes or for 40 minutes.{2}",
+        "The 15-minute walk lowered blood glucose during walking and delayed the glucose peak (p = 0.003). The 40-minute walk blunted the rise in glucose during walking, delayed the peak (p = 0.001) and reduced the incremental area under the blood glucose curve over two hours (p = 0.014). That area measures the rise in glucose above its starting level over time. Longer walking time was associated with a smaller area (p = 0.016), and women with a larger area on the seated day had a greater reduction with walking (p < 0.001).{2}"
+      ]
+    },
+    {
+      "heading": "Three short walks compared with one longer walk after age 60",
+      "paras": [
+        "DiPietro and colleagues (Diabetes Care, 2013) studied 10 inactive men and women aged 60 or older who were at risk of impaired glucose tolerance, with fasting glucose of 105 to 125 mg/dL. In randomised order, each completed three 48-hour stays in a metabolic chamber; the first day of each stay was a control day. On the second day, participants walked on a treadmill for 15 minutes, starting 30 minutes after finishing each meal, or for 45 minutes at 10:30 a.m. or 4:30 p.m. All walking was at 3 METs, a measure of energy expenditure.{3}",
+        "Average 24-hour glucose was lower than on the control day with post-meal walking (129 ± 24 versus 116 ± 13 mg/dL, control versus walking) and with sustained morning walking (127 ± 23 versus 118 ± 14 mg/dL; both p < 0.05). Post-meal walking lowered three-hour glucose after dinner more than either sustained morning or afternoon walking (p < 0.01).{3}"
+      ]
+    },
+    {
+      "heading": "Two weeks of walking after meals in adults with type 2 diabetes",
+      "paras": [
+        "Reynolds and colleagues (Diabetologia, 2016) studied 41 adults with type 2 diabetes, mean age 60 ± 9.9 years. In a randomised crossover trial, participants spent two weeks being advised to walk 30 minutes each day and two weeks being advised to walk 10 minutes after each main meal.{4}",
+        "Over three hours after a meal, the incremental area under the glucose curve was lower with walking after meals than with a single daily walk (ratio of geometric means 0.88, 95% CI 0.78 to 0.99). After the evening meal, when participants consumed the most carbohydrate and were most sedentary, the ratio was 0.78 (95% CI 0.67 to 0.91). One participant died during the 30-day washout period between the two interventions; the authors reported that participation in the study was not judged to have contributed to the death.{4}"
+      ]
+    }
+  ],
+  "listHeading": "Comparisons and what the cited sources found",
+  "items": [
+    {
+      "name": "Slow walking versus sitting (healthy women over 50)",
+      "why": "Walking slowly for 40 minutes after a carbohydrate-rich meal reduced the incremental area under the two-hour blood glucose curve; both 15-minute and 40-minute walks delayed the glucose peak.{2}"
+    },
+    {
+      "name": "Post-meal walks versus one sustained walk (adults aged 60 or older)",
+      "why": "Post-meal walking lowered three-hour glucose after dinner more than 45 minutes of morning or afternoon walking.{3}"
+    },
+    {
+      "name": "Walking after meals versus one daily walk (adults with type 2 diabetes)",
+      "why": "Over two-week periods, walking 10 minutes after each main meal produced a lower postprandial glucose area than walking 30 minutes once a day.{4}"
+    },
+    {
+      "name": "Exercise after meals versus no exercise (adults aged 21 to 69)",
+      "why": "In a meta-analysis, exercise after meals was followed by lower postprandial glucose areas and lower 24-hour mean glucose.{7}"
+    }
+  ],
+  "enoughHeading": "Who was studied and the limits",
+  "enough": [
+    "Only Nygaard and colleagues studied women exclusively: 14 healthy women over 50.{2} DiPietro and colleagues studied 10 adults aged 60 or older,{3} Colberg and colleagues studied 12 men and women with type 2 diabetes,{5} and Diekmann and colleagues studied 26 older men and women with increased cardiovascular risk.{6}",
+    "Engeroff and colleagues rated all eight included trials as high risk of bias.{1} In the review by Kang and colleagues, about 77% of participants were men. The authors stated that their review evaluated only acute responses and that longer-term effects on glucose control warranted further investigation.{7}"
+  ],
+  "sectionsAfter": [
+    {
+      "heading": "Walking before or after dinner in adults with type 2 diabetes",
+      "paras": [
+        "Colberg and colleagues (Journal of the American Medical Directors Association, 2009) studied 12 men and women with type 2 diabetes, mean age 61.4 ± 2.7 years, treated with diet and/or oral medication. On separate days, participants rested, walked on a treadmill for 20 minutes at their own pace immediately before a standardised dinner, or walked for 20 minutes beginning 15 to 20 minutes after eating.{5}",
+        "At the end of the walk after dinner, plasma glucose was lower than at the same time point when participants had walked before dinner. The total area under the glucose curve over four hours did not differ significantly among the three trials.{5}"
+      ]
+    },
+    {
+      "heading": "Walking or resting after high-fat and Mediterranean-type meals",
+      "paras": [
+        "Diekmann and colleagues (The Journal of Nutrition, 2019) studied 26 men and women aged 70 ± 5 years with increased cardiovascular risk. In four conditions, each participant ate one of two meals with the same energy content, a high-fat Western-diet meal or a Mediterranean-type meal, and then either walked for 30 minutes at 4.6 ± 0.1 km/h or rested.{6}",
+        "Triglycerides were higher after the high-fat Western-diet meal; plasma glucose and serum insulin were higher after the Mediterranean-type meal. Interleukin-6, a marker of inflammation, was higher after walking than after resting. The authors concluded that the data showed no relevant differences between post-meal walking and resting in their effects, and no significant interaction between meal and activity for any outcome.{6}"
+      ]
+    },
+    {
+      "heading": "A meta-analysis of exercise after meals",
+      "paras": [
+        "Kang and colleagues (Nutrients, 2023) pooled 31 crossover studies with 516 participants aged 21 to 69 years, about 77% of them men. All had overweight, obesity or type 2 diabetes. Exercise after meals, mostly aerobic and lasting 3 to 60 minutes, was compared with no exercise at the same time.{7}",
+        "Exercise after meals reduced the area under the glucose curve (Hedges' g = −0.317, 95% CI −0.432 to −0.201) and 24-hour mean glucose (Hedges' g = −0.328, 95% CI −0.453 to −0.203). The reduction in glucose area was greater when exercise lasted more than 30 minutes than when it lasted 30 minutes or less. The reduction in 24-hour mean glucose was greater when exercise began 60 minutes or more after the meal than when it began earlier, and greater in participants with type 2 diabetes than in those without it.{7}"
+      ]
+    },
+    {
+      "heading": "About OnlineFitnessWorldwide",
+      "paras": [
+        "OnlineFitnessWorldwide offers live online 1:1 and small-group coaching—including host-sponsored online fitness for wedding guests, where wedding hosts provide complimentary live online sessions for their guests—with consultation via WhatsApp. None of the studies cited on this page tested its sessions."
+      ]
+    }
+  ],
+  "safety": [
+    "The NHS states: \"Low blood sugar (hypoglycaemia or a hypo) is usually where your blood sugar (glucose) is below 4mmol/L.\" It also states: \"Low blood sugar usually affects people with diabetes who take insulin or some other diabetes medicines.\"{8}",
+    "Among the circumstances in which the NHS says people are more likely to get low blood sugar, it lists the following: \"do a lot of exercise without eating more carbohydrate or reducing your insulin dose\". The NHS adds: \"It's rare to get low blood sugar if you do not have diabetes.\"{8}"
+  ],
+  "faq": [
+    {
+      "q": "What happened when women over 50 walked slowly after a meal?",
+      "a": "In the trial by Nygaard and colleagues with 14 healthy women over 50, slow walking for 15 or 40 minutes after a carbohydrate-rich meal delayed the blood glucose peak compared with sitting. The 40-minute walk reduced the incremental area under the two-hour glucose curve.{2}"
+    },
+    {
+      "q": "Did the reviews agree on when exercise after a meal had the greater effect?",
+      "a": "Engeroff and colleagues found a greater effect for activity immediately after finishing a meal than for delayed activity, using exercise before or after meals and no-exercise controls.{1} Kang and colleagues compared exercise after meals with no exercise and found a greater reduction in 24-hour mean glucose when exercise began 60 minutes or more after the meal.{7}"
+    },
+    {
+      "q": "Did every trial find a difference between walking after a meal and resting?",
+      "a": "No. In 26 older adults with increased cardiovascular risk, Diekmann and colleagues reported no relevant differences between 30 minutes of walking after a meal and resting.{6} In adults with type 2 diabetes, Colberg and colleagues found no significant differences in the total four-hour glucose area among walking before dinner, walking after dinner and resting.{5}"
+    }
+  ]
+}
