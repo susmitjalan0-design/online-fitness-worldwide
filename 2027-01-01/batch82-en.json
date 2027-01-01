@@ -1,0 +1,109 @@
+{
+  "metaTitle": "Exercise and fibromyalgia in adults: the evidence",
+  "metaDescription": "Global prevalence data, Cochrane reviews and a trial of exercise in adults with fibromyalgia, most of them women, covering pain, function and fatigue.",
+  "h1": "Exercise and fibromyalgia in adults: the evidence",
+  "dek": "Findings from Cochrane reviews and a randomised trial on aerobic, resistance, aquatic and mixed exercise and tai chi in adults with fibromyalgia.",
+  "intro": [
+    "The NHS describes fibromyalgia as a condition that causes pain in different areas of the body. It lists symptoms including pain and stiffness, sleep problems, feeling tired all the time, and difficulty with concentration and memory.{8}",
+    "D'Souza and colleagues (2027) pooled data from 188 studies covering 30,070,032 people in the general population of 38 countries. The estimated prevalence of fibromyalgia was 1.40% (95% CI 0.49% to 2.47%). The estimates were 2.64% (95% CI 0.97% to 4.61%) in women and 0.94% (95% CI 0.00% to 2.51%) in men; the authors reported no statistically significant difference between these two estimates. Results varied widely between studies, and certainty of the overall estimate was very low.{1}"
+  ],
+  "sections": [
+    {
+      "heading": "Aerobic exercise compared with no exercise",
+      "paras": [
+        "The Cochrane review by Bidonde and colleagues (2017) included 13 randomised trials with 839 adults with fibromyalgia. Most of the studies (61.5%) included only female participants. In the comparisons with no-exercise controls, supervised activities included walking, cycling, running, low-impact aerobics and exercises in water. On average, sessions took place two to three times per week and lasted 35 minutes.{2}",
+        "Eight trials with 456 participants compared aerobic exercise with usual treatment, a waiting list or usual daily activities, over 6 to 24 weeks. Six trials with 351 participants found lower pain intensity after aerobic exercise than in control groups: mean difference −11.06 points on a 0 to 100 scale (95% CI −18.34 to −3.77), where lower scores indicate less pain. Five trials with 372 participants found better health-related quality of life (mean difference −7.89, 95% CI −13.23 to −2.55).{2}",
+        "For physical function, three trials with 246 participants found a mean difference of −10.16 (95% CI −15.39 to −4.94), favouring exercise. For fatigue, three trials with 286 participants found a mean difference of −6.48 (95% CI −14.33 to 1.38), which includes no difference. The authors rated the evidence on quality of life as moderate quality and that on pain, fatigue, stiffness and physical function as low quality.{2}"
+      ]
+    },
+    {
+      "heading": "Resistance exercise in women with fibromyalgia",
+      "paras": [
+        "The Cochrane review by Busch and colleagues (2013) included five studies with 219 women with fibromyalgia, 95 of whom were assigned to resistance training. Three trials compared 16 to 21 weeks of moderate- to high-intensity resistance training with a control group. Other trials compared resistance training with walking or with stretching, using free weights, body weight, hand weights or elastic tubing.{3}",
+        "Compared with control, resistance training reduced Fibromyalgia Impact Questionnaire scores by 16.75 units on a 100-point scale (95% CI for the difference −23.31 to −10.19) and reduced pain by 3.3 cm on a 10-cm scale (95% CI −6.35 to −0.26). Strength in a bilateral knee-extension test was 27.32 kg force higher (95% CI 18.28 to 36.36).{3}",
+        "In the comparison with aerobic training, pain was lower in the aerobic groups by 0.99 cm on a 10-cm scale (95% CI 0.31 to 1.67). Differences in multidimensional function, self-reported physical function and tenderness were not statistically significant. The authors rated the evidence as low quality because of the small number of studies and the risk of bias.{3}"
+      ]
+    },
+    {
+      "heading": "Supervised exercise in a pool",
+      "paras": [
+        "The Cochrane review by Bidonde and colleagues (2014) included 16 studies of supervised group aquatic exercise, with 866 women and 15 men. Nine studies compared aquatic exercise with control, five with land-based exercise, and two with another aquatic programme.{4}",
+        "Compared with control, aquatic exercise improved scores on 100-point scales for pain (mean difference −6.59, 95% CI −10.71 to −2.48), multidimensional function (−5.97, 95% CI −9.06 to −2.88), self-reported physical function (−4.35, 95% CI −7.77 to −0.94) and stiffness (−18.34, 95% CI −35.75 to −0.93). The six-minute walking distance was 37 metres longer (95% CI 4.14 to 69.92).{4}",
+        "Between aquatic and land-based exercise, the review found no statistically significant differences in multidimensional function, self-reported physical function, pain or stiffness. Grip strength favoured land-based training by 2.40 kilopascals. The authors rated evidence against control as low to moderate quality.{4}"
+      ]
+    }
+  ],
+  "listHeading": "Comparisons and what the cited sources found",
+  "items": [
+    {
+      "name": "Aerobic exercise versus no-exercise control",
+      "why": "Pain was lower after aerobic exercise; the difference in fatigue included the possibility of no effect.{2}"
+    },
+    {
+      "name": "Resistance training versus walking",
+      "why": "Pain was lower in the aerobic groups, by 0.99 cm on a 10-cm scale.{3}"
+    },
+    {
+      "name": "Aquatic exercise versus land-based exercise",
+      "why": "No statistically significant difference was found in pain, function or stiffness.{4}"
+    },
+    {
+      "name": "Tai chi versus aerobic exercise",
+      "why": "The combined tai chi groups had a greater improvement in fibromyalgia impact scores at 24 weeks.{6}"
+    }
+  ],
+  "enoughHeading": "Who was studied and the limits",
+  "enough": [
+    "The resistance training review included only women.{3} The aquatic exercise review included 866 women and 15 men.{4} Participants in the mixed exercise review had an average age of 51 years and 98% were women;{5} those in the tai chi trial were adults aged 21 or older, with a mean age of 52, and 92% were women.{6}",
+    "The aerobic review reported risks of selection, performance and detection bias, including the lack of blinding for self-reported outcomes.{2} The mixed exercise review also reported selection, performance, detection and selective reporting biases.{5}"
+  ],
+  "sectionsAfter": [
+    {
+      "heading": "Programmes combining several types of exercise",
+      "paras": [
+        "The Cochrane review by Bidonde and colleagues (2019) examined mixed exercise, defined as at least two of aerobic, resistance and flexibility exercise. It included 29 randomised trials with 2,088 adults with fibromyalgia; 98% were women and the average age was 51 years.{5}",
+        "Compared with control, mixed exercise groups had a mean health-related quality-of-life score of 49 versus 56 in control groups (13 studies, 610 participants), and a mean pain score of 53 versus 58.6 (15 studies, 832 participants). In one study with 493 participants, mean fatigue was 59 versus 72. These were 0 to 100 scales on which lower scores indicate a better outcome. The authors reported that the improvement may be small and clinically unimportant for some participants.{5}",
+        "Eight trials provided very low-quality evidence on long-term effects, from 6 to 52 or more weeks after the intervention. Improvements in health-related quality of life, fatigue and physical function persisted, while improvements in stiffness and pain did not.{5}"
+      ]
+    },
+    {
+      "heading": "Tai chi compared with aerobic exercise in the United States",
+      "paras": [
+        "Wang and colleagues (2018) conducted a randomised trial at Tufts Medical Center in Boston. The analysis included 226 adults aged 21 or older with fibromyalgia; their mean age was 52 years and 92% were women. Of these, 151 were assigned to one of four groups practising classical Yang-style tai chi for 12 or 24 weeks, once or twice weekly, and 75 to supervised aerobic exercise twice weekly for 24 weeks.{6}",
+        "The main outcome was the change at 24 weeks in the revised Fibromyalgia Impact Questionnaire, scored from 0 to 100, with higher scores indicating greater impact. All five groups improved, and the combined tai chi groups improved by 5.5 points more than the aerobic group (95% CI 0.6 to 10.4). The authors reported that this difference became non-significant in one sensitivity analysis.{6}",
+        "Tai chi for 24 weeks improved scores by 9.6 points more than tai chi for 12 weeks (95% CI 2.6 to 16.6). There was no significant increase in benefit with twice-weekly compared with once-weekly tai chi.{6}"
+      ]
+    },
+    {
+      "heading": "What EULAR and the NHS state",
+      "paras": [
+        "The revised recommendations of the European League Against Rheumatism (EULAR), published by Macfarlane and colleagues in 2017, were prepared by a multidisciplinary group from 12 countries. They state: \"Based on meta-analyses, the only 'strong for' therapy-based recommendation in the guidelines was exercise.\" They also state: \"The size of effect for most treatments is relatively modest.\"{7}",
+        "The NHS states: \"You'll usually be recommended to slowly increase the amount of exercise you do. This can reduce pain caused by fibromyalgia, help improve your sleep, and improve your overall health.\"{8}"
+      ]
+    },
+    {
+      "heading": "About OnlineFitnessWorldwide",
+      "paras": [
+        "OnlineFitnessWorldwide offers live online 1:1 and small-group coaching—including host-sponsored online fitness for wedding guests, where wedding hosts provide complimentary live online sessions for their guests—with consultation via WhatsApp. None of the studies cited on this page tested its sessions."
+      ]
+    }
+  ],
+  "safety": [
+    "The 2019 Cochrane review reported that, across 21 studies, no injuries or other adverse events were reported, but some participants experienced increased pain, soreness or tiredness during or after exercise.{5} Wang and colleagues recorded 154 adverse events, 12 of them related to the interventions; most of these were minor musculoskeletal events. Ten serious adverse events occurred, none related to the interventions.{6}",
+    "The NHS states: \"Having these symptoms does not always mean you have fibromyalgia. Your symptoms may be caused by other conditions, but it's important to get checked by a GP.\"{8}"
+  ],
+  "faq": [
+    {
+      "q": "Were the participants only women over 50?",
+      "a": "No. The studies cited here included adults across a range of ages. The mixed exercise review reported an average age of 51 years,{5} and the tai chi trial enrolled adults aged 21 or older, with a mean age of 52.{6}"
+    },
+    {
+      "q": "What did the reviews report about long-term effects?",
+      "a": "In the aerobic exercise review, three trials provided low-quality evidence that benefits for pain and function persisted for 24 to 208 weeks after the intervention, while benefits for health-related quality of life and fatigue did not.{2} The mixed exercise review described its long-term evidence as very low quality.{5}"
+    },
+    {
+      "q": "Did aquatic exercise differ from land-based exercise?",
+      "a": "Bidonde and colleagues (2014) found no statistically significant differences between aquatic and land-based exercise in multidimensional function, self-reported physical function, pain or stiffness. Grip strength was higher with land-based training.{4}"
+    }
+  ]
+}

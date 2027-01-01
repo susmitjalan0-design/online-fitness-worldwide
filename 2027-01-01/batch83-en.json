@@ -1,0 +1,94 @@
+{
+  "metaTitle": "Stair climbing after 50: the evidence",
+  "metaDescription": "Trials and cohort studies of stair climbing in postmenopausal women and older adults: blood pressure, strength, cardiovascular disease and mortality.",
+  "h1": "Stair climbing after 50: the evidence",
+  "dek": "What trials in postmenopausal women and older adults, and long-term studies of adults in general, report about going up and down stairs.",
+  "intro": [
+    "The UK's National Health Service (NHS) states that older adults should do some type of physical activity every day, and that this can help improve health and reduce the risk of heart disease and stroke.{8}",
+    "The studies on this page include two intervention studies of postmenopausal or older women, two trials of older men and women, and observational studies of daily stair climbing. A hazard ratio (HR) or relative risk (RR) below 1 indicates a lower rate or risk in the group being compared with the reference group."
+  ],
+  "sections": [
+    {
+      "heading": "Postmenopausal women with high blood pressure",
+      "paras": [
+        "Wong and colleagues (2018) randomly assigned 41 postmenopausal women with stage 2 hypertension to stair climbing (21 women) or a non-exercising control group (20 women) for 12 weeks. The stair group trained 4 days a week, climbing 192 steps, 2 to 5 times a day.{1}",
+        "In the stair group, pulse wave velocity between the upper arm and the ankle, a measure of arterial stiffness, decreased, as did systolic and diastolic blood pressure. Leg strength increased. The control group showed no changes. Changes in pulse wave velocity were correlated with changes in systolic blood pressure (r = 0.66) and leg strength (r = −0.47).{1}"
+      ]
+    },
+    {
+      "heading": "Going down stairs compared with going up",
+      "paras": [
+        "Chen and colleagues (2017) studied 30 women aged 60 or older with obesity. 15 women only walked down stairs and 15 only walked up; both groups used an elevator for the opposite direction. Each group trained twice a week for 12 weeks, with the number of repetitions increased gradually.{2}",
+        "Average heart rate during exercise was 88.6 beats per minute going down and 113.7 going up. Resting heart rate fell by 10% and systolic blood pressure by 9% in the descending group, compared with 4% for both measures in the ascending group. Bone mineral density increased by 6% in the descending group only. Maximal knee-extension strength increased by 34% with descending stairs and 15% with ascending stairs.{2}"
+      ]
+    }
+  ],
+  "listHeading": "Comparisons and what the cited sources found",
+  "items": [
+    {
+      "name": "Stair climbing versus no exercise",
+      "why": "Blood pressure and arterial stiffness decreased and leg strength increased in postmenopausal women with stage 2 hypertension.{1}"
+    },
+    {
+      "name": "Descending versus ascending stairs",
+      "why": "The descending group had greater increases in knee-extension strength: 34% versus 15%.{2}"
+    },
+    {
+      "name": "Stair climbing versus machine training",
+      "why": "Maximum leg power increased in both groups; the test of whether stairs were not inferior was inconclusive.{4}"
+    },
+    {
+      "name": "Daily stair climbing versus none",
+      "why": "In UK Biobank, the lowest hazard ratio for cardiovascular disease in both women and men was reported for climbing stairs 11 to 15 times a day.{5}"
+    }
+  ],
+  "enoughHeading": "Who was studied and the limits",
+  "enough": [
+    "The two studies limited to women included 41 postmenopausal women with stage 2 hypertension and 30 women aged 60 or older with obesity.{1}{2} Most participants in the Van Roie trial were men: 30 of 46.{4}",
+    "The cohort studies by Luo and colleagues and Sanchez-Lastra and colleagues both used UK Biobank data and self-reported stair climbing.{5}{6} Both were observational, so they describe associations rather than the effect of randomly assigning people to climb stairs."
+  ],
+  "sectionsAfter": [
+    {
+      "heading": "Trials in older men and women",
+      "paras": [
+        "Donath and colleagues (2014) divided 48 older adults into three groups: stair climbing one step at a time, stair climbing with every second step, and a control group. 39 completed the 8-week programme of three weekly sessions; 22 were women and 17 were men, and their mean age was 70.5 years.{3}",
+        "Maximal strength and explosive power did not improve significantly. Resting heart rate fell by 8 beats per minute in the every-second-step group and did not change in the other two groups. Compared with control, this group also had a lower heart rate during moderate uphill walking (−11 beats per minute) and took more steps while balancing forward on a beam 4.5 cm wide.{3}",
+        "Van Roie and colleagues (2025) randomly assigned 46 older adults (30 men and 16 women; mean age 70.9 years) to stair climbing or machine-based resistance exercise, 23 per group. Both groups had supervised sessions twice a week for 12 weeks. The stair group performed step-ups in the first 4 weeks and then climbed short flights of 6 steps as fast as possible.{4}",
+        "Maximum power of the leg extensors increased by 19.5% with machines and 13.7% with stairs; the difference was not statistically significant (P = 0.086). The non-inferiority analysis was inconclusive, with a between-group difference in gains of 5.8% (95% CI −3.1 to 14.6). The authors reported that stair climbing produced greater gains in stair ascent performance.{4}"
+      ]
+    },
+    {
+      "heading": "Daily stair climbing and long-term outcomes",
+      "paras": [
+        "Luo and colleagues (2025) followed 389,973 UK adults for a median of 13.7 years. Their mean age was 55.7 years and 45.2% were men; 57,704 cases of cardiovascular disease were recorded. Compared with no stair climbing, the lowest hazard ratio in both sexes was for climbing stairs 11 to 15 times a day: 0.86 (95% CI 0.82 to 0.90) in women and 0.92 (95% CI 0.88 to 0.98) in men.{5}",
+        "Sanchez-Lastra and colleagues (2021) followed 280,423 UK adults for a median of 11.1 years. Their mean age was 56.0 years, ranging from 38.9 to 73.7, and 51.7% were women; 9,445 participants died during follow-up.{6}",
+        "Compared with no stair climbing at home, climbing 6 to 10 flights a day was associated with an HR of 0.91 (95% CI 0.85 to 0.98) for death from any cause, equivalent to approximately 44 to 55 days of additional survival. For cardiovascular death, the HR was 1.08 (95% CI 0.91 to 1.29). A similar association was found with lung cancer, which the authors used as a negative control, and they described the association as small and apparently susceptible to residual confounding.{6}",
+        "A 2026 meta-analysis by Paddock and colleagues included nine studies with 480,479 participants. In the analysis of five studies covering 455,619 participants, stair climbing was associated with lower cardiovascular mortality (RR 0.61, 95% CI 0.48 to 0.79) and lower all-cause mortality (RR 0.76, 95% CI 0.62 to 0.94).{7}"
+      ]
+    },
+    {
+      "heading": "About OnlineFitnessWorldwide",
+      "paras": [
+        "OnlineFitnessWorldwide offers live online 1:1 and small-group coaching—including host-sponsored online fitness for wedding guests, where wedding hosts provide complimentary live online sessions for their guests—with consultation via WhatsApp. None of the studies cited on this page tested its sessions."
+      ]
+    }
+  ],
+  "safety": [
+    "The NHS guidance on physical activity for older adults states: \"Speak to a GP first if you have not exercised for some time, or if you have medical conditions or concerns.\"{8}",
+    "The same NHS guidance states: \"If you've fallen or are worried about falling, doing exercises to improve your strength, balance and flexibility will help make you stronger and feel more confident on your feet.\"{8}"
+  ],
+  "faq": [
+    {
+      "q": "Did stair climbing increase strength in every study?",
+      "a": "No. Leg strength increased in the study of postmenopausal women with stage 2 hypertension,{1} while Donath and colleagues found no significant improvement in maximal strength or explosive power in healthy older adults.{3}"
+    },
+    {
+      "q": "Did the cohort studies report lower cardiovascular risk?",
+      "a": "Luo and colleagues found lower rates of cardiovascular disease among women and men reporting 11 to 15 stair climbs a day, compared with none.{5} Sanchez-Lastra and colleagues found no association between climbing 6 to 10 flights a day and lower cardiovascular mortality (HR 1.08, 95% CI 0.91 to 1.29).{6}"
+    },
+    {
+      "q": "What does the NHS say about physical activity at age 65 and over?",
+      "a": "The NHS states that adults aged 65 and over should aim to \"do activities that improve strength, balance and flexibility on at least 2 days a week\" and \"do at least 150 minutes of moderate intensity activity a week or 75 minutes of vigorous intensity activity if you are already active, or a combination of both\".{8}"
+    }
+  ]
+}

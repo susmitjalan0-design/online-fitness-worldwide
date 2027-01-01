@@ -1,0 +1,54 @@
+# Online Fitness Worldwide – daily update, Fri 1 Jan 2027 (IST)
+
+Hi Jennifer, here is today's update for you as our Collab. Reply to this email with any feedback, ideas or changes you'd like, and we'll use your replies to shape product updates.
+
+## Blog
+- 3 new posts today, each in 7 languages (en, ar, hi, es, zh, ja, gu). Each has a new cover image and a mid-post call to action. None has an ebook block (none of the three is listed in the ebooks map, and the pages have no Kindle or ebook link).
+- Batch 81, pushed 09:09 IST: Exercise and hand osteoarthritis after 50: the evidence (slug exercise-and-hand-osteoarthritis-after-50), 8 sources (Zhang et al. 2003 Beijing Osteoarthritis Study; Østerås et al. 2017 Cochrane review of exercise for hand osteoarthritis; Hennig et al. 2015 trial of home-based hand exercises in women with hand osteoarthritis; Dziedzic et al. 2015 factorial trial of self-management approaches for hand osteoarthritis; Rodríguez Sánchez-Laulhé et al. 2023 trial of a mobile app-delivered intervention for symptomatic hand osteoarthritis; Huang et al. 2024 systematic review and meta-analysis of exercise-based rehabilitation in people with hand osteoarthritis; Kjeken et al. 2025 systematic review of treatments for hand osteoarthritis; Kloppenburg et al. 2018 update of the EULAR recommendations for the management of hand osteoarthritis). The post says none of the studies cited tested OnlineFitnessWorldwide sessions.
+- Batch 82, pushed 14:12 IST: Exercise and fibromyalgia in adults: the evidence (slug exercise-and-fibromyalgia-in-adults), 8 sources (D'Souza et al. 2027 systematic review and meta-analysis of the prevalence of fibromyalgia; Bidonde et al. 2017 Cochrane review of aerobic exercise training for adults with fibromyalgia; Busch et al. 2013 Cochrane review of resistance exercise training for fibromyalgia; Bidonde et al. 2014 Cochrane review of aquatic exercise training for fibromyalgia; Bidonde et al. 2019 Cochrane review of mixed exercise training for adults with fibromyalgia; Wang et al. 2018 trial of tai chi versus aerobic exercise for fibromyalgia; Macfarlane et al. 2017 EULAR revised recommendations for the management of fibromyalgia; NHS page on fibromyalgia, last reviewed 14 October 2026). The post says none of the studies cited tested OnlineFitnessWorldwide sessions.
+- Batch 83, pushed 19:10 IST: Stair climbing after 50: the evidence (slug stair-climbing-after-50), 8 sources (Wong et al. 2018 trial of stair climbing in postmenopausal women with stage 2 hypertension; Chen et al. 2017 study of descending stair walking in elderly obese women; Donath et al. 2014 trial of stair-climbing in healthy seniors; Van Roie et al. 2025 noninferiority trial of stair-climbing versus machine-based resistance exercise in older adults; Luo et al. 2025 study of daily stair climbing and cardiovascular disease among 389,973 UK adults; Sanchez-Lastra et al. 2021 UK Biobank cohort study of stair climbing and mortality; Paddock et al. 2026 systematic review and meta-analysis of stair climbing and cardiovascular risk; NHS physical activity guidelines for older adults, last reviewed 15 August 2024). The post says none of the studies cited tested OnlineFitnessWorldwide sessions.
+- Previews (source HTML; live URL only after cPanel upload):
+  - https://github.com/susmitjalan0-design/online-fitness-worldwide/blob/grokbot/blog-on-latest/cpanel-overlay/blog/exercise-and-hand-osteoarthritis-after-50/index.html
+  - https://github.com/susmitjalan0-design/online-fitness-worldwide/blob/grokbot/blog-on-latest/cpanel-overlay/blog/exercise-and-fibromyalgia-in-adults/index.html
+  - https://github.com/susmitjalan0-design/online-fitness-worldwide/blob/grokbot/blog-on-latest/cpanel-overlay/blog/stair-climbing-after-50/index.html
+- Design unchanged (no changes under src or public on the branch between yesterday's head and today's head).
+- Research: knowledge-base entry for 1 Jan (Google Books) at research/knowledge-base/2027-01-01.md, 11 books on balance and healthy ageing, strength for women over 60, and related topics. No new bot was added today.
+
+## Carousels
+- 1 carousel, 9 slides, on the Batch 81 post (exercise and hand osteoarthritis after 50): /workspace/carousel/2027-01-01. Caption, alt text and sources are in the zip. The PNG slides stay on the box in carousel/2027-01-01/ofw-carousel-2027-01-01.zip.
+- That carousel was emailed to you at 11:42 IST today from sydneysoutreach@gmail.com, in the daily Instagram carousels thread. No separate carousels were made today for the Batch 82 or Batch 83 posts.
+- The carousel links to the Batch 81 article, which is not live yet, so it should wait until that post is uploaded before it is published with its current link.
+
+## Other deliverables
+- Cover images for the three new posts (blog-covers folder, on the box).
+- No new cPanel upload package was prepared today. The latest package is still /workspace/upload-2026-12-29-evening/ofw-batches-66-74-cpanel.zip, which covers 9 posts from 25 to 29 Dec and does not include Batches 75 to 83.
+
+## Site deploys
+- None of today's posts are live. Checked tonight: the three new post URLs return 404, and none of them appears on the live blog index or in sitemap.xml. The live blog index and sitemap show Last-Modified Wed 30 Dec 2026 21:56 IST, the same timestamp noted yesterday. The posts from 25 Dec onward, including today's three, are still absent from the live index and sitemap. Nothing from today's batches was uploaded.
+
+## Outreach
+- Cold emails sent today from sydneysoutreach@gmail.com: 0. Gmail Sent for today has only the 1 Jan carousel email to you. No entry for today in the outreach sent log; the last entry is 20 Oct 2026.
+- Outreach is still on hold, waiting on the group size, session slots and booking link from Susmit before Sydney restarts (up to 8/day). The outreach send config still has ready_to_send false, with group size, session slots and booking link empty.
+
+## GitHub (never main)
+- Branch grokbot/blog-on-latest, head adec6c8: https://github.com/susmitjalan0-design/online-fitness-worldwide/commit/adec6c89a9775bf04b9391ae30a301a468a6c267
+- Today's commits: 18 commits across three batches. Batch 81, 6 commits (ef34c0b to bdcfa5b), pushed 09:09 IST. Batch 82, 6 commits (3730b0c to ae24762), pushed 14:12 IST. Batch 83, 6 commits (107f889 to adec6c8), pushed 19:10 IST. The website bot works on this same branch. Local working copies of today's post files match the branch; nothing from today was left unpushed. There is no separate website-bot branch on the remote.
+- History: https://github.com/susmitjalan0-design/online-fitness-worldwide/commits/grokbot/blog-on-latest
+- Backup branch daily-backup, folder 2027-01-01: https://github.com/susmitjalan0-design/online-fitness-worldwide/tree/daily-backup/2027-01-01
+- Outreach logs, contacts and credentials are not pushed (public repo).
+- Old prototype files in the stale clone (including best-exercises-after-a-long-break) were left alone and not pushed.
+
+## Pending
+- Upload the cPanel package for the unpublished posts to the live host and check the live pages. The 29 Dec evening package covers Batches 66 to 74; Batches 75 to 83 are not in it yet.
+- Restart cold outreach once Susmit gives the group size, slots and booking link.
+- Add the ebook block to recent posts, including today's three.
+- Clinician review of the recent posts, including today's three, especially the hand osteoarthritis and fibromyalgia posts.
+- Carousels for the Batch 82 and Batch 83 posts have not been made. Carousels for earlier posts, including Batches 73, 74, 76, 77, 79 and 80, are also still unmade.
+
+## Where your input helps most
+- Three posts in one day again: is one blog a day still the right pace, or is three useful? Today's posts are exercise and hand osteoarthritis after 50, exercise and fibromyalgia in adults, and stair climbing after 50.
+- The unpublished posts from 25 Dec onward are still not live, and today's three are not in the latest upload package. Should the next site step be one upload that includes Batches 66 to 83?
+- Ebook block: which of our Kindle ebooks would you put beside today's three posts?
+
+## Your feedback in action
+- No new reply from you since the last update.

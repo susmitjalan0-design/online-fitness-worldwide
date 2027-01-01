@@ -1,0 +1,137 @@
+Exercise and hand osteoarthritis after 50: the evidence
+URL: https://onlinefitnessworldwide.com/blog/exercise-and-hand-osteoarthritis-after-50
+Published: 2027-01-01
+Source file: cpanel-overlay/blog/exercise-and-hand-osteoarthritis-after-50/index.html on branch grokbot/blog-on-latest of susmitjalan0-design/online-fitness-worldwide
+
+=== Full blog post text (English) ===
+
+Home
+/
+Blog
+/
+Exercise and hand osteoarthritis after 50
+Blog
+# Exercise and hand osteoarthritis after 50: the evidence
+What studies in China, Norway, the United Kingdom, Spain and other countries found on hand osteoarthritis and exercise, mostly in women aged 50 and over.
+By Susmit Jalan, strength and conditioning coach at Online Fitness Worldwide. 1 January 2027
+Read this in
+English
+العربية
+हिन्दी
+Español
+中文
+日本語
+ગુજરાતી
+
+The Cochrane review by Østerås and colleagues (2017) describes hand osteoarthritis as a frequent joint disorder in adults. It states that after age 50, more women than men are affected.[2]
+In the Beijing Osteoarthritis Study, Zhang and colleagues (2003) examined a random sample of Beijing residents aged 60 or older. Data from 2,525 people showed symptomatic hand osteoarthritis, defined as radiographic osteoarthritis and pain in the same joint, in 5.8% of women and 3.0% of men. Radiographic hand osteoarthritis was present in 47.0% of women and 44.5% of men. The authors reported a much lower prevalence than among elderly white participants in Framingham, Massachusetts.[1]
+See also: Grip strength and exercise: what the research shows · Knee and hip osteoarthritis: what the exercise research shows · Sarcopenia (muscle loss with age) in women: what the definitions and studies report · Strength training for mothers of the bride and groom: what the studies report · Chair exercise and chair stretches for women over 60: what reviews and trials report
+
+## A Cochrane review of hand exercise
+
+Østerås and colleagues included seven studies with 534 adults aged 18 or older, conducted in the United Kingdom, Norway, the United States and Brazil. Mean ages were 60 to 81 years in the studies reporting age. Most participants in the meta-analyses were women (66% to 100%). The exercises targeted muscle strength, joint mobility or joint stability.[2]
+After the intervention, five trials with 381 participants found less hand pain with exercise than in control groups (standardised mean difference −0.27, 95% CI −0.47 to −0.07). On a 0 to 10 scale, the difference was 0.5 points; estimated pain in the control group was 3.9 points. Four trials with 369 participants found reduced finger joint stiffness (standardised mean difference −0.36, 95% CI −0.58 to −0.15).[2]
+For hand function, four trials with 369 participants gave a standardised mean difference of −0.28 (95% CI −0.58 to 0.02), a confidence interval that includes no difference. The authors described the overall effects on pain, function and stiffness as small and the evidence as low quality. They reported that the positive effects were not sustained at medium- and long-term follow-up.[2]
+
+## Home-based hand exercises in women in Norway
+
+Hennig and colleagues (2015) randomised 80 women with hand osteoarthritis, mean age 60.8 years, to information plus home-based hand exercises or information only. Forty women were in each group. The exercise group also received eight follow-up calls over three months. According to the Cochrane review, the five exercises were making an O sign with the fingers, closing the hand into a small and a large fist, squeezing a rubber ball, moving the thumb against an elastic band and stretching the fingers.[3][2]
+After three months, the adjusted difference between the exercise and control groups on the Patient-Specific Functional Scale, which runs from 0 to 10, was 1.4 points (95% CI 0.6 to 2.2, effect size 1.0) in favour of exercise. Thirteen women in the exercise group and three in the control group reached the study's threshold for a clinically important improvement of 2.2 points.[3]
+Hennig and colleagues also found significant differences favouring exercise in grip strength, thumb web space, fatigue and joint pain. Sixteen women in the exercise group and two in the control group met the OMERACT-OARSI criteria for a response to treatment.[3]
+
+## Hand exercise and joint protection in adults aged 50 and over
+
+Dziedzic and colleagues (2015) randomised 257 adults aged 50 or older with hand osteoarthritis in the United Kingdom. Their mean age was 66, and 66% were women. Participants received a leaflet and advice, joint protection, hand exercises, or joint protection plus hand exercises. Occupational therapists delivered the interventions in four group sessions. The hand exercises included stretching and strengthening of the hands and thumbs, using elastic bands or modelling clay for resistance.[4]
+At six months, 28% of those assigned hand exercises met the OARSI/OMERACT response criteria, compared with 25% of those not assigned hand exercises; the difference was not statistically significant. Joint protection produced a response in 33%, compared with 21% without joint protection (p = 0.03).[4]
+
+## Comparisons and what the cited sources found
+1Home-based hand exercise versus information only (women, mean age 60.8)
+2Hand stretching and strengthening versus no hand exercise (adults aged 50 or older)
+3App-delivered exercise, education and self-management versus written exercises (Spain)
+4Exercise-based rehabilitation versus nonexercise intervention or no intervention
+
+## 1Home-based hand exercise versus information only (women, mean age 60.8)
+In the sourcesThe exercise group reported better activity performance after three months.[3]
+
+## 2Hand stretching and strengthening versus no hand exercise (adults aged 50 or older)
+In the sourcesResponse rates at six months were 28% and 25%, with no statistically significant difference.[4]
+
+## 3App-delivered exercise, education and self-management versus written exercises (Spain)
+In the sourcesOnly the app group showed a significant improvement in hand function from baseline at six months.[5]
+
+## 4Exercise-based rehabilitation versus nonexercise intervention or no intervention
+In the sourcesA 2024 meta-analysis found short-term improvements in pain, function, stiffness and grip strength that were not maintained in the long term.[6]
+
+## About OnlineFitnessWorldwide
+
+OnlineFitnessWorldwide runs live 1:1 and small-group strength and conditioning coaching online by video call (Google Meet, Zoom or FaceTime). Session times are agreed when you book.
+Programs: Iron Hour, 60 minutes, 1:1. Lean Reset, 20 sessions a month, 1:1. Return, 45 minutes, 12 alternate-day sessions a month. Open Floor, small group. The Consultation is 30 minutes and is not a training session. A booking holds a time; the fee is agreed directly.
+The coach is not a doctor or physiotherapist.
+See the programs
+
+Ask on WhatsApp (opens in a new tab) [https://wa.me/919881375047?text=Hi%20Susmit%2C%20I%20read%20the%20post%20on%20exercise%20and%20hand%20osteoarthritis%20after%2050%20and%20would%20like%20to%20book%20a%20consultation]
+
+## Who was studied and the limits
+
+Only Hennig and colleagues studied women exclusively.[3] Women made up 66% of the participants in the trial by Dziedzic and colleagues[4] and 67.5% in the Spanish trial.[5] The trial by Dziedzic and colleagues was also included in the Cochrane review.[2]
+Østerås and colleagues noted that participants could not be blinded to their treatment and that pain, function and stiffness were self-reported. None of their included studies measured changes in joint structure on radiographs.[2] In the review by Kjeken and colleagues, the mean ages in one trial comparing standard conservative therapy with and without additional thumb exercises were 60 and 61 years in the two groups; 96% and 94% of those participants were women.[7]
+
+## An app-delivered programme in rural Spain
+
+Rodríguez Sánchez-Laulhé and colleagues (2023) randomised 74 adults older than 18 with symptomatic hand osteoarthritis, 50 of them women. Mean age was 62.2 years in the app group of 34 people and 64.3 years in the usual-care group of 40. For 12 weeks, the app delivered exercise, education and self-management recommendations; the usual-care group received written exercises.[5]
+At three months, neither group showed a significant improvement in hand function from its own baseline. At six months, the app group showed a significant improvement in hand physical function, with a change of −3.0 (95% CI −5.1 to −0.9); the change with usual care was −0.9 (95% CI −3.3 to 1.5). The app group had better upper limb function at three and six months and less pain at one and three months than the usual-care group.[5]
+
+## Later reviews and long-term findings
+
+Huang and colleagues (2024) analysed 14 randomised trials with 1,341 people with hand osteoarthritis. Before 24 weeks, exercise-based rehabilitation, compared with nonexercise interventions or no intervention, improved pain (standardised mean difference −0.65, 95% CI −1.06 to −0.25), function (−0.35, 95% CI −0.54 to −0.15), stiffness (−0.33, 95% CI −0.51 to −0.16) and grip strength (0.21, 95% CI 0.03 to 0.38). There was low-certainty evidence of no effect on pinch strength and quality of life. At 24 weeks or later, low-certainty evidence indicated no additional effect on pain, function and stiffness.[6]
+Kjeken and colleagues (2025) reviewed randomised trials in people with hand osteoarthritis and defined long-term follow-up as three months or more. Pooling nine studies, four new and five previous, they found low-certainty evidence of a small long-term effect of hand exercises on pain compared with no exercise (standardised mean difference −0.34, 95% CI −0.58 to −0.09). Certainty was very low for function, grip strength and the number of responders.[7]
+
+## What the European recommendations state
+
+The 2018 update of the recommendations of the European League Against Rheumatism (EULAR), published by Kloppenburg and colleagues in 2019, was prepared by a task force from 10 European countries. It states: "Exercises to improve function and muscle strength, as well as to reduce pain, should be considered for every patient."[8]
+
+## About OnlineFitnessWorldwide
+
+OnlineFitnessWorldwide offers live online 1:1 and small-group coaching—including host-sponsored online fitness for wedding guests, where wedding hosts provide complimentary live online sessions for their guests—with consultation via WhatsApp. None of the studies cited on this page tested its sessions.
+
+## What the guidelines and sources state on safety
+In the Cochrane review, three studies reported intervention-related adverse events. The few events reported were increased finger joint inflammation and hand pain, none of them severe. The risk ratio for adverse events with exercise compared with control was 4.55 (95% CI 0.53 to 39.31); the authors described the effect as uncertain.[2]
+Dziedzic and colleagues reported no treatment side effects.[4] Kjeken and colleagues reported that none of the new exercise studies in their review reported on adverse events.[7] EULAR states: "Management of hand OA should be individualised taking into account its localisation and severity, as well as comorbidities."[8]
+This page reports what the cited sources found and state. It gives no advice and recommends no course of action. It is not medical advice.
+ASCA Level 1 (strength and conditioning) and ACE (anatomy and biomechanics). These are credentials held by the coach; neither is a medical or dietetic qualification. Neither body endorses this business or this article. The journals, authors and organisations cited on this page are cited only as sources and do not endorse OnlineFitnessWorldwide or this article.
+
+## Frequently asked questions
+
+## What did the trial in women with hand osteoarthritis find?
+Hennig and colleagues found that women who received information plus home-based hand exercises had better activity performance after three months than women who received information only. The trial included 80 women with a mean age of 60.8 years.[3]
+
+## Did the reviews agree on long-term effects?
+Huang and colleagues found no additional long-term effect on pain, function and stiffness at 24 weeks or later.[6] Kjeken and colleagues, who defined long term as three months or more, found low-certainty evidence of a small long-term effect on pain.[7]
+
+## Did hand osteoarthritis differ between women and men in the Beijing study?
+Among Beijing residents aged 60 or older, Zhang and colleagues recorded symptomatic hand osteoarthritis in 5.8% of women and 3.0% of men.[1]
+
+## Sources
+[1] Zhang Y, Xu L, Nevitt MC, et al. Lower prevalence of hand osteoarthritis among Chinese subjects in Beijing compared with white subjects in the United States: the Beijing Osteoarthritis Study. Arthritis Rheum. 2003;48(4):1034–1040. https://doi.org/10.1002/art.10928 (opens in a new tab) [https://doi.org/10.1002/art.10928]
+[2] Østerås N, Kjeken I, Smedslund G, et al. Exercise for hand osteoarthritis. Cochrane Database Syst Rev. 2017;1:CD010388. https://doi.org/10.1002/14651858.cd010388.pub2 (opens in a new tab) [https://doi.org/10.1002/14651858.cd010388.pub2]
+[3] Hennig T, Hæhre L, Hornburg VT, Mowinckel P, Norli ES, Kjeken I. Effect of home-based hand exercises in women with hand osteoarthritis: a randomised controlled trial. Ann Rheum Dis. 2015;74(8):1501–1508. https://doi.org/10.1136/annrheumdis-2013-204808 (opens in a new tab) [https://doi.org/10.1136/annrheumdis-2013-204808]
+[4] Dziedzic K, Nicholls E, Hill S, et al. Self-management approaches for osteoarthritis in the hand: a 2×2 factorial randomised trial. Ann Rheum Dis. 2015;74(1):108–118. https://doi.org/10.1136/annrheumdis-2013-203938 (opens in a new tab) [https://doi.org/10.1136/annrheumdis-2013-203938]
+[5] Rodríguez Sánchez-Laulhé P, Biscarri-Carbonero Á, Suero-Pineda A, et al. The effects of a mobile app-delivered intervention in people with symptomatic hand osteoarthritis: a pragmatic randomized controlled trial. Eur J Phys Rehabil Med. 2023;59(1):54–64. https://doi.org/10.23736/s1973-9087.22.07744-9 (opens in a new tab) [https://doi.org/10.23736/s1973-9087.22.07744-9]
+[6] Huang L, Zhang ZY, Gao M, Wang XQ, Duan XQ, Liu ZL. The Effectiveness of Exercise-Based Rehabilitation in People With Hand Osteoarthritis: A Systematic Review With Meta-analysis. J Orthop Sports Phys Ther. 2024;54(7):457–467. https://doi.org/10.2519/jospt.2024.12241 (opens in a new tab) [https://doi.org/10.2519/jospt.2024.12241]
+[7] Kjeken I, Bordvik DH, Osteras N, et al. Efficacy and safety of non-pharmacological, pharmacological and surgical treatments for hand osteoarthritis in 2024: a systematic review. RMD Open. 2025;11(1):e004963. https://doi.org/10.1136/rmdopen-2024-004963 (opens in a new tab) [https://doi.org/10.1136/rmdopen-2024-004963]
+[8] Kloppenburg M, Kroon FP, Blanco FJ, et al. 2018 update of the EULAR recommendations for the management of hand osteoarthritis. Ann Rheum Dis. 2019;78(1):16–24. https://doi.org/10.1136/annrheumdis-2018-213826 (opens in a new tab) [https://doi.org/10.1136/annrheumdis-2018-213826]
+
+## More from the blog
+Walking after meals and blood glucose: the evidence
+
+Exercise and blood cholesterol after menopause: the evidence
+
+Exercise for family caregivers in later life: the evidence
+
+Exercise, loneliness and social connection after 50: the evidence
+
+Floor sitting and rising for older wedding guests: the evidence
+
+Urinary incontinence and exercise in women over 50: the evidence
+
+Blog
