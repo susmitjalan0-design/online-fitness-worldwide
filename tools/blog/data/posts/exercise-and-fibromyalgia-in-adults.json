@@ -1,0 +1,933 @@
+{
+ "slug": "exercise-and-fibromyalgia-in-adults",
+ "published": "2027-01-01",
+ "modified": "2027-01-01",
+ "about": "Exercise and fibromyalgia in adults: global prevalence (D'Souza 2027); Cochrane reviews of aerobic, resistance, aquatic and mixed exercise (Bidonde 2014, 2017, 2019; Busch 2013); tai chi versus aerobic exercise (Wang 2018); EULAR recommendations (Macfarlane 2017); NHS",
+ "seeAlso": [
+  "best-strength-exercises-for-mood-stress-and-sleep",
+  "aquatic-exercise-for-women-over-60",
+  "tai-chi-for-women-over-60",
+  "exercise-and-hand-osteoarthritis-after-50",
+  "best-core-exercises-for-lower-back-health"
+ ],
+ "sources": [
+  {
+   "cite": "D'Souza RS, Klasova J, Morsi M, et al. The Prevalence of Fibromyalgia in the General Population and At-Risk Subpopulations: A Systematic Review and Meta-Analysis. Anesth Analg. 2027;144(1):227–237.",
+   "url": "https://doi.org/10.1213/ane.0000000000008098"
+  },
+  {
+   "cite": "Bidonde J, Busch AJ, Schachter CL, et al. Aerobic exercise training for adults with fibromyalgia. Cochrane Database Syst Rev. 2017;6:CD012700.",
+   "url": "https://doi.org/10.1002/14651858.cd012700"
+  },
+  {
+   "cite": "Busch AJ, Webber SC, Richards RS, et al. Resistance exercise training for fibromyalgia. Cochrane Database Syst Rev. 2013;(12):CD010884.",
+   "url": "https://doi.org/10.1002/14651858.cd010884"
+  },
+  {
+   "cite": "Bidonde J, Busch AJ, Webber SC, et al. Aquatic exercise training for fibromyalgia. Cochrane Database Syst Rev. 2014;(10):CD011336.",
+   "url": "https://doi.org/10.1002/14651858.cd011336"
+  },
+  {
+   "cite": "Bidonde J, Busch AJ, Schachter CL, et al. Mixed exercise training for adults with fibromyalgia. Cochrane Database Syst Rev. 2019;5:CD013340.",
+   "url": "https://doi.org/10.1002/14651858.cd013340"
+  },
+  {
+   "cite": "Wang C, Schmid CH, Fielding RA, et al. Effect of tai chi versus aerobic exercise for fibromyalgia: comparative effectiveness randomized controlled trial. BMJ. 2018;360:k851.",
+   "url": "https://doi.org/10.1136/bmj.k851"
+  },
+  {
+   "cite": "Macfarlane GJ, Kronisch C, Dean LE, et al. EULAR revised recommendations for the management of fibromyalgia. Ann Rheum Dis. 2017;76(2):318–328.",
+   "url": "https://doi.org/10.1136/annrheumdis-2016-209724"
+  },
+  {
+   "cite": "NHS. Fibromyalgia. Page last reviewed 14 October 2026.",
+   "url": "https://www.nhs.uk/conditions/fibromyalgia/"
+  }
+ ],
+ "ctaMid": true,
+ "format": "evidence",
+ "copy": {
+  "en": {
+   "metaTitle": "Exercise and fibromyalgia in adults: the evidence",
+   "metaDescription": "Global prevalence data, Cochrane reviews and a trial of exercise in adults with fibromyalgia, most of them women, covering pain, function and fatigue.",
+   "h1": "Exercise and fibromyalgia in adults: the evidence",
+   "dek": "Findings from Cochrane reviews and a randomised trial on aerobic, resistance, aquatic and mixed exercise and tai chi in adults with fibromyalgia.",
+   "intro": [
+    "The NHS describes fibromyalgia as a condition that causes pain in different areas of the body. It lists symptoms including pain and stiffness, sleep problems, feeling tired all the time, and difficulty with concentration and memory.{8}",
+    "D'Souza and colleagues (2027) pooled data from 188 studies covering 30,070,032 people in the general population of 38 countries. The estimated prevalence of fibromyalgia was 1.40% (95% CI 0.49% to 2.47%). The estimates were 2.64% (95% CI 0.97% to 4.61%) in women and 0.94% (95% CI 0.00% to 2.51%) in men; the authors reported no statistically significant difference between these two estimates. Results varied widely between studies, and certainty of the overall estimate was very low.{1}"
+   ],
+   "sections": [
+    {
+     "heading": "Aerobic exercise compared with no exercise",
+     "paras": [
+      "The Cochrane review by Bidonde and colleagues (2017) included 13 randomised trials with 839 adults with fibromyalgia. Most of the studies (61.5%) included only female participants. In the comparisons with no-exercise controls, supervised activities included walking, cycling, running, low-impact aerobics and exercises in water. On average, sessions took place two to three times per week and lasted 35 minutes.{2}",
+      "Eight trials with 456 participants compared aerobic exercise with usual treatment, a waiting list or usual daily activities, over 6 to 24 weeks. Six trials with 351 participants found lower pain intensity after aerobic exercise than in control groups: mean difference −11.06 points on a 0 to 100 scale (95% CI −18.34 to −3.77), where lower scores indicate less pain. Five trials with 372 participants found better health-related quality of life (mean difference −7.89, 95% CI −13.23 to −2.55).{2}",
+      "For physical function, three trials with 246 participants found a mean difference of −10.16 (95% CI −15.39 to −4.94), favouring exercise. For fatigue, three trials with 286 participants found a mean difference of −6.48 (95% CI −14.33 to 1.38), which includes no difference. The authors rated the evidence on quality of life as moderate quality and that on pain, fatigue, stiffness and physical function as low quality.{2}"
+     ]
+    },
+    {
+     "heading": "Resistance exercise in women with fibromyalgia",
+     "paras": [
+      "The Cochrane review by Busch and colleagues (2013) included five studies with 219 women with fibromyalgia, 95 of whom were assigned to resistance training. Three trials compared 16 to 21 weeks of moderate- to high-intensity resistance training with a control group. Other trials compared resistance training with walking or with stretching, using free weights, body weight, hand weights or elastic tubing.{3}",
+      "Compared with control, resistance training reduced Fibromyalgia Impact Questionnaire scores by 16.75 units on a 100-point scale (95% CI for the difference −23.31 to −10.19) and reduced pain by 3.3 cm on a 10-cm scale (95% CI −6.35 to −0.26). Strength in a bilateral knee-extension test was 27.32 kg force higher (95% CI 18.28 to 36.36).{3}",
+      "In the comparison with aerobic training, pain was lower in the aerobic groups by 0.99 cm on a 10-cm scale (95% CI 0.31 to 1.67). Differences in multidimensional function, self-reported physical function and tenderness were not statistically significant. The authors rated the evidence as low quality because of the small number of studies and the risk of bias.{3}"
+     ]
+    },
+    {
+     "heading": "Supervised exercise in a pool",
+     "paras": [
+      "The Cochrane review by Bidonde and colleagues (2014) included 16 studies of supervised group aquatic exercise, with 866 women and 15 men. Nine studies compared aquatic exercise with control, five with land-based exercise, and two with another aquatic programme.{4}",
+      "Compared with control, aquatic exercise improved scores on 100-point scales for pain (mean difference −6.59, 95% CI −10.71 to −2.48), multidimensional function (−5.97, 95% CI −9.06 to −2.88), self-reported physical function (−4.35, 95% CI −7.77 to −0.94) and stiffness (−18.34, 95% CI −35.75 to −0.93). The six-minute walking distance was 37 metres longer (95% CI 4.14 to 69.92).{4}",
+      "Between aquatic and land-based exercise, the review found no statistically significant differences in multidimensional function, self-reported physical function, pain or stiffness. Grip strength favoured land-based training by 2.40 kilopascals. The authors rated evidence against control as low to moderate quality.{4}"
+     ]
+    }
+   ],
+   "listHeading": "Comparisons and what the cited sources found",
+   "items": [
+    {
+     "name": "Aerobic exercise versus no-exercise control",
+     "why": "Pain was lower after aerobic exercise; the difference in fatigue included the possibility of no effect.{2}"
+    },
+    {
+     "name": "Resistance training versus walking",
+     "why": "Pain was lower in the aerobic groups, by 0.99 cm on a 10-cm scale.{3}"
+    },
+    {
+     "name": "Aquatic exercise versus land-based exercise",
+     "why": "No statistically significant difference was found in pain, function or stiffness.{4}"
+    },
+    {
+     "name": "Tai chi versus aerobic exercise",
+     "why": "The combined tai chi groups had a greater improvement in fibromyalgia impact scores at 24 weeks.{6}"
+    }
+   ],
+   "enoughHeading": "Who was studied and the limits",
+   "enough": [
+    "The resistance training review included only women.{3} The aquatic exercise review included 866 women and 15 men.{4} Participants in the mixed exercise review had an average age of 51 years and 98% were women;{5} those in the tai chi trial were adults aged 21 or older, with a mean age of 52, and 92% were women.{6}",
+    "The aerobic review reported risks of selection, performance and detection bias, including the lack of blinding for self-reported outcomes.{2} The mixed exercise review also reported selection, performance, detection and selective reporting biases.{5}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "Programmes combining several types of exercise",
+     "paras": [
+      "The Cochrane review by Bidonde and colleagues (2019) examined mixed exercise, defined as at least two of aerobic, resistance and flexibility exercise. It included 29 randomised trials with 2,088 adults with fibromyalgia; 98% were women and the average age was 51 years.{5}",
+      "Compared with control, mixed exercise groups had a mean health-related quality-of-life score of 49 versus 56 in control groups (13 studies, 610 participants), and a mean pain score of 53 versus 58.6 (15 studies, 832 participants). In one study with 493 participants, mean fatigue was 59 versus 72. These were 0 to 100 scales on which lower scores indicate a better outcome. The authors reported that the improvement may be small and clinically unimportant for some participants.{5}",
+      "Eight trials provided very low-quality evidence on long-term effects, from 6 to 52 or more weeks after the intervention. Improvements in health-related quality of life, fatigue and physical function persisted, while improvements in stiffness and pain did not.{5}"
+     ]
+    },
+    {
+     "heading": "Tai chi compared with aerobic exercise in the United States",
+     "paras": [
+      "Wang and colleagues (2018) conducted a randomised trial at Tufts Medical Center in Boston. The analysis included 226 adults aged 21 or older with fibromyalgia; their mean age was 52 years and 92% were women. Of these, 151 were assigned to one of four groups practising classical Yang-style tai chi for 12 or 24 weeks, once or twice weekly, and 75 to supervised aerobic exercise twice weekly for 24 weeks.{6}",
+      "The main outcome was the change at 24 weeks in the revised Fibromyalgia Impact Questionnaire, scored from 0 to 100, with higher scores indicating greater impact. All five groups improved, and the combined tai chi groups improved by 5.5 points more than the aerobic group (95% CI 0.6 to 10.4). The authors reported that this difference became non-significant in one sensitivity analysis.{6}",
+      "Tai chi for 24 weeks improved scores by 9.6 points more than tai chi for 12 weeks (95% CI 2.6 to 16.6). There was no significant increase in benefit with twice-weekly compared with once-weekly tai chi.{6}"
+     ]
+    },
+    {
+     "heading": "What EULAR and the NHS state",
+     "paras": [
+      "The revised recommendations of the European League Against Rheumatism (EULAR), published by Macfarlane and colleagues in 2017, were prepared by a multidisciplinary group from 12 countries. They state: \"Based on meta-analyses, the only 'strong for' therapy-based recommendation in the guidelines was exercise.\" They also state: \"The size of effect for most treatments is relatively modest.\"{7}",
+      "The NHS states: \"You'll usually be recommended to slowly increase the amount of exercise you do. This can reduce pain caused by fibromyalgia, help improve your sleep, and improve your overall health.\"{8}"
+     ]
+    },
+    {
+     "heading": "About OnlineFitnessWorldwide",
+     "paras": [
+      "OnlineFitnessWorldwide offers live online 1:1 and small-group coaching—including host-sponsored online fitness for wedding guests, where wedding hosts provide complimentary live online sessions for their guests—with consultation via WhatsApp. None of the studies cited on this page tested its sessions."
+     ]
+    }
+   ],
+   "safety": [
+    "The 2019 Cochrane review reported that, across 21 studies, no injuries or other adverse events were reported, but some participants experienced increased pain, soreness or tiredness during or after exercise.{5} Wang and colleagues recorded 154 adverse events, 12 of them related to the interventions; most of these were minor musculoskeletal events. Ten serious adverse events occurred, none related to the interventions.{6}",
+    "The NHS states: \"Having these symptoms does not always mean you have fibromyalgia. Your symptoms may be caused by other conditions, but it's important to get checked by a GP.\"{8}"
+   ],
+   "faq": [
+    {
+     "q": "Were the participants only women over 50?",
+     "a": "No. The studies cited here included adults across a range of ages. The mixed exercise review reported an average age of 51 years,{5} and the tai chi trial enrolled adults aged 21 or older, with a mean age of 52.{6}"
+    },
+    {
+     "q": "What did the reviews report about long-term effects?",
+     "a": "In the aerobic exercise review, three trials provided low-quality evidence that benefits for pain and function persisted for 24 to 208 weeks after the intervention, while benefits for health-related quality of life and fatigue did not.{2} The mixed exercise review described its long-term evidence as very low quality.{5}"
+    },
+    {
+     "q": "Did aquatic exercise differ from land-based exercise?",
+     "a": "Bidonde and colleagues (2014) found no statistically significant differences between aquatic and land-based exercise in multidimensional function, self-reported physical function, pain or stiffness. Grip strength was higher with land-based training.{4}"
+    }
+   ],
+   "updated": "1 January 2027",
+   "credentialsNote": "ASCA Level 1 (strength and conditioning) and ACE (anatomy and biomechanics). These are credentials held by the coach; neither is a medical or dietetic qualification. Neither body endorses this business or this article. The journals, authors and organisations cited on this page are cited only as sources and do not endorse OnlineFitnessWorldwide or this article.",
+   "labels": {
+    "home": "Home",
+    "blog": "Blog",
+    "why": "Why",
+    "how": "How",
+    "dose": "Dose",
+    "sources": "Sources",
+    "readIn": "Read this in",
+    "programs": "See the programs",
+    "whatsapp": "Ask on WhatsApp",
+    "whatsappText": "Hi Susmit, I read the post on exercise and fibromyalgia in adults and would like to book a consultation",
+    "skip": "Skip to content",
+    "crumb": "Exercise and fibromyalgia in adults"
+   },
+   "authorLine": "By Susmit Jalan, strength and conditioning coach at Online Fitness Worldwide."
+  },
+  "ar": {
+   "metaTitle": "التمارين الرياضية والألم العضلي الليفي لدى البالغين: الأدلة",
+   "metaDescription": "بيانات الانتشار العالمي ومراجعات Cochrane وتجربة سريرية عن التمارين لدى البالغين المصابين بالألم العضلي الليفي، ومعظمهم نساء: الألم والوظائف البدنية والتعب.",
+   "h1": "التمارين الرياضية والألم العضلي الليفي لدى البالغين: الأدلة",
+   "dek": "نتائج مراجعات Cochrane وتجربة عشوائية عن التمارين الهوائية وتمارين المقاومة والتمارين المائية والتمارين المركبة والتاي تشي لدى البالغين المصابين بالألم العضلي الليفي.",
+   "intro": [
+    "تصف هيئة الخدمات الصحية الوطنية البريطانية (NHS) الألم العضلي الليفي بأنه حالة تسبب ألمًا في مناطق مختلفة من الجسم. وتذكر من أعراضه الألم والتيبس، ومشكلات النوم، والشعور بالتعب طوال الوقت، وصعوبة التركيز والتذكر.{8}",
+    "جمع D'Souza وزملاؤه (2027) بيانات من 188 دراسة شملت 30,070,032 شخصًا من عامة السكان في 38 دولة. وبلغ معدل الانتشار المقدّر للألم العضلي الليفي 1.40% (فاصل الثقة 95%: 0.49% إلى 2.47%). وبلغت التقديرات 2.64% (فاصل الثقة 95%: 0.97% إلى 4.61%) لدى النساء و0.94% (فاصل الثقة 95%: 0.00% إلى 2.51%) لدى الرجال؛ وأفاد الباحثون بعدم وجود فرق ذي دلالة إحصائية بين هذين التقديرين. وتباينت النتائج تباينًا كبيرًا بين الدراسات، وكانت درجة اليقين في التقدير الإجمالي منخفضة جدًا.{1}"
+   ],
+   "sections": [
+    {
+     "heading": "التمارين الهوائية مقارنة بعدم ممارسة التمارين",
+     "paras": [
+      "شملت مراجعة Cochrane التي أجراها Bidonde وزملاؤه (2017) ما مجموعه 13 تجربة عشوائية ضمت 839 بالغًا مصابًا بالألم العضلي الليفي. واقتصرت معظم الدراسات (61.5%) على مشاركات من النساء. وفي المقارنات مع مجموعات ضابطة لم تمارس التمارين، شملت الأنشطة الخاضعة للإشراف المشي وركوب الدراجة والجري والتمارين الهوائية منخفضة التأثير والتمارين في الماء. وفي المتوسط، أُجريت الجلسات مرتين إلى ثلاث مرات أسبوعيًا، واستمرت كل جلسة 35 دقيقة.{2}",
+      "قارنت ثماني تجارب ضمت 456 مشاركًا التمارين الهوائية بالعلاج المعتاد أو قائمة الانتظار أو الأنشطة اليومية المعتادة، على مدى 6 إلى 24 أسبوعًا. ووجدت ست تجارب ضمت 351 مشاركًا أن شدة الألم بعد التمارين الهوائية كانت أقل منها في المجموعات الضابطة: بمتوسط فرق قدره −11.06 نقطة على مقياس من 0 إلى 100 (فاصل الثقة 95%: −18.34 إلى −3.77)، حيث تشير الدرجات الأقل إلى ألم أقل. ووجدت خمس تجارب ضمت 372 مشاركًا جودة حياة أفضل مرتبطة بالصحة (متوسط الفرق −7.89، فاصل الثقة 95%: −13.23 إلى −2.55).{2}",
+      "فيما يتعلق بالوظائف البدنية، وجدت ثلاث تجارب ضمت 246 مشاركًا متوسط فرق قدره −10.16 (فاصل الثقة 95%: −15.39 إلى −4.94)، لصالح التمارين. وفيما يتعلق بالتعب، وجدت ثلاث تجارب ضمت 286 مشاركًا متوسط فرق قدره −6.48 (فاصل الثقة 95%: −14.33 إلى 1.38)، وهو فاصل يشمل عدم وجود فرق. وصنّف الباحثون الأدلة المتعلقة بجودة الحياة بأنها متوسطة الجودة، والأدلة المتعلقة بالألم والتعب والتيبس والوظائف البدنية بأنها منخفضة الجودة.{2}"
+     ]
+    },
+    {
+     "heading": "تمارين المقاومة لدى النساء المصابات بالألم العضلي الليفي",
+     "paras": [
+      "شملت مراجعة Cochrane التي أجراها Busch وزملاؤه (2013) خمس دراسات ضمت 219 امرأة مصابة بالألم العضلي الليفي، وُزعت 95 منهن على مجموعات تدريب المقاومة. وقارنت ثلاث تجارب بين تدريب المقاومة متوسط إلى مرتفع الشدة لمدة 16 إلى 21 أسبوعًا ومجموعة ضابطة. وقارنت تجارب أخرى تدريب المقاومة باستخدام الأثقال الحرة أو وزن الجسم أو الأثقال اليدوية أو الأنابيب المرنة بالمشي أو تمارين التمدد.{3}",
+      "مقارنة بالمجموعة الضابطة، خفّض تدريب المقاومة درجات استبيان تأثير الألم العضلي الليفي بمقدار 16.75 وحدة على مقياس من 100 نقطة (فاصل الثقة 95% للفرق: −23.31 إلى −10.19)، وخفّض الألم بمقدار 3.3 سم على مقياس من 10 سم (فاصل الثقة 95%: −6.35 إلى −0.26). وكانت القوة في اختبار مد الركبتين أعلى بمقدار 27.32 كيلوغرام قوة (فاصل الثقة 95%: 18.28 إلى 36.36).{3}",
+      "في المقارنة مع التدريب الهوائي، كان الألم أقل في مجموعات التدريب الهوائي بمقدار 0.99 سم على مقياس من 10 سم (فاصل الثقة 95%: 0.31 إلى 1.67). ولم تكن الفروق في الوظائف متعددة الأبعاد والوظائف البدنية المُبلّغ عنها ذاتيًا والإيلام عند اللمس ذات دلالة إحصائية. وصنّف الباحثون الأدلة بأنها منخفضة الجودة بسبب قلة عدد الدراسات وخطر التحيز.{3}"
+     ]
+    },
+    {
+     "heading": "التمارين الخاضعة للإشراف في المسبح",
+     "paras": [
+      "شملت مراجعة Cochrane التي أجراها Bidonde وزملاؤه (2014) ما مجموعه 16 دراسة عن التمارين المائية الجماعية الخاضعة للإشراف، ضمت 866 امرأة و15 رجلًا. وقارنت تسع دراسات التمارين المائية بمجموعة ضابطة، وخمس دراسات بالتمارين على اليابسة، ودراستان ببرنامج مائي آخر.{4}",
+      "مقارنة بالمجموعة الضابطة، حسّنت التمارين المائية الدرجات على مقاييس من 100 نقطة للألم (متوسط الفرق −6.59، فاصل الثقة 95%: −10.71 إلى −2.48)، والوظائف متعددة الأبعاد (−5.97، فاصل الثقة 95%: −9.06 إلى −2.88)، والوظائف البدنية المُبلّغ عنها ذاتيًا (−4.35، فاصل الثقة 95%: −7.77 إلى −0.94)، والتيبس (−18.34، فاصل الثقة 95%: −35.75 إلى −0.93). وزادت مسافة المشي خلال ست دقائق بمقدار 37 مترًا (فاصل الثقة 95%: 4.14 إلى 69.92).{4}",
+      "لم تجد المراجعة فروقًا ذات دلالة إحصائية بين التمارين المائية والتمارين على اليابسة في الوظائف متعددة الأبعاد أو الوظائف البدنية المُبلّغ عنها ذاتيًا أو الألم أو التيبس. وكانت قوة قبضة اليد أعلى مع التدريب على اليابسة بمقدار 2.40 كيلوباسكال. وصنّف الباحثون الأدلة مقارنة بالمجموعة الضابطة بأنها منخفضة إلى متوسطة الجودة.{4}"
+     ]
+    }
+   ],
+   "listHeading": "المقارنات وما وجدته المصادر المستشهد بها",
+   "items": [
+    {
+     "name": "التمارين الهوائية مقابل مجموعة ضابطة دون تمارين",
+     "why": "كان الألم أقل بعد التمارين الهوائية؛ وشمل الفرق في التعب احتمال عدم وجود تأثير.{2}"
+    },
+    {
+     "name": "تدريب المقاومة مقابل المشي",
+     "why": "كان الألم أقل في مجموعات التدريب الهوائي بمقدار 0.99 سم على مقياس من 10 سم.{3}"
+    },
+    {
+     "name": "التمارين المائية مقابل التمارين على اليابسة",
+     "why": "لم يُعثر على فرق ذي دلالة إحصائية في الألم أو الوظائف أو التيبس.{4}"
+    },
+    {
+     "name": "التاي تشي مقابل التمارين الهوائية",
+     "why": "أظهرت مجموعات التاي تشي مجتمعة تحسنًا أكبر في درجات تأثير الألم العضلي الليفي بعد 24 أسبوعًا.{6}"
+    }
+   ],
+   "enoughHeading": "من شملتهم الدراسات والقيود",
+   "enough": [
+    "اقتصرت مراجعة تدريب المقاومة على النساء.{3} وشملت مراجعة التمارين المائية 866 امرأة و15 رجلًا.{4} وبلغ متوسط عمر المشاركين في مراجعة التمارين المركبة 51 عامًا، وكانت 98% منهم من النساء؛{5} أما المشاركون في تجربة التاي تشي فكانوا بالغين تبلغ أعمارهم 21 عامًا أو أكثر، بمتوسط عمر 52 عامًا، وكانت 92% منهم من النساء.{6}",
+    "أفادت مراجعة التمارين الهوائية بوجود مخاطر تحيز الاختيار وتحيز الأداء وتحيز الكشف، بما في ذلك عدم حجب نوع التدخل في النتائج المُبلّغ عنها ذاتيًا.{2} وأفادت مراجعة التمارين المركبة أيضًا بوجود تحيز الاختيار وتحيز الأداء وتحيز الكشف وتحيز الإبلاغ الانتقائي.{5}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "برامج تجمع بين عدة أنواع من التمارين",
+     "paras": [
+      "بحثت مراجعة Cochrane التي أجراها Bidonde وزملاؤه (2019) التمارين المركبة، التي عُرّفت بأنها نوعان على الأقل من التمارين الهوائية وتمارين المقاومة وتمارين المرونة. وشملت 29 تجربة عشوائية ضمت 2,088 بالغًا مصابًا بالألم العضلي الليفي؛ وكانت 98% منهم من النساء، وبلغ متوسط العمر 51 عامًا.{5}",
+      "مقارنة بالمجموعة الضابطة، بلغ متوسط درجة جودة الحياة المرتبطة بالصحة في مجموعات التمارين المركبة 49 مقابل 56 في المجموعات الضابطة (13 دراسة، 610 مشاركين)، وبلغ متوسط درجة الألم 53 مقابل 58.6 (15 دراسة، 832 مشاركًا). وفي دراسة واحدة ضمت 493 مشاركًا، بلغ متوسط التعب 59 مقابل 72. وكانت هذه مقاييس من 0 إلى 100 تشير فيها الدرجات الأقل إلى نتيجة أفضل. وأفاد الباحثون بأن التحسن قد يكون صغيرًا وغير مهم سريريًا لبعض المشاركين.{5}",
+      "قدمت ثماني تجارب أدلة منخفضة الجودة جدًا عن التأثيرات طويلة المدى، من 6 إلى 52 أسبوعًا أو أكثر بعد التدخل. واستمر التحسن في جودة الحياة المرتبطة بالصحة والتعب والوظائف البدنية، بينما لم يستمر التحسن في التيبس والألم.{5}"
+     ]
+    },
+    {
+     "heading": "التاي تشي مقارنة بالتمارين الهوائية في الولايات المتحدة",
+     "paras": [
+      "أجرى Wang وزملاؤه (2018) تجربة عشوائية في مركز تافتس الطبي في بوسطن. وشمل التحليل 226 بالغًا تبلغ أعمارهم 21 عامًا أو أكثر ومصابين بالألم العضلي الليفي؛ وبلغ متوسط أعمارهم 52 عامًا، وكانت 92% منهم من النساء. ومن بين هؤلاء، وُزّع 151 شخصًا على واحدة من أربع مجموعات مارست التاي تشي التقليدي على طريقة يانغ لمدة 12 أو 24 أسبوعًا، مرة أو مرتين أسبوعيًا، ووُزّع 75 شخصًا على تمارين هوائية خاضعة للإشراف مرتين أسبوعيًا لمدة 24 أسبوعًا.{6}",
+      "كانت النتيجة الرئيسية هي التغير بعد 24 أسبوعًا في النسخة المنقحة من استبيان تأثير الألم العضلي الليفي، الذي تتراوح درجاته من 0 إلى 100، وتشير الدرجات الأعلى إلى تأثير أكبر. وتحسنت المجموعات الخمس جميعها، وتحسنت مجموعات التاي تشي مجتمعة بمقدار 5.5 نقاط أكثر من مجموعة التمارين الهوائية (فاصل الثقة 95%: 0.6 إلى 10.4). وأفاد الباحثون بأن هذا الفرق فقد دلالته الإحصائية في أحد تحليلات الحساسية.{6}",
+      "حسّن التاي تشي لمدة 24 أسبوعًا الدرجات بمقدار 9.6 نقاط أكثر من التاي تشي لمدة 12 أسبوعًا (فاصل الثقة 95%: 2.6 إلى 16.6). ولم تكن هناك زيادة ذات دلالة إحصائية في الفائدة عند ممارسة التاي تشي مرتين أسبوعيًا مقارنة بمرة واحدة أسبوعيًا.{6}"
+     ]
+    },
+    {
+     "heading": "ما تذكره EULAR وNHS",
+     "paras": [
+      "أعدت مجموعة متعددة التخصصات من 12 دولة التوصيات المنقحة للرابطة الأوروبية لمكافحة الروماتيزم (EULAR)، التي نشرها Macfarlane وزملاؤه في عام 2017. وتنص التوصيات على ما يلي: «استنادًا إلى التحليلات التلوية، كانت التمارين الرياضية التوصية العلاجية الوحيدة في الإرشادات التي صُنّفت بأنها 'توصية قوية لصالحها'.» وتنص أيضًا على ما يلي: «حجم تأثير معظم العلاجات متواضع نسبيًا.»{7}",
+      "تنص NHS على ما يلي: «سيُنصح عادةً بزيادة كمية التمارين التي تمارسها ببطء. ويمكن أن يساعد ذلك في تخفيف الألم الناتج عن الألم العضلي الليفي، وتحسين نومك، وتحسين صحتك العامة.»{8}"
+     ]
+    },
+    {
+     "heading": "حول OnlineFitnessWorldwide",
+     "paras": [
+      "تقدم OnlineFitnessWorldwide تدريبًا مباشرًا عبر الإنترنت فرديًا (1:1) وفي مجموعات صغيرة—بما في ذلك اللياقة المباشرة عبر الإنترنت لضيوف الزفاف برعاية المضيف، حيث يوفر مضيفو الزفاف جلسات مباشرة مجانية لضيوفهم—مع حجز الاستشارة عبر واتساب. لم تختبر أي من الدراسات المستشهد بها في هذه الصفحة جلساتها."
+     ]
+    }
+   ],
+   "safety": [
+    "أفادت مراجعة Cochrane لعام 2019 بأنه لم يُبلّغ عن إصابات أو أحداث سلبية أخرى في 21 دراسة، لكن بعض المشاركين عانوا من زيادة الألم أو وجع العضلات أو التعب أثناء التمارين أو بعدها.{5} وسجّل Wang وزملاؤه 154 حدثًا سلبيًا، ارتبط 12 منها بالتدخلات؛ وكانت معظم هذه الأحداث مشكلات عضلية هيكلية بسيطة. ووقعت عشرة أحداث سلبية خطيرة، لم يرتبط أي منها بالتدخلات.{6}",
+    "تنص NHS على ما يلي: «وجود هذه الأعراض لا يعني دائمًا أنك مصاب بالألم العضلي الليفي. فقد تكون الأعراض ناجمة عن حالات أخرى، لكن من المهم أن يفحصك طبيب عام.»{8}"
+   ],
+   "faq": [
+    {
+     "q": "هل اقتصر المشاركون على النساء فوق سن 50؟",
+     "a": "لا. شملت الدراسات المذكورة هنا بالغين من أعمار مختلفة. وأفادت مراجعة التمارين المركبة بأن متوسط العمر كان 51 عامًا،{5} وشملت تجربة التاي تشي بالغين تبلغ أعمارهم 21 عامًا أو أكثر، بمتوسط عمر 52 عامًا.{6}"
+    },
+    {
+     "q": "ماذا أفادت المراجعات عن التأثيرات طويلة المدى؟",
+     "a": "في مراجعة التمارين الهوائية، قدمت ثلاث تجارب أدلة منخفضة الجودة على أن فوائد التمارين للألم والوظائف استمرت من 24 إلى 208 أسابيع بعد التدخل، بينما لم تستمر الفوائد المتعلقة بجودة الحياة المرتبطة بالصحة والتعب.{2} ووصفت مراجعة التمارين المركبة أدلتها طويلة المدى بأنها منخفضة الجودة جدًا.{5}"
+    },
+    {
+     "q": "هل اختلفت التمارين المائية عن التمارين على اليابسة؟",
+     "a": "لم يجد Bidonde وزملاؤه (2014) فروقًا ذات دلالة إحصائية بين التمارين المائية والتمارين على اليابسة في الوظائف متعددة الأبعاد أو الوظائف البدنية المُبلّغ عنها ذاتيًا أو الألم أو التيبس. وكانت قوة قبضة اليد أعلى مع التدريب على اليابسة.{4}"
+    }
+   ],
+   "updated": "1 يناير 2027",
+   "credentialsNote": "ASCA Level 1 (القوة واللياقة البدنية) وACE (التشريح والميكانيكا الحيوية). هذه شهادات يحملها المدرب، وليست أيٌّ منهما مؤهلًا طبيًا أو في التغذية العلاجية. ولا تؤيد أيٌّ من الجهتين هذا النشاط أو هذا المقال. وتُذكر المجلات والمؤلفون والمنظمات المذكورة في هذه الصفحة بوصفها مصادر فقط، ولا تؤيد OnlineFitnessWorldwide أو هذا المقال.",
+   "labels": {
+    "home": "الرئيسية",
+    "blog": "المدونة",
+    "why": "لماذا",
+    "how": "كيف",
+    "dose": "الجرعة",
+    "sources": "المصادر",
+    "readIn": "اقرأ بلغة أخرى",
+    "programs": "اطّلع على البرامج",
+    "whatsapp": "اسأل عبر واتساب",
+    "whatsappText": "مرحبًا Susmit، قرأت المقال عن التمارين الرياضية والألم العضلي الليفي لدى البالغين وأود حجز استشارة",
+    "skip": "انتقل إلى المحتوى",
+    "crumb": "التمارين الرياضية والألم العضلي الليفي لدى البالغين"
+   },
+   "authorLine": "بقلم سوسميت جالان، مدرب القوة واللياقة البدنية في Online Fitness Worldwide."
+  },
+  "hi": {
+   "metaTitle": "वयस्कों में व्यायाम और फाइब्रोमायल्जिया: साक्ष्य",
+   "metaDescription": "फाइब्रोमायल्जिया वाले वयस्कों, जिनमें अधिकांश महिलाएँ थीं, में व्यायाम पर वैश्विक प्रसार के आँकड़े, Cochrane समीक्षाएँ और एक परीक्षण: दर्द, कार्यक्षमता और थकान।",
+   "h1": "वयस्कों में व्यायाम और फाइब्रोमायल्जिया: साक्ष्य",
+   "dek": "फाइब्रोमायल्जिया वाले वयस्कों में एरोबिक, प्रतिरोध, जलीय और मिश्रित व्यायाम तथा ताई ची पर Cochrane समीक्षाओं और एक यादृच्छिक परीक्षण के निष्कर्ष।",
+   "intro": [
+    "ब्रिटेन की राष्ट्रीय स्वास्थ्य सेवा (NHS) फाइब्रोमायल्जिया को ऐसी स्थिति बताती है जिससे शरीर के अलग-अलग हिस्सों में दर्द होता है। वह इसके लक्षणों में दर्द और अकड़न, नींद की समस्याएँ, हर समय थकान महसूस होना तथा एकाग्रता और स्मृति में कठिनाई शामिल करती है।{8}",
+    "D'Souza और सहयोगियों (2027) ने 188 अध्ययनों के आँकड़े एकत्रित करके संयुक्त रूप से विश्लेषित किए, जिनमें 38 देशों की सामान्य आबादी के 30,070,032 लोग शामिल थे। फाइब्रोमायल्जिया का अनुमानित प्रसार 1.40% था (95% CI 0.49% से 2.47%)। महिलाओं में अनुमान 2.64% (95% CI 0.97% से 4.61%) और पुरुषों में 0.94% (95% CI 0.00% से 2.51%) था; लेखकों ने इन दोनों अनुमानों के बीच सांख्यिकीय रूप से महत्वपूर्ण अंतर नहीं होने की सूचना दी। अध्ययनों के बीच परिणामों में बहुत भिन्नता थी और समग्र अनुमान की निश्चितता बहुत कम थी।{1}"
+   ],
+   "sections": [
+    {
+     "heading": "एरोबिक व्यायाम और व्यायाम न करने की तुलना",
+     "paras": [
+      "Bidonde और सहयोगियों (2017) की Cochrane समीक्षा में फाइब्रोमायल्जिया वाले 839 वयस्कों पर किए गए 13 यादृच्छिक परीक्षण शामिल थे। अधिकांश अध्ययनों (61.5%) में केवल महिलाएँ थीं। व्यायाम न करने वाले नियंत्रण समूहों से तुलना में, पर्यवेक्षण वाली गतिविधियों में चलना, साइकिल चलाना, दौड़ना, कम झटके वाले एरोबिक्स और पानी में व्यायाम शामिल थे। औसतन, सप्ताह में दो से तीन सत्र हुए और प्रत्येक सत्र 35 मिनट का था।{2}",
+      "456 प्रतिभागियों वाले आठ परीक्षणों ने 6 से 24 सप्ताह तक एरोबिक व्यायाम की तुलना सामान्य उपचार, प्रतीक्षा सूची या सामान्य दैनिक गतिविधियों से की। 351 प्रतिभागियों वाले छह परीक्षणों में एरोबिक व्यायाम के बाद दर्द की तीव्रता नियंत्रण समूहों की तुलना में कम पाई गई: 0 से 100 के पैमाने पर औसत अंतर −11.06 अंक था (95% CI −18.34 से −3.77), जहाँ कम अंक कम दर्द दर्शाते हैं। 372 प्रतिभागियों वाले पाँच परीक्षणों में स्वास्थ्य संबंधी जीवन-गुणवत्ता बेहतर पाई गई (औसत अंतर −7.89, 95% CI −13.23 से −2.55)।{2}",
+      "शारीरिक कार्यक्षमता के लिए, 246 प्रतिभागियों वाले तीन परीक्षणों में औसत अंतर −10.16 (95% CI −15.39 से −4.94) पाया गया, जो व्यायाम के पक्ष में था। थकान के लिए, 286 प्रतिभागियों वाले तीन परीक्षणों में औसत अंतर −6.48 (95% CI −14.33 से 1.38) था, जिसमें कोई अंतर न होने की संभावना भी शामिल है। लेखकों ने जीवन-गुणवत्ता संबंधी साक्ष्यों को मध्यम गुणवत्ता का और दर्द, थकान, अकड़न तथा शारीरिक कार्यक्षमता संबंधी साक्ष्यों को निम्न गुणवत्ता का आँका।{2}"
+     ]
+    },
+    {
+     "heading": "फाइब्रोमायल्जिया वाली महिलाओं में प्रतिरोध व्यायाम",
+     "paras": [
+      "Busch और सहयोगियों (2013) की Cochrane समीक्षा में फाइब्रोमायल्जिया वाली 219 महिलाओं पर पाँच अध्ययन शामिल थे; इनमें से 95 महिलाओं को प्रतिरोध प्रशिक्षण दिया गया था। तीन परीक्षणों ने 16 से 21 सप्ताह के मध्यम से उच्च तीव्रता वाले प्रतिरोध प्रशिक्षण की तुलना नियंत्रण समूह से की। अन्य परीक्षणों ने फ्री वेट, शरीर के वजन, हाथ में पकड़े जाने वाले वेट या लोचदार ट्यूबों से किए गए प्रतिरोध प्रशिक्षण की तुलना चलने या स्ट्रेचिंग से की।{3}",
+      "नियंत्रण समूह की तुलना में, प्रतिरोध प्रशिक्षण ने फाइब्रोमायल्जिया प्रभाव प्रश्नावली के अंकों को 100 अंकों के पैमाने पर 16.75 इकाई कम किया (अंतर का 95% CI −23.31 से −10.19) और 10 सेमी के पैमाने पर दर्द को 3.3 सेमी कम किया (95% CI −6.35 से −0.26)। दोनों घुटनों को सीधा करने के परीक्षण में शक्ति 27.32 किलोग्राम बल अधिक थी (95% CI 18.28 से 36.36)।{3}",
+      "एरोबिक प्रशिक्षण से तुलना में, एरोबिक समूहों में 10 सेमी के पैमाने पर दर्द 0.99 सेमी कम था (95% CI 0.31 से 1.67)। बहुआयामी कार्यक्षमता, स्वयं बताई गई शारीरिक कार्यक्षमता और स्पर्श पर दर्द में अंतर सांख्यिकीय रूप से महत्वपूर्ण नहीं थे। अध्ययनों की कम संख्या और पक्षपात के जोखिम के कारण लेखकों ने साक्ष्यों को निम्न गुणवत्ता का आँका।{3}"
+     ]
+    },
+    {
+     "heading": "स्विमिंग पूल में पर्यवेक्षण वाला व्यायाम",
+     "paras": [
+      "Bidonde और सहयोगियों (2014) की Cochrane समीक्षा में पर्यवेक्षण वाले समूह जलीय व्यायाम के 16 अध्ययन शामिल थे, जिनमें 866 महिलाएँ और 15 पुरुष थे। नौ अध्ययनों ने जलीय व्यायाम की तुलना नियंत्रण समूह से, पाँच ने ज़मीन पर किए जाने वाले व्यायाम से और दो ने एक अन्य जलीय कार्यक्रम से की।{4}",
+      "नियंत्रण समूह की तुलना में, जलीय व्यायाम ने 100 अंकों के पैमानों पर दर्द (औसत अंतर −6.59, 95% CI −10.71 से −2.48), बहुआयामी कार्यक्षमता (−5.97, 95% CI −9.06 से −2.88), स्वयं बताई गई शारीरिक कार्यक्षमता (−4.35, 95% CI −7.77 से −0.94) और अकड़न (−18.34, 95% CI −35.75 से −0.93) के अंकों में सुधार किया। छह मिनट में चलने की दूरी 37 मीटर अधिक थी (95% CI 4.14 से 69.92)।{4}",
+      "समीक्षा में जलीय व्यायाम और ज़मीन पर किए जाने वाले व्यायाम के बीच बहुआयामी कार्यक्षमता, स्वयं बताई गई शारीरिक कार्यक्षमता, दर्द या अकड़न में कोई सांख्यिकीय रूप से महत्वपूर्ण अंतर नहीं मिला। ज़मीन पर प्रशिक्षण करने वालों की पकड़ की शक्ति 2.40 किलोपास्कल अधिक थी। लेखकों ने नियंत्रण समूह से तुलना वाले साक्ष्यों को निम्न से मध्यम गुणवत्ता का आँका।{4}"
+     ]
+    }
+   ],
+   "listHeading": "तुलनाएँ और उद्धृत स्रोतों ने क्या पाया",
+   "items": [
+    {
+     "name": "एरोबिक व्यायाम बनाम व्यायाम के बिना नियंत्रण",
+     "why": "एरोबिक व्यायाम के बाद दर्द कम था; थकान में अंतर में कोई प्रभाव न होने की संभावना शामिल थी।{2}"
+    },
+    {
+     "name": "प्रतिरोध प्रशिक्षण बनाम चलना",
+     "why": "एरोबिक समूहों में 10 सेमी के पैमाने पर दर्द 0.99 सेमी कम था।{3}"
+    },
+    {
+     "name": "जलीय व्यायाम बनाम ज़मीन पर व्यायाम",
+     "why": "दर्द, कार्यक्षमता या अकड़न में कोई सांख्यिकीय रूप से महत्वपूर्ण अंतर नहीं मिला।{4}"
+    },
+    {
+     "name": "ताई ची बनाम एरोबिक व्यायाम",
+     "why": "24 सप्ताह में संयुक्त ताई ची समूहों के फाइब्रोमायल्जिया प्रभाव अंकों में अधिक सुधार हुआ।{6}"
+    }
+   ],
+   "enoughHeading": "किनका अध्ययन हुआ और सीमाएँ",
+   "enough": [
+    "प्रतिरोध प्रशिक्षण की समीक्षा में केवल महिलाएँ शामिल थीं।{3} जलीय व्यायाम की समीक्षा में 866 महिलाएँ और 15 पुरुष शामिल थे।{4} मिश्रित व्यायाम की समीक्षा के प्रतिभागियों की औसत आयु 51 वर्ष थी और 98% महिलाएँ थीं;{5} ताई ची परीक्षण के प्रतिभागी 21 वर्ष या उससे अधिक आयु के वयस्क थे, जिनकी औसत आयु 52 वर्ष थी और उनमें 92% महिलाएँ थीं।{6}",
+    "एरोबिक समीक्षा ने चयन पक्षपात, प्रदर्शन पक्षपात और पहचान पक्षपात के जोखिम बताए, जिनमें स्वयं बताए गए परिणामों में ब्लाइंडिंग का अभाव शामिल था।{2} मिश्रित व्यायाम की समीक्षा ने भी चयन, प्रदर्शन, पहचान और चयनात्मक रिपोर्टिंग के पक्षपात बताए।{5}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "कई प्रकार के व्यायामों को मिलाकर बनाए गए कार्यक्रम",
+     "paras": [
+      "Bidonde और सहयोगियों (2019) की Cochrane समीक्षा ने मिश्रित व्यायाम का अध्ययन किया, जिसे एरोबिक, प्रतिरोध और लचीलेपन वाले व्यायामों में से कम से कम दो प्रकार के व्यायाम के रूप में परिभाषित किया गया था। इसमें फाइब्रोमायल्जिया वाले 2,088 वयस्कों पर 29 यादृच्छिक परीक्षण शामिल थे; 98% महिलाएँ थीं और औसत आयु 51 वर्ष थी।{5}",
+      "नियंत्रण समूह की तुलना में, मिश्रित व्यायाम समूहों का स्वास्थ्य संबंधी जीवन-गुणवत्ता का औसत अंक 49 था, जबकि नियंत्रण समूहों का 56 था (13 अध्ययन, 610 प्रतिभागी); दर्द का औसत अंक 53 था, जबकि नियंत्रण समूहों का 58.6 था (15 अध्ययन, 832 प्रतिभागी)। 493 प्रतिभागियों वाले एक अध्ययन में औसत थकान 59 थी, जबकि नियंत्रण समूह में 72 थी। ये 0 से 100 के पैमाने थे, जिनमें कम अंक बेहतर परिणाम दर्शाते हैं। लेखकों ने बताया कि सुधार छोटा हो सकता है और कुछ प्रतिभागियों के लिए चिकित्सकीय दृष्टि से महत्वपूर्ण नहीं हो सकता।{5}",
+      "आठ परीक्षणों ने हस्तक्षेप के 6 सप्ताह बाद से लेकर 52 या अधिक सप्ताह बाद तक के दीर्घकालिक प्रभावों पर बहुत निम्न गुणवत्ता के साक्ष्य दिए। स्वास्थ्य संबंधी जीवन-गुणवत्ता, थकान और शारीरिक कार्यक्षमता में सुधार बना रहा, जबकि अकड़न और दर्द में सुधार बना नहीं रहा।{5}"
+     ]
+    },
+    {
+     "heading": "संयुक्त राज्य अमेरिका में ताई ची और एरोबिक व्यायाम की तुलना",
+     "paras": [
+      "Wang और सहयोगियों (2018) ने बोस्टन के टफ्ट्स मेडिकल सेंटर में एक यादृच्छिक परीक्षण किया। विश्लेषण में फाइब्रोमायल्जिया वाले 21 वर्ष या उससे अधिक आयु के 226 वयस्क शामिल थे; उनकी औसत आयु 52 वर्ष थी और 92% महिलाएँ थीं। इनमें से 151 लोगों को चार समूहों में से एक में रखा गया, जिन्होंने 12 या 24 सप्ताह तक सप्ताह में एक या दो बार पारंपरिक यांग शैली की ताई ची की, और 75 लोगों को 24 सप्ताह तक सप्ताह में दो बार पर्यवेक्षण वाला एरोबिक व्यायाम दिया गया।{6}",
+      "मुख्य परिणाम संशोधित फाइब्रोमायल्जिया प्रभाव प्रश्नावली में 24 सप्ताह पर हुआ बदलाव था। इसके अंक 0 से 100 तक होते हैं और अधिक अंक अधिक प्रभाव दर्शाते हैं। सभी पाँच समूहों में सुधार हुआ और संयुक्त ताई ची समूहों में एरोबिक समूह से 5.5 अंक अधिक सुधार हुआ (95% CI 0.6 से 10.4)। लेखकों ने बताया कि एक संवेदनशीलता विश्लेषण में यह अंतर महत्वपूर्ण नहीं रहा।{6}",
+      "24 सप्ताह की ताई ची ने 12 सप्ताह की ताई ची की तुलना में अंकों में 9.6 अंक अधिक सुधार किया (95% CI 2.6 से 16.6)। सप्ताह में एक बार की तुलना में सप्ताह में दो बार ताई ची करने से लाभ में कोई महत्वपूर्ण वृद्धि नहीं हुई।{6}"
+     ]
+    },
+    {
+     "heading": "EULAR और NHS क्या कहते हैं",
+     "paras": [
+      "यूरोपीय रूमैटिज़्म विरोधी संगठन (EULAR) की संशोधित सिफारिशें, जिन्हें Macfarlane और सहयोगियों ने 2017 में प्रकाशित किया, 12 देशों के एक बहुविषयक समूह ने तैयार की थीं। इनमें कहा गया है: \"मेटा-विश्लेषणों के आधार पर, इन दिशानिर्देशों में एकमात्र 'प्रबल समर्थन वाली' उपचार संबंधी सिफारिश व्यायाम थी।\" इनमें यह भी कहा गया है: \"अधिकांश उपचारों के प्रभाव का आकार अपेक्षाकृत सीमित है।\"{7}",
+      "NHS कहती है: \"आमतौर पर आपको अपने व्यायाम की मात्रा धीरे-धीरे बढ़ाने की सलाह दी जाएगी। इससे फाइब्रोमायल्जिया के कारण होने वाला दर्द कम हो सकता है, आपकी नींद बेहतर होने में मदद मिल सकती है और आपका समग्र स्वास्थ्य बेहतर हो सकता है।\"{8}"
+     ]
+    },
+    {
+     "heading": "OnlineFitnessWorldwide के बारे में",
+     "paras": [
+      "OnlineFitnessWorldwide लाइव ऑनलाइन 1:1 और छोटे-समूह की कोचिंग प्रदान करता है—जिसमें शादी के मेहमानों के लिए मेजबान-प्रायोजित ऑनलाइन फिटनेस भी शामिल है, जहां मेजबान अपने मेहमानों को निःशुल्क लाइव ऑनलाइन सत्र उपलब्ध कराते हैं—और परामर्श WhatsApp के माध्यम से होता है। इस पृष्ठ पर उद्धृत किसी भी अध्ययन ने इसके सत्रों का परीक्षण नहीं किया है।"
+     ]
+    }
+   ],
+   "safety": [
+    "2019 की Cochrane समीक्षा ने बताया कि 21 अध्ययनों में किसी चोट या अन्य प्रतिकूल घटना की सूचना नहीं दी गई, लेकिन कुछ प्रतिभागियों को व्यायाम के दौरान या बाद में दर्द, शरीर में दुखने की भावना अथवा थकान बढ़ने का अनुभव हुआ।{5} Wang और सहयोगियों ने 154 प्रतिकूल घटनाएँ दर्ज कीं, जिनमें से 12 हस्तक्षेपों से संबंधित थीं; इनमें से अधिकांश मांसपेशियों और हड्डियों से संबंधित छोटी घटनाएँ थीं। दस गंभीर प्रतिकूल घटनाएँ हुईं, जिनमें से कोई भी हस्तक्षेपों से संबंधित नहीं थी।{6}",
+    "NHS कहती है: \"इन लक्षणों का होना हमेशा यह नहीं दर्शाता कि आपको फाइब्रोमायल्जिया है। आपके लक्षण अन्य स्थितियों के कारण हो सकते हैं, लेकिन सामान्य चिकित्सक से जाँच कराना महत्वपूर्ण है।\"{8}"
+   ],
+   "faq": [
+    {
+     "q": "क्या प्रतिभागी केवल 50 वर्ष से अधिक आयु की महिलाएँ थीं?",
+     "a": "नहीं। यहाँ उद्धृत अध्ययनों में विभिन्न आयु के वयस्क शामिल थे। मिश्रित व्यायाम की समीक्षा में औसत आयु 51 वर्ष बताई गई थी,{5} और ताई ची परीक्षण में 21 वर्ष या उससे अधिक आयु के वयस्क शामिल किए गए थे, जिनकी औसत आयु 52 वर्ष थी।{6}"
+    },
+    {
+     "q": "समीक्षाओं ने दीर्घकालिक प्रभावों के बारे में क्या बताया?",
+     "a": "एरोबिक व्यायाम की समीक्षा में, तीन परीक्षणों ने निम्न गुणवत्ता के साक्ष्य दिए कि हस्तक्षेप के बाद 24 से 208 सप्ताह तक दर्द और कार्यक्षमता संबंधी लाभ बने रहे, जबकि स्वास्थ्य संबंधी जीवन-गुणवत्ता और थकान संबंधी लाभ नहीं बने रहे।{2} मिश्रित व्यायाम की समीक्षा ने अपने दीर्घकालिक साक्ष्यों को बहुत निम्न गुणवत्ता का बताया।{5}"
+    },
+    {
+     "q": "क्या जलीय व्यायाम, ज़मीन पर किए जाने वाले व्यायाम से अलग था?",
+     "a": "Bidonde और सहयोगियों (2014) को जलीय व्यायाम और ज़मीन पर किए जाने वाले व्यायाम के बीच बहुआयामी कार्यक्षमता, स्वयं बताई गई शारीरिक कार्यक्षमता, दर्द या अकड़न में कोई सांख्यिकीय रूप से महत्वपूर्ण अंतर नहीं मिला। ज़मीन पर प्रशिक्षण करने वालों की पकड़ की शक्ति अधिक थी।{4}"
+    }
+   ],
+   "updated": "1 जनवरी 2027",
+   "credentialsNote": "ASCA Level 1 (स्ट्रेंथ और कंडीशनिंग) और ACE (एनाटॉमी और बायोमैकेनिक्स)। ये कोच के पास मौजूद प्रमाणपत्र हैं; इनमें से कोई भी चिकित्सा या आहार-विज्ञान योग्यता नहीं है। इनमें से कोई भी संस्था इस व्यवसाय या इस लेख का समर्थन नहीं करती। इस पृष्ठ पर उद्धृत पत्रिकाएँ, लेखक और संगठन केवल स्रोत के रूप में उद्धृत हैं और OnlineFitnessWorldwide या इस लेख का समर्थन नहीं करते।",
+   "labels": {
+    "home": "होम",
+    "blog": "ब्लॉग",
+    "why": "क्यों",
+    "how": "कैसे",
+    "dose": "डोज़",
+    "sources": "स्रोत",
+    "readIn": "इसे इस भाषा में पढ़ें",
+    "programs": "प्रोग्राम देखें",
+    "whatsapp": "WhatsApp पर पूछें",
+    "whatsappText": "नमस्ते Susmit, मैंने वयस्कों में व्यायाम और फाइब्रोमायल्जिया वाला लेख पढ़ा और परामर्श बुक करना चाहती/चाहता हूँ",
+    "skip": "सामग्री पर जाएँ",
+    "crumb": "वयस्कों में व्यायाम और फाइब्रोमायल्जिया"
+   },
+   "authorLine": "लेखक: सुस्मित जालान, Online Fitness Worldwide में स्ट्रेंथ और कंडीशनिंग कोच।"
+  },
+  "es": {
+   "metaTitle": "Ejercicio y fibromialgia en adultos: la evidencia",
+   "metaDescription": "Datos de prevalencia mundial, revisiones Cochrane y un ensayo sobre ejercicio en adultos con fibromialgia, en su mayoría mujeres: dolor, función y fatiga.",
+   "h1": "Ejercicio y fibromialgia en adultos: la evidencia",
+   "dek": "Resultados de revisiones Cochrane y de un ensayo aleatorizado sobre ejercicio aeróbico, de resistencia, acuático y combinado, y sobre tai chi, en adultos con fibromialgia.",
+   "intro": [
+    "El NHS describe la fibromialgia como una afección que causa dolor en diferentes zonas del cuerpo. Entre sus síntomas incluye dolor y rigidez, problemas de sueño, sensación constante de cansancio y dificultades de concentración y memoria.{8}",
+    "D'Souza y sus colaboradores (2027) combinaron datos de 188 estudios que abarcaron a 30,070,032 personas de la población general de 38 países. La prevalencia estimada de la fibromialgia fue del 1,40% (IC del 95%: 0,49% a 2,47%). Las estimaciones fueron del 2,64% (IC del 95%: 0,97% a 4,61%) en mujeres y del 0,94% (IC del 95%: 0,00% a 2,51%) en hombres; los autores no hallaron una diferencia estadísticamente significativa entre estas dos estimaciones. Los resultados variaron ampliamente entre los estudios y la certeza de la estimación global fue muy baja.{1}"
+   ],
+   "sections": [
+    {
+     "heading": "Ejercicio aeróbico comparado con la ausencia de ejercicio",
+     "paras": [
+      "La revisión Cochrane de Bidonde y sus colaboradores (2017) incluyó 13 ensayos aleatorizados con 839 adultos con fibromialgia. La mayoría de los estudios (61,5%) incluyeron únicamente a mujeres. En las comparaciones con controles sin ejercicio, las actividades supervisadas incluyeron caminar, montar en bicicleta, correr, aeróbic de bajo impacto y ejercicios en el agua. En promedio, las sesiones se realizaron de dos a tres veces por semana y duraron 35 minutos.{2}",
+      "Ocho ensayos con 456 participantes compararon el ejercicio aeróbico con el tratamiento habitual, una lista de espera o las actividades diarias habituales, durante un período de 6 a 24 semanas. Seis ensayos con 351 participantes hallaron una menor intensidad del dolor tras el ejercicio aeróbico que en los grupos de control: diferencia de medias de −11,06 puntos en una escala de 0 a 100 (IC del 95%: −18,34 a −3,77), en la que las puntuaciones más bajas indican menos dolor. Cinco ensayos con 372 participantes hallaron una mejor calidad de vida relacionada con la salud (diferencia de medias −7,89, IC del 95%: −13,23 a −2,55).{2}",
+      "En cuanto a la función física, tres ensayos con 246 participantes hallaron una diferencia de medias de −10,16 (IC del 95%: −15,39 a −4,94), a favor del ejercicio. En cuanto a la fatiga, tres ensayos con 286 participantes hallaron una diferencia de medias de −6,48 (IC del 95%: −14,33 a 1,38), intervalo que incluye la ausencia de diferencia. Los autores calificaron como de calidad moderada la evidencia sobre la calidad de vida y como de baja calidad la relativa al dolor, la fatiga, la rigidez y la función física.{2}"
+     ]
+    },
+    {
+     "heading": "Ejercicio de resistencia en mujeres con fibromialgia",
+     "paras": [
+      "La revisión Cochrane de Busch y sus colaboradores (2013) incluyó cinco estudios con 219 mujeres con fibromialgia, 95 de las cuales fueron asignadas al entrenamiento de resistencia. Tres ensayos compararon de 16 a 21 semanas de entrenamiento de resistencia de intensidad moderada a alta con un grupo de control. Otros ensayos compararon el entrenamiento de resistencia con la marcha o con estiramientos, utilizando pesas, el peso corporal, mancuernas o bandas elásticas.{3}",
+      "En comparación con el control, el entrenamiento de resistencia redujo las puntuaciones del Cuestionario de Impacto de la Fibromialgia en 16,75 unidades en una escala de 100 puntos (IC del 95% de la diferencia: −23,31 a −10,19) y redujo el dolor en 3,3 cm en una escala de 10 cm (IC del 95%: −6,35 a −0,26). La fuerza en una prueba bilateral de extensión de rodilla fue 27,32 kg de fuerza mayor (IC del 95%: 18,28 a 36,36).{3}",
+      "En la comparación con el entrenamiento aeróbico, el dolor fue 0,99 cm menor en los grupos aeróbicos, en una escala de 10 cm (IC del 95%: 0,31 a 1,67). Las diferencias en la función multidimensional, la función física autoinformada y la sensibilidad al dolor no fueron estadísticamente significativas. Los autores calificaron la evidencia como de baja calidad debido al escaso número de estudios y al riesgo de sesgo.{3}"
+     ]
+    },
+    {
+     "heading": "Ejercicio supervisado en una piscina",
+     "paras": [
+      "La revisión Cochrane de Bidonde y sus colaboradores (2014) incluyó 16 estudios de ejercicio acuático grupal supervisado, con 866 mujeres y 15 hombres. Nueve estudios compararon el ejercicio acuático con un control, cinco con ejercicio en tierra y dos con otro programa acuático.{4}",
+      "En comparación con el control, el ejercicio acuático mejoró las puntuaciones en escalas de 100 puntos para el dolor (diferencia de medias −6,59, IC del 95%: −10,71 a −2,48), la función multidimensional (−5,97, IC del 95%: −9,06 a −2,88), la función física autoinformada (−4,35, IC del 95%: −7,77 a −0,94) y la rigidez (−18,34, IC del 95%: −35,75 a −0,93). La distancia recorrida al caminar en seis minutos fue 37 metros mayor (IC del 95%: 4,14 a 69,92).{4}",
+      "Entre el ejercicio acuático y el ejercicio en tierra, la revisión no halló diferencias estadísticamente significativas en la función multidimensional, la función física autoinformada, el dolor ni la rigidez. La fuerza de agarre fue 2,40 kilopascales mayor con el entrenamiento en tierra. Los autores calificaron como de baja a moderada la calidad de la evidencia frente al control.{4}"
+     ]
+    }
+   ],
+   "listHeading": "Comparaciones y lo que encontraron las fuentes citadas",
+   "items": [
+    {
+     "name": "Ejercicio aeróbico frente a control sin ejercicio",
+     "why": "El dolor fue menor tras el ejercicio aeróbico; la diferencia en la fatiga incluyó la posibilidad de que no hubiera efecto.{2}"
+    },
+    {
+     "name": "Entrenamiento de resistencia frente a caminar",
+     "why": "El dolor fue menor en los grupos aeróbicos, en 0,99 cm en una escala de 10 cm.{3}"
+    },
+    {
+     "name": "Ejercicio acuático frente a ejercicio en tierra",
+     "why": "No se hallaron diferencias estadísticamente significativas en el dolor, la función ni la rigidez.{4}"
+    },
+    {
+     "name": "Tai chi frente a ejercicio aeróbico",
+     "why": "Los grupos de tai chi combinados presentaron una mayor mejoría en las puntuaciones de impacto de la fibromialgia a las 24 semanas.{6}"
+    }
+   ],
+   "enoughHeading": "Quiénes fueron estudiados y las limitaciones",
+   "enough": [
+    "La revisión sobre entrenamiento de resistencia incluyó únicamente a mujeres.{3} La revisión sobre ejercicio acuático incluyó a 866 mujeres y 15 hombres.{4} Los participantes de la revisión sobre ejercicio combinado tenían una edad media de 51 años y el 98% eran mujeres;{5} los del ensayo de tai chi eran adultos de 21 años o más, con una edad media de 52 años, y el 92% eran mujeres.{6}",
+    "La revisión sobre ejercicio aeróbico informó de riesgos de sesgo de selección, de realización y de detección, incluida la falta de enmascaramiento en los resultados autoinformados.{2} La revisión sobre ejercicio combinado también informó de sesgos de selección, de realización, de detección y de notificación selectiva.{5}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "Programas que combinan varios tipos de ejercicio",
+     "paras": [
+      "La revisión Cochrane de Bidonde y sus colaboradores (2019) examinó el ejercicio combinado, definido como al menos dos modalidades entre ejercicio aeróbico, de resistencia y de flexibilidad. Incluyó 29 ensayos aleatorizados con 2,088 adultos con fibromialgia; el 98% eran mujeres y la edad media era de 51 años.{5}",
+      "En comparación con el control, los grupos de ejercicio combinado tuvieron una puntuación media de calidad de vida relacionada con la salud de 49 frente a 56 en los grupos de control (13 estudios, 610 participantes), y una puntuación media de dolor de 53 frente a 58,6 (15 estudios, 832 participantes). En un estudio con 493 participantes, la fatiga media fue de 59 frente a 72. Se trataba de escalas de 0 a 100 en las que las puntuaciones más bajas indican un mejor resultado. Los autores señalaron que la mejoría puede ser pequeña y clínicamente irrelevante para algunos participantes.{5}",
+      "Ocho ensayos aportaron evidencia de muy baja calidad sobre los efectos a largo plazo, desde 6 hasta 52 semanas o más después de la intervención. Las mejorías en la calidad de vida relacionada con la salud, la fatiga y la función física persistieron, mientras que las mejorías en la rigidez y el dolor no persistieron.{5}"
+     ]
+    },
+    {
+     "heading": "Tai chi comparado con ejercicio aeróbico en Estados Unidos",
+     "paras": [
+      "Wang y sus colaboradores (2018) realizaron un ensayo aleatorizado en el Tufts Medical Center de Boston. El análisis incluyó a 226 adultos de 21 años o más con fibromialgia; su edad media era de 52 años y el 92% eran mujeres. De ellos, 151 fueron asignados a uno de cuatro grupos que practicaron tai chi clásico de estilo Yang durante 12 o 24 semanas, una o dos veces por semana, y 75 a ejercicio aeróbico supervisado dos veces por semana durante 24 semanas.{6}",
+      "El resultado principal fue el cambio a las 24 semanas en la versión revisada del Cuestionario de Impacto de la Fibromialgia, puntuado de 0 a 100, donde las puntuaciones más altas indican un mayor impacto. Los cinco grupos mejoraron, y los grupos de tai chi combinados mejoraron 5,5 puntos más que el grupo aeróbico (IC del 95%: 0,6 a 10,4). Los autores informaron de que esta diferencia dejó de ser significativa en un análisis de sensibilidad.{6}",
+      "El tai chi durante 24 semanas mejoró las puntuaciones 9,6 puntos más que el tai chi durante 12 semanas (IC del 95%: 2,6 a 16,6). No hubo un aumento significativo del beneficio con el tai chi de dos veces por semana en comparación con el de una vez por semana.{6}"
+     ]
+    },
+    {
+     "heading": "Lo que establecen EULAR y el NHS",
+     "paras": [
+      "Las recomendaciones revisadas de la Liga Europea contra el Reumatismo (EULAR), publicadas por Macfarlane y sus colaboradores en 2017, fueron elaboradas por un grupo multidisciplinario de 12 países. Señalan: «Según los metaanálisis, la única recomendación terapéutica 'firmemente a favor' de las guías fue el ejercicio». También señalan: «El tamaño del efecto de la mayoría de los tratamientos es relativamente modesto».{7}",
+      "El NHS afirma: «Por lo general, se le recomendará aumentar lentamente la cantidad de ejercicio que realiza. Esto puede reducir el dolor causado por la fibromialgia, ayudar a mejorar el sueño y mejorar su salud general».{8}"
+     ]
+    },
+    {
+     "heading": "Sobre OnlineFitnessWorldwide",
+     "paras": [
+      "OnlineFitnessWorldwide ofrece entrenamiento online en vivo 1:1 y en grupos pequeños—incluido fitness online patrocinado por anfitriones para invitados de boda, donde los anfitriones ofrecen sesiones en vivo gratuitas a sus invitados—con consulta por WhatsApp. Ninguno de los estudios citados en esta página evaluó sus sesiones."
+     ]
+    }
+   ],
+   "safety": [
+    "La revisión Cochrane de 2019 informó de que, en 21 estudios, no se notificaron lesiones ni otros acontecimientos adversos, pero algunos participantes experimentaron un aumento del dolor, molestias musculares o cansancio durante o después del ejercicio.{5} Wang y sus colaboradores registraron 154 acontecimientos adversos, 12 de ellos relacionados con las intervenciones; la mayoría de estos fueron acontecimientos musculoesqueléticos menores. Se produjeron diez acontecimientos adversos graves, ninguno relacionado con las intervenciones.{6}",
+    "El NHS afirma: «Tener estos síntomas no siempre significa que tenga fibromialgia. Sus síntomas pueden deberse a otras afecciones, pero es importante que un médico general los evalúe».{8}"
+   ],
+   "faq": [
+    {
+     "q": "¿Los participantes eran únicamente mujeres mayores de 50 años?",
+     "a": "No. Los estudios citados aquí incluyeron a adultos de distintas edades. La revisión sobre ejercicio combinado informó de una edad media de 51 años,{5} y el ensayo de tai chi incluyó a adultos de 21 años o más, con una edad media de 52.{6}"
+    },
+    {
+     "q": "¿Qué informaron las revisiones sobre los efectos a largo plazo?",
+     "a": "En la revisión sobre ejercicio aeróbico, tres ensayos aportaron evidencia de baja calidad de que los beneficios para el dolor y la función persistieron entre 24 y 208 semanas después de la intervención, mientras que los beneficios para la calidad de vida relacionada con la salud y la fatiga no persistieron.{2} La revisión sobre ejercicio combinado describió su evidencia a largo plazo como de muy baja calidad.{5}"
+    },
+    {
+     "q": "¿Se diferenció el ejercicio acuático del ejercicio en tierra?",
+     "a": "Bidonde y sus colaboradores (2014) no hallaron diferencias estadísticamente significativas entre el ejercicio acuático y el ejercicio en tierra en la función multidimensional, la función física autoinformada, el dolor ni la rigidez. La fuerza de agarre fue mayor con el entrenamiento en tierra.{4}"
+    }
+   ],
+   "updated": "1 de enero de 2027",
+   "credentialsNote": "ASCA Level 1 (fuerza y acondicionamiento) y ACE (anatomía y biomecánica). Son credenciales del entrenador; ninguna es una titulación médica ni de dietética. Ninguno de los dos organismos respalda este negocio ni este artículo. Las revistas, los autores y las organizaciones citados en esta página se citan solo como fuentes y no respaldan a OnlineFitnessWorldwide ni este artículo.",
+   "labels": {
+    "home": "Inicio",
+    "blog": "Blog",
+    "why": "Por qué",
+    "how": "Cómo",
+    "dose": "Dosis",
+    "sources": "Fuentes",
+    "readIn": "Leer en",
+    "programs": "Ver los programas",
+    "whatsapp": "Pregunta por WhatsApp",
+    "whatsappText": "Hola Susmit, leí el artículo sobre ejercicio y fibromialgia en adultos y me gustaría reservar una consulta",
+    "skip": "Saltar al contenido",
+    "crumb": "Ejercicio y fibromialgia en adultos"
+   },
+   "authorLine": "Por Susmit Jalan, entrenador de fuerza y acondicionamiento en Online Fitness Worldwide."
+  },
+  "zh": {
+   "metaTitle": "成人运动与纤维肌痛：相关证据",
+   "metaDescription": "全球患病率数据、Cochrane系统综述及一项试验，介绍纤维肌痛成人（多为女性）运动与疼痛、功能和疲劳的关系。",
+   "h1": "成人运动与纤维肌痛：相关证据",
+   "dek": "Cochrane系统综述和一项随机试验，关于纤维肌痛成人进行有氧运动、抗阻运动、水中运动、综合运动和太极拳的研究结果。",
+   "intro": [
+    "英国国民医疗服务体系（NHS）将纤维肌痛描述为一种引起身体不同部位疼痛的疾病。其列出的症状包括疼痛和僵硬、睡眠问题、持续疲劳感，以及注意力和记忆力方面的困难。{8}",
+    "D'Souza及其同事（2027年）汇总了188项研究的数据，涵盖38个国家的30,070,032名一般人群。纤维肌痛的估计患病率为1.40%（95% CI 0.49%至2.47%）。女性的估计患病率为2.64%（95% CI 0.97%至4.61%），男性为0.94%（95% CI 0.00%至2.51%）；作者报告这两个估计值之间没有统计学显著差异。各项研究的结果差异很大，总体估计值的确定性非常低。{1}"
+   ],
+   "sections": [
+    {
+     "heading": "有氧运动与不运动的比较",
+     "paras": [
+      "Bidonde及其同事（2017年）的Cochrane系统综述纳入了13项随机试验，共839名纤维肌痛成人。大多数研究（61.5%）只纳入女性参与者。在与不运动对照组的比较中，有监督的活动包括步行、骑自行车、跑步、低冲击有氧操和水中运动。平均而言，每周进行两到三次训练，每次持续35分钟。{2}",
+      "八项试验共456名参与者，将有氧运动与常规治疗、等待名单或日常活动进行比较，持续6至24周。六项试验共351名参与者发现，有氧运动后的疼痛强度低于对照组：在0至100分的量表上，平均差为−11.06分（95% CI −18.34至−3.77），分数越低表示疼痛越轻。五项试验共372名参与者发现，健康相关生活质量有所改善（平均差−7.89，95% CI −13.23至−2.55）。{2}",
+      "在身体功能方面，三项试验共246名参与者发现平均差为−10.16（95% CI −15.39至−4.94），结果有利于运动组。在疲劳方面，三项试验共286名参与者发现平均差为−6.48（95% CI −14.33至1.38），该区间包含无差异。作者将生活质量方面的证据评为中等质量，将疼痛、疲劳、僵硬和身体功能方面的证据评为低质量。{2}"
+     ]
+    },
+    {
+     "heading": "纤维肌痛女性的抗阻运动",
+     "paras": [
+      "Busch及其同事（2013年）的Cochrane系统综述纳入了五项研究，共219名纤维肌痛女性，其中95名被分配到抗阻训练组。三项试验将16至21周的中高强度抗阻训练与对照组进行比较。其他试验将使用自由重量器械、自身体重、手持哑铃或弹力带的抗阻训练与步行或拉伸进行比较。{3}",
+      "与对照组相比，抗阻训练使纤维肌痛影响问卷评分降低了16.75分（百分制量表；差值的95% CI为−23.31至−10.19），并使疼痛在10厘米量表上减轻了3.3厘米（95% CI −6.35至−0.26）。双侧伸膝测试中的力量高出27.32千克力（95% CI 18.28至36.36）。{3}",
+      "在与有氧训练的比较中，有氧训练组的疼痛在10厘米量表上低0.99厘米（95% CI 0.31至1.67）。多维度功能、自我报告的身体功能和压痛方面的差异均无统计学意义。由于研究数量少且存在偏倚风险，作者将证据评为低质量。{3}"
+     ]
+    },
+    {
+     "heading": "泳池中有监督的运动",
+     "paras": [
+      "Bidonde及其同事（2014年）的Cochrane系统综述纳入了16项有监督的团体水中运动研究，共866名女性和15名男性。九项研究比较了水中运动与对照，五项比较了水中运动与陆地运动，两项比较了水中运动与另一种水中运动方案。{4}",
+      "与对照组相比，水中运动改善了百分制量表上的疼痛（平均差−6.59，95% CI −10.71至−2.48）、多维度功能（−5.97，95% CI −9.06至−2.88）、自我报告的身体功能（−4.35，95% CI −7.77至−0.94）和僵硬（−18.34，95% CI −35.75至−0.93）评分。六分钟步行距离延长了37米（95% CI 4.14至69.92）。{4}",
+      "该综述发现，水中运动与陆地运动在多维度功能、自我报告的身体功能、疼痛或僵硬方面均无统计学显著差异。陆地训练组的握力高出2.40千帕。作者将水中运动与对照比较的证据评为低至中等质量。{4}"
+     ]
+    }
+   ],
+   "listHeading": "各项比较及所引用资料的发现",
+   "items": [
+    {
+     "name": "有氧运动与不运动对照",
+     "why": "有氧运动后疼痛较轻；疲劳方面的差异包含无效果的可能性。{2}"
+    },
+    {
+     "name": "抗阻训练与步行",
+     "why": "有氧训练组的疼痛在10厘米量表上低0.99厘米。{3}"
+    },
+    {
+     "name": "水中运动与陆地运动",
+     "why": "在疼痛、功能或僵硬方面未发现统计学显著差异。{4}"
+    },
+    {
+     "name": "太极拳与有氧运动",
+     "why": "在第24周，合并后的太极拳组在纤维肌痛影响评分上的改善更大。{6}"
+    }
+   ],
+   "enoughHeading": "研究对象与局限",
+   "enough": [
+    "抗阻训练综述仅纳入女性。{3}水中运动综述纳入了866名女性和15名男性。{4}综合运动综述的参与者平均年龄为51岁，98%为女性；{5}太极拳试验的参与者为21岁及以上的成人，平均年龄为52岁，92%为女性。{6}",
+    "有氧运动综述报告了选择偏倚、实施偏倚和检测偏倚的风险，包括自我报告结局缺乏盲法。{2}综合运动综述还报告了选择偏倚、实施偏倚、检测偏倚和选择性报告偏倚。{5}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "结合多种运动类型的方案",
+     "paras": [
+      "Bidonde及其同事（2019年）的Cochrane系统综述研究了综合运动，即至少包含有氧运动、抗阻运动和柔韧性运动中的两种。该综述纳入了29项随机试验，共2,088名纤维肌痛成人；98%为女性，平均年龄为51岁。{5}",
+      "与对照组相比，综合运动组的健康相关生活质量平均评分为49，对照组为56（13项研究，610名参与者）；疼痛平均评分为53，对照组为58.6（15项研究，832名参与者）。在一项有493名参与者的研究中，疲劳平均评分为59，对照组为72。这些量表的范围为0至100分，分数越低表示结果越好。作者报告，这种改善可能较小，对部分参与者而言可能没有临床意义。{5}",
+      "八项试验提供了关于长期效果的极低质量证据，随访时间为干预后6周至52周或更长。健康相关生活质量、疲劳和身体功能方面的改善得以持续，而僵硬和疼痛方面的改善未能持续。{5}"
+     ]
+    },
+    {
+     "heading": "美国太极拳与有氧运动的比较",
+     "paras": [
+      "Wang及其同事（2018年）在波士顿的塔夫茨医学中心开展了一项随机试验。分析纳入了226名21岁及以上的纤维肌痛成人；平均年龄为52岁，92%为女性。其中151人被分配到四个小组之一，练习传统杨式太极拳，持续12周或24周，每周一次或两次；75人被分配进行有监督的有氧运动，每周两次，持续24周。{6}",
+      "主要结局是第24周时修订版纤维肌痛影响问卷的变化，该问卷评分为0至100分，分数越高表示影响越大。所有五个组均有改善，合并后的太极拳组比有氧运动组多改善5.5分（95% CI 0.6至10.4）。作者报告，在一项敏感性分析中，这一差异不再具有显著性。{6}",
+      "练习24周太极拳比练习12周太极拳多改善9.6分（95% CI 2.6至16.6）。每周两次与每周一次的太极拳相比，获益没有显著增加。{6}"
+     ]
+    },
+    {
+     "heading": "EULAR和NHS的表述",
+     "paras": [
+      "Macfarlane及其同事于2017年发表的欧洲抗风湿病联盟（EULAR）修订建议，由来自12个国家的多学科团队制定。其中指出：“根据荟萃分析，该指南中唯一‘强推荐支持’的治疗是运动。”其中还指出：“大多数治疗的效果大小相对有限。”{7}",
+      "NHS指出：“通常会有人建议你逐渐增加运动量。这可以减轻纤维肌痛引起的疼痛，帮助改善睡眠，并改善你的整体健康。”{8}"
+     ]
+    },
+    {
+     "heading": "关于 OnlineFitnessWorldwide",
+     "paras": [
+      "OnlineFitnessWorldwide 提供实时在线一对一及小团体指导——包括由婚礼主办方赞助的婚礼宾客在线健身，即主办方为宾客提供免费实时在线课程——通过 WhatsApp 预约咨询。本页引用的研究均未测试其课程。"
+     ]
+    }
+   ],
+   "safety": [
+    "2019年的Cochrane系统综述报告，在21项研究中，没有报告受伤或其他不良事件，但部分参与者在运动期间或运动后出现疼痛、酸痛或疲劳加重。{5}Wang及其同事记录了154起不良事件，其中12起与干预有关；这12起中的大多数为轻微的肌肉骨骼事件。研究中发生了十起严重不良事件，均与干预无关。{6}",
+    "NHS指出：“有这些症状并不总是意味着你患有纤维肌痛。你的症状可能由其他疾病引起，但接受全科医生的检查很重要。”{8}"
+   ],
+   "faq": [
+    {
+     "q": "参与者是否只有50岁以上的女性？",
+     "a": "不是。此处引用的研究纳入了不同年龄的成人。综合运动综述报告的平均年龄为51岁，{5}太极拳试验招募了21岁及以上的成人，平均年龄为52岁。{6}"
+    },
+    {
+     "q": "这些综述对长期效果有何报告？",
+     "a": "在有氧运动综述中，三项试验提供了低质量证据，表明疼痛和功能方面的获益在干预后持续了24至208周，而健康相关生活质量和疲劳方面的获益未能持续。{2}综合运动综述将其长期证据描述为极低质量。{5}"
+    },
+    {
+     "q": "水中运动与陆地运动有差异吗？",
+     "a": "Bidonde及其同事（2014年）发现，水中运动与陆地运动在多维度功能、自我报告的身体功能、疼痛或僵硬方面均无统计学显著差异。陆地训练组的握力更高。{4}"
+    }
+   ],
+   "updated": "2027年1月1日",
+   "credentialsNote": "ASCA Level 1（力量与体能）和 ACE（解剖学与生物力学）。这些是教练持有的资格证书，均不是医学或营养学资质。两家机构均不为本业务或本文背书。本页引用的期刊、作者和机构仅作为来源引用，不为 OnlineFitnessWorldwide 或本文背书。",
+   "labels": {
+    "home": "首页",
+    "blog": "博客",
+    "why": "为什么",
+    "how": "怎么做",
+    "dose": "训练量",
+    "sources": "参考来源",
+    "readIn": "其他语言版本",
+    "programs": "查看课程",
+    "whatsapp": "通过WhatsApp咨询",
+    "whatsappText": "你好 Susmit，我读了关于成人运动与纤维肌痛的文章，想预约咨询",
+    "skip": "跳到正文",
+    "crumb": "成人运动与纤维肌痛"
+   },
+   "authorLine": "作者：Susmit Jalan，Online Fitness Worldwide 力量与体能教练。"
+  },
+  "ja": {
+   "metaTitle": "成人の運動と線維筋痛症：エビデンス",
+   "metaDescription": "線維筋痛症の成人（大半が女性）を対象とした運動について、世界の有病率データ、Cochraneレビュー、臨床試験から、痛み、身体機能、疲労に関する結果を紹介します。",
+   "h1": "成人の運動と線維筋痛症：エビデンス",
+   "dek": "線維筋痛症の成人における有酸素運動、レジスタンストレーニング、水中運動、複合運動、太極拳について、Cochraneレビューと無作為化試験が報告した結果。",
+   "intro": [
+    "英国国民保健サービス（NHS）は、線維筋痛症を身体のさまざまな部位に痛みを引き起こす疾患と説明しています。症状として、痛みとこわばり、睡眠の問題、常に感じる疲労、集中力や記憶力の低下を挙げています。{8}",
+    "D'Souzaら（2027年）は、38か国の一般集団30,070,032人を対象とした188件の研究のデータを統合しました。線維筋痛症の推定有病率は1.40%（95% CI 0.49%～2.47%）でした。推定値は女性で2.64%（95% CI 0.97%～4.61%）、男性で0.94%（95% CI 0.00%～2.51%）であり、著者らはこの二つの推定値の間に統計学的に有意な差はなかったと報告しました。研究間で結果は大きく異なり、全体の推定値の確実性は非常に低いものでした。{1}"
+   ],
+   "sections": [
+    {
+     "heading": "有酸素運動と運動を行わない場合の比較",
+     "paras": [
+      "Bidondeら（2017年）のCochraneレビューには、線維筋痛症の成人839人を対象とした13件の無作為化試験が含まれました。研究の大半（61.5%）は女性のみを対象としていました。運動を行わない対照群との比較では、指導者の下で行われた活動に、歩行、自転車、ランニング、低衝撃のエアロビクス、水中運動が含まれました。平均すると、運動は週に2～3回行われ、1回の時間は35分でした。{2}",
+      "参加者456人を含む八つの試験では、6～24週間にわたり、有酸素運動が通常の治療、待機リスト、または通常の日常活動と比較されました。参加者351人を含む六つの試験では、有酸素運動後の痛みの強さが対照群より低いことが示されました。0～100の尺度で、平均差は−11.06点（95% CI −18.34～−3.77）であり、点数が低いほど痛みが少ないことを示します。参加者372人を含む五つの試験では、健康関連の生活の質がより良好でした（平均差−7.89、95% CI −13.23～−2.55）。{2}",
+      "身体機能について、参加者246人を含む三つの試験では平均差が−10.16（95% CI −15.39～−4.94）であり、運動群に有利な結果でした。疲労について、参加者286人を含む三つの試験では平均差が−6.48（95% CI −14.33～1.38）であり、この区間には差がない場合も含まれます。著者らは、生活の質に関するエビデンスを中等度、痛み、疲労、こわばり、身体機能に関するエビデンスを低い質と評価しました。{2}"
+     ]
+    },
+    {
+     "heading": "線維筋痛症の女性におけるレジスタンストレーニング",
+     "paras": [
+      "Buschら（2013年）のCochraneレビューには、線維筋痛症の女性219人を対象とした五つの研究が含まれ、そのうち95人がレジスタンストレーニングに割り付けられました。三つの試験では、16～21週間の中等度から高強度のレジスタンストレーニングが対照群と比較されました。他の試験では、フリーウェイト、自重、ハンドウェイト、または弾性チューブを用いたレジスタンストレーニングが、歩行またはストレッチと比較されました。{3}",
+      "対照群と比較して、レジスタンストレーニングは、100点満点の線維筋痛症影響質問票の点数を16.75点低下させ（差の95% CI −23.31～−10.19）、10 cmの尺度で痛みを3.3 cm軽減しました（95% CI −6.35～−0.26）。両脚の膝伸展テストにおける筋力は27.32 kg力高い結果でした（95% CI 18.28～36.36）。{3}",
+      "有酸素運動との比較では、10 cmの尺度で、有酸素運動群の痛みが0.99 cm低い結果でした（95% CI 0.31～1.67）。多面的な機能、自己申告による身体機能、圧痛の差は統計学的に有意ではありませんでした。著者らは、研究数が少なくバイアスのリスクがあることから、エビデンスを低い質と評価しました。{3}"
+     ]
+    },
+    {
+     "heading": "プールで指導の下に行う運動",
+     "paras": [
+      "Bidondeら（2014年）のCochraneレビューには、指導の下で行うグループ水中運動の16件の研究が含まれ、参加者は女性866人と男性15人でした。九つの研究は水中運動を対照群と、五つは陸上運動と、二つは別の水中運動プログラムと比較しました。{4}",
+      "対照群と比較して、水中運動は100点満点の尺度で、痛み（平均差−6.59、95% CI −10.71～−2.48）、多面的な機能（−5.97、95% CI −9.06～−2.88）、自己申告による身体機能（−4.35、95% CI −7.77～−0.94）、こわばり（−18.34、95% CI −35.75～−0.93）の点数を改善しました。六分間歩行距離は37メートル長い結果でした（95% CI 4.14～69.92）。{4}",
+      "同レビューでは、水中運動と陸上運動の間で、多面的な機能、自己申告による身体機能、痛み、こわばりに統計学的に有意な差は認められませんでした。握力は陸上運動の方が2.40キロパスカル高い結果でした。著者らは、対照群との比較に関するエビデンスを低い質から中等度と評価しました。{4}"
+     ]
+    }
+   ],
+   "listHeading": "比較と引用資料の結果",
+   "items": [
+    {
+     "name": "有酸素運動と運動を行わない対照群",
+     "why": "有酸素運動後の痛みはより低い結果でした。疲労の差には、効果がない可能性も含まれていました。{2}"
+    },
+    {
+     "name": "レジスタンストレーニングと歩行",
+     "why": "10 cmの尺度で、有酸素運動群の痛みが0.99 cm低い結果でした。{3}"
+    },
+    {
+     "name": "水中運動と陸上運動",
+     "why": "痛み、機能、こわばりに統計学的に有意な差は認められませんでした。{4}"
+    },
+    {
+     "name": "太極拳と有酸素運動",
+     "why": "24週時点で、太極拳の各群を合わせた群の方が、線維筋痛症の影響を示す点数が大きく改善しました。{6}"
+    }
+   ],
+   "enoughHeading": "研究対象者と限界",
+   "enough": [
+    "レジスタンストレーニングのレビューに含まれたのは女性のみでした。{3}水中運動のレビューには女性866人と男性15人が含まれました。{4}複合運動のレビューの参加者は平均年齢51歳で、98%が女性でした。{5}太極拳の試験の参加者は21歳以上の成人で、平均年齢は52歳、92%が女性でした。{6}",
+    "有酸素運動のレビューは、自己申告による評価項目で盲検化が行われていなかったことを含め、選択バイアス、遂行バイアス、検出バイアスのリスクを報告しました。{2}複合運動のレビューも、選択バイアス、遂行バイアス、検出バイアス、選択的報告バイアスを報告しました。{5}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "複数の種類の運動を組み合わせたプログラム",
+     "paras": [
+      "Bidondeら（2019年）のCochraneレビューは、有酸素運動、レジスタンストレーニング、柔軟性運動のうち少なくとも二つを含むものとして定義された複合運動を調べました。線維筋痛症の成人2,088人を対象とした29件の無作為化試験が含まれ、98%が女性、平均年齢は51歳でした。{5}",
+      "対照群と比較して、複合運動群の健康関連の生活の質の平均点は49で、対照群は56でした（13件の研究、参加者610人）。痛みの平均点は53で、対照群は58.6でした（15件の研究、参加者832人）。参加者493人の一つの研究では、疲労の平均点は59で、対照群は72でした。これらは0～100の尺度で、点数が低いほど結果が良好であることを示します。著者らは、改善は小さく、一部の参加者にとっては臨床的に重要でない可能性があると報告しました。{5}",
+      "八つの試験が、介入後6週間から52週間以上にわたる長期的な効果について、非常に質の低いエビデンスを提供しました。健康関連の生活の質、疲労、身体機能の改善は持続しましたが、こわばりと痛みの改善は持続しませんでした。{5}"
+     ]
+    },
+    {
+     "heading": "米国における太極拳と有酸素運動の比較",
+     "paras": [
+      "Wangら（2018年）は、ボストンのタフツ医療センターで無作為化試験を実施しました。分析には線維筋痛症の21歳以上の成人226人が含まれ、平均年齢は52歳、92%が女性でした。このうち151人は、古典的な楊式太極拳を週1回または2回、12週間または24週間行う四つの群のいずれかに割り付けられ、75人は週2回、24週間の指導付き有酸素運動に割り付けられました。{6}",
+      "主要評価項目は、24週時点での改訂版線維筋痛症影響質問票の変化でした。この質問票は0～100点で評価され、点数が高いほど影響が大きいことを示します。五つの群すべてで改善がみられ、太極拳の各群を合わせた群は有酸素運動群より5.5点大きく改善しました（95% CI 0.6～10.4）。著者らは、一つの感度分析ではこの差が有意ではなくなったと報告しました。{6}",
+      "24週間の太極拳は、12週間の太極拳より点数が9.6点大きく改善しました（95% CI 2.6～16.6）。週2回の太極拳は、週1回の太極拳と比較して、効果が有意に増すことはありませんでした。{6}"
+     ]
+    },
+    {
+     "heading": "EULARとNHSの記載",
+     "paras": [
+      "2017年にMacfarlaneらが発表した欧州リウマチ学会（EULAR）の改訂勧告は、12か国の多分野の専門家からなるグループが作成しました。同勧告は「メタ解析に基づくと、本ガイドラインで『強い推奨』とされた唯一の治療法は運動であった」と述べています。また、「ほとんどの治療の効果の大きさは比較的小さい」と述べています。{7}",
+      "NHSは「通常、運動量をゆっくり増やすことが勧められます。これにより、線維筋痛症による痛みを軽減し、睡眠の改善を助け、全体的な健康を改善することができます」と述べています。{8}"
+     ]
+    },
+    {
+     "heading": "OnlineFitnessWorldwide について",
+     "paras": [
+      "OnlineFitnessWorldwide は、ライブオンラインの1対1および少人数グループ指導（結婚式の主催者がゲストに無料のライブオンラインセッションを提供するホスト協賛型ゲストフィットネスを含む）を提供しており、相談は WhatsApp で受け付けています。本ページに引用された研究はいずれも同サービスのセッションを検証したものではありません。"
+     ]
+    }
+   ],
+   "safety": [
+    "2019年のCochraneレビューは、21件の研究全体で、けがやその他の有害事象は報告されなかったものの、一部の参加者は運動中または運動後に痛み、筋肉痛、疲労の増加を経験したと報告しました。{5}Wangらは154件の有害事象を記録し、そのうち12件が介入に関連していました。これら12件の大半は軽度の筋骨格系の事象でした。重篤な有害事象が十件発生しましたが、いずれも介入とは関連していませんでした。{6}",
+    "NHSは「これらの症状があるからといって、必ずしも線維筋痛症であるとは限りません。症状は他の疾患による可能性もありますが、一般開業医の診察を受けることが重要です」と述べています。{8}"
+   ],
+   "faq": [
+    {
+     "q": "参加者は50歳を超える女性だけでしたか？",
+     "a": "いいえ。ここで引用した研究には、さまざまな年齢の成人が含まれていました。複合運動のレビューは平均年齢を51歳と報告しており、{5}太極拳の試験は21歳以上の成人を登録し、平均年齢は52歳でした。{6}"
+    },
+    {
+     "q": "レビューは長期的な効果について何を報告しましたか？",
+     "a": "有酸素運動のレビューでは、三つの試験が、介入後24～208週間にわたり痛みと機能に対する効果が持続した一方、健康関連の生活の質と疲労に対する効果は持続しなかったという、質の低いエビデンスを提供しました。{2}複合運動のレビューは、長期的なエビデンスを非常に質の低いものと説明しました。{5}"
+    },
+    {
+     "q": "水中運動は陸上運動と異なっていましたか？",
+     "a": "Bidondeら（2014年）は、水中運動と陸上運動の間で、多面的な機能、自己申告による身体機能、痛み、こわばりに統計学的に有意な差を認めませんでした。握力は陸上運動の方が高い結果でした。{4}"
+    }
+   ],
+   "updated": "2027年1月1日",
+   "credentialsNote": "ASCA Level 1（ストレングス＆コンディショニング）と ACE（解剖学とバイオメカニクス）。これらはコーチが保有する資格であり、いずれも医療資格や管理栄養士資格ではありません。いずれの団体もこの事業やこの記事を推奨していません。このページで引用している学術誌、著者、団体は情報源として引用しているだけであり、OnlineFitnessWorldwide やこの記事を推奨するものではありません。",
+   "labels": {
+    "home": "ホーム",
+    "blog": "ブログ",
+    "why": "なぜ",
+    "how": "やり方",
+    "dose": "回数・量",
+    "sources": "出典",
+    "readIn": "他の言語で読む",
+    "programs": "プログラムを見る",
+    "whatsapp": "WhatsAppで質問する",
+    "whatsappText": "こんにちは、Susmitさん。成人の運動と線維筋痛症についての記事を読みました。相談を予約したいです",
+    "skip": "本文へスキップ",
+    "crumb": "成人の運動と線維筋痛症"
+   },
+   "authorLine": "執筆：Susmit Jalan、Online Fitness Worldwide のストレングス＆コンディショニングコーチ。"
+  },
+  "gu": {
+   "metaTitle": "પુખ્ત વયના લોકોમાં કસરત અને ફાઇબ્રોમાયલ્જિયા: પુરાવા",
+   "metaDescription": "ફાઇબ્રોમાયલ્જિયાવાળા પુખ્તોમાં, મોટાભાગે સ્ત્રીઓમાં, કસરત અંગે વૈશ્વિક આંકડા, Cochrane સમીક્ષાઓ અને એક પરીક્ષણ: દુખાવો, કાર્યક્ષમતા અને થાક.",
+   "h1": "પુખ્ત વયના લોકોમાં કસરત અને ફાઇબ્રોમાયલ્જિયા: પુરાવા",
+   "dek": "ફાઇબ્રોમાયલ્જિયા ધરાવતા પુખ્તોમાં એરોબિક, પ્રતિકાર, પાણીમાં અને મિશ્ર કસરત તથા તાઈ ચી અંગે Cochrane સમીક્ષાઓ અને એક રેન્ડમાઇઝ્ડ પરીક્ષણના તારણો.",
+   "intro": [
+    "બ્રિટનની રાષ્ટ્રીય આરોગ્ય સેવા (NHS) ફાઇબ્રોમાયલ્જિયાને એવી સ્થિતિ તરીકે વર્ણવે છે જે શરીરના જુદા જુદા ભાગોમાં દુખાવો કરે છે. તે તેના લક્ષણોમાં દુખાવો અને જકડન, ઊંઘની સમસ્યાઓ, સતત થાક અનુભવવો તથા એકાગ્રતા અને યાદશક્તિમાં મુશ્કેલીનો સમાવેશ કરે છે.{8}",
+    "D'Souza અને સહયોગીઓએ (2027) 188 અભ્યાસોના આંકડાઓનું સંયુક્ત વિશ્લેષણ કર્યું, જેમાં 38 દેશોની સામાન્ય વસ્તીના 30,070,032 લોકોનો સમાવેશ થતો હતો. ફાઇબ્રોમાયલ્જિયાનો અંદાજિત વ્યાપ 1.40% હતો (95% CI 0.49% થી 2.47%). સ્ત્રીઓમાં આ અંદાજ 2.64% (95% CI 0.97% થી 4.61%) અને પુરુષોમાં 0.94% (95% CI 0.00% થી 2.51%) હતો; લેખકોએ આ બે અંદાજો વચ્ચે આંકડાકીય રીતે મહત્વનો તફાવત ન હોવાનું જણાવ્યું. અભ્યાસો વચ્ચે પરિણામોમાં ઘણી ભિન્નતા હતી અને એકંદર અંદાજની નિશ્ચિતતા ખૂબ ઓછી હતી.{1}"
+   ],
+   "sections": [
+    {
+     "heading": "એરોબિક કસરત અને કસરત ન કરવાની તુલના",
+     "paras": [
+      "Bidonde અને સહયોગીઓની (2017) Cochrane સમીક્ષામાં ફાઇબ્રોમાયલ્જિયા ધરાવતા 839 પુખ્તો સાથેનાં 13 રેન્ડમાઇઝ્ડ પરીક્ષણોનો સમાવેશ થયો હતો. મોટાભાગના અભ્યાસોમાં (61.5%) માત્ર સ્ત્રી સહભાગીઓ હતા. કસરત ન કરતા નિયંત્રણ જૂથો સાથેની તુલનાઓમાં, દેખરેખ હેઠળની પ્રવૃત્તિઓમાં ચાલવું, સાયકલ ચલાવવી, દોડવું, શરીર પર ઓછી અસર કરતી એરોબિક્સ અને પાણીમાં કસરતનો સમાવેશ થતો હતો. સરેરાશ, અઠવાડિયામાં બે થી ત્રણ વખત સત્રો યોજાયાં હતાં અને દરેક સત્ર 35 મિનિટ ચાલ્યું હતું.{2}",
+      "456 સહભાગીઓવાળાં આઠ પરીક્ષણોએ 6 થી 24 અઠવાડિયા દરમિયાન એરોબિક કસરતની તુલના સામાન્ય સારવાર, પ્રતીક્ષા યાદી અથવા સામાન્ય દૈનિક પ્રવૃત્તિઓ સાથે કરી. 351 સહભાગીઓવાળાં છ પરીક્ષણોમાં એરોબિક કસરત પછી દુખાવાની તીવ્રતા નિયંત્રણ જૂથો કરતાં ઓછી જોવા મળી: 0 થી 100ના માપદંડ પર સરેરાશ તફાવત −11.06 પોઇન્ટ હતો (95% CI −18.34 થી −3.77), જ્યાં ઓછા પોઇન્ટ ઓછો દુખાવો દર્શાવે છે. 372 સહભાગીઓવાળાં પાંચ પરીક્ષણોમાં આરોગ્ય સંબંધિત જીવનની ગુણવત્તા વધુ સારી જોવા મળી (સરેરાશ તફાવત −7.89, 95% CI −13.23 થી −2.55).{2}",
+      "શારીરિક કાર્યક્ષમતા માટે, 246 સહભાગીઓવાળાં ત્રણ પરીક્ષણોમાં સરેરાશ તફાવત −10.16 (95% CI −15.39 થી −4.94) જોવા મળ્યો, જે કસરતની તરફેણમાં હતો. થાક માટે, 286 સહભાગીઓવાળાં ત્રણ પરીક્ષણોમાં સરેરાશ તફાવત −6.48 (95% CI −14.33 થી 1.38) હતો, જેમાં કોઈ તફાવત ન હોવાની શક્યતા પણ સમાયેલી છે. લેખકોએ જીવનની ગુણવત્તા અંગેના પુરાવાઓને મધ્યમ ગુણવત્તાના અને દુખાવો, થાક, જકડન તથા શારીરિક કાર્યક્ષમતા અંગેના પુરાવાઓને નિમ્ન ગુણવત્તાના ગણાવ્યા.{2}"
+     ]
+    },
+    {
+     "heading": "ફાઇબ્રોમાયલ્જિયા ધરાવતી સ્ત્રીઓમાં પ્રતિકાર કસરત",
+     "paras": [
+      "Busch અને સહયોગીઓની (2013) Cochrane સમીક્ષામાં ફાઇબ્રોમાયલ્જિયા ધરાવતી 219 સ્ત્રીઓ સાથેના પાંચ અભ્યાસોનો સમાવેશ થયો હતો; તેમાંથી 95 સ્ત્રીઓને પ્રતિકાર તાલીમ માટે ફાળવવામાં આવી હતી. ત્રણ પરીક્ષણોએ 16 થી 21 અઠવાડિયાની મધ્યમ થી ઉચ્ચ તીવ્રતાવાળી પ્રતિકાર તાલીમની તુલના નિયંત્રણ જૂથ સાથે કરી. અન્ય પરીક્ષણોએ ફ્રી વેઇટ, શરીરનું વજન, હાથમાં પકડવાનાં વજન અથવા સ્થિતિસ્થાપક ટ્યુબ વડે કરવામાં આવતી પ્રતિકાર તાલીમની તુલના ચાલવા અથવા સ્ટ્રેચિંગ સાથે કરી.{3}",
+      "નિયંત્રણ જૂથની તુલનામાં, પ્રતિકાર તાલીમે ફાઇબ્રોમાયલ્જિયા અસર પ્રશ્નાવલિના પોઇન્ટ 100 પોઇન્ટના માપદંડ પર 16.75 એકમ ઘટાડ્યા (તફાવત માટે 95% CI −23.31 થી −10.19) અને 10 સેમીના માપદંડ પર દુખાવો 3.3 સેમી ઘટાડ્યો (95% CI −6.35 થી −0.26). બંને ઘૂંટણ સીધા કરવાની કસોટીમાં શક્તિ 27.32 કિલોગ્રામ બળ વધુ હતી (95% CI 18.28 થી 36.36).{3}",
+      "એરોબિક તાલીમ સાથેની તુલનામાં, એરોબિક જૂથોમાં 10 સેમીના માપદંડ પર દુખાવો 0.99 સેમી ઓછો હતો (95% CI 0.31 થી 1.67). બહુપક્ષીય કાર્યક્ષમતા, સ્વયં જણાવેલી શારીરિક કાર્યક્ષમતા અને સ્પર્શથી થતા દુખાવામાં તફાવત આંકડાકીય રીતે મહત્વના નહોતા. અભ્યાસોની ઓછી સંખ્યા અને પક્ષપાતના જોખમને કારણે લેખકોએ પુરાવાઓને નિમ્ન ગુણવત્તાના ગણાવ્યા.{3}"
+     ]
+    },
+    {
+     "heading": "સ્વિમિંગ પુલમાં દેખરેખ હેઠળની કસરત",
+     "paras": [
+      "Bidonde અને સહયોગીઓની (2014) Cochrane સમીક્ષામાં દેખરેખ હેઠળની જૂથબદ્ધ જળકસરતના 16 અભ્યાસોનો સમાવેશ થયો હતો, જેમાં 866 સ્ત્રીઓ અને 15 પુરુષો હતા. નવ અભ્યાસોએ જળકસરતની તુલના નિયંત્રણ જૂથ સાથે, પાંચે જમીન પરની કસરત સાથે અને બેએ અન્ય જળકસરત કાર્યક્રમ સાથે કરી.{4}",
+      "નિયંત્રણ જૂથની તુલનામાં, જળકસરતે 100 પોઇન્ટના માપદંડો પર દુખાવો (સરેરાશ તફાવત −6.59, 95% CI −10.71 થી −2.48), બહુપક્ષીય કાર્યક્ષમતા (−5.97, 95% CI −9.06 થી −2.88), સ્વયં જણાવેલી શારીરિક કાર્યક્ષમતા (−4.35, 95% CI −7.77 થી −0.94) અને જકડન (−18.34, 95% CI −35.75 થી −0.93) માટેના પોઇન્ટમાં સુધારો કર્યો. છ મિનિટમાં ચાલવાનું અંતર 37 મીટર વધુ હતું (95% CI 4.14 થી 69.92).{4}",
+      "સમીક્ષામાં જળકસરત અને જમીન પરની કસરત વચ્ચે બહુપક્ષીય કાર્યક્ષમતા, સ્વયં જણાવેલી શારીરિક કાર્યક્ષમતા, દુખાવો અથવા જકડનમાં કોઈ આંકડાકીય રીતે મહત્વનો તફાવત જોવા મળ્યો નહીં. જમીન પરની તાલીમમાં પકડની શક્તિ 2.40 કિલોપાસ્કલ વધુ હતી. લેખકોએ નિયંત્રણ જૂથ સાથેની તુલનાના પુરાવાઓને નિમ્નથી મધ્યમ ગુણવત્તાના ગણાવ્યા.{4}"
+     ]
+    }
+   ],
+   "listHeading": "તુલનાઓ અને ટાંકેલા સ્રોતોએ શું શોધ્યું",
+   "items": [
+    {
+     "name": "એરોબિક કસરત વિરુદ્ધ કસરત વિનાનું નિયંત્રણ જૂથ",
+     "why": "એરોબિક કસરત પછી દુખાવો ઓછો હતો; થાકના તફાવતમાં કોઈ અસર ન હોવાની શક્યતા સમાયેલી હતી.{2}"
+    },
+    {
+     "name": "પ્રતિકાર તાલીમ વિરુદ્ધ ચાલવું",
+     "why": "એરોબિક જૂથોમાં 10 સેમીના માપદંડ પર દુખાવો 0.99 સેમી ઓછો હતો.{3}"
+    },
+    {
+     "name": "જળકસરત વિરુદ્ધ જમીન પરની કસરત",
+     "why": "દુખાવો, કાર્યક્ષમતા અથવા જકડનમાં કોઈ આંકડાકીય રીતે મહત્વનો તફાવત જોવા મળ્યો નહીં.{4}"
+    },
+    {
+     "name": "તાઈ ચી વિરુદ્ધ એરોબિક કસરત",
+     "why": "24 અઠવાડિયે સંયુક્ત તાઈ ચી જૂથોમાં ફાઇબ્રોમાયલ્જિયાની અસરના પોઇન્ટમાં વધુ સુધારો થયો.{6}"
+    }
+   ],
+   "enoughHeading": "કોનો અભ્યાસ થયો અને મર્યાદાઓ",
+   "enough": [
+    "પ્રતિકાર તાલીમની સમીક્ષામાં માત્ર સ્ત્રીઓનો સમાવેશ થયો હતો.{3} જળકસરતની સમીક્ષામાં 866 સ્ત્રીઓ અને 15 પુરુષોનો સમાવેશ થયો હતો.{4} મિશ્ર કસરતની સમીક્ષાના સહભાગીઓની સરેરાશ ઉંમર 51 વર્ષ હતી અને 98% સ્ત્રીઓ હતી;{5} તાઈ ચી પરીક્ષણના સહભાગીઓ 21 વર્ષ કે તેથી વધુ ઉંમરના પુખ્તો હતા, જેમની સરેરાશ ઉંમર 52 વર્ષ હતી અને તેમાં 92% સ્ત્રીઓ હતી.{6}",
+    "એરોબિક સમીક્ષાએ પસંદગીના પક્ષપાત, કાર્યાન્વયનના પક્ષપાત અને શોધના પક્ષપાતનાં જોખમોની નોંધ કરી, જેમાં સ્વયં જણાવેલાં પરિણામો માટે બ્લાઇન્ડિંગનો અભાવ સામેલ હતો.{2} મિશ્ર કસરતની સમીક્ષાએ પણ પસંદગી, કાર્યાન્વયન, શોધ અને પસંદગીયુક્ત અહેવાલના પક્ષપાતની નોંધ કરી.{5}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "અનેક પ્રકારની કસરતોને જોડતા કાર્યક્રમો",
+     "paras": [
+      "Bidonde અને સહયોગીઓની (2019) Cochrane સમીક્ષાએ મિશ્ર કસરતનો અભ્યાસ કર્યો, જેને એરોબિક, પ્રતિકાર અને લવચીકતાની કસરતોમાંથી ઓછામાં ઓછા બે પ્રકાર તરીકે વ્યાખ્યાયિત કરવામાં આવી હતી. તેમાં ફાઇબ્રોમાયલ્જિયા ધરાવતા 2,088 પુખ્તો સાથેનાં 29 રેન્ડમાઇઝ્ડ પરીક્ષણોનો સમાવેશ થયો હતો; 98% સ્ત્રીઓ હતી અને સરેરાશ ઉંમર 51 વર્ષ હતી.{5}",
+      "નિયંત્રણ જૂથની તુલનામાં, મિશ્ર કસરત જૂથોમાં આરોગ્ય સંબંધિત જીવનની ગુણવત્તાના સરેરાશ પોઇન્ટ 49 હતા, જ્યારે નિયંત્રણ જૂથોમાં 56 હતા (13 અભ્યાસો, 610 સહભાગીઓ); દુખાવાના સરેરાશ પોઇન્ટ 53 હતા, જ્યારે નિયંત્રણ જૂથોમાં 58.6 હતા (15 અભ્યાસો, 832 સહભાગીઓ). 493 સહભાગીઓવાળા એક અભ્યાસમાં થાકના સરેરાશ પોઇન્ટ 59 હતા, જ્યારે નિયંત્રણ જૂથમાં 72 હતા. આ 0 થી 100ના માપદંડો હતા, જેમાં ઓછા પોઇન્ટ વધુ સારું પરિણામ દર્શાવે છે. લેખકોએ જણાવ્યું કે સુધારો નાનો હોઈ શકે છે અને કેટલાક સહભાગીઓ માટે તબીબી રીતે મહત્વનો ન પણ હોઈ શકે.{5}",
+      "આઠ પરીક્ષણોએ હસ્તક્ષેપ પછી 6 અઠવાડિયાથી 52 કે તેથી વધુ અઠવાડિયા સુધીની લાંબા ગાળાની અસરો અંગે ખૂબ નિમ્ન ગુણવત્તાના પુરાવા આપ્યા. આરોગ્ય સંબંધિત જીવનની ગુણવત્તા, થાક અને શારીરિક કાર્યક્ષમતામાં થયેલો સુધારો ટકી રહ્યો, જ્યારે જકડન અને દુખાવામાં થયેલો સુધારો ટકી રહ્યો નહીં.{5}"
+     ]
+    },
+    {
+     "heading": "યુનાઇટેડ સ્ટેટ્સમાં તાઈ ચી અને એરોબિક કસરતની તુલના",
+     "paras": [
+      "Wang અને સહયોગીઓએ (2018) બોસ્ટનના ટફ્ટ્સ મેડિકલ સેન્ટરમાં એક રેન્ડમાઇઝ્ડ પરીક્ષણ કર્યું. વિશ્લેષણમાં ફાઇબ્રોમાયલ્જિયા ધરાવતા 21 વર્ષ કે તેથી વધુ ઉંમરના 226 પુખ્તોનો સમાવેશ થયો હતો; તેમની સરેરાશ ઉંમર 52 વર્ષ હતી અને 92% સ્ત્રીઓ હતી. તેમાંથી 151 વ્યક્તિઓને ચાર જૂથોમાંથી એકમાં ફાળવવામાં આવી, જેમણે 12 અથવા 24 અઠવાડિયા સુધી અઠવાડિયામાં એક કે બે વાર પરંપરાગત યાંગ શૈલીની તાઈ ચી કરી, અને 75 વ્યક્તિઓને 24 અઠવાડિયા સુધી અઠવાડિયામાં બે વાર દેખરેખ હેઠળની એરોબિક કસરતમાં ફાળવવામાં આવી.{6}",
+      "મુખ્ય પરિણામ 24 અઠવાડિયે સુધારેલી ફાઇબ્રોમાયલ્જિયા અસર પ્રશ્નાવલિમાં થયેલો ફેરફાર હતું. તેના પોઇન્ટ 0 થી 100 સુધીના હોય છે અને વધુ પોઇન્ટ વધુ અસર દર્શાવે છે. તમામ પાંચ જૂથોમાં સુધારો થયો અને સંયુક્ત તાઈ ચી જૂથોમાં એરોબિક જૂથ કરતાં 5.5 પોઇન્ટ વધુ સુધારો થયો (95% CI 0.6 થી 10.4). લેખકોએ જણાવ્યું કે એક સંવેદનશીલતા વિશ્લેષણમાં આ તફાવત મહત્વનો રહ્યો નહીં.{6}",
+      "24 અઠવાડિયાની તાઈ ચીએ 12 અઠવાડિયાની તાઈ ચી કરતાં પોઇન્ટમાં 9.6 પોઇન્ટ વધુ સુધારો કર્યો (95% CI 2.6 થી 16.6). અઠવાડિયામાં એક વારની તુલનામાં બે વાર તાઈ ચી કરવાથી લાભમાં કોઈ મહત્વનો વધારો થયો નહીં.{6}"
+     ]
+    },
+    {
+     "heading": "EULAR અને NHS શું જણાવે છે",
+     "paras": [
+      "2017માં Macfarlane અને સહયોગીઓ દ્વારા પ્રકાશિત યુરોપિયન લીગ અગેન્સ્ટ રુમેટિઝમ (EULAR)ની સુધારેલી ભલામણો 12 દેશોના બહુવિષયક જૂથે તૈયાર કરી હતી. તેમાં જણાવવામાં આવ્યું છે: \"મેટા-વિશ્લેષણોના આધારે, આ માર્ગદર્શિકામાં 'પ્રબળ સમર્થન ધરાવતી' એકમાત્ર સારવાર સંબંધિત ભલામણ કસરત હતી.\" તેમાં એમ પણ જણાવવામાં આવ્યું છે: \"મોટાભાગની સારવારોની અસરનું કદ પ્રમાણમાં મર્યાદિત છે.\"{7}",
+      "NHS જણાવે છે: \"સામાન્ય રીતે તમને તમારી કસરતનું પ્રમાણ ધીમે ધીમે વધારવાની ભલામણ કરવામાં આવશે. આ ફાઇબ્રોમાયલ્જિયાથી થતો દુખાવો ઘટાડી શકે છે, તમારી ઊંઘ સુધારવામાં મદદ કરી શકે છે અને તમારું એકંદર સ્વાસ્થ્ય સુધારી શકે છે.\"{8}"
+     ]
+    },
+    {
+     "heading": "OnlineFitnessWorldwide વિશે",
+     "paras": [
+      "OnlineFitnessWorldwide લાઇવ ઓનલાઇન 1:1 અને નાના-જૂથનું કોચિંગ આપે છે—જેમાં લગ્નના મહેમાનો માટે યજમાન-પ્રાયોજિત ઓનલાઇન ફિટનેસ પણ સામેલ છે, જ્યાં યજમાનો તેમના મહેમાનોને નિઃશુલ્ક લાઇવ ઓનલાઇન સત્રો ઉપલબ્ધ કરાવે છે—અને કન્સલ્ટેશન WhatsApp દ્વારા થાય છે. આ પૃષ્ઠ પર ટાંકેલા કોઈપણ અભ્યાસે તેના સત્રોનું પરીક્ષણ કર્યું નથી."
+     ]
+    }
+   ],
+   "safety": [
+    "2019ની Cochrane સમીક્ષાએ જણાવ્યું કે 21 અભ્યાસોમાં કોઈ ઈજા કે અન્ય પ્રતિકૂળ ઘટનાઓની જાણ થઈ નહોતી, પરંતુ કેટલાક સહભાગીઓએ કસરત દરમિયાન અથવા પછી વધેલો દુખાવો, સ્નાયુઓમાં દુખાવો અથવા થાક અનુભવ્યો હતો.{5} Wang અને સહયોગીઓએ 154 પ્રતિકૂળ ઘટનાઓ નોંધી, જેમાંથી 12 હસ્તક્ષેપો સાથે સંબંધિત હતી; તેમાંથી મોટાભાગની સ્નાયુ અને હાડકાં સંબંધિત નાની ઘટનાઓ હતી. દસ ગંભીર પ્રતિકૂળ ઘટનાઓ બની, જેમાંથી કોઈ પણ હસ્તક્ષેપો સાથે સંબંધિત નહોતી.{6}",
+    "NHS જણાવે છે: \"આ લક્ષણો હોવાનો અર્થ હંમેશાં એ નથી કે તમને ફાઇબ્રોમાયલ્જિયા છે. તમારાં લક્ષણો અન્ય સ્થિતિઓને કારણે હોઈ શકે છે, પરંતુ સામાન્ય ચિકિત્સક પાસે તપાસ કરાવવી મહત્વની છે.\"{8}"
+   ],
+   "faq": [
+    {
+     "q": "શું સહભાગીઓ માત્ર 50 વર્ષથી વધુ ઉંમરની સ્ત્રીઓ હતી?",
+     "a": "ના. અહીં ટાંકેલા અભ્યાસોમાં વિવિધ ઉંમરના પુખ્તોનો સમાવેશ થયો હતો. મિશ્ર કસરતની સમીક્ષામાં સરેરાશ ઉંમર 51 વર્ષ જણાવવામાં આવી હતી,{5} અને તાઈ ચી પરીક્ષણમાં 21 વર્ષ કે તેથી વધુ ઉંમરના પુખ્તોને નોંધવામાં આવ્યા હતા, જેમની સરેરાશ ઉંમર 52 વર્ષ હતી.{6}"
+    },
+    {
+     "q": "સમીક્ષાઓએ લાંબા ગાળાની અસરો વિશે શું જણાવ્યું?",
+     "a": "એરોબિક કસરતની સમીક્ષામાં, ત્રણ પરીક્ષણોએ નિમ્ન ગુણવત્તાના પુરાવા આપ્યા કે હસ્તક્ષેપ પછી 24 થી 208 અઠવાડિયા સુધી દુખાવા અને કાર્યક્ષમતા સંબંધિત લાભો ટકી રહ્યા, જ્યારે આરોગ્ય સંબંધિત જીવનની ગુણવત્તા અને થાક સંબંધિત લાભો ટકી રહ્યા નહીં.{2} મિશ્ર કસરતની સમીક્ષાએ તેના લાંબા ગાળાના પુરાવાઓને ખૂબ નિમ્ન ગુણવત્તાના ગણાવ્યા.{5}"
+    },
+    {
+     "q": "શું જળકસરત જમીન પરની કસરતથી અલગ હતી?",
+     "a": "Bidonde અને સહયોગીઓને (2014) જળકસરત અને જમીન પરની કસરત વચ્ચે બહુપક્ષીય કાર્યક્ષમતા, સ્વયં જણાવેલી શારીરિક કાર્યક્ષમતા, દુખાવો અથવા જકડનમાં કોઈ આંકડાકીય રીતે મહત્વનો તફાવત જોવા મળ્યો નહીં. જમીન પરની તાલીમમાં પકડની શક્તિ વધુ હતી.{4}"
+    }
+   ],
+   "updated": "1 જાન્યુઆરી 2027",
+   "credentialsNote": "ASCA Level 1 (સ્ટ્રેન્થ અને કન્ડિશનિંગ) અને ACE (એનાટોમી અને બાયોમિકેનિક્સ). આ કોચ પાસેનાં પ્રમાણપત્રો છે; તેમાંથી કોઈ પણ તબીબી કે આહારશાસ્ત્ર લાયકાત નથી. આમાંની કોઈ પણ સંસ્થા આ વ્યવસાય કે આ લેખને સમર્થન આપતી નથી. આ પાના પર ટાંકેલાં જર્નલ્સ, લેખકો અને સંસ્થાઓ ફક્ત સ્રોત તરીકે ટાંકવામાં આવ્યાં છે અને OnlineFitnessWorldwide કે આ લેખને સમર્થન આપતાં નથી.",
+   "labels": {
+    "home": "હોમ",
+    "blog": "બ્લોગ",
+    "why": "શા માટે",
+    "how": "કેવી રીતે",
+    "dose": "ડોઝ",
+    "sources": "સ્રોતો",
+    "readIn": "આ ભાષામાં વાંચો",
+    "programs": "પ્રોગ્રામ જુઓ",
+    "whatsapp": "WhatsApp પર પૂછો",
+    "whatsappText": "નમસ્તે Susmit, મેં પુખ્ત વયના લોકોમાં કસરત અને ફાઇબ્રોમાયલ્જિયા વિશેનો લેખ વાંચ્યો અને કન્સલ્ટેશન બુક કરવા માગું છું",
+    "skip": "સામગ્રી પર જાઓ",
+    "crumb": "પુખ્ત વયના લોકોમાં કસરત અને ફાઇબ્રોમાયલ્જિયા"
+   },
+   "authorLine": "લેખક: સુસ્મિત જાલાન, Online Fitness Worldwide માં સ્ટ્રેન્થ અને કન્ડિશનિંગ કોચ."
+  }
+ }
+}
