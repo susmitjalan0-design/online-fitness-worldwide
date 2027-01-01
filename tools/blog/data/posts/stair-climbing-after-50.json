@@ -1,0 +1,828 @@
+{
+ "slug": "stair-climbing-after-50",
+ "published": "2027-01-01",
+ "modified": "2027-01-01",
+ "about": "Stair climbing after 50: trials in postmenopausal women and older adults (Wong 2018, Chen 2017, Donath 2014, Van Roie 2025); UK Biobank cohorts (Luo 2025, Sanchez-Lastra 2021); meta-analysis (Paddock 2026); NHS",
+ "seeAlso": [
+  "walking-for-women-over-50",
+  "power-training-for-women-over-60",
+  "conditioning-and-lower-body-endurance-for-multi-day-weddings",
+  "best-strength-exercises-for-high-blood-pressure",
+  "best-exercises-for-balance-and-fall-prevention"
+ ],
+ "sources": [
+  {
+   "cite": "Wong A, Figueroa A, Son WM, Chernykh O, Park SY. The effects of stair climbing on arterial stiffness, blood pressure, and leg strength in postmenopausal women with stage 2 hypertension. Menopause. 2018;25(7):731–737.",
+   "url": "https://doi.org/10.1097/gme.0000000000001072"
+  },
+  {
+   "cite": "Chen TC, Hsieh CC, Tseng KW, Ho CC, Nosaka K. Effects of Descending Stair Walking on Health and Fitness of Elderly Obese Women. Med Sci Sports Exerc. 2017;49(8):1614–1622.",
+   "url": "https://doi.org/10.1249/mss.0000000000001267"
+  },
+  {
+   "cite": "Donath L, Faude O, Roth R, Zahner L. Effects of stair-climbing on balance, gait, strength, resting heart rate, and submaximal endurance in healthy seniors. Scand J Med Sci Sports. 2014;24(2):e93–101.",
+   "url": "https://doi.org/10.1111/sms.12113"
+  },
+  {
+   "cite": "Van Roie E, van Uffelen J, Delecluse C. Stair-Climbing Versus Machine-Based Resistance Exercise to Improve Muscle Power Among Older Adults: A Noninferiority Trial. J Strength Cond Res. 2025;39(3):e496–e505.",
+   "url": "https://doi.org/10.1519/jsc.0000000000005005"
+  },
+  {
+   "cite": "Luo Y, Wang Y, Guo J. Sex differences in associations of daily stair climbing, genetic predisposition, and risk of cardiovascular disease among 389,973 UK adults. Public Health. 2025;239:9–14.",
+   "url": "https://doi.org/10.1016/j.puhe.2024.12.030"
+  },
+  {
+   "cite": "Sanchez-Lastra MA, Ding D, Dalene KE, Del Pozo Cruz B, Ekelund U, Tarp J. Stair climbing and mortality: a prospective cohort study from the UK Biobank. J Cachexia Sarcopenia Muscle. 2021;12(2):298–307.",
+   "url": "https://doi.org/10.1002/jcsm.12679"
+  },
+  {
+   "cite": "Paddock S, Veerni R, Bhalraam U, et al. Evaluating the Impact of Stair Climbing on Cardiovascular Risk Reduction: A Systematic Review and Meta-analysis. Am J Cardiovasc Drugs. 2026;26(6):767–777.",
+   "url": "https://doi.org/10.1007/s40256-026-00811-x"
+  },
+  {
+   "cite": "NHS. Physical activity guidelines for older adults. Page last reviewed 15 August 2024.",
+   "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/"
+  }
+ ],
+ "ctaMid": true,
+ "format": "evidence",
+ "copy": {
+  "en": {
+   "metaTitle": "Stair climbing after 50: the evidence",
+   "metaDescription": "Trials and cohort studies of stair climbing in postmenopausal women and older adults: blood pressure, strength, cardiovascular disease and mortality.",
+   "h1": "Stair climbing after 50: the evidence",
+   "dek": "What trials in postmenopausal women and older adults, and long-term studies of adults in general, report about going up and down stairs.",
+   "intro": [
+    "The UK's National Health Service (NHS) states that older adults should do some type of physical activity every day, and that this can help improve health and reduce the risk of heart disease and stroke.{8}",
+    "The studies on this page include two intervention studies of postmenopausal or older women, two trials of older men and women, and observational studies of daily stair climbing. A hazard ratio (HR) or relative risk (RR) below 1 indicates a lower rate or risk in the group being compared with the reference group."
+   ],
+   "sections": [
+    {
+     "heading": "Postmenopausal women with high blood pressure",
+     "paras": [
+      "Wong and colleagues (2018) randomly assigned 41 postmenopausal women with stage 2 hypertension to stair climbing (21 women) or a non-exercising control group (20 women) for 12 weeks. The stair group trained 4 days a week, climbing 192 steps, 2 to 5 times a day.{1}",
+      "In the stair group, pulse wave velocity between the upper arm and the ankle, a measure of arterial stiffness, decreased, as did systolic and diastolic blood pressure. Leg strength increased. The control group showed no changes. Changes in pulse wave velocity were correlated with changes in systolic blood pressure (r = 0.66) and leg strength (r = −0.47).{1}"
+     ]
+    },
+    {
+     "heading": "Going down stairs compared with going up",
+     "paras": [
+      "Chen and colleagues (2017) studied 30 women aged 60 or older with obesity. 15 women only walked down stairs and 15 only walked up; both groups used an elevator for the opposite direction. Each group trained twice a week for 12 weeks, with the number of repetitions increased gradually.{2}",
+      "Average heart rate during exercise was 88.6 beats per minute going down and 113.7 going up. Resting heart rate fell by 10% and systolic blood pressure by 9% in the descending group, compared with 4% for both measures in the ascending group. Bone mineral density increased by 6% in the descending group only. Maximal knee-extension strength increased by 34% with descending stairs and 15% with ascending stairs.{2}"
+     ]
+    }
+   ],
+   "listHeading": "Comparisons and what the cited sources found",
+   "items": [
+    {
+     "name": "Stair climbing versus no exercise",
+     "why": "Blood pressure and arterial stiffness decreased and leg strength increased in postmenopausal women with stage 2 hypertension.{1}"
+    },
+    {
+     "name": "Descending versus ascending stairs",
+     "why": "The descending group had greater increases in knee-extension strength: 34% versus 15%.{2}"
+    },
+    {
+     "name": "Stair climbing versus machine training",
+     "why": "Maximum leg power increased in both groups; the test of whether stairs were not inferior was inconclusive.{4}"
+    },
+    {
+     "name": "Daily stair climbing versus none",
+     "why": "In UK Biobank, the lowest hazard ratio for cardiovascular disease in both women and men was reported for climbing stairs 11 to 15 times a day.{5}"
+    }
+   ],
+   "enoughHeading": "Who was studied and the limits",
+   "enough": [
+    "The two studies limited to women included 41 postmenopausal women with stage 2 hypertension and 30 women aged 60 or older with obesity.{1}{2} Most participants in the Van Roie trial were men: 30 of 46.{4}",
+    "The cohort studies by Luo and colleagues and Sanchez-Lastra and colleagues both used UK Biobank data and self-reported stair climbing.{5}{6} Both were observational, so they describe associations rather than the effect of randomly assigning people to climb stairs."
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "Trials in older men and women",
+     "paras": [
+      "Donath and colleagues (2014) divided 48 older adults into three groups: stair climbing one step at a time, stair climbing with every second step, and a control group. 39 completed the 8-week programme of three weekly sessions; 22 were women and 17 were men, and their mean age was 70.5 years.{3}",
+      "Maximal strength and explosive power did not improve significantly. Resting heart rate fell by 8 beats per minute in the every-second-step group and did not change in the other two groups. Compared with control, this group also had a lower heart rate during moderate uphill walking (−11 beats per minute) and took more steps while balancing forward on a beam 4.5 cm wide.{3}",
+      "Van Roie and colleagues (2025) randomly assigned 46 older adults (30 men and 16 women; mean age 70.9 years) to stair climbing or machine-based resistance exercise, 23 per group. Both groups had supervised sessions twice a week for 12 weeks. The stair group performed step-ups in the first 4 weeks and then climbed short flights of 6 steps as fast as possible.{4}",
+      "Maximum power of the leg extensors increased by 19.5% with machines and 13.7% with stairs; the difference was not statistically significant (P = 0.086). The non-inferiority analysis was inconclusive, with a between-group difference in gains of 5.8% (95% CI −3.1 to 14.6). The authors reported that stair climbing produced greater gains in stair ascent performance.{4}"
+     ]
+    },
+    {
+     "heading": "Daily stair climbing and long-term outcomes",
+     "paras": [
+      "Luo and colleagues (2025) followed 389,973 UK adults for a median of 13.7 years. Their mean age was 55.7 years and 45.2% were men; 57,704 cases of cardiovascular disease were recorded. Compared with no stair climbing, the lowest hazard ratio in both sexes was for climbing stairs 11 to 15 times a day: 0.86 (95% CI 0.82 to 0.90) in women and 0.92 (95% CI 0.88 to 0.98) in men.{5}",
+      "Sanchez-Lastra and colleagues (2021) followed 280,423 UK adults for a median of 11.1 years. Their mean age was 56.0 years, ranging from 38.9 to 73.7, and 51.7% were women; 9,445 participants died during follow-up.{6}",
+      "Compared with no stair climbing at home, climbing 6 to 10 flights a day was associated with an HR of 0.91 (95% CI 0.85 to 0.98) for death from any cause, equivalent to approximately 44 to 55 days of additional survival. For cardiovascular death, the HR was 1.08 (95% CI 0.91 to 1.29). A similar association was found with lung cancer, which the authors used as a negative control, and they described the association as small and apparently susceptible to residual confounding.{6}",
+      "A 2026 meta-analysis by Paddock and colleagues included nine studies with 480,479 participants. In the analysis of five studies covering 455,619 participants, stair climbing was associated with lower cardiovascular mortality (RR 0.61, 95% CI 0.48 to 0.79) and lower all-cause mortality (RR 0.76, 95% CI 0.62 to 0.94).{7}"
+     ]
+    },
+    {
+     "heading": "About OnlineFitnessWorldwide",
+     "paras": [
+      "OnlineFitnessWorldwide offers live online 1:1 and small-group coaching—including host-sponsored online fitness for wedding guests, where wedding hosts provide complimentary live online sessions for their guests—with consultation via WhatsApp. None of the studies cited on this page tested its sessions."
+     ]
+    }
+   ],
+   "safety": [
+    "The NHS guidance on physical activity for older adults states: \"Speak to a GP first if you have not exercised for some time, or if you have medical conditions or concerns.\"{8}",
+    "The same NHS guidance states: \"If you've fallen or are worried about falling, doing exercises to improve your strength, balance and flexibility will help make you stronger and feel more confident on your feet.\"{8}"
+   ],
+   "faq": [
+    {
+     "q": "Did stair climbing increase strength in every study?",
+     "a": "No. Leg strength increased in the study of postmenopausal women with stage 2 hypertension,{1} while Donath and colleagues found no significant improvement in maximal strength or explosive power in healthy older adults.{3}"
+    },
+    {
+     "q": "Did the cohort studies report lower cardiovascular risk?",
+     "a": "Luo and colleagues found lower rates of cardiovascular disease among women and men reporting 11 to 15 stair climbs a day, compared with none.{5} Sanchez-Lastra and colleagues found no association between climbing 6 to 10 flights a day and lower cardiovascular mortality (HR 1.08, 95% CI 0.91 to 1.29).{6}"
+    },
+    {
+     "q": "What does the NHS say about physical activity at age 65 and over?",
+     "a": "The NHS states that adults aged 65 and over should aim to \"do activities that improve strength, balance and flexibility on at least 2 days a week\" and \"do at least 150 minutes of moderate intensity activity a week or 75 minutes of vigorous intensity activity if you are already active, or a combination of both\".{8}"
+    }
+   ],
+   "updated": "1 January 2027",
+   "credentialsNote": "ASCA Level 1 (strength and conditioning) and ACE (anatomy and biomechanics). These are credentials held by the coach; neither is a medical or dietetic qualification. Neither body endorses this business or this article. The journals, authors and organisations cited on this page are cited only as sources and do not endorse OnlineFitnessWorldwide or this article.",
+   "labels": {
+    "home": "Home",
+    "blog": "Blog",
+    "why": "Why",
+    "how": "How",
+    "dose": "Dose",
+    "sources": "Sources",
+    "readIn": "Read this in",
+    "programs": "See the programs",
+    "whatsapp": "Ask on WhatsApp",
+    "whatsappText": "Hi Susmit, I read the post on stair climbing after 50 and would like to book a consultation",
+    "skip": "Skip to content",
+    "crumb": "Stair climbing after 50"
+   },
+   "authorLine": "By Susmit Jalan, strength and conditioning coach at Online Fitness Worldwide."
+  },
+  "ar": {
+   "metaTitle": "صعود الدرج بعد سن 50: الأدلة",
+   "metaDescription": "تجارب ودراسات أترابية عن صعود الدرج لدى النساء بعد انقطاع الطمث وكبار السن: ضغط الدم والقوة وأمراض القلب والأوعية الدموية والوفيات.",
+   "h1": "صعود الدرج بعد سن 50: الأدلة",
+   "dek": "ما تفيد به تجارب أُجريت على نساء بعد انقطاع الطمث وكبار السن، ودراسات طويلة الأمد على البالغين عمومًا، بشأن صعود الدرج ونزوله.",
+   "intro": [
+    "تفيد هيئة الخدمات الصحية الوطنية البريطانية (NHS) بأن على كبار السن ممارسة نوع من النشاط البدني كل يوم، وأن ذلك يمكن أن يساعد على تحسين الصحة وتقليل خطر الإصابة بأمراض القلب والسكتة الدماغية.{8}",
+    "تشمل الدراسات الواردة في هذه الصفحة دراستين تدخليتين على نساء بعد انقطاع الطمث أو نساء كبيرات في السن، وتجربتين على رجال ونساء كبار في السن، ودراسات رصدية عن صعود الدرج يوميًا. تعني نسبة المخاطر (HR) أو الخطورة النسبية (RR) الأقل من 1 أن المعدل أو الخطر أقل في المجموعة التي تجري مقارنتها مقارنةً بالمجموعة المرجعية."
+   ],
+   "sections": [
+    {
+     "heading": "النساء بعد انقطاع الطمث المصابات بارتفاع ضغط الدم",
+     "paras": [
+      "وزّع Wong وزملاؤه (2018) 41 امرأة بعد انقطاع الطمث مصابات بارتفاع ضغط الدم من المرحلة 2 عشوائيًا إلى مجموعة لصعود الدرج (21 امرأة) أو مجموعة ضابطة لا تمارس التمارين (20 امرأة) لمدة 12 أسبوعًا. تدربت مجموعة الدرج 4 أيام في الأسبوع، وصعدت 192 درجة من 2 إلى 5 مرات يوميًا.{1}",
+      "في مجموعة الدرج، انخفضت سرعة موجة النبض بين أعلى الذراع والكاحل، وهي مقياس لتصلب الشرايين، كما انخفض ضغط الدم الانقباضي والانبساطي. وزادت قوة الساقين. ولم تظهر أي تغييرات في المجموعة الضابطة. وارتبطت التغيرات في سرعة موجة النبض بالتغيرات في ضغط الدم الانقباضي (r = 0.66) وقوة الساقين (r = −0.47).{1}"
+     ]
+    },
+    {
+     "heading": "نزول الدرج مقارنةً بصعوده",
+     "paras": [
+      "درس Chen وزملاؤه (2017) 30 امرأة مصابة بالسمنة في سن 60 عامًا أو أكثر. اكتفت 15 امرأة بالنزول على الدرج، واكتفت 15 امرأة بصعوده؛ واستخدمت المجموعتان المصعد للتحرك في الاتجاه المعاكس. تدربت كل مجموعة مرتين في الأسبوع لمدة 12 أسبوعًا، مع زيادة عدد التكرارات تدريجيًا.{2}",
+      "بلغ متوسط معدل ضربات القلب أثناء التمرين 88.6 نبضة في الدقيقة عند النزول و113.7 عند الصعود. انخفض معدل ضربات القلب أثناء الراحة بنسبة 10% وضغط الدم الانقباضي بنسبة 9% في مجموعة النزول، مقارنةً بنسبة 4% لكلا القياسين في مجموعة الصعود. وزادت كثافة المعادن في العظام بنسبة 6% في مجموعة النزول فقط. وزادت القوة القصوى لمد الركبة بنسبة 34% مع نزول الدرج وبنسبة 15% مع صعوده.{2}"
+     ]
+    }
+   ],
+   "listHeading": "المقارنات وما وجدته المصادر المستشهد بها",
+   "items": [
+    {
+     "name": "صعود الدرج مقارنةً بعدم ممارسة التمارين",
+     "why": "انخفض ضغط الدم وتصلب الشرايين وزادت قوة الساقين لدى النساء بعد انقطاع الطمث المصابات بارتفاع ضغط الدم من المرحلة 2.{1}"
+    },
+    {
+     "name": "نزول الدرج مقارنةً بصعوده",
+     "why": "حققت مجموعة النزول زيادات أكبر في قوة مد الركبة: 34% مقابل 15%.{2}"
+    },
+    {
+     "name": "صعود الدرج مقارنةً بالتدريب على الأجهزة",
+     "why": "زادت القدرة القصوى للساقين في كلتا المجموعتين؛ ولم يكن اختبار ما إذا كان الدرج غير أدنى من الأجهزة حاسمًا.{4}"
+    },
+    {
+     "name": "صعود الدرج يوميًا مقارنةً بعدم صعوده",
+     "why": "في البنك الحيوي البريطاني (UK Biobank)، سُجلت أقل نسبة مخاطر لأمراض القلب والأوعية الدموية لدى النساء والرجال على حد سواء عند صعود الدرج من 11 إلى 15 مرة يوميًا.{5}"
+    }
+   ],
+   "enoughHeading": "من شملتهم الدراسات والقيود",
+   "enough": [
+    "شملت الدراستان المقتصرتان على النساء 41 امرأة بعد انقطاع الطمث مصابة بارتفاع ضغط الدم من المرحلة 2، و30 امرأة مصابة بالسمنة في سن 60 عامًا أو أكثر.{1}{2} وكان معظم المشاركين في تجربة Van Roie من الرجال: 30 من أصل 46.{4}",
+    "استخدمت الدراسات الأترابية التي أجراها Luo وزملاؤه وSanchez-Lastra وزملاؤه بيانات البنك الحيوي البريطاني، وبيانات عن صعود الدرج أبلغ عنها المشاركون بأنفسهم.{5}{6} وكانت الدراستان رصديتين، ولذلك فهما تصفان ارتباطات، لا تأثير توزيع الأشخاص عشوائيًا على صعود الدرج."
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "تجارب على رجال ونساء كبار في السن",
+     "paras": [
+      "قسّم Donath وزملاؤه (2014) 48 شخصًا من كبار السن إلى ثلاث مجموعات: صعود الدرج درجة بعد درجة، وصعوده بتخطي درجة في كل خطوة، ومجموعة ضابطة. أكمل 39 شخصًا البرنامج الذي استمر 8 أسابيع بواقع ثلاث جلسات أسبوعيًا؛ منهم 22 امرأة و17 رجلًا، وبلغ متوسط أعمارهم 70.5 عامًا.{3}",
+      "لم تتحسن القوة القصوى والقوة الانفجارية تحسنًا ذا دلالة. انخفض معدل ضربات القلب أثناء الراحة بمقدار 8 نبضات في الدقيقة في مجموعة تخطي درجة، ولم يتغير في المجموعتين الأخريين. ومقارنةً بالمجموعة الضابطة، كان لهذه المجموعة أيضًا معدل أقل لضربات القلب أثناء المشي صعودًا على منحدر بشدة متوسطة (−11 نبضة في الدقيقة)، واتخذ أفرادها خطوات أكثر أثناء التوازن والمشي إلى الأمام على عارضة عرضها 4.5 سم.{3}",
+      "وزّع Van Roie وزملاؤه (2025) 46 شخصًا من كبار السن (30 رجلًا و16 امرأة؛ متوسط العمر 70.9 عامًا) عشوائيًا إلى صعود الدرج أو تمارين المقاومة على الأجهزة، بواقع 23 شخصًا في كل مجموعة. أجرت المجموعتان جلسات تحت إشراف مرتين في الأسبوع لمدة 12 أسبوعًا. نفذت مجموعة الدرج تمارين الصعود على منصة خلال أول 4 أسابيع، ثم صعدت مجموعات قصيرة من الدرج تتكون من 6 درجات بأسرع ما يمكن.{4}",
+      "زادت القدرة القصوى لعضلات مد الساقين بنسبة 19.5% مع الأجهزة وبنسبة 13.7% مع الدرج؛ ولم يكن الفرق ذا دلالة إحصائية (P = 0.086). ولم يكن تحليل عدم الدونية حاسمًا، إذ بلغ الفرق بين المجموعتين في المكاسب 5.8% (فاصل الثقة 95%: −3.1 إلى 14.6). وأفاد المؤلفون بأن صعود الدرج أدى إلى مكاسب أكبر في أداء صعود الدرج.{4}"
+     ]
+    },
+    {
+     "heading": "صعود الدرج يوميًا والنتائج طويلة الأمد",
+     "paras": [
+      "تابع Luo وزملاؤه (2025) 389,973 شخصًا بالغًا في المملكة المتحدة لفترة وسيطها 13.7 عامًا. بلغ متوسط أعمارهم 55.7 عامًا، وكان 45.2% منهم من الرجال؛ وسُجلت 57,704 حالة من أمراض القلب والأوعية الدموية. مقارنةً بعدم صعود الدرج، كانت أقل نسبة مخاطر لدى كلا الجنسين عند صعود الدرج من 11 إلى 15 مرة يوميًا: 0.86 (فاصل الثقة 95%: 0.82 إلى 0.90) لدى النساء و0.92 (فاصل الثقة 95%: 0.88 إلى 0.98) لدى الرجال.{5}",
+      "تابع Sanchez-Lastra وزملاؤه (2021) 280,423 شخصًا بالغًا في المملكة المتحدة لفترة وسيطها 11.1 عامًا. بلغ متوسط أعمارهم 56.0 عامًا، وتراوحت بين 38.9 و73.7 عامًا، وكانت 51.7% منهم من النساء؛ وتوفي 9,445 مشاركًا خلال المتابعة.{6}",
+      "مقارنةً بعدم صعود الدرج في المنزل، ارتبط صعود من 6 إلى 10 مجموعات من الدرج يوميًا بنسبة HR قدرها 0.91 (فاصل الثقة 95%: 0.85 إلى 0.98) للوفاة لأي سبب، وهو ما يعادل تقريبًا من 44 إلى 55 يومًا إضافيًا من البقاء على قيد الحياة. أما بالنسبة للوفاة بسبب أمراض القلب والأوعية الدموية، فكانت HR تساوي 1.08 (فاصل الثقة 95%: 0.91 إلى 1.29). ووُجد ارتباط مماثل مع سرطان الرئة، الذي استخدمه المؤلفون كضبط سلبي، ووصفوا الارتباط بأنه صغير ويبدو عرضةً للتأثير المربك المتبقي.{6}",
+      "تضمن تحليل تلوي نُشر عام 2026 وأجراه Paddock وزملاؤه تسع دراسات شملت 480,479 مشاركًا. وفي تحليل خمس دراسات شملت 455,619 مشاركًا، ارتبط صعود الدرج بانخفاض الوفيات بسبب أمراض القلب والأوعية الدموية (RR 0.61، فاصل الثقة 95%: 0.48 إلى 0.79) وانخفاض الوفيات لجميع الأسباب (RR 0.76، فاصل الثقة 95%: 0.62 إلى 0.94).{7}"
+     ]
+    },
+    {
+     "heading": "حول OnlineFitnessWorldwide",
+     "paras": [
+      "تقدم OnlineFitnessWorldwide تدريبًا مباشرًا عبر الإنترنت فرديًا (1:1) وفي مجموعات صغيرة—بما في ذلك اللياقة المباشرة عبر الإنترنت لضيوف الزفاف برعاية المضيف، حيث يوفر مضيفو الزفاف جلسات مباشرة مجانية لضيوفهم—مع حجز الاستشارة عبر واتساب. لم تختبر أي من الدراسات المستشهد بها في هذه الصفحة جلساتها."
+     ]
+    }
+   ],
+   "safety": [
+    "تنص إرشادات NHS بشأن النشاط البدني لكبار السن على ما يلي: \"تحدث إلى طبيب عام أولًا إذا لم تمارس التمارين منذ بعض الوقت، أو إذا كانت لديك حالات طبية أو مخاوف.\"{8}",
+    "وتنص إرشادات NHS نفسها على ما يلي: \"إذا سبق أن سقطت أو كنت قلقًا من السقوط، فإن ممارسة تمارين لتحسين القوة والتوازن والمرونة ستساعدك على أن تصبح أقوى وأن تشعر بثقة أكبر أثناء الوقوف والمشي.\"{8}"
+   ],
+   "faq": [
+    {
+     "q": "هل زاد صعود الدرج من القوة في جميع الدراسات؟",
+     "a": "لا. زادت قوة الساقين في الدراسة التي شملت نساء بعد انقطاع الطمث مصابات بارتفاع ضغط الدم من المرحلة 2،{1} بينما لم يجد Donath وزملاؤه تحسنًا ذا دلالة في القوة القصوى أو القوة الانفجارية لدى كبار السن الأصحاء.{3}"
+    },
+    {
+     "q": "هل أفادت الدراسات الأترابية بانخفاض خطر أمراض القلب والأوعية الدموية؟",
+     "a": "وجد Luo وزملاؤه معدلات أقل لأمراض القلب والأوعية الدموية بين النساء والرجال الذين أفادوا بصعود الدرج من 11 إلى 15 مرة يوميًا، مقارنةً بمن لا يصعدونه.{5} ولم يجد Sanchez-Lastra وزملاؤه ارتباطًا بين صعود من 6 إلى 10 مجموعات من الدرج يوميًا وانخفاض الوفيات بسبب أمراض القلب والأوعية الدموية (HR 1.08، فاصل الثقة 95%: 0.91 إلى 1.29).{6}"
+    },
+    {
+     "q": "ماذا تقول NHS عن النشاط البدني في سن 65 عامًا فما فوق؟",
+     "a": "تفيد NHS بأن على البالغين في سن 65 عامًا فما فوق أن يسعوا إلى \"ممارسة أنشطة تحسن القوة والتوازن والمرونة في 2 من الأيام أسبوعيًا على الأقل\" و\"ممارسة ما لا يقل عن 150 دقيقة من النشاط متوسط الشدة أسبوعيًا أو 75 دقيقة من النشاط شديد الشدة إذا كنت نشيطًا بالفعل، أو مزيجًا من كليهما\".{8}"
+    }
+   ],
+   "updated": "1 يناير 2027",
+   "credentialsNote": "ASCA Level 1 (القوة واللياقة البدنية) وACE (التشريح والميكانيكا الحيوية). هذه شهادات يحملها المدرب، وليست أيٌّ منهما مؤهلًا طبيًا أو في التغذية العلاجية. ولا تؤيد أيٌّ من الجهتين هذا النشاط أو هذا المقال. وتُذكر المجلات والمؤلفون والمنظمات المذكورة في هذه الصفحة بوصفها مصادر فقط، ولا تؤيد OnlineFitnessWorldwide أو هذا المقال.",
+   "labels": {
+    "home": "الرئيسية",
+    "blog": "المدونة",
+    "why": "لماذا",
+    "how": "كيف",
+    "dose": "الجرعة",
+    "sources": "المصادر",
+    "readIn": "اقرأ بلغة أخرى",
+    "programs": "اطّلع على البرامج",
+    "whatsapp": "اسأل عبر واتساب",
+    "whatsappText": "مرحبًا Susmit، قرأت المقال عن صعود الدرج بعد سن 50 وأود حجز استشارة",
+    "skip": "انتقل إلى المحتوى",
+    "crumb": "صعود الدرج بعد سن 50"
+   },
+   "authorLine": "بقلم سوسميت جالان، مدرب القوة واللياقة البدنية في Online Fitness Worldwide."
+  },
+  "hi": {
+   "metaTitle": "50 वर्ष की आयु के बाद सीढ़ियाँ चढ़ना: साक्ष्य",
+   "metaDescription": "रजोनिवृत्ति के बाद की महिलाओं और अधिक उम्र के वयस्कों में सीढ़ियाँ चढ़ने पर किए गए परीक्षण और कोहोर्ट अध्ययन: रक्तचाप, ताकत और स्वास्थ्य।",
+   "h1": "50 वर्ष की आयु के बाद सीढ़ियाँ चढ़ना: साक्ष्य",
+   "dek": "रजोनिवृत्ति के बाद की महिलाओं और अधिक उम्र के वयस्कों पर किए गए परीक्षणों तथा सामान्य वयस्कों पर किए गए दीर्घकालिक अध्ययनों में सीढ़ियाँ चढ़ने और उतरने के बारे में क्या बताया गया है।",
+   "intro": [
+    "ब्रिटेन की राष्ट्रीय स्वास्थ्य सेवा (NHS) का कहना है कि अधिक उम्र के वयस्कों को हर दिन किसी न किसी प्रकार की शारीरिक गतिविधि करनी चाहिए, और यह स्वास्थ्य सुधारने तथा हृदय रोग और स्ट्रोक का जोखिम कम करने में मदद कर सकती है।{8}",
+    "इस पृष्ठ के अध्ययनों में रजोनिवृत्ति के बाद की या अधिक उम्र की महिलाओं पर दो हस्तक्षेप अध्ययन, अधिक उम्र के पुरुषों और महिलाओं पर दो परीक्षण, तथा रोज़ सीढ़ियाँ चढ़ने पर अवलोकन संबंधी अध्ययन शामिल हैं। 1 से कम हज़ार्ड अनुपात (HR) या सापेक्ष जोखिम (RR) का अर्थ है कि तुलना किए जा रहे समूह में संदर्भ समूह की तुलना में दर या जोखिम कम है।"
+   ],
+   "sections": [
+    {
+     "heading": "उच्च रक्तचाप वाली रजोनिवृत्ति के बाद की महिलाएँ",
+     "paras": [
+      "Wong और सहयोगियों (2018) ने चरण 2 के उच्च रक्तचाप वाली रजोनिवृत्ति के बाद की 41 महिलाओं को 12 सप्ताह के लिए यादृच्छिक रूप से सीढ़ियाँ चढ़ने वाले समूह (21 महिलाएँ) या व्यायाम न करने वाले नियंत्रण समूह (20 महिलाएँ) में बाँटा। सीढ़ियों वाले समूह ने सप्ताह में 4 दिन प्रशिक्षण किया और दिन में 2 से 5 बार 192 सीढ़ियाँ चढ़ीं।{1}",
+      "सीढ़ियों वाले समूह में ऊपरी बाँह और टखने के बीच नब्ज़ की तरंग का वेग, जो धमनियों की कठोरता का एक माप है, घट गया, साथ ही सिस्टोलिक और डायस्टोलिक रक्तचाप भी घटा। पैरों की ताकत बढ़ी। नियंत्रण समूह में कोई बदलाव नहीं हुआ। नब्ज़ की तरंग के वेग में बदलाव का संबंध सिस्टोलिक रक्तचाप (r = 0.66) और पैरों की ताकत (r = −0.47) में बदलाव से था।{1}"
+     ]
+    },
+    {
+     "heading": "सीढ़ियाँ उतरने और चढ़ने की तुलना",
+     "paras": [
+      "Chen और सहयोगियों (2017) ने मोटापे वाली 60 वर्ष या उससे अधिक आयु की 30 महिलाओं का अध्ययन किया। 15 महिलाएँ केवल सीढ़ियाँ उतरीं और 15 केवल चढ़ीं; दोनों समूहों ने विपरीत दिशा में जाने के लिए लिफ़्ट का उपयोग किया। प्रत्येक समूह ने 12 सप्ताह तक सप्ताह में दो बार प्रशिक्षण किया, जिसमें पुनरावृत्तियों की संख्या धीरे-धीरे बढ़ाई गई।{2}",
+      "व्यायाम के दौरान औसत हृदय गति उतरते समय 88.6 धड़कन प्रति मिनट और चढ़ते समय 113.7 थी। उतरने वाले समूह में आराम की स्थिति में हृदय गति 10% और सिस्टोलिक रक्तचाप 9% घटा, जबकि चढ़ने वाले समूह में दोनों माप 4% घटे। अस्थि खनिज घनत्व केवल उतरने वाले समूह में 6% बढ़ा। घुटने को सीधा करने की अधिकतम ताकत सीढ़ियाँ उतरने से 34% और चढ़ने से 15% बढ़ी।{2}"
+     ]
+    }
+   ],
+   "listHeading": "तुलनाएँ और उद्धृत स्रोतों ने क्या पाया",
+   "items": [
+    {
+     "name": "सीढ़ियाँ चढ़ना बनाम कोई व्यायाम नहीं",
+     "why": "चरण 2 के उच्च रक्तचाप वाली रजोनिवृत्ति के बाद की महिलाओं में रक्तचाप और धमनियों की कठोरता घटी तथा पैरों की ताकत बढ़ी।{1}"
+    },
+    {
+     "name": "सीढ़ियाँ उतरना बनाम चढ़ना",
+     "why": "उतरने वाले समूह में घुटने को सीधा करने की ताकत अधिक बढ़ी: 34% बनाम 15%।{2}"
+    },
+    {
+     "name": "सीढ़ियाँ चढ़ना बनाम मशीन से प्रशिक्षण",
+     "why": "दोनों समूहों में पैरों की अधिकतम शक्ति बढ़ी; सीढ़ियाँ कमतर नहीं थीं या नहीं, इसकी जाँच अनिर्णायक रही।{4}"
+    },
+    {
+     "name": "रोज़ सीढ़ियाँ चढ़ना बनाम बिल्कुल न चढ़ना",
+     "why": "UK Biobank में महिलाओं और पुरुषों दोनों के लिए हृदय संबंधी रोगों का सबसे कम हज़ार्ड अनुपात दिन में 11 से 15 बार सीढ़ियाँ चढ़ने पर दर्ज किया गया।{5}"
+    }
+   ],
+   "enoughHeading": "किनका अध्ययन हुआ और सीमाएँ",
+   "enough": [
+    "केवल महिलाओं तक सीमित दो अध्ययनों में चरण 2 के उच्च रक्तचाप वाली रजोनिवृत्ति के बाद की 41 महिलाएँ और मोटापे वाली 60 वर्ष या उससे अधिक आयु की 30 महिलाएँ शामिल थीं।{1}{2} Van Roie के परीक्षण में अधिकांश प्रतिभागी पुरुष थे: 46 में से 30।{4}",
+    "Luo और सहयोगियों तथा Sanchez-Lastra और सहयोगियों के कोहोर्ट अध्ययनों में UK Biobank के डेटा और सीढ़ियाँ चढ़ने के बारे में प्रतिभागियों द्वारा स्वयं दी गई जानकारी का उपयोग किया गया।{5}{6} दोनों अवलोकन संबंधी अध्ययन थे, इसलिए वे संबंधों का वर्णन करते हैं, न कि लोगों को यादृच्छिक रूप से सीढ़ियाँ चढ़ने के लिए निर्धारित करने के प्रभाव का।"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "अधिक उम्र के पुरुषों और महिलाओं पर परीक्षण",
+     "paras": [
+      "Donath और सहयोगियों (2014) ने 48 अधिक उम्र के वयस्कों को तीन समूहों में बाँटा: एक बार में एक सीढ़ी चढ़ना, एक बार में दो सीढ़ियाँ चढ़ना, और एक नियंत्रण समूह। 39 लोगों ने तीन साप्ताहिक सत्रों वाला 8 सप्ताह का कार्यक्रम पूरा किया; उनमें 22 महिलाएँ और 17 पुरुष थे, और उनकी औसत आयु 70.5 वर्ष थी।{3}",
+      "अधिकतम ताकत और विस्फोटक शक्ति में महत्वपूर्ण सुधार नहीं हुआ। एक बार में दो सीढ़ियाँ चढ़ने वाले समूह में आराम की स्थिति में हृदय गति 8 धड़कन प्रति मिनट घटी और अन्य दो समूहों में नहीं बदली। नियंत्रण समूह की तुलना में, इस समूह की मध्यम तीव्रता से ढलान पर ऊपर चलते समय हृदय गति भी कम थी (−11 धड़कन प्रति मिनट), और इसने 4.5 सेमी चौड़ी बीम पर संतुलन बनाकर आगे चलते हुए अधिक कदम उठाए।{3}",
+      "Van Roie और सहयोगियों (2025) ने 46 अधिक उम्र के वयस्कों (30 पुरुष और 16 महिलाएँ; औसत आयु 70.9 वर्ष) को यादृच्छिक रूप से सीढ़ियाँ चढ़ने या मशीन आधारित प्रतिरोध व्यायाम के लिए, प्रत्येक समूह में 23 लोगों के साथ, बाँटा। दोनों समूहों ने 12 सप्ताह तक सप्ताह में दो बार निगरानी में सत्र किए। सीढ़ियों वाले समूह ने पहले 4 सप्ताह में एक प्लेटफ़ॉर्म पर चढ़ने का व्यायाम किया और फिर 6 सीढ़ियों के छोटे हिस्सों को यथासंभव तेज़ी से चढ़ा।{4}",
+      "पैरों को सीधा करने वाली मांसपेशियों की अधिकतम शक्ति मशीनों से 19.5% और सीढ़ियों से 13.7% बढ़ी; यह अंतर सांख्यिकीय रूप से महत्वपूर्ण नहीं था (P = 0.086)। कमतर न होने का विश्लेषण अनिर्णायक रहा, जिसमें सुधार के संदर्भ में दोनों समूहों के बीच अंतर 5.8% था (95% CI −3.1 से 14.6)। लेखकों ने बताया कि सीढ़ियाँ चढ़ने से सीढ़ियाँ चढ़ने के प्रदर्शन में अधिक सुधार हुआ।{4}"
+     ]
+    },
+    {
+     "heading": "रोज़ सीढ़ियाँ चढ़ना और दीर्घकालिक परिणाम",
+     "paras": [
+      "Luo और सहयोगियों (2025) ने ब्रिटेन के 389,973 वयस्कों का मध्यिका के अनुसार 13.7 वर्षों तक अनुवर्तन किया। उनकी औसत आयु 55.7 वर्ष थी और 45.2% पुरुष थे; हृदय संबंधी रोगों के 57,704 मामले दर्ज किए गए। सीढ़ियाँ न चढ़ने की तुलना में, दोनों लिंगों में सबसे कम हज़ार्ड अनुपात दिन में 11 से 15 बार सीढ़ियाँ चढ़ने पर था: महिलाओं में 0.86 (95% CI 0.82 से 0.90) और पुरुषों में 0.92 (95% CI 0.88 से 0.98)।{5}",
+      "Sanchez-Lastra और सहयोगियों (2021) ने ब्रिटेन के 280,423 वयस्कों का मध्यिका के अनुसार 11.1 वर्षों तक अनुवर्तन किया। उनकी औसत आयु 56.0 वर्ष थी, आयु सीमा 38.9 से 73.7 वर्ष थी, और 51.7% महिलाएँ थीं; अनुवर्तन के दौरान 9,445 प्रतिभागियों की मृत्यु हुई।{6}",
+      "घर पर सीढ़ियाँ न चढ़ने की तुलना में, दिन में सीढ़ियों के 6 से 10 हिस्से चढ़ना किसी भी कारण से मृत्यु के लिए 0.91 के HR (95% CI 0.85 से 0.98) से जुड़ा था, जो लगभग 44 से 55 दिनों के अतिरिक्त जीवन के बराबर है। हृदय संबंधी मृत्यु के लिए HR 1.08 (95% CI 0.91 से 1.29) था। फेफड़ों के कैंसर के साथ भी ऐसा ही संबंध मिला, जिसे लेखकों ने नकारात्मक नियंत्रण के रूप में इस्तेमाल किया था, और उन्होंने इस संबंध को छोटा तथा शेष भ्रमित करने वाले कारकों के प्रति संवेदनशील प्रतीत होने वाला बताया।{6}",
+      "Paddock और सहयोगियों के 2026 के एक मेटा-विश्लेषण में 480,479 प्रतिभागियों वाले नौ अध्ययन शामिल थे। 455,619 प्रतिभागियों वाले पाँच अध्ययनों के विश्लेषण में, सीढ़ियाँ चढ़ना कम हृदय संबंधी मृत्यु दर (RR 0.61, 95% CI 0.48 से 0.79) और सभी कारणों से कम मृत्यु दर (RR 0.76, 95% CI 0.62 से 0.94) से जुड़ा था।{7}"
+     ]
+    },
+    {
+     "heading": "OnlineFitnessWorldwide के बारे में",
+     "paras": [
+      "OnlineFitnessWorldwide लाइव ऑनलाइन 1:1 और छोटे-समूह की कोचिंग प्रदान करता है—जिसमें शादी के मेहमानों के लिए मेजबान-प्रायोजित ऑनलाइन फिटनेस भी शामिल है, जहां मेजबान अपने मेहमानों को निःशुल्क लाइव ऑनलाइन सत्र उपलब्ध कराते हैं—और परामर्श WhatsApp के माध्यम से होता है। इस पृष्ठ पर उद्धृत किसी भी अध्ययन ने इसके सत्रों का परीक्षण नहीं किया है।"
+     ]
+    }
+   ],
+   "safety": [
+    "अधिक उम्र के वयस्कों के लिए शारीरिक गतिविधि संबंधी NHS दिशानिर्देश में कहा गया है: \"यदि आपने कुछ समय से व्यायाम नहीं किया है, या यदि आपको कोई चिकित्सीय स्थिति है या कोई चिंता है, तो पहले अपने सामान्य चिकित्सक से बात करें।\"{8}",
+    "NHS के उसी दिशानिर्देश में कहा गया है: \"यदि आप गिर चुके हैं या गिरने को लेकर चिंतित हैं, तो ताकत, संतुलन और लचीलापन सुधारने वाले व्यायाम करने से आप अधिक मज़बूत बनेंगे और अपने पैरों पर अधिक आत्मविश्वास महसूस करेंगे।\"{8}"
+   ],
+   "faq": [
+    {
+     "q": "क्या हर अध्ययन में सीढ़ियाँ चढ़ने से ताकत बढ़ी?",
+     "a": "नहीं। चरण 2 के उच्च रक्तचाप वाली रजोनिवृत्ति के बाद की महिलाओं के अध्ययन में पैरों की ताकत बढ़ी,{1} जबकि Donath और सहयोगियों को स्वस्थ अधिक उम्र के वयस्कों में अधिकतम ताकत या विस्फोटक शक्ति में कोई महत्वपूर्ण सुधार नहीं मिला।{3}"
+    },
+    {
+     "q": "क्या कोहोर्ट अध्ययनों में कम हृदय संबंधी जोखिम बताया गया?",
+     "a": "Luo और सहयोगियों ने पाया कि दिन में 11 से 15 बार सीढ़ियाँ चढ़ने की बात बताने वाली महिलाओं और पुरुषों में, सीढ़ियाँ न चढ़ने वालों की तुलना में हृदय संबंधी रोगों की दर कम थी।{5} Sanchez-Lastra और सहयोगियों को दिन में सीढ़ियों के 6 से 10 हिस्से चढ़ने और कम हृदय संबंधी मृत्यु दर के बीच कोई संबंध नहीं मिला (HR 1.08, 95% CI 0.91 से 1.29)।{6}"
+    },
+    {
+     "q": "65 वर्ष और उससे अधिक आयु में शारीरिक गतिविधि के बारे में NHS क्या कहता है?",
+     "a": "NHS कहता है कि 65 वर्ष और उससे अधिक आयु के वयस्कों को \"सप्ताह में कम से कम 2 दिन ताकत, संतुलन और लचीलापन सुधारने वाली गतिविधियाँ करने\" और \"सप्ताह में कम से कम 150 मिनट मध्यम तीव्रता की गतिविधि करने या, यदि आप पहले से सक्रिय हैं, तो 75 मिनट तीव्र गतिविधि करने, या दोनों के संयोजन\" का लक्ष्य रखना चाहिए।{8}"
+    }
+   ],
+   "updated": "1 जनवरी 2027",
+   "credentialsNote": "ASCA Level 1 (स्ट्रेंथ और कंडीशनिंग) और ACE (एनाटॉमी और बायोमैकेनिक्स)। ये कोच के पास मौजूद प्रमाणपत्र हैं; इनमें से कोई भी चिकित्सा या आहार-विज्ञान योग्यता नहीं है। इनमें से कोई भी संस्था इस व्यवसाय या इस लेख का समर्थन नहीं करती। इस पृष्ठ पर उद्धृत पत्रिकाएँ, लेखक और संगठन केवल स्रोत के रूप में उद्धृत हैं और OnlineFitnessWorldwide या इस लेख का समर्थन नहीं करते।",
+   "labels": {
+    "home": "होम",
+    "blog": "ब्लॉग",
+    "why": "क्यों",
+    "how": "कैसे",
+    "dose": "डोज़",
+    "sources": "स्रोत",
+    "readIn": "इसे इस भाषा में पढ़ें",
+    "programs": "प्रोग्राम देखें",
+    "whatsapp": "WhatsApp पर पूछें",
+    "whatsappText": "नमस्ते Susmit, मैंने 50 वर्ष की आयु के बाद सीढ़ियाँ चढ़ना वाला लेख पढ़ा और परामर्श बुक करना चाहती/चाहता हूँ",
+    "skip": "सामग्री पर जाएँ",
+    "crumb": "50 वर्ष की आयु के बाद सीढ़ियाँ चढ़ना"
+   },
+   "authorLine": "लेखक: सुस्मित जालान, Online Fitness Worldwide में स्ट्रेंथ और कंडीशनिंग कोच।"
+  },
+  "es": {
+   "metaTitle": "Subir escaleras después de los 50: la evidencia",
+   "metaDescription": "Ensayos y estudios de cohortes sobre subir escaleras en mujeres posmenopáusicas y adultos mayores: presión arterial, fuerza y salud cardiovascular.",
+   "h1": "Subir escaleras después de los 50: la evidencia",
+   "dek": "Lo que indican los ensayos en mujeres posmenopáusicas y adultos mayores, y los estudios a largo plazo en la población adulta general, sobre subir y bajar escaleras.",
+   "intro": [
+    "El Servicio Nacional de Salud del Reino Unido (NHS) indica que los adultos mayores deben realizar algún tipo de actividad física todos los días, y que esto puede ayudar a mejorar la salud y reducir el riesgo de cardiopatías y accidentes cerebrovasculares.{8}",
+    "Los estudios de esta página incluyen dos estudios de intervención en mujeres posmenopáusicas o mayores, dos ensayos en hombres y mujeres mayores y estudios observacionales sobre el uso diario de escaleras. Un cociente de riesgos instantáneos (HR) o un riesgo relativo (RR) inferior a 1 indica una tasa o un riesgo menor en el grupo comparado que en el grupo de referencia."
+   ],
+   "sections": [
+    {
+     "heading": "Mujeres posmenopáusicas con presión arterial alta",
+     "paras": [
+      "Wong y sus colaboradores (2018) asignaron al azar a 41 mujeres posmenopáusicas con hipertensión en estadio 2 a subir escaleras (21 mujeres) o a un grupo de control que no hizo ejercicio (20 mujeres), durante 12 semanas. El grupo de las escaleras entrenó 4 días por semana, subiendo 192 escalones entre 2 y 5 veces al día.{1}",
+      "En el grupo de las escaleras disminuyó la velocidad de la onda de pulso entre el brazo y el tobillo, una medida de la rigidez arterial, al igual que la presión arterial sistólica y diastólica. La fuerza de las piernas aumentó. El grupo de control no mostró cambios. Los cambios en la velocidad de la onda de pulso se correlacionaron con los cambios en la presión arterial sistólica (r = 0.66) y en la fuerza de las piernas (r = −0.47).{1}"
+     ]
+    },
+    {
+     "heading": "Bajar escaleras en comparación con subirlas",
+     "paras": [
+      "Chen y sus colaboradores (2017) estudiaron a 30 mujeres de 60 años o más con obesidad. De ellas, 15 solo bajaron escaleras y 15 solo las subieron; ambos grupos usaron un ascensor para el sentido contrario. Cada grupo entrenó dos veces por semana durante 12 semanas, con un aumento gradual del número de repeticiones.{2}",
+      "La frecuencia cardíaca media durante el ejercicio fue de 88.6 latidos por minuto al bajar y de 113.7 al subir. La frecuencia cardíaca en reposo disminuyó un 10% y la presión arterial sistólica un 9% en el grupo que bajaba escaleras, frente a un 4% en ambas medidas en el grupo que las subía. La densidad mineral ósea aumentó un 6% solo en el grupo que bajaba. La fuerza máxima de extensión de rodilla aumentó un 34% al bajar escaleras y un 15% al subirlas.{2}"
+     ]
+    }
+   ],
+   "listHeading": "Comparaciones y lo que encontraron las fuentes citadas",
+   "items": [
+    {
+     "name": "Subir escaleras frente a no hacer ejercicio",
+     "why": "La presión arterial y la rigidez arterial disminuyeron y la fuerza de las piernas aumentó en mujeres posmenopáusicas con hipertensión en estadio 2.{1}"
+    },
+    {
+     "name": "Bajar frente a subir escaleras",
+     "why": "El grupo que bajaba escaleras tuvo mayores aumentos de la fuerza de extensión de rodilla: 34% frente a 15%.{2}"
+    },
+    {
+     "name": "Subir escaleras frente a entrenamiento con máquinas",
+     "why": "La potencia máxima de las piernas aumentó en ambos grupos; la prueba de no inferioridad de las escaleras no fue concluyente.{4}"
+    },
+    {
+     "name": "Uso diario de escaleras frente a ninguno",
+     "why": "En UK Biobank, el menor cociente de riesgos instantáneos para la enfermedad cardiovascular, tanto en mujeres como en hombres, se registró al subir escaleras de 11 a 15 veces al día.{5}"
+    }
+   ],
+   "enoughHeading": "Quiénes fueron estudiados y las limitaciones",
+   "enough": [
+    "Los dos estudios limitados a mujeres incluyeron a 41 mujeres posmenopáusicas con hipertensión en estadio 2 y a 30 mujeres de 60 años o más con obesidad.{1}{2} La mayoría de los participantes del ensayo de Van Roie eran hombres: 30 de 46.{4}",
+    "Los estudios de cohortes de Luo y sus colaboradores y de Sanchez-Lastra y sus colaboradores utilizaron datos de UK Biobank y datos autodeclarados sobre el uso de escaleras.{5}{6} Ambos fueron observacionales, por lo que describen asociaciones y no el efecto de asignar al azar a las personas a subir escaleras."
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "Ensayos en hombres y mujeres mayores",
+     "paras": [
+      "Donath y sus colaboradores (2014) dividieron a 48 adultos mayores en tres grupos: subir escaleras de un escalón en un escalón, subir de dos en dos escalones y un grupo de control. Del total, 39 completaron el programa de 8 semanas con tres sesiones semanales; 22 eran mujeres y 17 eran hombres, y su edad media era de 70.5 años.{3}",
+      "La fuerza máxima y la potencia explosiva no mejoraron de forma significativa. La frecuencia cardíaca en reposo disminuyó en 8 latidos por minuto en el grupo que subía de dos en dos y no cambió en los otros dos grupos. En comparación con el grupo de control, este grupo también tuvo una frecuencia cardíaca menor al caminar cuesta arriba con intensidad moderada (−11 latidos por minuto) y dio más pasos mientras se mantenía en equilibrio avanzando sobre una viga de 4.5 cm de ancho.{3}",
+      "Van Roie y sus colaboradores (2025) asignaron al azar a 46 adultos mayores (30 hombres y 16 mujeres; edad media de 70.9 años) a subir escaleras o a ejercicios de resistencia con máquinas, con 23 por grupo. Ambos grupos realizaron sesiones supervisadas dos veces por semana durante 12 semanas. El grupo de las escaleras hizo subidas a un escalón durante las primeras 4 semanas y después subió tramos cortos de 6 escalones lo más rápido posible.{4}",
+      "La potencia máxima de los extensores de las piernas aumentó un 19.5% con las máquinas y un 13.7% con las escaleras; la diferencia no fue estadísticamente significativa (P = 0.086). El análisis de no inferioridad no fue concluyente, con una diferencia entre grupos en las mejoras del 5.8% (IC del 95%: −3.1 a 14.6). Los autores informaron de que subir escaleras produjo mayores mejoras en el rendimiento al subir escaleras.{4}"
+     ]
+    },
+    {
+     "heading": "Uso diario de escaleras y resultados a largo plazo",
+     "paras": [
+      "Luo y sus colaboradores (2025) siguieron a 389,973 adultos del Reino Unido durante una mediana de 13.7 años. Su edad media era de 55.7 años y el 45.2% eran hombres; se registraron 57,704 casos de enfermedad cardiovascular. En comparación con no subir escaleras, el menor cociente de riesgos instantáneos en ambos sexos correspondió a subir escaleras de 11 a 15 veces al día: 0.86 (IC del 95%: 0.82 a 0.90) en mujeres y 0.92 (IC del 95%: 0.88 a 0.98) en hombres.{5}",
+      "Sanchez-Lastra y sus colaboradores (2021) siguieron a 280,423 adultos del Reino Unido durante una mediana de 11.1 años. Su edad media era de 56.0 años, con un intervalo de 38.9 a 73.7, y el 51.7% eran mujeres; 9,445 participantes fallecieron durante el seguimiento.{6}",
+      "En comparación con no subir escaleras en casa, subir de 6 a 10 tramos al día se asoció con un HR de 0.91 (IC del 95%: 0.85 a 0.98) para la muerte por cualquier causa, equivalente a entre 44 y 55 días adicionales de supervivencia aproximadamente. Para la muerte cardiovascular, el HR fue de 1.08 (IC del 95%: 0.91 a 1.29). Se encontró una asociación similar con el cáncer de pulmón, que los autores utilizaron como control negativo, y describieron la asociación como pequeña y aparentemente susceptible a confusión residual.{6}",
+      "Un metaanálisis de 2026 de Paddock y sus colaboradores incluyó nueve estudios con 480,479 participantes. En el análisis de cinco estudios con 455,619 participantes, subir escaleras se asoció con una menor mortalidad cardiovascular (RR 0.61, IC del 95%: 0.48 a 0.79) y una menor mortalidad por cualquier causa (RR 0.76, IC del 95%: 0.62 a 0.94).{7}"
+     ]
+    },
+    {
+     "heading": "Sobre OnlineFitnessWorldwide",
+     "paras": [
+      "OnlineFitnessWorldwide ofrece entrenamiento online en vivo 1:1 y en grupos pequeños—incluido fitness online patrocinado por anfitriones para invitados de boda, donde los anfitriones ofrecen sesiones en vivo gratuitas a sus invitados—con consulta por WhatsApp. Ninguno de los estudios citados en esta página evaluó sus sesiones."
+     ]
+    }
+   ],
+   "safety": [
+    "La guía del NHS sobre actividad física para adultos mayores indica: \"Hable primero con un médico de cabecera si no ha hecho ejercicio durante algún tiempo o si tiene problemas de salud o inquietudes.\"{8}",
+    "La misma guía del NHS indica: \"Si se ha caído o le preocupa caerse, hacer ejercicios para mejorar la fuerza, el equilibrio y la flexibilidad le ayudará a estar más fuerte y a sentirse más seguro al caminar.\"{8}"
+   ],
+   "faq": [
+    {
+     "q": "¿Subir escaleras aumentó la fuerza en todos los estudios?",
+     "a": "No. La fuerza de las piernas aumentó en el estudio de mujeres posmenopáusicas con hipertensión en estadio 2,{1} mientras que Donath y sus colaboradores no encontraron una mejora significativa de la fuerza máxima ni de la potencia explosiva en adultos mayores sanos.{3}"
+    },
+    {
+     "q": "¿Los estudios de cohortes informaron de un menor riesgo cardiovascular?",
+     "a": "Luo y sus colaboradores encontraron menores tasas de enfermedad cardiovascular entre las mujeres y los hombres que declararon subir escaleras de 11 a 15 veces al día, en comparación con quienes no las subían.{5} Sanchez-Lastra y sus colaboradores no encontraron una asociación entre subir de 6 a 10 tramos al día y una menor mortalidad cardiovascular (HR 1.08, IC del 95%: 0.91 a 1.29).{6}"
+    },
+    {
+     "q": "¿Qué dice el NHS sobre la actividad física a partir de los 65 años?",
+     "a": "El NHS indica que los adultos de 65 años o más deben procurar \"realizar actividades que mejoren la fuerza, el equilibrio y la flexibilidad al menos 2 días por semana\" y \"realizar al menos 150 minutos de actividad de intensidad moderada a la semana o 75 minutos de actividad de intensidad vigorosa si ya es una persona activa, o una combinación de ambas\".{8}"
+    }
+   ],
+   "updated": "1 de enero de 2027",
+   "credentialsNote": "ASCA Level 1 (fuerza y acondicionamiento) y ACE (anatomía y biomecánica). Son credenciales del entrenador; ninguna es una titulación médica ni de dietética. Ninguno de los dos organismos respalda este negocio ni este artículo. Las revistas, los autores y las organizaciones citados en esta página se citan solo como fuentes y no respaldan a OnlineFitnessWorldwide ni este artículo.",
+   "labels": {
+    "home": "Inicio",
+    "blog": "Blog",
+    "why": "Por qué",
+    "how": "Cómo",
+    "dose": "Dosis",
+    "sources": "Fuentes",
+    "readIn": "Leer en",
+    "programs": "Ver los programas",
+    "whatsapp": "Pregunta por WhatsApp",
+    "whatsappText": "Hola Susmit, leí el artículo sobre subir escaleras después de los 50 y me gustaría reservar una consulta",
+    "skip": "Saltar al contenido",
+    "crumb": "Subir escaleras después de los 50"
+   },
+   "authorLine": "Por Susmit Jalan, entrenador de fuerza y acondicionamiento en Online Fitness Worldwide."
+  },
+  "zh": {
+   "metaTitle": "50岁以后爬楼梯：相关证据",
+   "metaDescription": "关于绝经后女性和老年人爬楼梯的试验及队列研究：血压、力量、心血管疾病和死亡率。",
+   "h1": "50岁以后爬楼梯：相关证据",
+   "dek": "针对绝经后女性和老年人的试验，以及针对一般成年人的长期研究，所报告的上下楼梯相关结果。",
+   "intro": [
+    "英国国民医疗服务体系（NHS）指出，老年人应每天进行某种形式的身体活动，这有助于改善健康并降低心脏病和卒中的风险。{8}",
+    "本页收录的研究包括两项针对绝经后女性或年长女性的干预研究、两项针对年长男性和女性的试验，以及关于日常爬楼梯的观察性研究。风险比（HR）或相对风险（RR）低于1，表示所比较的组别比参照组的发生率或风险更低。"
+   ],
+   "sections": [
+    {
+     "heading": "患有高血压的绝经后女性",
+     "paras": [
+      "Wong及其同事（2018年）将41名患有2期高血压的绝经后女性随机分配到爬楼梯组（21名女性）或不运动的对照组（20名女性），为期12周。爬楼梯组每周训练4天，每天2至5次，每次爬192级台阶。{1}",
+      "在爬楼梯组中，上臂至脚踝的脉搏波速度（一种衡量动脉僵硬度的指标）下降，收缩压和舒张压也下降。腿部力量增加。对照组没有变化。脉搏波速度的变化与收缩压的变化（r = 0.66）及腿部力量的变化（r = −0.47）相关。{1}"
+     ]
+    },
+    {
+     "heading": "下楼梯与上楼梯的比较",
+     "paras": [
+      "Chen及其同事（2017年）研究了30名60岁及以上的肥胖女性。其中15名只下楼梯，15名只上楼梯；两组返回时都乘坐电梯。每组每周训练两次，持续12周，重复次数逐渐增加。{2}",
+      "运动期间的平均心率在下楼梯时为每分钟88.6次，上楼梯时为每分钟113.7次。下楼梯组的静息心率下降10%，收缩压下降9%；上楼梯组这两项指标均下降4%。只有下楼梯组的骨密度增加了6%。下楼梯组的最大伸膝力量增加34%，上楼梯组增加15%。{2}"
+     ]
+    }
+   ],
+   "listHeading": "各项比较及所引用资料的发现",
+   "items": [
+    {
+     "name": "爬楼梯与不运动",
+     "why": "在患有2期高血压的绝经后女性中，血压和动脉僵硬度下降，腿部力量增加。{1}"
+    },
+    {
+     "name": "下楼梯与上楼梯",
+     "why": "下楼梯组的伸膝力量增加更多：34%，而上楼梯组为15%。{2}"
+    },
+    {
+     "name": "爬楼梯与器械训练",
+     "why": "两组的腿部最大功率均增加；检验爬楼梯是否不劣于器械训练的分析结果不确定。{4}"
+    },
+    {
+     "name": "每天爬楼梯与从不爬楼梯",
+     "why": "在英国生物样本库（UK Biobank）中，女性和男性心血管疾病的最低风险比均见于每天爬楼梯11至15次的人群。{5}"
+    }
+   ],
+   "enoughHeading": "研究对象与局限",
+   "enough": [
+    "两项仅纳入女性的研究分别包括41名患有2期高血压的绝经后女性和30名60岁及以上的肥胖女性。{1}{2}Van Roie试验的参与者大多为男性：46人中有30人。{4}",
+    "Luo及其同事与Sanchez-Lastra及其同事的队列研究都使用了英国生物样本库的数据，爬楼梯情况均为自我报告。{5}{6}两项研究均为观察性研究，因此描述的是关联，而不是将人们随机分配去爬楼梯所产生的效果。"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "针对年长男性和女性的试验",
+     "paras": [
+      "Donath及其同事（2014年）将48名老年人分为三组：每次上一级台阶、每次上两级台阶，以及对照组。39人完成了为期8周、每周三次的训练；其中22人为女性，17人为男性，平均年龄为70.5岁。{3}",
+      "最大力量和爆发力没有显著提高。每次上两级台阶组的静息心率每分钟下降8次，另外两组没有变化。与对照组相比，该组在中等强度上坡行走时的心率也更低（每分钟−11次），并且在一条宽4.5 cm的平衡木上向前保持平衡行走时走的步数更多。{3}",
+      "Van Roie及其同事（2025年）将46名老年人（30名男性、16名女性；平均年龄70.9岁）随机分配到爬楼梯组或器械抗阻运动组，每组23人。两组均接受每周两次、持续12周的监督训练。爬楼梯组在最初4周进行踏阶练习，之后以尽可能快的速度攀登每段6级台阶的短楼梯。{4}",
+      "腿部伸肌的最大功率在器械组增加19.5%，在爬楼梯组增加13.7%；差异无统计学意义（P = 0.086）。非劣效性分析结果不确定，两组增幅之间的差异为5.8%（95% CI −3.1至14.6）。作者报告，爬楼梯使上楼梯表现获得了更大的改善。{4}"
+     ]
+    },
+    {
+     "heading": "日常爬楼梯与长期健康结果",
+     "paras": [
+      "Luo及其同事（2025年）对389,973名英国成年人进行了中位时长13.7年的随访。他们的平均年龄为55.7岁，45.2%为男性；共记录了57,704例心血管疾病。与不爬楼梯相比，两个性别的最低风险比均见于每天爬楼梯11至15次：女性为0.86（95% CI 0.82至0.90），男性为0.92（95% CI 0.88至0.98）。{5}",
+      "Sanchez-Lastra及其同事（2021年）对280,423名英国成年人进行了中位时长11.1年的随访。他们的平均年龄为56.0岁，范围为38.9至73.7岁，51.7%为女性；随访期间有9,445名参与者死亡。{6}",
+      "与在家不爬楼梯相比，每天爬6至10段楼梯与全因死亡HR 0.91（95% CI 0.85至0.98）相关，约相当于多生存44至55天。心血管死亡的HR为1.08（95% CI 0.91至1.29）。作者将肺癌作为阴性对照，发现了类似的关联，并将该关联描述为较小且似乎容易受到残余混杂的影响。{6}",
+      "Paddock及其同事2026年发表的一项荟萃分析纳入了九项研究，共480,479名参与者。在对五项研究、455,619名参与者的分析中，爬楼梯与较低的心血管死亡率（RR 0.61，95% CI 0.48至0.79）和较低的全因死亡率（RR 0.76，95% CI 0.62至0.94）相关。{7}"
+     ]
+    },
+    {
+     "heading": "关于 OnlineFitnessWorldwide",
+     "paras": [
+      "OnlineFitnessWorldwide 提供实时在线一对一及小团体指导——包括由婚礼主办方赞助的婚礼宾客在线健身，即主办方为宾客提供免费实时在线课程——通过 WhatsApp 预约咨询。本页引用的研究均未测试其课程。"
+     ]
+    }
+   ],
+   "safety": [
+    "NHS关于老年人身体活动的指南指出：\"如果您有一段时间没有运动，或者患有疾病或有疑虑，请先咨询全科医生。\"{8}",
+    "同一份NHS指南指出：\"如果您曾经跌倒或担心跌倒，进行改善力量、平衡和柔韧性的运动，将有助于增强体质，并让您在走动时更有信心。\"{8}"
+   ],
+   "faq": [
+    {
+     "q": "每项研究中爬楼梯都增加了力量吗？",
+     "a": "没有。在针对患有2期高血压的绝经后女性的研究中，腿部力量有所增加，{1}而Donath及其同事在健康老年人中未发现最大力量或爆发力有显著改善。{3}"
+    },
+    {
+     "q": "队列研究报告了较低的心血管风险吗？",
+     "a": "Luo及其同事发现，与不爬楼梯的人相比，报告每天爬楼梯11至15次的女性和男性的心血管疾病发生率较低。{5}Sanchez-Lastra及其同事未发现每天爬6至10段楼梯与较低的心血管死亡率之间存在关联（HR 1.08，95% CI 0.91至1.29）。{6}"
+    },
+    {
+     "q": "NHS对65岁及以上人群的身体活动有何说明？",
+     "a": "NHS指出，65岁及以上的成年人应努力做到\"每周至少2天进行改善力量、平衡和柔韧性的活动\"，以及\"每周进行至少150分钟的中等强度活动，如果您已经经常活动，则进行75分钟的高强度活动，或将两者结合\"。{8}"
+    }
+   ],
+   "updated": "2027年1月1日",
+   "credentialsNote": "ASCA Level 1（力量与体能）和 ACE（解剖学与生物力学）。这些是教练持有的资格证书，均不是医学或营养学资质。两家机构均不为本业务或本文背书。本页引用的期刊、作者和机构仅作为来源引用，不为 OnlineFitnessWorldwide 或本文背书。",
+   "labels": {
+    "home": "首页",
+    "blog": "博客",
+    "why": "为什么",
+    "how": "怎么做",
+    "dose": "训练量",
+    "sources": "参考来源",
+    "readIn": "其他语言版本",
+    "programs": "查看课程",
+    "whatsapp": "通过WhatsApp咨询",
+    "whatsappText": "你好 Susmit，我读了关于50岁以后爬楼梯的文章，想预约咨询",
+    "skip": "跳到正文",
+    "crumb": "50岁以后爬楼梯"
+   },
+   "authorLine": "作者：Susmit Jalan，Online Fitness Worldwide 力量与体能教练。"
+  },
+  "ja": {
+   "metaTitle": "50歳以降の階段昇降：エビデンス",
+   "metaDescription": "閉経後の女性と高齢者の階段昇降に関する試験とコホート研究：血圧、筋力、心血管疾患、死亡に関する結果。",
+   "h1": "50歳以降の階段昇降：エビデンス",
+   "dek": "閉経後の女性や高齢者を対象とした試験と、一般の成人を対象とした長期研究が報告する、階段の上り下りに関する結果。",
+   "intro": [
+    "英国国民保健サービス（NHS）は、高齢者は毎日何らかの身体活動を行うべきであり、それによって健康の改善や心疾患・脳卒中のリスク低下が期待できると述べています。{8}",
+    "このページの研究には、閉経後または高齢の女性を対象とした二つの介入研究、高齢の男女を対象とした二つの試験、日常的な階段昇降に関する観察研究が含まれます。ハザード比（HR）または相対リスク（RR）が1未満の場合、比較対象の群は基準群より発生率やリスクが低いことを示します。"
+   ],
+   "sections": [
+    {
+     "heading": "高血圧のある閉経後の女性",
+     "paras": [
+      "Wongら（2018年）は、ステージ2の高血圧がある閉経後の女性41人を、階段昇降群（21人）または運動をしない対照群（20人）に無作為に割り付け、12週間比較しました。階段群は週4日トレーニングを行い、1日に2～5回、192段の階段を上りました。{1}",
+      "階段群では、動脈の硬さの指標である上腕から足首までの脈波速度が低下し、収縮期血圧と拡張期血圧も低下しました。脚の筋力は増加しました。対照群には変化がありませんでした。脈波速度の変化は、収縮期血圧の変化（r = 0.66）および脚の筋力の変化（r = −0.47）と相関していました。{1}"
+     ]
+    },
+    {
+     "heading": "階段を下りる運動と上る運動の比較",
+     "paras": [
+      "Chenら（2017年）は、肥満のある60歳以上の女性30人を研究しました。15人は階段を下りる運動のみ、15人は上る運動のみを行い、反対方向の移動には両群ともエレベーターを使用しました。各群は12週間、週2回トレーニングを行い、反復回数は徐々に増やされました。{2}",
+      "運動中の平均心拍数は、下りで毎分88.6回、上りで毎分113.7回でした。下り群では安静時心拍数が10%、収縮期血圧が9%低下したのに対し、上り群ではどちらも4%低下しました。骨密度は下り群でのみ6%増加しました。最大膝伸展筋力は、下り群で34%、上り群で15%増加しました。{2}"
+     ]
+    }
+   ],
+   "listHeading": "比較と引用資料の結果",
+   "items": [
+    {
+     "name": "階段昇降と運動なしの比較",
+     "why": "ステージ2の高血圧がある閉経後の女性で、血圧と動脈の硬さが低下し、脚の筋力が増加しました。{1}"
+    },
+    {
+     "name": "階段の下りと上りの比較",
+     "why": "下り群のほうが膝伸展筋力の増加が大きく、34%対15%でした。{2}"
+    },
+    {
+     "name": "階段昇降とマシントレーニングの比較",
+     "why": "脚の最大パワーは両群で増加しましたが、階段昇降が劣らないかどうかを調べる検定では結論が出ませんでした。{4}"
+    },
+    {
+     "name": "毎日の階段昇降と階段を使わない場合の比較",
+     "why": "UKバイオバンクでは、男女ともに、1日に11～15回階段を上ると報告した人で心血管疾患のハザード比が最も低くなりました。{5}"
+    }
+   ],
+   "enoughHeading": "研究対象者と限界",
+   "enough": [
+    "女性のみを対象とした二つの研究には、ステージ2の高血圧がある閉経後の女性41人と、肥満のある60歳以上の女性30人がそれぞれ含まれていました。{1}{2}Van Roieらの試験では参加者の大半が男性で、46人中30人でした。{4}",
+    "LuoらとSanchez-Lastraらのコホート研究は、いずれもUKバイオバンクのデータを使用し、階段昇降については自己申告の情報を用いました。{5}{6}どちらも観察研究であるため、示されたのは関連性であり、人々を無作為に階段昇降に割り付けた場合の効果ではありません。"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "高齢の男女を対象とした試験",
+     "paras": [
+      "Donathら（2014年）は、高齢者48人を、一段ずつ階段を上る群、一段おきに上る群、対照群の三つに分けました。週3回、8週間のプログラムを完了したのは39人で、女性22人、男性17人、平均年齢は70.5歳でした。{3}",
+      "最大筋力と瞬発的なパワーは有意に改善しませんでした。安静時心拍数は一段おきに上る群で毎分8回減少し、他の二つの群では変化しませんでした。対照群と比べて、この群は中程度の強度で坂道を上る際の心拍数も低く（毎分−11回）、幅4.5 cmの平均台の上でバランスを取りながら前進した歩数も多くなりました。{3}",
+      "Van Roieら（2025年）は、高齢者46人（男性30人、女性16人、平均年齢70.9歳）を、階段昇降またはマシンを使ったレジスタンストレーニングに、各群23人ずつ無作為に割り付けました。両群とも12週間、週2回、指導者の監督下でトレーニングを行いました。階段群は最初の4週間は台への昇降運動を行い、その後は6段の短い階段をできるだけ速く上りました。{4}",
+      "脚の伸筋の最大パワーは、マシン群で19.5%、階段群で13.7%増加しましたが、差は統計的に有意ではありませんでした（P = 0.086）。非劣性解析では結論が出ず、増加量の群間差は5.8%（95% CI −3.1～14.6）でした。著者らは、階段を上る能力については階段昇降のほうが大きな改善をもたらしたと報告しました。{4}"
+     ]
+    },
+    {
+     "heading": "日常的な階段昇降と長期的な結果",
+     "paras": [
+      "Luoら（2025年）は、英国の成人389,973人を中央値13.7年間追跡しました。平均年齢は55.7歳で、45.2%が男性でした。心血管疾患は57,704例記録されました。階段を上らない場合と比べ、男女ともにハザード比が最も低かったのは1日に11～15回上る場合で、女性は0.86（95% CI 0.82～0.90）、男性は0.92（95% CI 0.88～0.98）でした。{5}",
+      "Sanchez-Lastraら（2021年）は、英国の成人280,423人を中央値11.1年間追跡しました。平均年齢は56.0歳（範囲38.9～73.7歳）で、51.7%が女性でした。追跡期間中に9,445人が死亡しました。{6}",
+      "自宅で階段を上らない場合と比べ、1日に6～10階分の階段を上ることは、総死亡のHR 0.91（95% CI 0.85～0.98）と関連しており、これは約44～55日の生存期間の延長に相当しました。心血管疾患による死亡のHRは1.08（95% CI 0.91～1.29）でした。著者らが陰性対照として用いた肺がんでも同様の関連が見られ、著者らはこの関連を小さく、残余交絡の影響を受けている可能性があると述べました。{6}",
+      "Paddockらによる2026年のメタ解析には、480,479人が参加した九つの研究が含まれました。455,619人を対象とした五つの研究の解析では、階段昇降は心血管疾患による死亡率の低さ（RR 0.61、95% CI 0.48～0.79）および総死亡率の低さ（RR 0.76、95% CI 0.62～0.94）と関連していました。{7}"
+     ]
+    },
+    {
+     "heading": "OnlineFitnessWorldwide について",
+     "paras": [
+      "OnlineFitnessWorldwide は、ライブオンラインの1対1および少人数グループ指導（結婚式の主催者がゲストに無料のライブオンラインセッションを提供するホスト協賛型ゲストフィットネスを含む）を提供しており、相談は WhatsApp で受け付けています。本ページに引用された研究はいずれも同サービスのセッションを検証したものではありません。"
+     ]
+    }
+   ],
+   "safety": [
+    "NHSの高齢者向け身体活動ガイドラインには、次のように記されています。\"しばらく運動をしていない場合や、持病がある場合、心配なことがある場合は、まずかかりつけ医に相談してください。\"{8}",
+    "同じNHSガイドラインには、次のように記されています。\"転倒したことがある場合や転倒が心配な場合は、筋力、バランス、柔軟性を高める運動を行うことで、より丈夫になり、歩くことへの自信が持てるようになります。\"{8}"
+   ],
+   "faq": [
+    {
+     "q": "すべての研究で階段昇降により筋力は増えましたか？",
+     "a": "いいえ。ステージ2の高血圧がある閉経後の女性を対象とした研究では脚の筋力が増加しましたが、{1}Donathらは健康な高齢者において、最大筋力や瞬発的なパワーの有意な改善を認めませんでした。{3}"
+    },
+    {
+     "q": "コホート研究では心血管リスクの低下が報告されましたか？",
+     "a": "Luoらは、階段を上らない人と比べ、1日に11～15回上ると報告した男女で心血管疾患の発生率が低いことを見いだしました。{5}Sanchez-Lastraらは、1日に6～10階分の階段を上ることと心血管疾患による死亡率の低下との間に関連を認めませんでした（HR 1.08、95% CI 0.91～1.29）。{6}"
+    },
+    {
+     "q": "65歳以上の身体活動についてNHSは何と述べていますか？",
+     "a": "NHSは、65歳以上の成人は\"筋力、バランス、柔軟性を改善する活動を週に少なくとも2日行う\"こと、および\"中程度の強度の活動を週に少なくとも150分行うか、すでに活動的な場合は高強度の活動を75分行う、または両者を組み合わせる\"ことを目指すべきだと述べています。{8}"
+    }
+   ],
+   "updated": "2027年1月1日",
+   "credentialsNote": "ASCA Level 1（ストレングス＆コンディショニング）と ACE（解剖学とバイオメカニクス）。これらはコーチが保有する資格であり、いずれも医療資格や管理栄養士資格ではありません。いずれの団体もこの事業やこの記事を推奨していません。このページで引用している学術誌、著者、団体は情報源として引用しているだけであり、OnlineFitnessWorldwide やこの記事を推奨するものではありません。",
+   "labels": {
+    "home": "ホーム",
+    "blog": "ブログ",
+    "why": "なぜ",
+    "how": "やり方",
+    "dose": "回数・量",
+    "sources": "出典",
+    "readIn": "他の言語で読む",
+    "programs": "プログラムを見る",
+    "whatsapp": "WhatsAppで質問する",
+    "whatsappText": "こんにちは、Susmitさん。50歳以降の階段昇降についての記事を読みました。相談を予約したいです",
+    "skip": "本文へスキップ",
+    "crumb": "50歳以降の階段昇降"
+   },
+   "authorLine": "執筆：Susmit Jalan、Online Fitness Worldwide のストレングス＆コンディショニングコーチ。"
+  },
+  "gu": {
+   "metaTitle": "50 વર્ષની ઉંમર પછી સીડી ચઢવી: પુરાવા",
+   "metaDescription": "મેનોપૉઝ પછીની મહિલાઓ અને વૃદ્ધ પુખ્ત વ્યક્તિઓમાં સીડી ચઢવા અંગેના પરીક્ષણો અને કોહોર્ટ અભ્યાસો: બ્લડ પ્રેશર, તાકાત અને આરોગ્ય.",
+   "h1": "50 વર્ષની ઉંમર પછી સીડી ચઢવી: પુરાવા",
+   "dek": "મેનોપૉઝ પછીની મહિલાઓ અને વૃદ્ધ પુખ્ત વ્યક્તિઓ પરના પરીક્ષણો તેમજ સામાન્ય પુખ્ત વ્યક્તિઓ પરના લાંબા ગાળાના અભ્યાસો સીડી ચઢવા અને ઊતરવા વિશે શું જણાવે છે.",
+   "intro": [
+    "બ્રિટનની રાષ્ટ્રીય આરોગ્ય સેવા (NHS) જણાવે છે કે વૃદ્ધ પુખ્ત વ્યક્તિઓએ દરરોજ કોઈને કોઈ પ્રકારની શારીરિક પ્રવૃત્તિ કરવી જોઈએ, અને તે આરોગ્ય સુધારવામાં તથા હૃદયરોગ અને સ્ટ્રોકનું જોખમ ઘટાડવામાં મદદ કરી શકે છે.{8}",
+    "આ પૃષ્ઠ પરના અભ્યાસોમાં મેનોપૉઝ પછીની અથવા વૃદ્ધ મહિલાઓ પરના બે હસ્તક્ષેપ અભ્યાસો, વૃદ્ધ પુરુષો અને મહિલાઓ પરના બે પરીક્ષણો, તેમજ દૈનિક સીડી ચઢવા અંગેના અવલોકનાત્મક અભ્યાસોનો સમાવેશ થાય છે. 1 કરતાં ઓછો હૅઝાર્ડ રેશિયો (HR) અથવા સાપેક્ષ જોખમ (RR) દર્શાવે છે કે જે જૂથની તુલના કરવામાં આવી રહી છે તેમાં સંદર્ભ જૂથ કરતાં દર અથવા જોખમ ઓછું છે."
+   ],
+   "sections": [
+    {
+     "heading": "હાઈ બ્લડ પ્રેશર ધરાવતી મેનોપૉઝ પછીની મહિલાઓ",
+     "paras": [
+      "Wong અને સહકાર્યકરોએ (2018) સ્ટેજ 2 હાઈ બ્લડ પ્રેશર ધરાવતી મેનોપૉઝ પછીની 41 મહિલાઓને 12 અઠવાડિયા માટે યાદચ્છિક રીતે સીડી ચઢતા જૂથ (21 મહિલાઓ) અથવા કસરત ન કરતા નિયંત્રણ જૂથ (20 મહિલાઓ)માં વહેંચી હતી. સીડીવાળા જૂથે અઠવાડિયામાં 4 દિવસ તાલીમ લીધી અને દિવસમાં 2 થી 5 વખત 192 પગથિયાં ચઢ્યા.{1}",
+      "સીડીવાળા જૂથમાં ઉપલા હાથ અને પગની ઘૂંટી વચ્ચેની નાડીની તરંગની ગતિ, જે ધમનીઓની કઠિનતાનું માપ છે, ઘટી હતી અને સિસ્ટોલિક તથા ડાયસ્ટોલિક બ્લડ પ્રેશર પણ ઘટ્યું હતું. પગની તાકાત વધી હતી. નિયંત્રણ જૂથમાં કોઈ ફેરફાર થયો ન હતો. નાડીની તરંગની ગતિમાં થયેલા ફેરફારો સિસ્ટોલિક બ્લડ પ્રેશર (r = 0.66) અને પગની તાકાત (r = −0.47)માં થયેલા ફેરફારો સાથે સંકળાયેલા હતા.{1}"
+     ]
+    },
+    {
+     "heading": "સીડી ઊતરવાની સીડી ચઢવા સાથે તુલના",
+     "paras": [
+      "Chen અને સહકાર્યકરોએ (2017) જાડાપણું ધરાવતી 60 વર્ષ કે તેથી વધુ ઉંમરની 30 મહિલાઓનો અભ્યાસ કર્યો હતો. 15 મહિલાઓ માત્ર સીડી ઊતરી અને 15 માત્ર સીડી ચઢી; બંને જૂથોએ વિરુદ્ધ દિશામાં જવા માટે લિફ્ટનો ઉપયોગ કર્યો. દરેક જૂથે 12 અઠવાડિયા સુધી અઠવાડિયામાં બે વાર તાલીમ લીધી, જેમાં પુનરાવર્તનોની સંખ્યા ધીમે ધીમે વધારવામાં આવી.{2}",
+      "કસરત દરમિયાન સરેરાશ હૃદયના ધબકારા ઊતરતી વખતે પ્રતિ મિનિટ 88.6 અને ચઢતી વખતે 113.7 હતા. ઊતરતા જૂથમાં આરામ સમયના હૃદયના ધબકારા 10% અને સિસ્ટોલિક બ્લડ પ્રેશર 9% ઘટ્યાં, જ્યારે ચઢતા જૂથમાં બંને માપ 4% ઘટ્યાં. હાડકાંની ખનિજ ઘનતા માત્ર ઊતરતા જૂથમાં 6% વધી. ઘૂંટણ સીધો કરવાની મહત્તમ તાકાત સીડી ઊતરવાથી 34% અને ચઢવાથી 15% વધી.{2}"
+     ]
+    }
+   ],
+   "listHeading": "તુલનાઓ અને ટાંકેલા સ્રોતોએ શું શોધ્યું",
+   "items": [
+    {
+     "name": "સીડી ચઢવી વિરુદ્ધ કસરત ન કરવી",
+     "why": "સ્ટેજ 2 હાઈ બ્લડ પ્રેશર ધરાવતી મેનોપૉઝ પછીની મહિલાઓમાં બ્લડ પ્રેશર અને ધમનીઓની કઠિનતા ઘટી તથા પગની તાકાત વધી.{1}"
+    },
+    {
+     "name": "સીડી ઊતરવી વિરુદ્ધ સીડી ચઢવી",
+     "why": "ઊતરતા જૂથમાં ઘૂંટણ સીધો કરવાની તાકાત વધુ વધી: 34% વિરુદ્ધ 15%.{2}"
+    },
+    {
+     "name": "સીડી ચઢવી વિરુદ્ધ મશીન પર તાલીમ",
+     "why": "બંને જૂથોમાં પગની મહત્તમ શક્તિ વધી; સીડી ચઢવી ઓછી અસરકારક નથી કે કેમ તેની તપાસ અનિર્ણાયક રહી.{4}"
+    },
+    {
+     "name": "દરરોજ સીડી ચઢવી વિરુદ્ધ બિલકુલ ન ચઢવી",
+     "why": "UK Biobankમાં મહિલાઓ અને પુરુષો બંનેમાં હૃદય અને રક્તવાહિનીઓના રોગ માટે સૌથી ઓછો હૅઝાર્ડ રેશિયો દિવસમાં 11 થી 15 વખત સીડી ચઢવા પર નોંધાયો હતો.{5}"
+    }
+   ],
+   "enoughHeading": "કોનો અભ્યાસ થયો અને મર્યાદાઓ",
+   "enough": [
+    "માત્ર મહિલાઓ પૂરતા મર્યાદિત બે અભ્યાસોમાં સ્ટેજ 2 હાઈ બ્લડ પ્રેશર ધરાવતી મેનોપૉઝ પછીની 41 મહિલાઓ અને જાડાપણું ધરાવતી 60 વર્ષ કે તેથી વધુ ઉંમરની 30 મહિલાઓનો સમાવેશ થતો હતો.{1}{2} Van Roieના પરીક્ષણમાં મોટાભાગના સહભાગીઓ પુરુષો હતા: 46માંથી 30.{4}",
+    "Luo અને સહકાર્યકરો તેમજ Sanchez-Lastra અને સહકાર્યકરોના કોહોર્ટ અભ્યાસોમાં UK Biobankના ડેટા અને સીડી ચઢવા વિશે સહભાગીઓએ જાતે આપેલી માહિતીનો ઉપયોગ થયો હતો.{5}{6} બંને અવલોકનાત્મક અભ્યાસો હતા, તેથી તેઓ સહસંબંધોનું વર્ણન કરે છે, લોકોને યાદચ્છિક રીતે સીડી ચઢવા માટે ફાળવવાની અસરનું નહીં."
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "વૃદ્ધ પુરુષો અને મહિલાઓ પરના પરીક્ષણો",
+     "paras": [
+      "Donath અને સહકાર્યકરોએ (2014) 48 વૃદ્ધ પુખ્ત વ્યક્તિઓને ત્રણ જૂથોમાં વહેંચી હતી: એક સમયે એક પગથિયું ચઢવું, એક સમયે બે પગથિયાં ચઢવાં, અને એક નિયંત્રણ જૂથ. 39 વ્યક્તિઓએ અઠવાડિયામાં ત્રણ સત્રોવાળો 8 અઠવાડિયાનો કાર્યક્રમ પૂર્ણ કર્યો; તેમાં 22 મહિલાઓ અને 17 પુરુષો હતા, અને તેમની સરેરાશ ઉંમર 70.5 વર્ષ હતી.{3}",
+      "મહત્તમ તાકાત અને વિસ્ફોટક શક્તિમાં નોંધપાત્ર સુધારો થયો ન હતો. એક સમયે બે પગથિયાં ચઢતા જૂથમાં આરામ સમયના હૃદયના ધબકારા પ્રતિ મિનિટ 8 ઘટ્યા અને અન્ય બે જૂથોમાં બદલાયા નહીં. નિયંત્રણ જૂથની તુલનામાં, આ જૂથના મધ્યમ તીવ્રતાથી ચઢાણ પર ચાલતી વખતે હૃદયના ધબકારા પણ ઓછા હતા (પ્રતિ મિનિટ −11), અને આ જૂથે 4.5 સેમી પહોળા પાટિયા પર સંતુલન જાળવીને આગળ ચાલતી વખતે વધુ પગલાં ભર્યાં.{3}",
+      "Van Roie અને સહકાર્યકરોએ (2025) 46 વૃદ્ધ પુખ્ત વ્યક્તિઓને (30 પુરુષો અને 16 મહિલાઓ; સરેરાશ ઉંમર 70.9 વર્ષ) યાદચ્છિક રીતે સીડી ચઢવા અથવા મશીન આધારિત પ્રતિકાર કસરત માટે, દરેક જૂથમાં 23 વ્યક્તિઓ સાથે, ફાળવી હતી. બંને જૂથોએ 12 અઠવાડિયા સુધી અઠવાડિયામાં બે વાર દેખરેખ હેઠળ સત્રો કર્યાં. સીડીવાળા જૂથે પ્રથમ 4 અઠવાડિયામાં પ્લેટફોર્મ પર ચઢવાની કસરત કરી અને ત્યારબાદ 6 પગથિયાંના ટૂંકા ભાગો શક્ય તેટલી ઝડપથી ચઢ્યા.{4}",
+      "પગને સીધો કરતા સ્નાયુઓની મહત્તમ શક્તિ મશીનથી 19.5% અને સીડીથી 13.7% વધી; આ તફાવત આંકડાકીય રીતે નોંધપાત્ર ન હતો (P = 0.086). ઓછી અસરકારક ન હોવાનું વિશ્લેષણ અનિર્ણાયક રહ્યું, જેમાં સુધારાના સંદર્ભમાં બંને જૂથો વચ્ચેનો તફાવત 5.8% હતો (95% CI −3.1 થી 14.6). લેખકોએ જણાવ્યું કે સીડી ચઢવાથી સીડી ચઢવાની કામગીરીમાં વધુ સુધારો થયો.{4}"
+     ]
+    },
+    {
+     "heading": "દરરોજ સીડી ચઢવી અને લાંબા ગાળાનાં પરિણામો",
+     "paras": [
+      "Luo અને સહકાર્યકરોએ (2025) બ્રિટનની 389,973 પુખ્ત વ્યક્તિઓનું મધ્યક મુજબ 13.7 વર્ષ સુધી અનુસરણ કર્યું. તેમની સરેરાશ ઉંમર 55.7 વર્ષ હતી અને 45.2% પુરુષો હતા; હૃદય અને રક્તવાહિનીઓના રોગના 57,704 કેસ નોંધાયા હતા. સીડી ન ચઢવાની તુલનામાં, બંને જાતિઓમાં સૌથી ઓછો હૅઝાર્ડ રેશિયો દિવસમાં 11 થી 15 વખત સીડી ચઢવા પર હતો: મહિલાઓમાં 0.86 (95% CI 0.82 થી 0.90) અને પુરુષોમાં 0.92 (95% CI 0.88 થી 0.98).{5}",
+      "Sanchez-Lastra અને સહકાર્યકરોએ (2021) બ્રિટનની 280,423 પુખ્ત વ્યક્તિઓનું મધ્યક મુજબ 11.1 વર્ષ સુધી અનુસરણ કર્યું. તેમની સરેરાશ ઉંમર 56.0 વર્ષ હતી, ઉંમરની શ્રેણી 38.9 થી 73.7 વર્ષ હતી, અને 51.7% મહિલાઓ હતી; અનુસરણ દરમિયાન 9,445 સહભાગીઓનું મૃત્યુ થયું હતું.{6}",
+      "ઘરે સીડી ન ચઢવાની તુલનામાં, દિવસમાં સીડીના 6 થી 10 ભાગ ચઢવું કોઈપણ કારણે થતા મૃત્યુ માટે 0.91ના HR (95% CI 0.85 થી 0.98) સાથે સંકળાયેલું હતું, જે આશરે 44 થી 55 દિવસના વધારાના જીવન સમાન હતું. હૃદય અને રક્તવાહિનીઓના રોગથી થતા મૃત્યુ માટે HR 1.08 (95% CI 0.91 થી 1.29) હતો. ફેફસાના કેન્સર સાથે પણ આવો જ સંબંધ મળ્યો હતો, જેનો લેખકોએ નકારાત્મક નિયંત્રણ તરીકે ઉપયોગ કર્યો હતો, અને તેમણે આ સંબંધને નાનો તથા શેષ મૂંઝવણકારક પરિબળોની અસરને આધીન દેખાતો હોવાનું જણાવ્યું.{6}",
+      "Paddock અને સહકાર્યકરોના 2026ના મેટા-વિશ્લેષણમાં 480,479 સહભાગીઓવાળા નવ અભ્યાસોનો સમાવેશ થતો હતો. 455,619 સહભાગીઓવાળા પાંચ અભ્યાસોના વિશ્લેષણમાં, સીડી ચઢવી હૃદય અને રક્તવાહિનીઓના રોગથી થતા ઓછા મૃત્યુદર (RR 0.61, 95% CI 0.48 થી 0.79) અને તમામ કારણોથી થતા ઓછા મૃત્યુદર (RR 0.76, 95% CI 0.62 થી 0.94) સાથે સંકળાયેલી હતી.{7}"
+     ]
+    },
+    {
+     "heading": "OnlineFitnessWorldwide વિશે",
+     "paras": [
+      "OnlineFitnessWorldwide લાઇવ ઓનલાઇન 1:1 અને નાના-જૂથનું કોચિંગ આપે છે—જેમાં લગ્નના મહેમાનો માટે યજમાન-પ્રાયોજિત ઓનલાઇન ફિટનેસ પણ સામેલ છે, જ્યાં યજમાનો તેમના મહેમાનોને નિઃશુલ્ક લાઇવ ઓનલાઇન સત્રો ઉપલબ્ધ કરાવે છે—અને કન્સલ્ટેશન WhatsApp દ્વારા થાય છે. આ પૃષ્ઠ પર ટાંકેલા કોઈપણ અભ્યાસે તેના સત્રોનું પરીક્ષણ કર્યું નથી."
+     ]
+    }
+   ],
+   "safety": [
+    "વૃદ્ધ પુખ્ત વ્યક્તિઓ માટે શારીરિક પ્રવૃત્તિ અંગેના NHSના માર્ગદર્શનમાં જણાવાયું છે: \"જો તમે થોડા સમયથી કસરત કરી ન હોય, અથવા જો તમને કોઈ તબીબી સ્થિતિ હોય અથવા ચિંતાઓ હોય, તો પહેલાં તમારા સામાન્ય ચિકિત્સક સાથે વાત કરો.\"{8}",
+    "NHSના એ જ માર્ગદર્શનમાં જણાવાયું છે: \"જો તમે પડી ગયા હો અથવા પડી જવાની ચિંતા હોય, તો તાકાત, સંતુલન અને લવચીકતા સુધારવા માટે કસરત કરવાથી તમે વધુ મજબૂત બનશો અને ચાલતી વખતે વધુ આત્મવિશ્વાસ અનુભવશો.\"{8}"
+   ],
+   "faq": [
+    {
+     "q": "શું દરેક અભ્યાસમાં સીડી ચઢવાથી તાકાત વધી હતી?",
+     "a": "ના. સ્ટેજ 2 હાઈ બ્લડ પ્રેશર ધરાવતી મેનોપૉઝ પછીની મહિલાઓના અભ્યાસમાં પગની તાકાત વધી હતી,{1} જ્યારે Donath અને સહકાર્યકરોને સ્વસ્થ વૃદ્ધ પુખ્ત વ્યક્તિઓમાં મહત્તમ તાકાત અથવા વિસ્ફોટક શક્તિમાં કોઈ નોંધપાત્ર સુધારો મળ્યો ન હતો.{3}"
+    },
+    {
+     "q": "શું કોહોર્ટ અભ્યાસોએ ઓછા હૃદયરોગના જોખમની જાણ કરી હતી?",
+     "a": "Luo અને સહકાર્યકરોએ જોયું કે દિવસમાં 11 થી 15 વખત સીડી ચઢવાનું જણાવનારી મહિલાઓ અને પુરુષોમાં, સીડી ન ચઢનારાઓની તુલનામાં હૃદય અને રક્તવાહિનીઓના રોગનો દર ઓછો હતો.{5} Sanchez-Lastra અને સહકાર્યકરોને દિવસમાં સીડીના 6 થી 10 ભાગ ચઢવા અને હૃદય તથા રક્તવાહિનીઓના રોગથી થતા ઓછા મૃત્યુદર વચ્ચે કોઈ સંબંધ મળ્યો ન હતો (HR 1.08, 95% CI 0.91 થી 1.29).{6}"
+    },
+    {
+     "q": "65 વર્ષ અને તેથી વધુ ઉંમરે શારીરિક પ્રવૃત્તિ વિશે NHS શું કહે છે?",
+     "a": "NHS જણાવે છે કે 65 વર્ષ અને તેથી વધુ ઉંમરની પુખ્ત વ્યક્તિઓએ \"અઠવાડિયામાં ઓછામાં ઓછા 2 દિવસ તાકાત, સંતુલન અને લવચીકતા સુધારતી પ્રવૃત્તિઓ કરવી\" અને \"અઠવાડિયામાં ઓછામાં ઓછી 150 મિનિટ મધ્યમ તીવ્રતાની પ્રવૃત્તિ કરવી અથવા જો તમે પહેલેથી સક્રિય હો તો 75 મિનિટ તીવ્ર પ્રવૃત્તિ કરવી, અથવા બંનેનું સંયોજન કરવું\" એવું લક્ષ્ય રાખવું જોઈએ.{8}"
+    }
+   ],
+   "updated": "1 જાન્યુઆરી 2027",
+   "credentialsNote": "ASCA Level 1 (સ્ટ્રેન્થ અને કન્ડિશનિંગ) અને ACE (એનાટોમી અને બાયોમિકેનિક્સ). આ કોચ પાસેનાં પ્રમાણપત્રો છે; તેમાંથી કોઈ પણ તબીબી કે આહારશાસ્ત્ર લાયકાત નથી. આમાંની કોઈ પણ સંસ્થા આ વ્યવસાય કે આ લેખને સમર્થન આપતી નથી. આ પાના પર ટાંકેલાં જર્નલ્સ, લેખકો અને સંસ્થાઓ ફક્ત સ્રોત તરીકે ટાંકવામાં આવ્યાં છે અને OnlineFitnessWorldwide કે આ લેખને સમર્થન આપતાં નથી.",
+   "labels": {
+    "home": "હોમ",
+    "blog": "બ્લોગ",
+    "why": "શા માટે",
+    "how": "કેવી રીતે",
+    "dose": "ડોઝ",
+    "sources": "સ્રોતો",
+    "readIn": "આ ભાષામાં વાંચો",
+    "programs": "પ્રોગ્રામ જુઓ",
+    "whatsapp": "WhatsApp પર પૂછો",
+    "whatsappText": "નમસ્તે Susmit, મેં 50 વર્ષની ઉંમર પછી સીડી ચઢવી વિશેનો લેખ વાંચ્યો અને કન્સલ્ટેશન બુક કરવા માગું છું",
+    "skip": "સામગ્રી પર જાઓ",
+    "crumb": "50 વર્ષની ઉંમર પછી સીડી ચઢવી"
+   },
+   "authorLine": "લેખક: સુસ્મિત જાલાન, Online Fitness Worldwide માં સ્ટ્રેન્થ અને કન્ડિશનિંગ કોચ."
+  }
+ }
+}
