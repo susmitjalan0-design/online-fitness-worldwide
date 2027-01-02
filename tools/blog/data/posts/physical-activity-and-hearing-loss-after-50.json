@@ -1,0 +1,857 @@
+{
+ "slug": "physical-activity-and-hearing-loss-after-50",
+ "published": "2027-01-02",
+ "modified": "2027-01-02",
+ "about": "Physical activity and hearing loss after 50: WHO; women in the Nurses' Health Study II (Curhan 2013); older women and walking (Viljanen 2009); midlife activity and later hearing (Martinez-Amezcua 2023); Niigata Wellness Study (Kawakami 2022); activity and falls (Kuo 2021, Lin and Ferrucci 2012); ACHIEVE trial (Schrack 2025); systematic review (Li 2025); NHS",
+ "seeAlso": [
+  "walking-for-women-over-50",
+  "exercise-loneliness-and-social-connection-after-50",
+  "best-exercises-for-balance-and-fall-prevention",
+  "strength-training-and-cognition-in-women-over-50",
+  "footwear-heels-and-balance-for-older-wedding-guests"
+ ],
+ "sources": [
+  {
+   "cite": "World Health Organization. Deafness and hearing loss. Fact sheet. Accessed 2 January 2027.",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss"
+  },
+  {
+   "cite": "Curhan SG, Eavey R, Wang M, Stampfer MJ, Curhan GC. Body mass index, waist circumference, physical activity, and risk of hearing loss in women. Am J Med. 2013;126(12):1142.e1–8.",
+   "url": "https://doi.org/10.1016/j.amjmed.2013.04.026"
+  },
+  {
+   "cite": "Viljanen A, Kaprio J, Pyykkö I, Sorri M, Koskenvuo M, Rantanen T. Hearing acuity as a predictor of walking difficulties in older women. J Am Geriatr Soc. 2009;57(12):2282–2286.",
+   "url": "https://doi.org/10.1111/j.1532-5415.2009.02553.x"
+  },
+  {
+   "cite": "Martinez-Amezcua P, Garcia Morales E, Gabriel KP, et al. The Association Between Midlife Leisure-Time Physical Activity and Hearing Loss in Late Life in the Atherosclerosis Risk in Communities Study. J Gerontol A Biol Sci Med Sci. 2023;78(7):1292–1299.",
+   "url": "https://doi.org/10.1093/gerona/glac194"
+  },
+  {
+   "cite": "Kawakami R, Sawada SS, Kato K, et al. Leisure-time physical activity and incidence of objectively assessed hearing loss: The Niigata Wellness Study. Scand J Med Sci Sports. 2022;32(2):435–445.",
+   "url": "https://doi.org/10.1111/sms.14089"
+  },
+  {
+   "cite": "Kuo PL, Di J, Ferrucci L, Lin FR. Analysis of Hearing Loss and Physical Activity Among US Adults Aged 60-69 Years. JAMA Netw Open. 2021;4(4):e215484.",
+   "url": "https://doi.org/10.1001/jamanetworkopen.2021.5484"
+  },
+  {
+   "cite": "Lin FR, Ferrucci L. Hearing loss and falls among older adults in the United States. Arch Intern Med. 2012;172(4):369–371.",
+   "url": "https://doi.org/10.1001/archinternmed.2011.728"
+  },
+  {
+   "cite": "Schrack JA, Wanigatunga AA, Glynn NW, et al. Effects of Hearing Intervention on Physical Activity Measured by Accelerometry: A Secondary Analysis of the ACHIEVE Study. J Am Geriatr Soc. 2025;73(6):1762–1771.",
+   "url": "https://doi.org/10.1111/jgs.19435"
+  },
+  {
+   "cite": "Li J, Li RL, Li C, Zhao FY, Liu JE. Physical Activity, Physical Fitness for Hearing Loss in Adults: A Systematic Review. Laryngoscope. 2025;135(10):3485–3497.",
+   "url": "https://doi.org/10.1002/lary.32237"
+  },
+  {
+   "cite": "NHS. Hearing loss. Page last reviewed 30 May 2025.",
+   "url": "https://www.nhs.uk/conditions/hearing-loss/"
+  }
+ ],
+ "ctaMid": true,
+ "format": "evidence",
+ "copy": {
+  "en": {
+   "metaTitle": "Physical activity and hearing loss after 50: the evidence",
+   "metaDescription": "Studies of physical activity, walking and falls in women and older adults with or without hearing loss, and a trial of hearing intervention.",
+   "h1": "Physical activity and hearing loss after 50: the evidence",
+   "dek": "What studies in the United States, Japan and Finland report about physical activity, walking, falls and hearing in women and older adults.",
+   "intro": [
+    "The World Health Organization (WHO) reports that the prevalence of hearing loss increases with age: among people older than 60 years, over 25% are affected by disabling hearing loss. WHO defines disabling hearing loss as hearing loss greater than 35 decibels (dB) in the better-hearing ear.{1}",
+    "WHO also lists exposure to loud noise or loud sounds among the factors related to hearing loss across the life span, and reports that unaddressed hearing loss can lead to social isolation, loneliness and stigma.{1}",
+    "The studies below cover both directions of the relationship: physical activity measured before later hearing assessments, and activity and mobility in people who already had hearing loss. A relative risk (RR), hazard ratio (HR) or odds ratio below 1 indicates a lower rate or odds than in the reference group."
+   ],
+   "sections": [
+    {
+     "heading": "Studies of women",
+     "paras": [
+      "Curhan and colleagues (2013) followed 68,421 women in the US Nurses' Health Study II from 1989 to 2009. The wider cohort consisted of female registered nurses aged 25 to 42 years in 1989; the mean age of participants at the start was 34.5 years.{2}",
+      "Over more than 1.1 million person-years, 11,286 women reported hearing loss. Compared with women in the lowest fifth for physical activity, those in the highest fifth had an adjusted RR of 0.83 (95% CI 0.78 to 0.88). Compared with walking less than 1 hour a week, walking 4 or more hours a week had an adjusted RR of 0.85 (95% CI 0.80 to 0.91).{2}",
+      "Viljanen and colleagues (2009) studied 434 women aged 63 to 76 years, of whom 179 had hearing impairment measured by audiometry. At the start, 12.8% of women with hearing impairment reported major difficulties in walking 2 km, compared with 5.5% of women without hearing impairment. Their mean maximal walking speed was 1.7 versus 1.8 metres per second.{3}",
+      "Over 3 years, 33 women developed major walking difficulties. For women with hearing impairment at the start, the age-adjusted odds ratio for new walking difficulties was 2.04 (95% CI 0.96 to 4.33), a confidence interval that included no difference.{3}"
+     ]
+    },
+    {
+     "heading": "Physical activity and later hearing in men and women",
+     "paras": [
+      "Martinez-Amezcua and colleagues (2023) studied 3,198 adults in the US Atherosclerosis Risk in Communities study. Their mean age at the midlife assessment was 50.9 years, and 41.1% were men. Hearing was tested in 2016 to 2017, about 30 years later.{4}",
+      "In midlife, 1,386 participants (43.3%) reported at least 150 minutes a week of moderate-to-vigorous leisure-time physical activity. Compared with those who reported less, their average hearing threshold in later life was 1.51 dB lower (better), with a 95% CI for the difference of 0.46 to 2.55 dB. The relative risk ratio was 0.80 (95% CI 0.65 to 0.99) for mild hearing loss, 0.74 (95% CI 0.59 to 0.93) for moderate hearing loss and 0.70 (95% CI 0.52 to 0.95) for severe hearing loss, each compared with normal hearing.{4}",
+      "Participants who met the activity level both in midlife and in later life had an average hearing threshold 2.36 dB lower (95% CI 0.81 to 3.90) than those who never met it. The authors noted that clinically meaningful differences are 10 dB or greater.{4}",
+      "Kawakami and colleagues (2022) followed 27,537 Japanese men and women aged 20 to 80 years who had no hearing loss at the start. Between 2002 and 2008, hearing tests detected new hearing loss in 3,691 participants.{5}",
+      "Compared with no leisure-time physical activity, the adjusted HR was 0.93 (95% CI 0.86 to 1.01) for activity above none but below 525 MET-minutes a week, and 0.87 (95% CI 0.81 to 0.95) for 525 MET-minutes a week or more. MET-minutes combine the intensity and duration of activity. Higher activity was associated with less high-frequency hearing loss, but not with low-frequency hearing loss.{5}"
+     ]
+    }
+   ],
+   "listHeading": "Comparisons and what the cited sources found",
+   "items": [
+    {
+     "name": "Highest versus lowest physical activity in women",
+     "why": "The highest fifth had an adjusted RR of 0.83 for self-reported hearing loss.{2}"
+    },
+    {
+     "name": "Meeting versus not meeting activity recommendations in midlife",
+     "why": "The relative risk ratio for severe hearing loss versus normal hearing in later life was 0.70.{4}"
+    },
+    {
+     "name": "Hearing loss versus normal hearing at ages 60 to 69",
+     "why": "Adults with hearing loss spent 34.07 more minutes a day in sedentary behaviour.{6}"
+    },
+    {
+     "name": "Hearing intervention versus health education",
+     "why": "Active minutes per day declined by 2.1% annually in both groups over 3 years.{8}"
+    }
+   ],
+   "enoughHeading": "Who was studied and the limits",
+   "enough": [
+    "The largest women-only study began with nurses whose mean age was 34.5 years and relied on self-reported hearing loss.{2} The Japanese cohort included adults across a wide age range, from 20 to 80 years.{5} The study limited to older women included 434 participants.{3}",
+    "Except for the hearing intervention trial, the studies on this page were observational.{2}{3}{4}{5}{6}{7} The systematic review by Li and colleagues (2025), covering 13 publications on adults, concluded that well-designed randomised controlled trials are needed to clarify whether physical activity causes differences in hearing.{9}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "Activity and falls in adults with hearing loss",
+     "paras": [
+      "Kuo and colleagues (2021) analysed 291 US adults aged 60 to 69 years (mean age 64.53 years; 139 men), using hearing tests and body-worn activity monitors from a survey conducted in 2003 to 2004.{6}",
+      "After adjustment for age, sex, education, race or ethnicity and other medical conditions, adults with hearing loss had 5.53 fewer minutes a day of moderate-to-vigorous physical activity (95% CI for the difference −10.15 to −0.90), 28.55 fewer minutes of light-intensity physical activity (95% CI −53.07 to −4.02) and 34.07 more minutes of sedentary behaviour (95% CI 8.32 to 59.82), compared with adults with normal hearing.{6}",
+      "Lin and Ferrucci (2012) analysed 2,017 US adults aged 40 to 69 years. Of these, 14.3% had hearing loss and 4.9% reported falling during the previous 12 months. In the unadjusted analysis, every 10 dB of hearing loss was associated with 1.4 times the odds of reporting a fall (95% CI 1.3 to 1.5). After adjustment for demographic and cardiovascular factors and balance function, the odds ratio was 1.6 (95% CI 1.2 to 1.9).{7}"
+     ]
+    },
+    {
+     "heading": "A randomised trial of hearing intervention",
+     "paras": [
+      "Schrack and colleagues (2025) analysed the ACHIEVE trial, in which adults aged 70 to 84 years with hearing loss were randomly assigned to a hearing intervention or a health education control group. The original trial included 977 adults; 847 were in the final analysis, with a mean age of 76.2 years, and 440 (52%) were women.{8}",
+      "Wrist-worn monitors measured activity at the start and after 1, 2 and 3 years. In both groups, total activity declined by 2.7% a year and active minutes per day by 2.1% a year. The authors found no appreciable differences between the groups.{8}"
+     ]
+    },
+    {
+     "heading": "About OnlineFitnessWorldwide",
+     "paras": [
+      "OnlineFitnessWorldwide offers live online 1:1 and small-group coaching—including host-sponsored online fitness for wedding guests, where wedding hosts provide complimentary live online sessions for their guests—with consultation via WhatsApp. None of the studies cited on this page tested its sessions."
+     ]
+    }
+   ],
+   "safety": [
+    "The UK's National Health Service (NHS) hearing loss page states: \"Hearing loss is common, particularly as you get older. See a GP if you have problems with your hearing.\"{10}",
+    "Under the heading \"Urgent advice: Ask for an urgent GP appointment or get help from NHS 111 if:\", the NHS lists \"you have sudden hearing loss in 1 or both ears\".{10}"
+   ],
+   "faq": [
+    {
+     "q": "Was higher physical activity associated with less hearing loss in women?",
+     "a": "In the Nurses' Health Study II, women in the highest fifth for physical activity had a lower risk of self-reported hearing loss than those in the lowest fifth (RR 0.83).{2} This was an observational association, and the women in that study had a mean age of 34.5 years at the start.{2}"
+    },
+    {
+     "q": "Did a hearing intervention change physical activity in older adults?",
+     "a": "In the ACHIEVE trial of adults aged 70 to 84 years, physical activity declined similarly over 3 years in the hearing intervention and health education groups.{8}"
+    },
+    {
+     "q": "Were all studies consistent about walking?",
+     "a": "Among older women studied by Viljanen and colleagues, those with hearing impairment more often reported major difficulties walking 2 km at the start. The association with new walking difficulties over 3 years was not statistically significant (odds ratio 2.04, 95% CI 0.96 to 4.33).{3}"
+    }
+   ],
+   "updated": "2 January 2027",
+   "credentialsNote": "ASCA Level 1 (strength and conditioning) and ACE (anatomy and biomechanics). These are credentials held by the coach; neither is a medical or dietetic qualification. Neither body endorses this business or this article. The journals, authors and organisations cited on this page are cited only as sources and do not endorse OnlineFitnessWorldwide or this article.",
+   "labels": {
+    "home": "Home",
+    "blog": "Blog",
+    "why": "Why",
+    "how": "How",
+    "dose": "Dose",
+    "sources": "Sources",
+    "readIn": "Read this in",
+    "programs": "See the programs",
+    "whatsapp": "Ask on WhatsApp",
+    "whatsappText": "Hi Susmit, I read the post on physical activity and hearing loss after 50 and would like to book a consultation",
+    "skip": "Skip to content",
+    "crumb": "Physical activity and hearing loss after 50"
+   },
+   "authorLine": "By Susmit Jalan, strength and conditioning coach at Online Fitness Worldwide."
+  },
+  "ar": {
+   "metaTitle": "النشاط البدني وفقدان السمع بعد سن 50: الأدلة",
+   "metaDescription": "دراسات عن النشاط البدني والمشي والسقوط لدى النساء وكبار السن المصابين بفقدان السمع أو غير المصابين به، وتجربة عن التدخل السمعي.",
+   "h1": "النشاط البدني وفقدان السمع بعد سن 50: الأدلة",
+   "dek": "ما تفيد به دراسات أُجريت في الولايات المتحدة واليابان وفنلندا عن النشاط البدني والمشي والسقوط والسمع لدى النساء وكبار السن.",
+   "intro": [
+    "تفيد منظمة الصحة العالمية (WHO) بأن انتشار فقدان السمع يزداد مع التقدم في العمر: فبين الأشخاص الذين تزيد أعمارهم على 60 عامًا، يعاني أكثر من 25% من فقدان السمع المُعيق. وتعرّف منظمة الصحة العالمية فقدان السمع المُعيق بأنه فقدان سمع يزيد على 35 ديسيبل (dB) في الأذن الأفضل سمعًا.{1}",
+    "وتدرج منظمة الصحة العالمية أيضًا التعرض للضوضاء أو الأصوات العالية ضمن العوامل المرتبطة بفقدان السمع على مدى الحياة، وتفيد بأن فقدان السمع الذي لا يُعالج يمكن أن يؤدي إلى العزلة الاجتماعية والشعور بالوحدة والوصم.{1}",
+    "تتناول الدراسات التالية اتجاهي العلاقة كليهما: النشاط البدني المقاس قبل تقييمات لاحقة للسمع، والنشاط والقدرة على الحركة لدى أشخاص كانوا يعانون بالفعل من فقدان السمع. تعني قيمة الخطورة النسبية (RR) أو نسبة المخاطر (HR) أو نسبة الأرجحية الأقل من 1 أن المعدل أو الأرجحية أقل مما هو عليه في المجموعة المرجعية."
+   ],
+   "sections": [
+    {
+     "heading": "دراسات على النساء",
+     "paras": [
+      "تابع Curhan وزملاؤه (2013) ما مجموعه 68,421 امرأة في دراسة صحة الممرضات الثانية الأمريكية (Nurses' Health Study II) من عام 1989 إلى عام 2009. تألفت المجموعة الأوسع من ممرضات مسجلات تراوحت أعمارهن بين 25 و42 عامًا في عام 1989؛ وكان متوسط عمر المشاركات عند البداية 34.5 عامًا.{2}",
+      "على مدى أكثر من 1.1 مليون شخص-سنة، أبلغت 11,286 امرأة عن فقدان السمع. مقارنةً بالنساء في الخُمس الأقل نشاطًا بدنيًا، كانت قيمة RR المعدلة لدى النساء في الخُمس الأكثر نشاطًا 0.83 (فاصل الثقة 95%: 0.78 إلى 0.88). ومقارنةً بالمشي أقل من ساعة واحدة في الأسبوع، كانت قيمة RR المعدلة للمشي 4 ساعات أو أكثر في الأسبوع 0.85 (فاصل الثقة 95%: 0.80 إلى 0.91).{2}",
+      "درس Viljanen وزملاؤه (2009) ما مجموعه 434 امرأة تتراوح أعمارهن بين 63 و76 عامًا، كانت 179 منهن يعانين من ضعف في السمع قيس باختبار السمع. عند البداية، أبلغت 12.8% من النساء المصابات بضعف السمع عن صعوبات كبيرة في المشي لمسافة 2 كم، مقارنةً بنسبة 5.5% من النساء غير المصابات بضعف السمع. وبلغ متوسط سرعة المشي القصوى لديهن 1.7 مقابل 1.8 متر في الثانية.{3}",
+      "على مدى 3 سنوات، ظهرت صعوبات كبيرة في المشي لدى 33 امرأة. ولدى النساء اللواتي كن يعانين من ضعف السمع عند البداية، بلغت نسبة الأرجحية المعدلة حسب العمر لظهور صعوبات جديدة في المشي 2.04 (فاصل الثقة 95%: 0.96 إلى 4.33)، وهو فاصل ثقة يشمل عدم وجود فرق.{3}"
+     ]
+    },
+    {
+     "heading": "النشاط البدني والسمع لاحقًا لدى الرجال والنساء",
+     "paras": [
+      "درس Martinez-Amezcua وزملاؤه (2023) ما مجموعه 3,198 شخصًا بالغًا في الدراسة الأمريكية عن خطر تصلب الشرايين في المجتمعات (Atherosclerosis Risk in Communities). كان متوسط أعمارهم عند تقييم منتصف العمر 50.9 عامًا، وكان 41.1% منهم من الرجال. واختُبر سمعهم في عامي 2016 و2017، بعد نحو 30 عامًا.{4}",
+      "في منتصف العمر، أبلغ 1,386 مشاركًا (43.3%) عن ممارسة نشاط بدني ترفيهي متوسط إلى شديد لمدة 150 دقيقة على الأقل في الأسبوع. مقارنةً بمن أبلغوا عن نشاط أقل، كانت عتبة السمع المتوسطة لديهم في مراحل لاحقة من العمر أقل بمقدار 1.51 dB (أي أفضل)، مع فاصل ثقة 95% للفرق من 0.46 إلى 2.55 dB. وبلغت نسبة الخطورة النسبية 0.80 (فاصل الثقة 95%: 0.65 إلى 0.99) لفقدان السمع الخفيف، و0.74 (فاصل الثقة 95%: 0.59 إلى 0.93) لفقدان السمع المتوسط، و0.70 (فاصل الثقة 95%: 0.52 إلى 0.95) لفقدان السمع الشديد، وكل منها مقارنةً بالسمع الطبيعي.{4}",
+      "كان لدى المشاركين الذين حققوا مستوى النشاط هذا في منتصف العمر وفي مراحل لاحقة من العمر عتبة سمع متوسطة أقل بمقدار 2.36 dB (فاصل الثقة 95%: 0.81 إلى 3.90) من أولئك الذين لم يحققوه أبدًا. وأشار الباحثون إلى أن الفروق ذات الدلالة السريرية هي 10 dB أو أكثر.{4}",
+      "تابع Kawakami وزملاؤه (2022) ما مجموعه 27,537 من الرجال والنساء اليابانيين الذين تراوحت أعمارهم بين 20 و80 عامًا ولم يكونوا مصابين بفقدان السمع عند البداية. بين عامي 2002 و2008، كشفت اختبارات السمع عن فقدان سمع جديد لدى 3,691 مشاركًا.{5}",
+      "مقارنةً بعدم ممارسة أي نشاط بدني ترفيهي، كانت قيمة HR المعدلة 0.93 (فاصل الثقة 95%: 0.86 إلى 1.01) للنشاط الذي يزيد على الصفر ويقل عن 525 دقيقة MET في الأسبوع، و0.87 (فاصل الثقة 95%: 0.81 إلى 0.95) للنشاط البالغ 525 دقيقة MET في الأسبوع أو أكثر. تجمع دقائق MET بين شدة النشاط ومدته. وارتبط النشاط الأعلى بفقدان أقل للسمع في الترددات العالية، لكنه لم يرتبط بفقدان السمع في الترددات المنخفضة.{5}"
+     ]
+    }
+   ],
+   "listHeading": "المقارنات وما وجدته المصادر المستشهد بها",
+   "items": [
+    {
+     "name": "أعلى نشاط بدني مقابل أدناه لدى النساء",
+     "why": "بلغت قيمة RR المعدلة لفقدان السمع المُبلّغ عنه ذاتيًا لدى الخُمس الأكثر نشاطًا 0.83.{2}"
+    },
+    {
+     "name": "تحقيق توصيات النشاط في منتصف العمر مقابل عدم تحقيقها",
+     "why": "بلغت نسبة الخطورة النسبية لفقدان السمع الشديد مقابل السمع الطبيعي في مراحل لاحقة من العمر 0.70.{4}"
+    },
+    {
+     "name": "فقدان السمع مقابل السمع الطبيعي بين سن 60 و69 عامًا",
+     "why": "قضى البالغون المصابون بفقدان السمع 34.07 دقيقة إضافية يوميًا في سلوك خامل.{6}"
+    },
+    {
+     "name": "التدخل السمعي مقابل التثقيف الصحي",
+     "why": "انخفضت دقائق النشاط اليومية بنسبة 2.1% سنويًا في كلتا المجموعتين على مدى 3 سنوات.{8}"
+    }
+   ],
+   "enoughHeading": "من شملتهم الدراسات والقيود",
+   "enough": [
+    "بدأت أكبر دراسة اقتصرت على النساء بممرضات بلغ متوسط أعمارهن 34.5 عامًا، واعتمدت على فقدان السمع المُبلّغ عنه ذاتيًا.{2} وشملت المجموعة اليابانية بالغين من نطاق عمري واسع، من 20 إلى 80 عامًا.{5} أما الدراسة التي اقتصرت على النساء الأكبر سنًا فشملت 434 مشاركة.{3}",
+    "باستثناء تجربة التدخل السمعي، كانت الدراسات الواردة في هذه الصفحة دراسات رصدية.{2}{3}{4}{5}{6}{7} وخلصت المراجعة المنهجية التي أجراها Li وزملاؤه (2025)، وشملت 13 منشورًا عن البالغين، إلى الحاجة إلى تجارب عشوائية مضبوطة جيدة التصميم لتوضيح ما إذا كان النشاط البدني يسبب فروقًا في السمع.{9}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "النشاط والسقوط لدى البالغين المصابين بفقدان السمع",
+     "paras": [
+      "حلل Kuo وزملاؤه (2021) بيانات 291 بالغًا أمريكيًا تتراوح أعمارهم بين 60 و69 عامًا (متوسط العمر 64.53 عامًا؛ منهم 139 رجلًا)، باستخدام اختبارات السمع وأجهزة مراقبة النشاط التي تُرتدى على الجسم، من مسح أُجري في عامي 2003 و2004.{6}",
+      "بعد التعديل حسب العمر والجنس والتعليم والعرق أو الإثنية والحالات الطبية الأخرى، كان لدى البالغين المصابين بفقدان السمع، مقارنةً بالبالغين ذوي السمع الطبيعي، نشاط بدني متوسط إلى شديد أقل بمقدار 5.53 دقيقة يوميًا (فاصل الثقة 95% للفرق: −10.15 إلى −0.90)، ونشاط بدني خفيف أقل بمقدار 28.55 دقيقة (فاصل الثقة 95%: −53.07 إلى −4.02)، وسلوك خامل أكثر بمقدار 34.07 دقيقة (فاصل الثقة 95%: 8.32 إلى 59.82).{6}",
+      "حلل Lin وFerrucci (2012) بيانات 2,017 بالغًا أمريكيًا تتراوح أعمارهم بين 40 و69 عامًا. كان 14.3% منهم مصابين بفقدان السمع، وأبلغ 4.9% عن السقوط خلال الأشهر الـ 12 السابقة. في التحليل غير المعدل، ارتبط كل 10 dB من فقدان السمع بأرجحية للإبلاغ عن السقوط تعادل 1.4 ضعف (فاصل الثقة 95%: 1.3 إلى 1.5). وبعد التعديل حسب العوامل الديموغرافية وعوامل القلب والأوعية الدموية ووظيفة التوازن، بلغت نسبة الأرجحية 1.6 (فاصل الثقة 95%: 1.2 إلى 1.9).{7}"
+     ]
+    },
+    {
+     "heading": "تجربة عشوائية عن التدخل السمعي",
+     "paras": [
+      "حلل Schrack وزملاؤه (2025) تجربة ACHIEVE، التي وُزع فيها بالغون تتراوح أعمارهم بين 70 و84 عامًا ومصابون بفقدان السمع عشوائيًا على مجموعة تلقت تدخلًا سمعيًا أو مجموعة ضابطة تلقت تثقيفًا صحيًا. شملت التجربة الأصلية 977 بالغًا؛ وضُمّن 847 منهم في التحليل النهائي، بمتوسط عمر 76.2 عامًا، وكانت 440 منهم (52%) من النساء.{8}",
+      "قاست أجهزة تُرتدى على المعصم النشاط عند البداية وبعد سنة واحدة وبعد سنتين وبعد 3 سنوات. في كلتا المجموعتين، انخفض إجمالي النشاط بنسبة 2.7% سنويًا، وانخفضت دقائق النشاط اليومية بنسبة 2.1% سنويًا. ولم يجد الباحثون فروقًا ملحوظة بين المجموعتين.{8}"
+     ]
+    },
+    {
+     "heading": "حول OnlineFitnessWorldwide",
+     "paras": [
+      "تقدم OnlineFitnessWorldwide تدريبًا مباشرًا عبر الإنترنت فرديًا (1:1) وفي مجموعات صغيرة—بما في ذلك اللياقة المباشرة عبر الإنترنت لضيوف الزفاف برعاية المضيف، حيث يوفر مضيفو الزفاف جلسات مباشرة مجانية لضيوفهم—مع حجز الاستشارة عبر واتساب. لم تختبر أي من الدراسات المستشهد بها في هذه الصفحة جلساتها."
+     ]
+    }
+   ],
+   "safety": [
+    "تنص صفحة فقدان السمع لدى هيئة الخدمات الصحية الوطنية البريطانية (NHS) على ما يلي: \"فقدان السمع شائع، ولا سيما مع التقدم في العمر. راجع طبيبًا عامًا إذا كانت لديك مشكلات في السمع.\"{10}",
+    "تحت عنوان \"نصيحة عاجلة: اطلب موعدًا عاجلًا مع طبيب عام أو احصل على المساعدة من NHS 111 إذا:\", تدرج NHS الحالة التالية: \"تعرضت لفقدان سمع مفاجئ في أذن واحدة أو في كلتا الأذنين\".{10}"
+   ],
+   "faq": [
+    {
+     "q": "هل ارتبط النشاط البدني الأعلى بفقدان أقل للسمع لدى النساء؟",
+     "a": "في دراسة صحة الممرضات الثانية، كان خطر فقدان السمع المُبلّغ عنه ذاتيًا لدى النساء في الخُمس الأكثر نشاطًا بدنيًا أقل منه لدى النساء في الخُمس الأقل نشاطًا (RR 0.83).{2} كان هذا ارتباطًا رصديًا، وكان متوسط عمر النساء في تلك الدراسة 34.5 عامًا عند البداية.{2}"
+    },
+    {
+     "q": "هل غيّر التدخل السمعي النشاط البدني لدى كبار السن؟",
+     "a": "في تجربة ACHIEVE على بالغين تتراوح أعمارهم بين 70 و84 عامًا، انخفض النشاط البدني بصورة متشابهة على مدى 3 سنوات في مجموعتي التدخل السمعي والتثقيف الصحي.{8}"
+    },
+    {
+     "q": "هل اتفقت جميع الدراسات بشأن المشي؟",
+     "a": "بين النساء الأكبر سنًا اللواتي درسهن Viljanen وزملاؤه، أبلغت المصابات بضعف السمع بصورة أكثر تكرارًا عند البداية عن صعوبات كبيرة في المشي لمسافة 2 كم. ولم يكن الارتباط بالصعوبات الجديدة في المشي على مدى 3 سنوات ذا دلالة إحصائية (نسبة الأرجحية 2.04، فاصل الثقة 95%: 0.96 إلى 4.33).{3}"
+    }
+   ],
+   "updated": "2 يناير 2027",
+   "credentialsNote": "ASCA Level 1 (القوة واللياقة البدنية) وACE (التشريح والميكانيكا الحيوية). هذه شهادات يحملها المدرب، وليست أيٌّ منهما مؤهلًا طبيًا أو في التغذية العلاجية. ولا تؤيد أيٌّ من الجهتين هذا النشاط أو هذا المقال. وتُذكر المجلات والمؤلفون والمنظمات المذكورة في هذه الصفحة بوصفها مصادر فقط، ولا تؤيد OnlineFitnessWorldwide أو هذا المقال.",
+   "labels": {
+    "home": "الرئيسية",
+    "blog": "المدونة",
+    "why": "لماذا",
+    "how": "كيف",
+    "dose": "الجرعة",
+    "sources": "المصادر",
+    "readIn": "اقرأ بلغة أخرى",
+    "programs": "اطّلع على البرامج",
+    "whatsapp": "اسأل عبر واتساب",
+    "whatsappText": "مرحبًا Susmit، قرأت المقال عن النشاط البدني وفقدان السمع بعد سن 50 وأود حجز استشارة",
+    "skip": "انتقل إلى المحتوى",
+    "crumb": "النشاط البدني وفقدان السمع بعد سن 50"
+   },
+   "authorLine": "بقلم سوسميت جالان، مدرب القوة واللياقة البدنية في Online Fitness Worldwide."
+  },
+  "hi": {
+   "metaTitle": "50 के बाद शारीरिक गतिविधि और श्रवण हानि: साक्ष्य",
+   "metaDescription": "श्रवण हानि वाली और बिना श्रवण हानि वाली महिलाओं और अधिक उम्र के वयस्कों में शारीरिक गतिविधि, पैदल चलने और गिरने पर अध्ययन, तथा श्रवण हस्तक्षेप का एक परीक्षण।",
+   "h1": "50 के बाद शारीरिक गतिविधि और श्रवण हानि: साक्ष्य",
+   "dek": "संयुक्त राज्य अमेरिका, जापान और फ़िनलैंड के अध्ययन महिलाओं और अधिक उम्र के वयस्कों में शारीरिक गतिविधि, पैदल चलने, गिरने और सुनने की क्षमता के बारे में क्या बताते हैं।",
+   "intro": [
+    "विश्व स्वास्थ्य संगठन (WHO) के अनुसार, उम्र के साथ श्रवण हानि का प्रसार बढ़ता है: 60 वर्ष से अधिक उम्र के लोगों में 25% से अधिक लोग अक्षमता पैदा करने वाली श्रवण हानि से प्रभावित हैं। WHO अक्षमता पैदा करने वाली श्रवण हानि को बेहतर सुनने वाले कान में 35 डेसिबल (dB) से अधिक श्रवण हानि के रूप में परिभाषित करता है।{1}",
+    "WHO तेज़ शोर या तेज़ आवाज़ों के संपर्क को भी जीवन भर श्रवण हानि से संबंधित कारकों में शामिल करता है, और बताता है कि जिस श्रवण हानि का उपचार या प्रबंधन नहीं किया गया हो, वह सामाजिक अलगाव, अकेलेपन और कलंक का कारण बन सकती है।{1}",
+    "नीचे दिए गए अध्ययन इस संबंध की दोनों दिशाओं को शामिल करते हैं: बाद में सुनने की क्षमता का आकलन किए जाने से पहले मापी गई शारीरिक गतिविधि, और उन लोगों की गतिविधि तथा चलने-फिरने की क्षमता जिनमें पहले से श्रवण हानि थी। सापेक्ष जोखिम (RR), हज़ार्ड अनुपात (HR) या ऑड्स अनुपात का 1 से कम होना दर्शाता है कि संदर्भ समूह की तुलना में दर या ऑड्स कम है।"
+   ],
+   "sections": [
+    {
+     "heading": "महिलाओं पर अध्ययन",
+     "paras": [
+      "Curhan और सहयोगियों (2013) ने अमेरिकी नर्सेज़ हेल्थ स्टडी II (Nurses' Health Study II) की 68,421 महिलाओं का 1989 से 2009 तक अनुवर्तन किया। व्यापक समूह में ऐसी पंजीकृत नर्सें थीं जिनकी आयु 1989 में 25 से 42 वर्ष थी; शुरुआत में प्रतिभागियों की औसत आयु 34.5 वर्ष थी।{2}",
+      "11 लाख से अधिक व्यक्ति-वर्षों की अवधि में, 11,286 महिलाओं ने श्रवण हानि की सूचना दी। शारीरिक गतिविधि के सबसे निचले पाँचवें हिस्से की महिलाओं की तुलना में, सबसे ऊपरी पाँचवें हिस्से की महिलाओं का समायोजित RR 0.83 (95% CI 0.78 से 0.88) था। प्रति सप्ताह 1 घंटे से कम पैदल चलने की तुलना में, प्रति सप्ताह 4 या अधिक घंटे पैदल चलने का समायोजित RR 0.85 (95% CI 0.80 से 0.91) था।{2}",
+      "Viljanen और सहयोगियों (2009) ने 63 से 76 वर्ष की 434 महिलाओं का अध्ययन किया, जिनमें से 179 में श्रवण परीक्षण द्वारा मापी गई श्रवण क्षति थी। शुरुआत में, श्रवण क्षति वाली 12.8% महिलाओं ने 2 किमी पैदल चलने में बड़ी कठिनाई की सूचना दी, जबकि बिना श्रवण क्षति वाली महिलाओं में यह अनुपात 5.5% था। उनकी औसत अधिकतम चलने की गति क्रमशः 1.7 और 1.8 मीटर प्रति सेकंड थी।{3}",
+      "3 वर्षों में, 33 महिलाओं में पैदल चलने की बड़ी कठिनाइयाँ विकसित हुईं। शुरुआत में श्रवण क्षति वाली महिलाओं के लिए पैदल चलने की नई कठिनाइयों का आयु-समायोजित ऑड्स अनुपात 2.04 (95% CI 0.96 से 4.33) था; इस विश्वास अंतराल में कोई अंतर न होने की स्थिति भी शामिल थी।{3}"
+     ]
+    },
+    {
+     "heading": "पुरुषों और महिलाओं में शारीरिक गतिविधि और बाद की श्रवण क्षमता",
+     "paras": [
+      "Martinez-Amezcua और सहयोगियों (2023) ने अमेरिकी अध्ययन एथेरोस्क्लेरोसिस रिस्क इन कम्युनिटीज़ (Atherosclerosis Risk in Communities) के 3,198 वयस्कों का अध्ययन किया। मध्य आयु के आकलन के समय उनकी औसत आयु 50.9 वर्ष थी और 41.1% पुरुष थे। सुनने की क्षमता की जाँच लगभग 30 वर्ष बाद 2016 से 2017 में की गई।{4}",
+      "मध्य आयु में, 1,386 प्रतिभागियों (43.3%) ने प्रति सप्ताह कम से कम 150 मिनट मध्यम से तीव्र अवकाशकालीन शारीरिक गतिविधि करने की सूचना दी। कम गतिविधि की सूचना देने वालों की तुलना में, बाद की आयु में उनकी औसत श्रवण सीमा 1.51 dB कम (बेहतर) थी, और इस अंतर के लिए 95% CI 0.46 से 2.55 dB था। सामान्य श्रवण की तुलना में सापेक्ष जोखिम अनुपात हल्की श्रवण हानि के लिए 0.80 (95% CI 0.65 से 0.99), मध्यम श्रवण हानि के लिए 0.74 (95% CI 0.59 से 0.93) और गंभीर श्रवण हानि के लिए 0.70 (95% CI 0.52 से 0.95) था।{4}",
+      "जिन प्रतिभागियों ने मध्य आयु और बाद की आयु दोनों में गतिविधि का यह स्तर पूरा किया, उनकी औसत श्रवण सीमा उन लोगों से 2.36 dB कम (95% CI 0.81 से 3.90) थी जिन्होंने इसे कभी पूरा नहीं किया। लेखकों ने उल्लेख किया कि चिकित्सकीय रूप से महत्वपूर्ण अंतर 10 dB या उससे अधिक होते हैं।{4}",
+      "Kawakami और सहयोगियों (2022) ने 20 से 80 वर्ष के 27,537 जापानी पुरुषों और महिलाओं का अनुवर्तन किया, जिनमें शुरुआत में श्रवण हानि नहीं थी। 2002 से 2008 के बीच, श्रवण परीक्षणों में 3,691 प्रतिभागियों में नई श्रवण हानि का पता चला।{5}",
+      "कोई अवकाशकालीन शारीरिक गतिविधि न करने की तुलना में, कुछ गतिविधि करने लेकिन प्रति सप्ताह 525 MET-मिनट से कम गतिविधि करने पर समायोजित HR 0.93 (95% CI 0.86 से 1.01) था, और प्रति सप्ताह 525 MET-मिनट या अधिक गतिविधि पर 0.87 (95% CI 0.81 से 0.95) था। MET-मिनट गतिविधि की तीव्रता और अवधि को मिलाते हैं। अधिक गतिविधि उच्च आवृत्ति की कम श्रवण हानि से जुड़ी थी, लेकिन निम्न आवृत्ति की श्रवण हानि से नहीं जुड़ी थी।{5}"
+     ]
+    }
+   ],
+   "listHeading": "तुलनाएँ और उद्धृत स्रोतों ने क्या पाया",
+   "items": [
+    {
+     "name": "महिलाओं में सबसे अधिक बनाम सबसे कम शारीरिक गतिविधि",
+     "why": "सबसे ऊपरी पाँचवें हिस्से में स्व-रिपोर्ट की गई श्रवण हानि का समायोजित RR 0.83 था।{2}"
+    },
+    {
+     "name": "मध्य आयु में गतिविधि संबंधी सिफ़ारिशें पूरी करना बनाम पूरा न करना",
+     "why": "बाद की आयु में सामान्य श्रवण की तुलना में गंभीर श्रवण हानि का सापेक्ष जोखिम अनुपात 0.70 था।{4}"
+    },
+    {
+     "name": "60 से 69 वर्ष की आयु में श्रवण हानि बनाम सामान्य श्रवण",
+     "why": "श्रवण हानि वाले वयस्कों ने प्रतिदिन 34.07 मिनट अधिक समय निष्क्रिय बैठे या लेटे रहने में बिताया।{6}"
+    },
+    {
+     "name": "श्रवण हस्तक्षेप बनाम स्वास्थ्य शिक्षा",
+     "why": "3 वर्षों में दोनों समूहों में प्रतिदिन सक्रिय रहने के मिनटों में प्रतिवर्ष 2.1% की कमी हुई।{8}"
+    }
+   ],
+   "enoughHeading": "किनका अध्ययन हुआ और सीमाएँ",
+   "enough": [
+    "केवल महिलाओं पर किया गया सबसे बड़ा अध्ययन उन नर्सों के साथ शुरू हुआ जिनकी शुरुआती औसत आयु 34.5 वर्ष थी, और वह स्व-रिपोर्ट की गई श्रवण हानि पर आधारित था।{2} जापानी समूह में 20 से 80 वर्ष तक की व्यापक आयु सीमा के वयस्क शामिल थे।{5} केवल अधिक उम्र की महिलाओं तक सीमित अध्ययन में 434 प्रतिभागी थे।{3}",
+    "श्रवण हस्तक्षेप के परीक्षण को छोड़कर, इस पृष्ठ के सभी अध्ययन अवलोकनात्मक थे।{2}{3}{4}{5}{6}{7} Li और सहयोगियों (2025) की व्यवस्थित समीक्षा, जिसमें वयस्कों पर 13 प्रकाशन शामिल थे, इस निष्कर्ष पर पहुँची कि यह स्पष्ट करने के लिए सुव्यवस्थित रूप से डिज़ाइन किए गए यादृच्छिक नियंत्रित परीक्षणों की आवश्यकता है कि क्या शारीरिक गतिविधि सुनने की क्षमता में अंतर पैदा करती है।{9}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "श्रवण हानि वाले वयस्कों में गतिविधि और गिरना",
+     "paras": [
+      "Kuo और सहयोगियों (2021) ने 2003 से 2004 में किए गए एक सर्वेक्षण के श्रवण परीक्षणों और शरीर पर पहने जाने वाले गतिविधि मॉनिटरों का उपयोग करके 60 से 69 वर्ष के 291 अमेरिकी वयस्कों (औसत आयु 64.53 वर्ष; 139 पुरुष) का विश्लेषण किया।{6}",
+      "आयु, लिंग, शिक्षा, नस्ल या जातीयता और अन्य चिकित्सीय स्थितियों के लिए समायोजन के बाद, सामान्य श्रवण वाले वयस्कों की तुलना में श्रवण हानि वाले वयस्कों में प्रतिदिन मध्यम से तीव्र शारीरिक गतिविधि 5.53 मिनट कम (अंतर के लिए 95% CI −10.15 से −0.90), हल्की तीव्रता वाली शारीरिक गतिविधि 28.55 मिनट कम (95% CI −53.07 से −4.02) और निष्क्रिय बैठे या लेटे रहने का समय 34.07 मिनट अधिक (95% CI 8.32 से 59.82) था।{6}",
+      "Lin और Ferrucci (2012) ने 40 से 69 वर्ष के 2,017 अमेरिकी वयस्कों का विश्लेषण किया। इनमें से 14.3% में श्रवण हानि थी और 4.9% ने पिछले 12 महीनों में गिरने की सूचना दी। बिना समायोजन वाले विश्लेषण में, प्रत्येक 10 dB श्रवण हानि गिरने की सूचना देने के 1.4 गुना ऑड्स से जुड़ी थी (95% CI 1.3 से 1.5)। जनसांख्यिकीय और हृदय संबंधी कारकों तथा संतुलन क्षमता के लिए समायोजन के बाद, ऑड्स अनुपात 1.6 (95% CI 1.2 से 1.9) था।{7}"
+     ]
+    },
+    {
+     "heading": "श्रवण हस्तक्षेप का एक यादृच्छिक परीक्षण",
+     "paras": [
+      "Schrack और सहयोगियों (2025) ने ACHIEVE परीक्षण का विश्लेषण किया, जिसमें श्रवण हानि वाले 70 से 84 वर्ष के वयस्कों को यादृच्छिक रूप से श्रवण हस्तक्षेप समूह या स्वास्थ्य शिक्षा वाले नियंत्रण समूह में रखा गया। मूल परीक्षण में 977 वयस्क शामिल थे; अंतिम विश्लेषण में 847 वयस्क थे, जिनकी औसत आयु 76.2 वर्ष थी, और उनमें 440 (52%) महिलाएँ थीं।{8}",
+      "कलाई पर पहने जाने वाले मॉनिटरों ने शुरुआत में और 1, 2 तथा 3 वर्ष बाद गतिविधि मापी। दोनों समूहों में कुल गतिविधि प्रतिवर्ष 2.7% और प्रतिदिन सक्रिय रहने के मिनट प्रतिवर्ष 2.1% घटे। लेखकों को समूहों के बीच कोई उल्लेखनीय अंतर नहीं मिला।{8}"
+     ]
+    },
+    {
+     "heading": "OnlineFitnessWorldwide के बारे में",
+     "paras": [
+      "OnlineFitnessWorldwide लाइव ऑनलाइन 1:1 और छोटे-समूह की कोचिंग प्रदान करता है—जिसमें शादी के मेहमानों के लिए मेजबान-प्रायोजित ऑनलाइन फिटनेस भी शामिल है, जहां मेजबान अपने मेहमानों को निःशुल्क लाइव ऑनलाइन सत्र उपलब्ध कराते हैं—और परामर्श WhatsApp के माध्यम से होता है। इस पृष्ठ पर उद्धृत किसी भी अध्ययन ने इसके सत्रों का परीक्षण नहीं किया है।"
+     ]
+    }
+   ],
+   "safety": [
+    "ब्रिटेन की राष्ट्रीय स्वास्थ्य सेवा (NHS) के श्रवण हानि वाले पृष्ठ पर कहा गया है: \"श्रवण हानि आम है, विशेष रूप से उम्र बढ़ने के साथ। यदि आपको सुनने में समस्या है, तो किसी सामान्य चिकित्सक से मिलें।\"{10}",
+    "\"तत्काल सलाह: किसी सामान्य चिकित्सक से तत्काल अपॉइंटमेंट माँगें या NHS 111 से सहायता लें, यदि:\" शीर्षक के अंतर्गत, NHS यह स्थिति सूचीबद्ध करता है: \"आपके एक या दोनों कानों में अचानक सुनने की क्षमता चली गई हो\"।{10}"
+   ],
+   "faq": [
+    {
+     "q": "क्या महिलाओं में अधिक शारीरिक गतिविधि कम श्रवण हानि से जुड़ी थी?",
+     "a": "नर्सेज़ हेल्थ स्टडी II में, शारीरिक गतिविधि के सबसे ऊपरी पाँचवें हिस्से की महिलाओं में सबसे निचले पाँचवें हिस्से की महिलाओं की तुलना में स्व-रिपोर्ट की गई श्रवण हानि का जोखिम कम था (RR 0.83)।{2} यह एक अवलोकनात्मक संबंध था, और उस अध्ययन की महिलाओं की शुरुआत में औसत आयु 34.5 वर्ष थी।{2}"
+    },
+    {
+     "q": "क्या श्रवण हस्तक्षेप से अधिक उम्र के वयस्कों की शारीरिक गतिविधि में बदलाव आया?",
+     "a": "70 से 84 वर्ष के वयस्कों पर किए गए ACHIEVE परीक्षण में, श्रवण हस्तक्षेप और स्वास्थ्य शिक्षा वाले समूहों में 3 वर्षों के दौरान शारीरिक गतिविधि समान रूप से घटी।{8}"
+    },
+    {
+     "q": "क्या पैदल चलने के संबंध में सभी अध्ययन एक समान थे?",
+     "a": "Viljanen और सहयोगियों द्वारा अध्ययन की गई अधिक उम्र की महिलाओं में, श्रवण क्षति वाली महिलाओं ने शुरुआत में अधिक बार 2 किमी पैदल चलने में बड़ी कठिनाइयों की सूचना दी। 3 वर्षों में पैदल चलने की नई कठिनाइयों के साथ संबंध सांख्यिकीय रूप से महत्वपूर्ण नहीं था (ऑड्स अनुपात 2.04, 95% CI 0.96 से 4.33)।{3}"
+    }
+   ],
+   "updated": "2 जनवरी 2027",
+   "credentialsNote": "ASCA Level 1 (स्ट्रेंथ और कंडीशनिंग) और ACE (एनाटॉमी और बायोमैकेनिक्स)। ये कोच के पास मौजूद प्रमाणपत्र हैं; इनमें से कोई भी चिकित्सा या आहार-विज्ञान योग्यता नहीं है। इनमें से कोई भी संस्था इस व्यवसाय या इस लेख का समर्थन नहीं करती। इस पृष्ठ पर उद्धृत पत्रिकाएँ, लेखक और संगठन केवल स्रोत के रूप में उद्धृत हैं और OnlineFitnessWorldwide या इस लेख का समर्थन नहीं करते।",
+   "labels": {
+    "home": "होम",
+    "blog": "ब्लॉग",
+    "why": "क्यों",
+    "how": "कैसे",
+    "dose": "डोज़",
+    "sources": "स्रोत",
+    "readIn": "इसे इस भाषा में पढ़ें",
+    "programs": "प्रोग्राम देखें",
+    "whatsapp": "WhatsApp पर पूछें",
+    "whatsappText": "नमस्ते Susmit, मैंने 50 के बाद शारीरिक गतिविधि और श्रवण हानि वाला लेख पढ़ा और परामर्श बुक करना चाहती/चाहता हूँ",
+    "skip": "सामग्री पर जाएँ",
+    "crumb": "50 के बाद शारीरिक गतिविधि और श्रवण हानि"
+   },
+   "authorLine": "लेखक: सुस्मित जालान, Online Fitness Worldwide में स्ट्रेंथ और कंडीशनिंग कोच।"
+  },
+  "es": {
+   "metaTitle": "Actividad física y pérdida de audición después de los 50: la evidencia",
+   "metaDescription": "Estudios sobre actividad física, caminata y caídas en mujeres y adultos mayores con o sin pérdida de audición, y un ensayo de intervención auditiva.",
+   "h1": "Actividad física y pérdida de audición después de los 50: la evidencia",
+   "dek": "Lo que indican los estudios realizados en Estados Unidos, Japón y Finlandia sobre la actividad física, la caminata, las caídas y la audición en mujeres y adultos mayores.",
+   "intro": [
+    "La Organización Mundial de la Salud (OMS) informa de que la prevalencia de la pérdida de audición aumenta con la edad: entre las personas mayores de 60 años, más del 25% presenta una pérdida de audición discapacitante. La OMS define la pérdida de audición discapacitante como una pérdida superior a 35 decibelios (dB) en el oído con mejor audición.{1}",
+    "La OMS también incluye la exposición a ruidos o sonidos fuertes entre los factores relacionados con la pérdida de audición a lo largo de la vida, e informa de que la pérdida de audición no atendida puede provocar aislamiento social, soledad y estigma.{1}",
+    "Los estudios siguientes abordan las dos direcciones de la relación: la actividad física medida antes de evaluaciones auditivas posteriores, y la actividad y la movilidad de personas que ya tenían pérdida de audición. Un riesgo relativo (RR), un cociente de riesgos instantáneos (HR) o una razón de probabilidades inferior a 1 indica una tasa o una probabilidad menor que en el grupo de referencia."
+   ],
+   "sections": [
+    {
+     "heading": "Estudios en mujeres",
+     "paras": [
+      "Curhan y sus colaboradores (2013) siguieron a 68,421 mujeres del Estudio de Salud de Enfermeras II (Nurses' Health Study II) de Estados Unidos entre 1989 y 2009. La cohorte general estaba formada por enfermeras tituladas de 25 a 42 años en 1989; la edad media de las participantes al inicio era de 34.5 años.{2}",
+      "A lo largo de más de 1.1 millones de años-persona, 11,286 mujeres comunicaron pérdida de audición. En comparación con las mujeres del quinto con menor actividad física, las del quinto con mayor actividad tuvieron un RR ajustado de 0.83 (IC del 95%: 0.78 a 0.88). En comparación con caminar menos de 1 hora por semana, caminar 4 o más horas por semana tuvo un RR ajustado de 0.85 (IC del 95%: 0.80 a 0.91).{2}",
+      "Viljanen y sus colaboradores (2009) estudiaron a 434 mujeres de 63 a 76 años, de las cuales 179 presentaban una discapacidad auditiva medida mediante audiometría. Al inicio, el 12.8% de las mujeres con discapacidad auditiva comunicó grandes dificultades para caminar 2 km, frente al 5.5% de las mujeres sin discapacidad auditiva. Su velocidad máxima media al caminar fue de 1.7 frente a 1.8 metros por segundo.{3}",
+      "En 3 años, 33 mujeres desarrollaron grandes dificultades para caminar. En las mujeres que tenían discapacidad auditiva al inicio, la razón de probabilidades ajustada por edad de presentar nuevas dificultades para caminar fue de 2.04 (IC del 95%: 0.96 a 4.33), un intervalo de confianza que incluía la ausencia de diferencia.{3}"
+     ]
+    },
+    {
+     "heading": "Actividad física y audición posterior en hombres y mujeres",
+     "paras": [
+      "Martinez-Amezcua y sus colaboradores (2023) estudiaron a 3,198 adultos del estudio estadounidense sobre el riesgo de aterosclerosis en comunidades (Atherosclerosis Risk in Communities). Su edad media en la evaluación de la mediana edad era de 50.9 años y el 41.1% eran hombres. La audición se evaluó en 2016 y 2017, unos 30 años después.{4}",
+      "En la mediana edad, 1,386 participantes (43.3%) declararon realizar al menos 150 minutos semanales de actividad física de ocio de intensidad moderada a vigorosa. En comparación con quienes declararon menos actividad, su umbral auditivo medio en etapas posteriores de la vida fue 1.51 dB menor (mejor), con un IC del 95% para la diferencia de 0.46 a 2.55 dB. La razón de riesgos relativos fue de 0.80 (IC del 95%: 0.65 a 0.99) para la pérdida de audición leve, 0.74 (IC del 95%: 0.59 a 0.93) para la moderada y 0.70 (IC del 95%: 0.52 a 0.95) para la grave, en cada caso en comparación con la audición normal.{4}",
+      "Los participantes que alcanzaron ese nivel de actividad tanto en la mediana edad como en etapas posteriores tuvieron un umbral auditivo medio 2.36 dB menor (IC del 95%: 0.81 a 3.90) que quienes nunca lo alcanzaron. Los autores señalaron que las diferencias clínicamente significativas son de 10 dB o más.{4}",
+      "Kawakami y sus colaboradores (2022) siguieron a 27,537 hombres y mujeres japoneses de 20 a 80 años que no tenían pérdida de audición al inicio. Entre 2002 y 2008, las pruebas auditivas detectaron una nueva pérdida de audición en 3,691 participantes.{5}",
+      "En comparación con la ausencia de actividad física de ocio, el HR ajustado fue de 0.93 (IC del 95%: 0.86 a 1.01) para algún nivel de actividad inferior a 525 MET-minutos por semana, y de 0.87 (IC del 95%: 0.81 a 0.95) para 525 MET-minutos por semana o más. Los MET-minutos combinan la intensidad y la duración de la actividad. Una mayor actividad se asoció con menos pérdida de audición en las frecuencias altas, pero no en las frecuencias bajas.{5}"
+     ]
+    }
+   ],
+   "listHeading": "Comparaciones y lo que encontraron las fuentes citadas",
+   "items": [
+    {
+     "name": "Mayor frente a menor actividad física en mujeres",
+     "why": "El quinto con mayor actividad tuvo un RR ajustado de 0.83 para la pérdida de audición autodeclarada.{2}"
+    },
+    {
+     "name": "Cumplir frente a no cumplir las recomendaciones de actividad en la mediana edad",
+     "why": "La razón de riesgos relativos de pérdida de audición grave frente a audición normal en etapas posteriores fue de 0.70.{4}"
+    },
+    {
+     "name": "Pérdida de audición frente a audición normal entre los 60 y los 69 años",
+     "why": "Los adultos con pérdida de audición pasaron 34.07 minutos más al día en conducta sedentaria.{6}"
+    },
+    {
+     "name": "Intervención auditiva frente a educación para la salud",
+     "why": "Los minutos activos diarios disminuyeron un 2.1% anual en ambos grupos durante 3 años.{8}"
+    }
+   ],
+   "enoughHeading": "Quiénes fueron estudiados y las limitaciones",
+   "enough": [
+    "El mayor estudio realizado exclusivamente en mujeres comenzó con enfermeras cuya edad media era de 34.5 años y se basó en la pérdida de audición autodeclarada.{2} La cohorte japonesa incluyó a adultos de un amplio rango de edades, de 20 a 80 años.{5} El estudio limitado a mujeres mayores incluyó a 434 participantes.{3}",
+    "Con excepción del ensayo de intervención auditiva, los estudios de esta página fueron observacionales.{2}{3}{4}{5}{6}{7} La revisión sistemática de Li y sus colaboradores (2025), que abarcó 13 publicaciones sobre adultos, concluyó que se necesitan ensayos controlados aleatorizados bien diseñados para aclarar si la actividad física causa diferencias en la audición.{9}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "Actividad y caídas en adultos con pérdida de audición",
+     "paras": [
+      "Kuo y sus colaboradores (2021) analizaron a 291 adultos estadounidenses de 60 a 69 años (edad media de 64.53 años; 139 hombres), mediante pruebas auditivas y monitores de actividad corporales de una encuesta realizada entre 2003 y 2004.{6}",
+      "Tras ajustar por edad, sexo, educación, raza o etnia y otras afecciones médicas, los adultos con pérdida de audición tuvieron 5.53 minutos menos al día de actividad física de intensidad moderada a vigorosa (IC del 95% para la diferencia: −10.15 a −0.90), 28.55 minutos menos de actividad física de intensidad ligera (IC del 95%: −53.07 a −4.02) y 34.07 minutos más de conducta sedentaria (IC del 95%: 8.32 a 59.82), en comparación con los adultos con audición normal.{6}",
+      "Lin y Ferrucci (2012) analizaron a 2,017 adultos estadounidenses de 40 a 69 años. De ellos, el 14.3% tenía pérdida de audición y el 4.9% comunicó haberse caído durante los 12 meses anteriores. En el análisis sin ajustar, cada 10 dB de pérdida de audición se asoció con 1.4 veces las probabilidades de comunicar una caída (IC del 95%: 1.3 a 1.5). Tras ajustar por factores demográficos y cardiovasculares y por la función del equilibrio, la razón de probabilidades fue de 1.6 (IC del 95%: 1.2 a 1.9).{7}"
+     ]
+    },
+    {
+     "heading": "Un ensayo aleatorizado de intervención auditiva",
+     "paras": [
+      "Schrack y sus colaboradores (2025) analizaron el ensayo ACHIEVE, en el que adultos de 70 a 84 años con pérdida de audición fueron asignados aleatoriamente a una intervención auditiva o a un grupo de control de educación para la salud. El ensayo original incluyó a 977 adultos; 847 formaron parte del análisis final, con una edad media de 76.2 años, y 440 (52%) eran mujeres.{8}",
+      "Unos monitores de muñeca midieron la actividad al inicio y después de 1, 2 y 3 años. En ambos grupos, la actividad total disminuyó un 2.7% al año y los minutos activos diarios un 2.1% al año. Los autores no encontraron diferencias apreciables entre los grupos.{8}"
+     ]
+    },
+    {
+     "heading": "Sobre OnlineFitnessWorldwide",
+     "paras": [
+      "OnlineFitnessWorldwide ofrece entrenamiento online en vivo 1:1 y en grupos pequeños—incluido fitness online patrocinado por anfitriones para invitados de boda, donde los anfitriones ofrecen sesiones en vivo gratuitas a sus invitados—con consulta por WhatsApp. Ninguno de los estudios citados en esta página evaluó sus sesiones."
+     ]
+    }
+   ],
+   "safety": [
+    "La página sobre pérdida de audición del Servicio Nacional de Salud del Reino Unido (NHS) indica: \"La pérdida de audición es común, sobre todo a medida que se envejece. Consulte a un médico de cabecera si tiene problemas de audición.\"{10}",
+    "Bajo el título \"Consejo urgente: solicite una cita urgente con un médico de cabecera u obtenga ayuda de NHS 111 si:\", el NHS incluye \"tiene una pérdida de audición repentina en 1 o ambos oídos\".{10}"
+   ],
+   "faq": [
+    {
+     "q": "¿Se asoció una mayor actividad física con menos pérdida de audición en las mujeres?",
+     "a": "En el Estudio de Salud de Enfermeras II, las mujeres del quinto con mayor actividad física tuvieron un menor riesgo de pérdida de audición autodeclarada que las del quinto con menor actividad (RR 0.83).{2} Se trató de una asociación observacional, y las mujeres de ese estudio tenían una edad media de 34.5 años al inicio.{2}"
+    },
+    {
+     "q": "¿Cambió la actividad física de los adultos mayores con una intervención auditiva?",
+     "a": "En el ensayo ACHIEVE con adultos de 70 a 84 años, la actividad física disminuyó de forma similar durante 3 años en los grupos de intervención auditiva y de educación para la salud.{8}"
+    },
+    {
+     "q": "¿Coincidieron todos los estudios sobre la caminata?",
+     "a": "Entre las mujeres mayores estudiadas por Viljanen y sus colaboradores, quienes tenían discapacidad auditiva comunicaron con más frecuencia grandes dificultades para caminar 2 km al inicio. La asociación con nuevas dificultades para caminar durante 3 años no fue estadísticamente significativa (razón de probabilidades 2.04, IC del 95%: 0.96 a 4.33).{3}"
+    }
+   ],
+   "updated": "2 de enero de 2027",
+   "credentialsNote": "ASCA Level 1 (fuerza y acondicionamiento) y ACE (anatomía y biomecánica). Son credenciales del entrenador; ninguna es una titulación médica ni de dietética. Ninguno de los dos organismos respalda este negocio ni este artículo. Las revistas, los autores y las organizaciones citados en esta página se citan solo como fuentes y no respaldan a OnlineFitnessWorldwide ni este artículo.",
+   "labels": {
+    "home": "Inicio",
+    "blog": "Blog",
+    "why": "Por qué",
+    "how": "Cómo",
+    "dose": "Dosis",
+    "sources": "Fuentes",
+    "readIn": "Leer en",
+    "programs": "Ver los programas",
+    "whatsapp": "Pregunta por WhatsApp",
+    "whatsappText": "Hola Susmit, leí el artículo sobre actividad física y pérdida de audición después de los 50 y me gustaría reservar una consulta",
+    "skip": "Saltar al contenido",
+    "crumb": "Actividad física y pérdida de audición después de los 50"
+   },
+   "authorLine": "Por Susmit Jalan, entrenador de fuerza y acondicionamiento en Online Fitness Worldwide."
+  },
+  "zh": {
+   "metaTitle": "50岁以后的身体活动与听力损失：证据",
+   "metaDescription": "关于有无听力损失的女性和老年人的身体活动、步行与跌倒的研究，以及一项听力干预试验。",
+   "h1": "50岁以后的身体活动与听力损失：证据",
+   "dek": "美国、日本和芬兰的研究如何报告女性和老年人的身体活动、步行、跌倒与听力。",
+   "intro": [
+    "世界卫生组织（WHO）报告称，听力损失的患病率随年龄增长而上升：在60岁以上的人群中，超过25%受到致残性听力损失的影响。WHO将致残性听力损失定义为听力较好一侧耳朵的听力损失超过35分贝（dB）。{1}",
+    "WHO还将暴露于巨大的噪声或声音列为贯穿生命全程、与听力损失相关的因素之一，并报告称，未经处理的听力损失可导致社会隔离、孤独和污名。{1}",
+    "以下研究涉及这种关系的两个方向：在后续听力评估之前测量的身体活动，以及已有听力损失者的活动和行动能力。相对风险（RR）、风险比（HR）或比值比低于1，表示比率或几率低于参照组。"
+   ],
+   "sections": [
+    {
+     "heading": "女性研究",
+     "paras": [
+      "Curhan及其同事（2013年）从1989年至2009年随访了美国护士健康研究II（Nurses' Health Study II）中的68,421名女性。该整体队列由1989年时年龄为25至42岁的注册护士组成；参与者在起始时的平均年龄为34.5岁。{2}",
+      "在累计超过110万人年的随访中，有11,286名女性报告了听力损失。与身体活动处于最低五分之一的女性相比，处于最高五分之一的女性调整后RR为0.83（95% CI 0.78至0.88）。与每周步行少于1小时相比，每周步行4小时或以上的调整后RR为0.85（95% CI 0.80至0.91）。{2}",
+      "Viljanen及其同事（2009年）研究了434名63至76岁的女性，其中179人经听力测定存在听力障碍。起始时，12.8%的听力障碍女性报告步行2公里有严重困难，而无听力障碍的女性中这一比例为5.5%。她们的平均最大步行速度分别为每秒1.7米和每秒1.8米。{3}",
+      "在3年期间，33名女性出现了严重的步行困难。对于起始时有听力障碍的女性，新发步行困难的年龄调整后比值比为2.04（95% CI 0.96至4.33），该置信区间包含无差异的情况。{3}"
+     ]
+    },
+    {
+     "heading": "男性和女性的身体活动与日后听力",
+     "paras": [
+      "Martinez-Amezcua及其同事（2023年）研究了美国社区动脉粥样硬化风险研究（Atherosclerosis Risk in Communities）中的3,198名成年人。他们在中年评估时的平均年龄为50.9岁，41.1%为男性。听力测试于2016年至2017年进行，约为30年后。{4}",
+      "中年时，1,386名参与者（43.3%）报告每周进行至少150分钟的中等至剧烈强度休闲身体活动。与报告活动量较少者相比，他们晚年的平均听阈低1.51 dB（即听力更好），差值的95% CI为0.46至2.55 dB。与正常听力相比，轻度听力损失的相对风险比为0.80（95% CI 0.65至0.99），中度听力损失为0.74（95% CI 0.59至0.93），重度听力损失为0.70（95% CI 0.52至0.95）。{4}",
+      "在中年和晚年均达到该活动水平的参与者，其平均听阈比从未达到者低2.36 dB（95% CI 0.81至3.90）。作者指出，具有临床意义的差异为10 dB或以上。{4}",
+      "Kawakami及其同事（2022年）随访了27,537名起始时没有听力损失的日本男性和女性，年龄为20至80岁。在2002年至2008年期间，听力测试在3,691名参与者中检出了新发听力损失。{5}",
+      "与没有休闲身体活动相比，有活动但每周低于525 MET分钟者的调整后HR为0.93（95% CI 0.86至1.01），每周525 MET分钟或以上者的调整后HR为0.87（95% CI 0.81至0.95）。MET分钟综合了活动的强度和持续时间。较多的活动与较少的高频听力损失相关，但与低频听力损失无关。{5}"
+     ]
+    }
+   ],
+   "listHeading": "各项比较及所引用资料的发现",
+   "items": [
+    {
+     "name": "女性中最高与最低的身体活动比较",
+     "why": "最高五分之一组自报听力损失的调整后RR为0.83。{2}"
+    },
+    {
+     "name": "中年时达到与未达到活动建议的比较",
+     "why": "晚年重度听力损失相对于正常听力的相对风险比为0.70。{4}"
+    },
+    {
+     "name": "60至69岁听力损失与正常听力的比较",
+     "why": "有听力损失的成年人每天的久坐行为多34.07分钟。{6}"
+    },
+    {
+     "name": "听力干预与健康教育的比较",
+     "why": "在3年期间，两组每天的活动分钟数每年均下降2.1%。{8}"
+    }
+   ],
+   "enoughHeading": "研究对象与局限",
+   "enough": [
+    "规模最大的纯女性研究起始时纳入的护士平均年龄为34.5岁，且依赖自我报告的听力损失。{2}日本队列纳入了年龄跨度很大的成年人，从20岁到80岁。{5}仅纳入年长女性的研究有434名参与者。{3}",
+    "除听力干预试验外，本页所述研究均为观察性研究。{2}{3}{4}{5}{6}{7}Li及其同事（2025年）的系统综述涵盖了13篇关于成年人的文献，结论是需要设计良好的随机对照试验，以明确身体活动是否会导致听力差异。{9}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "有听力损失的成年人的活动与跌倒",
+     "paras": [
+      "Kuo及其同事（2021年）利用2003年至2004年一项调查中的听力测试和随身活动监测仪数据，分析了291名60至69岁的美国成年人（平均年龄64.53岁；139名男性）。{6}",
+      "在对年龄、性别、教育程度、种族或族裔以及其他健康状况进行调整后，与听力正常的成年人相比，有听力损失的成年人每天中等至剧烈强度身体活动少5.53分钟（差值的95% CI −10.15至−0.90），低强度身体活动少28.55分钟（95% CI −53.07至−4.02），久坐行为多34.07分钟（95% CI 8.32至59.82）。{6}",
+      "Lin和Ferrucci（2012年）分析了2,017名40至69岁的美国成年人。其中14.3%有听力损失，4.9%报告在过去12个月中跌倒过。在未调整分析中，每10 dB的听力损失与报告跌倒的1.4倍几率相关（95% CI 1.3至1.5）。在调整人口统计学因素、心血管因素和平衡功能后，比值比为1.6（95% CI 1.2至1.9）。{7}"
+     ]
+    },
+    {
+     "heading": "一项听力干预随机试验",
+     "paras": [
+      "Schrack及其同事（2025年）分析了ACHIEVE试验。该试验将70至84岁有听力损失的成年人随机分配至听力干预组或健康教育对照组。原试验包括977名成年人；最终分析纳入847人，平均年龄76.2岁，其中440人（52%）为女性。{8}",
+      "腕戴式监测仪在起始时以及1、2和3年后测量了活动情况。在两组中，总活动量每年下降2.7%，每天的活动分钟数每年下降2.1%。作者未发现两组之间存在明显差异。{8}"
+     ]
+    },
+    {
+     "heading": "关于 OnlineFitnessWorldwide",
+     "paras": [
+      "OnlineFitnessWorldwide 提供实时在线一对一及小团体指导——包括由婚礼主办方赞助的婚礼宾客在线健身，即主办方为宾客提供免费实时在线课程——通过 WhatsApp 预约咨询。本页引用的研究均未测试其课程。"
+     ]
+    }
+   ],
+   "safety": [
+    "英国国民医疗服务体系（NHS）的听力损失页面指出：\"听力损失很常见，尤其是随着年龄增长。如果您有听力问题，请咨询全科医生。\"{10}",
+    "在\"紧急建议：如果出现以下情况，请预约紧急全科医生门诊或向NHS 111求助：\"这一标题下，NHS列出了\"1只或双耳突然丧失听力\"。{10}"
+   ],
+   "faq": [
+    {
+     "q": "在女性中，较多的身体活动是否与较少的听力损失相关？",
+     "a": "在护士健康研究II中，身体活动处于最高五分之一的女性，其自报听力损失的风险低于最低五分之一的女性（RR 0.83）。{2}这是一种观察性关联，该研究中的女性在起始时的平均年龄为34.5岁。{2}"
+    },
+    {
+     "q": "听力干预是否改变了老年人的身体活动？",
+     "a": "在针对70至84岁成年人的ACHIEVE试验中，听力干预组和健康教育组的身体活动在3年期间出现了相似的下降。{8}"
+    },
+    {
+     "q": "所有关于步行的研究结果是否一致？",
+     "a": "在Viljanen及其同事研究的年长女性中，有听力障碍者在起始时更常报告步行2公里有严重困难。听力障碍与3年内新发步行困难之间的关联无统计学意义（比值比2.04，95% CI 0.96至4.33）。{3}"
+    }
+   ],
+   "updated": "2027年1月2日",
+   "credentialsNote": "ASCA Level 1（力量与体能）和 ACE（解剖学与生物力学）。这些是教练持有的资格证书，均不是医学或营养学资质。两家机构均不为本业务或本文背书。本页引用的期刊、作者和机构仅作为来源引用，不为 OnlineFitnessWorldwide 或本文背书。",
+   "labels": {
+    "home": "首页",
+    "blog": "博客",
+    "why": "为什么",
+    "how": "怎么做",
+    "dose": "训练量",
+    "sources": "参考来源",
+    "readIn": "其他语言版本",
+    "programs": "查看课程",
+    "whatsapp": "通过WhatsApp咨询",
+    "whatsappText": "你好 Susmit，我读了关于50岁以后的身体活动与听力损失的文章，想预约咨询",
+    "skip": "跳到正文",
+    "crumb": "50岁以后的身体活动与听力损失"
+   },
+   "authorLine": "作者：Susmit Jalan，Online Fitness Worldwide 力量与体能教练。"
+  },
+  "ja": {
+   "metaTitle": "50歳以降の身体活動と難聴：エビデンス",
+   "metaDescription": "難聴のある人とない人を含む女性や高齢者の身体活動、歩行、転倒に関する研究と、聴覚への介入試験。",
+   "h1": "50歳以降の身体活動と難聴：エビデンス",
+   "dek": "米国、日本、フィンランドの研究が報告する、女性と高齢者の身体活動、歩行、転倒、聴力の関係。",
+   "intro": [
+    "世界保健機関（WHO）は、難聴の有病率は年齢とともに上昇し、60歳を超える人の25%以上が生活に支障をきたす難聴の影響を受けていると報告しています。WHOは、生活に支障をきたす難聴を、聴力の良い方の耳で35デシベル（dB）を超える難聴と定義しています。{1}",
+    "WHOはまた、大きな騒音や音への曝露を生涯を通じて難聴に関連する要因の一つに挙げており、対処されない難聴は社会的孤立、孤独、偏見につながり得ると報告しています。{1}",
+    "以下の研究は、この関係を両方向から扱っています。後の聴力評価より前に測定された身体活動と、すでに難聴のある人の活動や移動能力です。相対リスク（RR）、ハザード比（HR）、オッズ比が1未満であれば、基準群より発生率またはオッズが低いことを示します。"
+   ],
+   "sections": [
+    {
+     "heading": "女性を対象とした研究",
+     "paras": [
+      "Curhanら（2013年）は、米国の看護師健康研究II（Nurses' Health Study II）に参加した女性68,421人を1989年から2009年まで追跡しました。コホート全体は、1989年時点で25～42歳の女性看護師で構成され、参加者の開始時の平均年齢は34.5歳でした。{2}",
+      "110万人年を超える追跡期間中に、11,286人の女性が難聴を報告しました。身体活動が最も少ない5分の1の女性と比べ、最も多い5分の1の女性の調整済みRRは0.83（95% CI 0.78～0.88）でした。週1時間未満の歩行と比べ、週4時間以上の歩行の調整済みRRは0.85（95% CI 0.80～0.91）でした。{2}",
+      "Viljanenら（2009年）は、63～76歳の女性434人を調査し、そのうち179人には聴力検査で測定された聴覚障害がありました。開始時に、聴覚障害のある女性の12.8%が2 kmの歩行に大きな困難があると報告したのに対し、聴覚障害のない女性では5.5%でした。平均最大歩行速度は、それぞれ毎秒1.7メートルと毎秒1.8メートルでした。{3}",
+      "3年間で、33人の女性に大きな歩行困難が生じました。開始時に聴覚障害のあった女性では、新たな歩行困難に対する年齢調整済みオッズ比は2.04（95% CI 0.96～4.33）で、この信頼区間には差がない場合も含まれていました。{3}"
+     ]
+    },
+    {
+     "heading": "男女における身体活動とその後の聴力",
+     "paras": [
+      "Martinez-Amezcuaら（2023年）は、米国の地域動脈硬化リスク研究（Atherosclerosis Risk in Communities）に参加した成人3,198人を調査しました。中年期の評価時の平均年齢は50.9歳で、41.1%が男性でした。聴力は約30年後の2016～2017年に検査されました。{4}",
+      "中年期に、1,386人（43.3%）が週150分以上の中強度から高強度の余暇身体活動を行っていると報告しました。それより少ないと報告した人と比べ、彼らの老年期の平均聴力閾値は1.51 dB低く（良好で）、差の95% CIは0.46～2.55 dBでした。正常な聴力と比較した相対リスク比は、軽度の難聴で0.80（95% CI 0.65～0.99）、中等度の難聴で0.74（95% CI 0.59～0.93）、重度の難聴で0.70（95% CI 0.52～0.95）でした。{4}",
+      "中年期と老年期の両方でこの活動水準を満たした参加者は、一度も満たさなかった参加者と比べ、平均聴力閾値が2.36 dB低い値でした（95% CI 0.81～3.90）。著者らは、臨床的に意味のある差は10 dB以上であると述べています。{4}",
+      "Kawakamiら（2022年）は、開始時に難聴のなかった20～80歳の日本人男女27,537人を追跡しました。2002年から2008年の間に、聴力検査で3,691人の参加者に新たな難聴が検出されました。{5}",
+      "余暇の身体活動がない場合と比べ、調整済みHRは、活動があるものの週525 MET分未満の場合で0.93（95% CI 0.86～1.01）、週525 MET分以上の場合で0.87（95% CI 0.81～0.95）でした。MET分は活動の強度と時間を組み合わせた指標です。活動量が多いことは高周波数の難聴の少なさと関連していましたが、低周波数の難聴とは関連していませんでした。{5}"
+     ]
+    }
+   ],
+   "listHeading": "比較と引用資料の結果",
+   "items": [
+    {
+     "name": "女性における身体活動が最も多い群と最も少ない群",
+     "why": "最も活動量の多い5分の1では、自己報告による難聴の調整済みRRが0.83でした。{2}"
+    },
+    {
+     "name": "中年期に活動の推奨量を満たした人と満たさなかった人",
+     "why": "老年期の正常な聴力に対する重度難聴の相対リスク比は0.70でした。{4}"
+    },
+    {
+     "name": "60～69歳における難聴と正常な聴力",
+     "why": "難聴のある成人は、座位行動に1日当たり34.07分多く時間を費やしていました。{6}"
+    },
+    {
+     "name": "聴覚への介入と健康教育",
+     "why": "3年間にわたり、1日の活動時間（分）は両群で毎年2.1%減少しました。{8}"
+    }
+   ],
+   "enoughHeading": "研究対象者と限界",
+   "enough": [
+    "女性のみを対象とした最大の研究は、平均年齢34.5歳の看護師を開始時の対象とし、自己報告による難聴に依拠していました。{2}日本のコホートには、20歳から80歳までの幅広い年齢の成人が含まれていました。{5}高齢女性に限定した研究の参加者は434人でした。{3}",
+    "聴覚への介入試験を除き、このページの研究はすべて観察研究でした。{2}{3}{4}{5}{6}{7}成人に関する13件の文献を対象としたLiら（2025年）の系統的レビューは、身体活動が聴力の違いを引き起こすかどうかを明らかにするには、適切に設計されたランダム化比較試験が必要であると結論づけました。{9}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "難聴のある成人の活動と転倒",
+     "paras": [
+      "Kuoら（2021年）は、2003～2004年に実施された調査の聴力検査と身体装着型活動量計のデータを用いて、60～69歳の米国成人291人（平均年齢64.53歳、男性139人）を分析しました。{6}",
+      "年齢、性別、教育、人種または民族、その他の疾患を調整した後、難聴のある成人は正常な聴力の成人と比べ、1日当たりの中強度から高強度の身体活動が5.53分少なく（差の95% CI −10.15～−0.90）、低強度の身体活動が28.55分少なく（95% CI −53.07～−4.02）、座位行動が34.07分多くなっていました（95% CI 8.32～59.82）。{6}",
+      "LinとFerrucci（2012年）は、40～69歳の米国成人2,017人を分析しました。そのうち14.3%に難聴があり、4.9%が過去12か月間の転倒を報告しました。未調整の分析では、10 dBの難聴ごとに、転倒を報告するオッズが1.4倍でした（95% CI 1.3～1.5）。人口統計学的要因、心血管要因、平衡機能を調整した後のオッズ比は1.6でした（95% CI 1.2～1.9）。{7}"
+     ]
+    },
+    {
+     "heading": "聴覚への介入に関するランダム化試験",
+     "paras": [
+      "Schrackら（2025年）は、難聴のある70～84歳の成人を聴覚への介入群または健康教育の対照群に無作為に割り付けたACHIEVE試験を分析しました。元の試験には成人977人が参加し、最終分析の対象は847人で、平均年齢は76.2歳、440人（52%）が女性でした。{8}",
+      "手首装着型の測定器により、開始時と1、2、3年後に活動量が測定されました。両群とも、総活動量は年2.7%、1日の活動時間（分）は年2.1%減少しました。著者らは、群間に目立った差は認められなかったとしています。{8}"
+     ]
+    },
+    {
+     "heading": "OnlineFitnessWorldwide について",
+     "paras": [
+      "OnlineFitnessWorldwide は、ライブオンラインの1対1および少人数グループ指導（結婚式の主催者がゲストに無料のライブオンラインセッションを提供するホスト協賛型ゲストフィットネスを含む）を提供しており、相談は WhatsApp で受け付けています。本ページに引用された研究はいずれも同サービスのセッションを検証したものではありません。"
+     ]
+    }
+   ],
+   "safety": [
+    "英国国民保健サービス（NHS）の難聴に関するページには、次のように記されています。\"難聴はよく見られ、特に年齢を重ねると多くなります。聴力に問題がある場合は、かかりつけ医に相談してください。\"{10}",
+    "\"緊急時の助言：次の場合は、かかりつけ医の緊急診察を予約するか、NHS 111に助けを求めてください：\"という見出しの下で、NHSは\"片方または両方の耳で突然聴力が低下した\"を挙げています。{10}"
+   ],
+   "faq": [
+    {
+     "q": "女性では、身体活動が多いことと難聴の少なさに関連がありましたか？",
+     "a": "看護師健康研究IIでは、身体活動が最も多い5分の1の女性は、最も少ない5分の1の女性より、自己報告による難聴のリスクが低い結果でした（RR 0.83）。{2}これは観察研究における関連であり、この研究の女性の開始時の平均年齢は34.5歳でした。{2}"
+    },
+    {
+     "q": "聴覚への介入によって高齢者の身体活動は変化しましたか？",
+     "a": "70～84歳の成人を対象としたACHIEVE試験では、聴覚への介入群と健康教育群で、3年間に身体活動が同様に減少しました。{8}"
+    },
+    {
+     "q": "歩行に関する研究結果はすべて一致していましたか？",
+     "a": "Viljanenらが調査した高齢女性では、聴覚障害のある人が開始時に2 kmの歩行に大きな困難があると報告する割合が高くなっていました。3年間の新たな歩行困難との関連は統計的に有意ではありませんでした（オッズ比2.04、95% CI 0.96～4.33）。{3}"
+    }
+   ],
+   "updated": "2027年1月2日",
+   "credentialsNote": "ASCA Level 1（ストレングス＆コンディショニング）と ACE（解剖学とバイオメカニクス）。これらはコーチが保有する資格であり、いずれも医療資格や管理栄養士資格ではありません。いずれの団体もこの事業やこの記事を推奨していません。このページで引用している学術誌、著者、団体は情報源として引用しているだけであり、OnlineFitnessWorldwide やこの記事を推奨するものではありません。",
+   "labels": {
+    "home": "ホーム",
+    "blog": "ブログ",
+    "why": "なぜ",
+    "how": "やり方",
+    "dose": "回数・量",
+    "sources": "出典",
+    "readIn": "他の言語で読む",
+    "programs": "プログラムを見る",
+    "whatsapp": "WhatsAppで質問する",
+    "whatsappText": "こんにちは、Susmitさん。50歳以降の身体活動と難聴についての記事を読みました。相談を予約したいです",
+    "skip": "本文へスキップ",
+    "crumb": "50歳以降の身体活動と難聴"
+   },
+   "authorLine": "執筆：Susmit Jalan、Online Fitness Worldwide のストレングス＆コンディショニングコーチ。"
+  },
+  "gu": {
+   "metaTitle": "50 પછી શારીરિક પ્રવૃત્તિ અને સાંભળવાની ક્ષમતામાં ઘટાડો: પુરાવા",
+   "metaDescription": "સાંભળવાની ક્ષમતામાં ઘટાડો ધરાવતી અને ન ધરાવતી મહિલાઓ તથા વૃદ્ધોમાં શારીરિક પ્રવૃત્તિ, ચાલવા અને પડી જવા અંગેના અભ્યાસો અને શ્રવણ હસ્તક્ષેપની એક ટ્રાયલ.",
+   "h1": "50 પછી શારીરિક પ્રવૃત્તિ અને સાંભળવાની ક્ષમતામાં ઘટાડો: પુરાવા",
+   "dek": "યુનાઇટેડ સ્ટેટ્સ, જાપાન અને ફિનલેન્ડના અભ્યાસો મહિલાઓ અને વૃદ્ધોમાં શારીરિક પ્રવૃત્તિ, ચાલવા, પડી જવા અને સાંભળવાની ક્ષમતા વિશે શું જણાવે છે.",
+   "intro": [
+    "વિશ્વ સ્વાસ્થ્ય સંસ્થા (WHO) જણાવે છે કે ઉંમર સાથે સાંભળવાની ક્ષમતામાં ઘટાડો થવાનું પ્રમાણ વધે છે: 60 વર્ષથી વધુ ઉંમરના લોકોમાં 25%થી વધુ લોકો અપંગતા સર્જતા શ્રવણ ઘટાડાથી પ્રભાવિત છે. WHO વધુ સારી રીતે સાંભળતા કાનમાં 35 ડેસિબલ (dB) કરતાં વધુ શ્રવણ ઘટાડાને અપંગતા સર્જતા શ્રવણ ઘટાડા તરીકે વ્યાખ્યાયિત કરે છે.{1}",
+    "WHO મોટા અવાજ કે તીવ્ર ધ્વનિઓના સંપર્કને પણ જીવનકાળ દરમિયાન શ્રવણ ઘટાડા સાથે સંબંધિત પરિબળોમાં સામેલ કરે છે, અને જણાવે છે કે જે શ્રવણ ઘટાડાનું નિવારણ કે વ્યવસ્થાપન કરવામાં આવ્યું ન હોય તે સામાજિક અલગતા, એકલતા અને કલંક તરફ દોરી શકે છે.{1}",
+    "નીચેના અભ્યાસો આ સંબંધની બંને દિશાઓને આવરી લે છે: પછીથી કરવામાં આવેલા શ્રવણ મૂલ્યાંકન પહેલાં માપવામાં આવેલી શારીરિક પ્રવૃત્તિ, અને જે લોકોમાં પહેલેથી શ્રવણ ઘટાડો હતો તેમની પ્રવૃત્તિ તથા હલનચલનની ક્ષમતા. સાપેક્ષ જોખમ (RR), હૅઝાર્ડ રેશિયો (HR) અથવા ઑડ્સ રેશિયો 1 કરતાં ઓછો હોય તેનો અર્થ છે કે સંદર્ભ જૂથની તુલનામાં દર અથવા ઑડ્સ ઓછા છે."
+   ],
+   "sections": [
+    {
+     "heading": "મહિલાઓ પરના અભ્યાસો",
+     "paras": [
+      "Curhan અને સહકાર્યકરોએ (2013) અમેરિકાના નર્સીસ હેલ્થ સ્ટડી II (Nurses' Health Study II)ની 68,421 મહિલાઓનું 1989થી 2009 સુધી અનુસરણ કર્યું. વ્યાપક જૂથમાં એવી રજિસ્ટર્ડ નર્સો હતી જેમની ઉંમર 1989માં 25થી 42 વર્ષ હતી; શરૂઆતમાં સહભાગીઓની સરેરાશ ઉંમર 34.5 વર્ષ હતી.{2}",
+      "11 લાખથી વધુ વ્યક્તિ-વર્ષોના સમયગાળા દરમિયાન, 11,286 મહિલાઓએ શ્રવણ ઘટાડાની જાણ કરી. શારીરિક પ્રવૃત્તિના સૌથી નીચલા પાંચમા ભાગની મહિલાઓની તુલનામાં, સૌથી ઉપલા પાંચમા ભાગની મહિલાઓ માટે સમાયોજિત RR 0.83 (95% CI 0.78થી 0.88) હતો. અઠવાડિયે 1 કલાકથી ઓછું ચાલવાની તુલનામાં, અઠવાડિયે 4 કે તેથી વધુ કલાક ચાલવા માટે સમાયોજિત RR 0.85 (95% CI 0.80થી 0.91) હતો.{2}",
+      "Viljanen અને સહકાર્યકરોએ (2009) 63થી 76 વર્ષની 434 મહિલાઓનો અભ્યાસ કર્યો, જેમાંથી 179ને શ્રવણ પરીક્ષણ દ્વારા માપવામાં આવેલી શ્રવણ ક્ષતિ હતી. શરૂઆતમાં, શ્રવણ ક્ષતિ ધરાવતી 12.8% મહિલાઓએ 2 કિમી ચાલવામાં મોટી મુશ્કેલીની જાણ કરી હતી, જ્યારે શ્રવણ ક્ષતિ વિનાની મહિલાઓમાં આ પ્રમાણ 5.5% હતું. તેમની સરેરાશ મહત્તમ ચાલવાની ઝડપ અનુક્રમે પ્રતિ સેકન્ડ 1.7 અને 1.8 મીટર હતી.{3}",
+      "3 વર્ષ દરમિયાન, 33 મહિલાઓમાં ચાલવામાં મોટી મુશ્કેલીઓ ઊભી થઈ. શરૂઆતમાં શ્રવણ ક્ષતિ ધરાવતી મહિલાઓ માટે ચાલવામાં નવી મુશ્કેલીઓનો ઉંમર-સમાયોજિત ઑડ્સ રેશિયો 2.04 (95% CI 0.96થી 4.33) હતો; આ વિશ્વાસ અંતરાલમાં કોઈ તફાવત ન હોવાની સ્થિતિનો પણ સમાવેશ થતો હતો.{3}"
+     ]
+    },
+    {
+     "heading": "પુરુષો અને મહિલાઓમાં શારીરિક પ્રવૃત્તિ અને પછીની શ્રવણ ક્ષમતા",
+     "paras": [
+      "Martinez-Amezcua અને સહકાર્યકરોએ (2023) અમેરિકાના એથેરોસ્ક્લેરોસિસ રિસ્ક ઇન કમ્યુનિટીઝ (Atherosclerosis Risk in Communities) અભ્યાસના 3,198 પુખ્ત વ્યક્તિઓનો અભ્યાસ કર્યો. મધ્યમ વયના મૂલ્યાંકન સમયે તેમની સરેરાશ ઉંમર 50.9 વર્ષ હતી અને 41.1% પુરુષો હતા. લગભગ 30 વર્ષ પછી, 2016થી 2017માં શ્રવણ ક્ષમતાનું પરીક્ષણ કરવામાં આવ્યું હતું.{4}",
+      "મધ્યમ વયમાં, 1,386 સહભાગીઓએ (43.3%) અઠવાડિયે ઓછામાં ઓછી 150 મિનિટ મધ્યમથી તીવ્ર મુક્ત સમયની શારીરિક પ્રવૃત્તિ કરવાનું જણાવ્યું હતું. ઓછી પ્રવૃત્તિની જાણ કરનારાઓની તુલનામાં, પછીની ઉંમરે તેમની સરેરાશ શ્રવણ મર્યાદા 1.51 dB ઓછી (વધુ સારી) હતી, અને આ તફાવત માટે 95% CI 0.46થી 2.55 dB હતો. સામાન્ય શ્રવણની તુલનામાં સાપેક્ષ જોખમનો ગુણોત્તર હળવા શ્રવણ ઘટાડા માટે 0.80 (95% CI 0.65થી 0.99), મધ્યમ શ્રવણ ઘટાડા માટે 0.74 (95% CI 0.59થી 0.93) અને ગંભીર શ્રવણ ઘટાડા માટે 0.70 (95% CI 0.52થી 0.95) હતો.{4}",
+      "જે સહભાગીઓએ મધ્યમ વયમાં અને પછીની ઉંમરે બંને સમયે પ્રવૃત્તિનું આ સ્તર પૂરું કર્યું હતું, તેમની સરેરાશ શ્રવણ મર્યાદા જેમણે ક્યારેય તે પૂરું નહોતું કર્યું તેમના કરતાં 2.36 dB ઓછી (95% CI 0.81થી 3.90) હતી. લેખકોએ નોંધ્યું હતું કે તબીબી રીતે મહત્ત્વના તફાવતો 10 dB અથવા તેથી વધુ હોય છે.{4}",
+      "Kawakami અને સહકાર્યકરોએ (2022) 20થી 80 વર્ષના 27,537 જાપાની પુરુષો અને મહિલાઓનું અનુસરણ કર્યું, જેમને શરૂઆતમાં શ્રવણ ઘટાડો નહોતો. 2002થી 2008 વચ્ચે, શ્રવણ પરીક્ષણોમાં 3,691 સહભાગીઓમાં નવા શ્રવણ ઘટાડાનું નિદાન થયું.{5}",
+      "મુક્ત સમયની કોઈ શારીરિક પ્રવૃત્તિ ન કરવાની તુલનામાં, અઠવાડિયે 525 MET-મિનિટથી ઓછી કેટલીક પ્રવૃત્તિ માટે સમાયોજિત HR 0.93 (95% CI 0.86થી 1.01) હતો, અને અઠવાડિયે 525 MET-મિનિટ કે તેથી વધુ પ્રવૃત્તિ માટે 0.87 (95% CI 0.81થી 0.95) હતો. MET-મિનિટ પ્રવૃત્તિની તીવ્રતા અને અવધિને જોડે છે. વધુ પ્રવૃત્તિ ઊંચી આવૃત્તિના ઓછા શ્રવણ ઘટાડા સાથે સંકળાયેલી હતી, પરંતુ નીચી આવૃત્તિના શ્રવણ ઘટાડા સાથે સંકળાયેલી નહોતી.{5}"
+     ]
+    }
+   ],
+   "listHeading": "તુલનાઓ અને ટાંકેલા સ્રોતોએ શું શોધ્યું",
+   "items": [
+    {
+     "name": "મહિલાઓમાં સૌથી વધુ વિરુદ્ધ સૌથી ઓછી શારીરિક પ્રવૃત્તિ",
+     "why": "સૌથી ઉપલા પાંચમા ભાગમાં સ્વ-જાણ કરેલા શ્રવણ ઘટાડા માટે સમાયોજિત RR 0.83 હતો.{2}"
+    },
+    {
+     "name": "મધ્યમ વયમાં પ્રવૃત્તિની ભલામણો પૂરી કરવી વિરુદ્ધ પૂરી ન કરવી",
+     "why": "પછીની ઉંમરે સામાન્ય શ્રવણની તુલનામાં ગંભીર શ્રવણ ઘટાડાનો સાપેક્ષ જોખમ ગુણોત્તર 0.70 હતો.{4}"
+    },
+    {
+     "name": "60થી 69 વર્ષની ઉંમરે શ્રવણ ઘટાડો વિરુદ્ધ સામાન્ય શ્રવણ",
+     "why": "શ્રવણ ઘટાડો ધરાવતી પુખ્ત વ્યક્તિઓએ દરરોજ 34.07 મિનિટ વધુ સમય બેસી રહેવા કે સૂઈ રહેવા જેવી નિષ્ક્રિય સ્થિતિમાં વિતાવ્યો.{6}"
+    },
+    {
+     "name": "શ્રવણ હસ્તક્ષેપ વિરુદ્ધ આરોગ્ય શિક્ષણ",
+     "why": "3 વર્ષ દરમિયાન બંને જૂથોમાં દરરોજના સક્રિય મિનિટોમાં વાર્ષિક 2.1% ઘટાડો થયો.{8}"
+    }
+   ],
+   "enoughHeading": "કોનો અભ્યાસ થયો અને મર્યાદાઓ",
+   "enough": [
+    "ફક્ત મહિલાઓ પરનો સૌથી મોટો અભ્યાસ એવી નર્સોથી શરૂ થયો હતો જેમની સરેરાશ ઉંમર 34.5 વર્ષ હતી, અને તે સ્વ-જાણ કરેલા શ્રવણ ઘટાડા પર આધારિત હતો.{2} જાપાની જૂથમાં 20થી 80 વર્ષ સુધીની વ્યાપક ઉંમરની પુખ્ત વ્યક્તિઓ સામેલ હતી.{5} ફક્ત વૃદ્ધ મહિલાઓ સુધી મર્યાદિત અભ્યાસમાં 434 સહભાગીઓ હતી.{3}",
+    "શ્રવણ હસ્તક્ષેપની ટ્રાયલ સિવાય, આ પૃષ્ઠ પરના અભ્યાસો અવલોકનાત્મક હતા.{2}{3}{4}{5}{6}{7} પુખ્ત વ્યક્તિઓ પરના 13 પ્રકાશનોને આવરી લેતી Li અને સહકાર્યકરોની (2025) વ્યવસ્થિત સમીક્ષાએ તારણ કાઢ્યું કે શારીરિક પ્રવૃત્તિ શ્રવણમાં તફાવતો પેદા કરે છે કે કેમ તે સ્પષ્ટ કરવા માટે સારી રીતે આયોજિત યાદચ્છિક નિયંત્રિત ટ્રાયલની જરૂર છે.{9}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "શ્રવણ ઘટાડો ધરાવતી પુખ્ત વ્યક્તિઓમાં પ્રવૃત્તિ અને પડી જવું",
+     "paras": [
+      "Kuo અને સહકાર્યકરોએ (2021) 2003થી 2004માં કરવામાં આવેલા સર્વેક્ષણના શ્રવણ પરીક્ષણો અને શરીર પર પહેરવાના પ્રવૃત્તિ મોનિટરોનો ઉપયોગ કરીને 60થી 69 વર્ષની 291 અમેરિકી પુખ્ત વ્યક્તિઓ (સરેરાશ ઉંમર 64.53 વર્ષ; 139 પુરુષો)નું વિશ્લેષણ કર્યું.{6}",
+      "ઉંમર, લિંગ, શિક્ષણ, જાતિ કે વંશીયતા અને અન્ય તબીબી સ્થિતિઓ માટે સમાયોજન કર્યા પછી, સામાન્ય શ્રવણ ધરાવતી પુખ્ત વ્યક્તિઓની તુલનામાં શ્રવણ ઘટાડો ધરાવતી પુખ્ત વ્યક્તિઓમાં દરરોજ મધ્યમથી તીવ્ર શારીરિક પ્રવૃત્તિ 5.53 મિનિટ ઓછી (તફાવત માટે 95% CI −10.15થી −0.90), હળવી તીવ્રતાની શારીરિક પ્રવૃત્તિ 28.55 મિનિટ ઓછી (95% CI −53.07થી −4.02) અને બેસી રહેવા કે સૂઈ રહેવા જેવી નિષ્ક્રિય સ્થિતિ 34.07 મિનિટ વધુ (95% CI 8.32થી 59.82) હતી.{6}",
+      "Lin અને Ferrucci (2012)એ 40થી 69 વર્ષની 2,017 અમેરિકી પુખ્ત વ્યક્તિઓનું વિશ્લેષણ કર્યું. તેમાંથી 14.3%ને શ્રવણ ઘટાડો હતો અને 4.9%એ અગાઉના 12 મહિના દરમિયાન પડી જવાની જાણ કરી હતી. સમાયોજન વિનાના વિશ્લેષણમાં, દરેક 10 dB શ્રવણ ઘટાડો પડી જવાની જાણ કરવાના 1.4 ગણા ઑડ્સ સાથે સંકળાયેલો હતો (95% CI 1.3થી 1.5). વસ્તીવિષયક અને હૃદય-રુધિરવાહિની સંબંધિત પરિબળો તથા સંતુલન ક્ષમતા માટે સમાયોજન કર્યા પછી, ઑડ્સ રેશિયો 1.6 (95% CI 1.2થી 1.9) હતો.{7}"
+     ]
+    },
+    {
+     "heading": "શ્રવણ હસ્તક્ષેપની એક યાદચ્છિક ટ્રાયલ",
+     "paras": [
+      "Schrack અને સહકાર્યકરોએ (2025) ACHIEVE ટ્રાયલનું વિશ્લેષણ કર્યું, જેમાં શ્રવણ ઘટાડો ધરાવતી 70થી 84 વર્ષની પુખ્ત વ્યક્તિઓને યાદચ્છિક રીતે શ્રવણ હસ્તક્ષેપ જૂથ અથવા આરોગ્ય શિક્ષણના નિયંત્રણ જૂથમાં વહેંચવામાં આવી હતી. મૂળ ટ્રાયલમાં 977 પુખ્ત વ્યક્તિઓ સામેલ હતી; અંતિમ વિશ્લેષણમાં 847 હતી, જેમની સરેરાશ ઉંમર 76.2 વર્ષ હતી, અને 440 (52%) મહિલાઓ હતી.{8}",
+      "કાંડા પર પહેરવાના મોનિટરોએ શરૂઆતમાં અને 1, 2 તથા 3 વર્ષ પછી પ્રવૃત્તિ માપી. બંને જૂથોમાં કુલ પ્રવૃત્તિ દર વર્ષે 2.7% અને દરરોજના સક્રિય મિનિટો દર વર્ષે 2.1% ઘટ્યા. લેખકોને જૂથો વચ્ચે કોઈ નોંધપાત્ર તફાવત જણાયો નહીં.{8}"
+     ]
+    },
+    {
+     "heading": "OnlineFitnessWorldwide વિશે",
+     "paras": [
+      "OnlineFitnessWorldwide લાઇવ ઓનલાઇન 1:1 અને નાના-જૂથનું કોચિંગ આપે છે—જેમાં લગ્નના મહેમાનો માટે યજમાન-પ્રાયોજિત ઓનલાઇન ફિટનેસ પણ સામેલ છે, જ્યાં યજમાનો તેમના મહેમાનોને નિઃશુલ્ક લાઇવ ઓનલાઇન સત્રો ઉપલબ્ધ કરાવે છે—અને કન્સલ્ટેશન WhatsApp દ્વારા થાય છે. આ પૃષ્ઠ પર ટાંકેલા કોઈપણ અભ્યાસે તેના સત્રોનું પરીક્ષણ કર્યું નથી."
+     ]
+    }
+   ],
+   "safety": [
+    "બ્રિટનની રાષ્ટ્રીય આરોગ્ય સેવા (NHS)નું શ્રવણ ઘટાડા વિશેનું પૃષ્ઠ જણાવે છે: \"શ્રવણ ઘટાડો સામાન્ય છે, ખાસ કરીને ઉંમર વધવાની સાથે. જો તમને સાંભળવામાં સમસ્યાઓ હોય, તો સામાન્ય ચિકિત્સકને મળો.\"{10}",
+    "\"તાત્કાલિક સલાહ: સામાન્ય ચિકિત્સકની તાત્કાલિક મુલાકાત માગો અથવા NHS 111 પાસેથી મદદ મેળવો, જો:\" શીર્ષક હેઠળ, NHS આ સ્થિતિ દર્શાવે છે: \"તમારા એક અથવા બંને કાનમાં અચાનક સાંભળવાની ક્ષમતા ઘટી જાય\".{10}"
+   ],
+   "faq": [
+    {
+     "q": "શું મહિલાઓમાં વધુ શારીરિક પ્રવૃત્તિ ઓછા શ્રવણ ઘટાડા સાથે સંકળાયેલી હતી?",
+     "a": "નર્સીસ હેલ્થ સ્ટડી IIમાં, શારીરિક પ્રવૃત્તિના સૌથી ઉપલા પાંચમા ભાગની મહિલાઓમાં સૌથી નીચલા પાંચમા ભાગની મહિલાઓ કરતાં સ્વ-જાણ કરેલા શ્રવણ ઘટાડાનું જોખમ ઓછું હતું (RR 0.83).{2} આ એક અવલોકનાત્મક સંબંધ હતો, અને તે અભ્યાસની મહિલાઓની શરૂઆતમાં સરેરાશ ઉંમર 34.5 વર્ષ હતી.{2}"
+    },
+    {
+     "q": "શું શ્રવણ હસ્તક્ષેપથી વૃદ્ધોની શારીરિક પ્રવૃત્તિમાં ફેરફાર થયો?",
+     "a": "70થી 84 વર્ષની પુખ્ત વ્યક્તિઓ પરની ACHIEVE ટ્રાયલમાં, શ્રવણ હસ્તક્ષેપ અને આરોગ્ય શિક્ષણના જૂથોમાં 3 વર્ષ દરમિયાન શારીરિક પ્રવૃત્તિ સમાન રીતે ઘટી.{8}"
+    },
+    {
+     "q": "શું ચાલવા અંગે તમામ અભ્યાસો સુસંગત હતા?",
+     "a": "Viljanen અને સહકાર્યકરોએ અભ્યાસ કરેલી વૃદ્ધ મહિલાઓમાં, શ્રવણ ક્ષતિ ધરાવતી મહિલાઓએ શરૂઆતમાં 2 કિમી ચાલવામાં મોટી મુશ્કેલીઓની જાણ વધુ વારંવાર કરી હતી. 3 વર્ષ દરમિયાન ચાલવામાં નવી મુશ્કેલીઓ સાથેનો સંબંધ આંકડાકીય રીતે મહત્ત્વપૂર્ણ નહોતો (ઑડ્સ રેશિયો 2.04, 95% CI 0.96થી 4.33).{3}"
+    }
+   ],
+   "updated": "2 જાન્યુઆરી 2027",
+   "credentialsNote": "ASCA Level 1 (સ્ટ્રેન્થ અને કન્ડિશનિંગ) અને ACE (એનાટોમી અને બાયોમિકેનિક્સ). આ કોચ પાસેનાં પ્રમાણપત્રો છે; તેમાંથી કોઈ પણ તબીબી કે આહારશાસ્ત્ર લાયકાત નથી. આમાંની કોઈ પણ સંસ્થા આ વ્યવસાય કે આ લેખને સમર્થન આપતી નથી. આ પાના પર ટાંકેલાં જર્નલ્સ, લેખકો અને સંસ્થાઓ ફક્ત સ્રોત તરીકે ટાંકવામાં આવ્યાં છે અને OnlineFitnessWorldwide કે આ લેખને સમર્થન આપતાં નથી.",
+   "labels": {
+    "home": "હોમ",
+    "blog": "બ્લોગ",
+    "why": "શા માટે",
+    "how": "કેવી રીતે",
+    "dose": "ડોઝ",
+    "sources": "સ્રોતો",
+    "readIn": "આ ભાષામાં વાંચો",
+    "programs": "પ્રોગ્રામ જુઓ",
+    "whatsapp": "WhatsApp પર પૂછો",
+    "whatsappText": "નમસ્તે Susmit, મેં 50 પછી શારીરિક પ્રવૃત્તિ અને સાંભળવાની ક્ષમતામાં ઘટાડો વિશેનો લેખ વાંચ્યો અને કન્સલ્ટેશન બુક કરવા માગું છું",
+    "skip": "સામગ્રી પર જાઓ",
+    "crumb": "50 પછી શારીરિક પ્રવૃત્તિ અને સાંભળવાની ક્ષમતામાં ઘટાડો"
+   },
+   "authorLine": "લેખક: સુસ્મિત જાલાન, Online Fitness Worldwide માં સ્ટ્રેન્થ અને કન્ડિશનિંગ કોચ."
+  }
+ }
+}
