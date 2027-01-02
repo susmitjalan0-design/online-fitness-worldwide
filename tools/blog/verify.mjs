@@ -153,6 +153,10 @@ for (const file of pages) {
       if (hero[1] !== want) bad(rel, `hero src ${hero[1]} != ${want}`);
       if (unescAttr(hero[2]) !== c?.alt?.[lang]) bad(rel, "hero alt does not match data/covers.json");
     }
+    const ctaWant = shared.COVER_WA_CTA?.[lang];
+    const ctaM = h.match(/<figcaption class="post-cover-cta"><a href="https:\/\/wa\.me\/919881375047\?text=[^"]+" target="_blank" rel="noopener noreferrer" class="btn-wa post-cover-wa[^"]*">[\s\S]*?<span>([^<]*)<\/span>/);
+    if (!ctaM) bad(rel, "post cover WhatsApp CTA missing");
+    else if (ctaWant && unescAttr(ctaM[1]) !== ctaWant) bad(rel, `post cover WhatsApp CTA label "${unescAttr(ctaM[1])}" != "${ctaWant}"`);
     const og = h.match(/<meta property="og:image" content="([^"]*)"/)?.[1];
     const tw = h.match(/<meta name="twitter:image" content="([^"]*)"/)?.[1];
     if (og !== ORIGIN + want) bad(rel, `og:image ${og} != ${ORIGIN + want}`);

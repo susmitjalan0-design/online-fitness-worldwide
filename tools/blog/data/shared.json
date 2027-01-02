@@ -343,5 +343,14 @@
    "sample": "મફત નમૂના પ્રકરણ (PDF)",
    "coverAlt": "ઈ-બુક {title}નું કવર"
   }
+ },
+ "COVER_WA_CTA": {
+  "en": "Ask us on WhatsApp",
+  "ar": "اسألنا عبر واتساب",
+  "hi": "WhatsApp पर हमसे पूछें",
+  "es": "Consúltanos por WhatsApp",
+  "zh": "通过 WhatsApp 咨询我们",
+  "ja": "WhatsAppでお問い合わせ",
+  "gu": "WhatsApp પર અમને પૂછો"
  }
 }

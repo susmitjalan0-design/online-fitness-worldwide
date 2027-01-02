@@ -78,7 +78,46 @@
 
 /* Post cover (generated image shared by the 7 language versions): full column width, fixed 1200:630 box so nothing shifts while it loads. */
 .post-cover {
+  position: relative;
   margin: 1.5rem 0 0;
+}
+.post-cover-cta {
+  margin-top: 0.75rem;
+  display: flex;
+  justify-content: flex-end;
+}
+@media (min-width: 640px) {
+  .post-cover-cta {
+    position: absolute;
+    bottom: 0.875rem;
+    inset-inline-end: 0.875rem;
+    margin-top: 0;
+    z-index: 2;
+  }
+}
+.post-cover-wa {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  padding: 0.5rem 1.25rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  color: #0b141a;
+  background: linear-gradient(#34dc74 0%, #25d366 100%);
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.92), 0 8px 20px rgba(0, 0, 0, 0.28);
+}
+.post-cover-wa svg {
+  width: 1.125rem;
+  height: 1.125rem;
+  flex-shrink: 0;
+}
+.post-cover-wa:focus-visible {
+  outline: 3px solid #0050f8;
+  outline-offset: 2px;
 }
 .post-cover-img {
   display: block;
