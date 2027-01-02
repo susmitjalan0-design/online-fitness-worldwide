@@ -1,0 +1,846 @@
+{
+ "slug": "exercise-and-physiotherapy-for-frozen-shoulder",
+ "published": "2027-01-02",
+ "modified": "2027-01-02",
+ "about": "Exercise and physiotherapy for frozen shoulder: 2025 Korean clinical practice guideline (Lee 2025); NHS; type 2 diabetes (Dyer 2025); midlife women (Kim 2026); Cochrane review (Page 2014); placebo-controlled trial (Carette 2003); systematic reviews (Mertens 2022, Kirker 2023); UK FROST trial (Rangan 2020)",
+ "seeAlso": [
+  "upper-body-and-posture-strength-training-before-a-wedding",
+  "exercise-and-hand-osteoarthritis-after-50",
+  "best-strength-exercises-for-desk-neck-and-shoulders",
+  "best-strength-exercises-for-type-2-diabetes",
+  "strength-training-for-mothers-of-the-bride-and-groom"
+ ],
+ "sources": [
+  {
+   "cite": "Lee BC, Kim BS, Lee BJ, et al. Clinical Practice Guidelines for Diagnosis and Non-Surgical Treatment of Primary Frozen Shoulder. Ann Rehabil Med. 2025;49(3):113–138.",
+   "url": "https://doi.org/10.5535/arm.250057"
+  },
+  {
+   "cite": "NHS. Frozen shoulder. Page last reviewed 24 June 2024.",
+   "url": "https://www.nhs.uk/conditions/frozen-shoulder/"
+  },
+  {
+   "cite": "Dyer BP, Burton C, Rathod-Mistry T, Blagojevic-Bucknall M, van der Windt DA. Type 2 diabetes, metabolic health, and the development of frozen shoulder: a cohort study in UK electronic health records. BMC Musculoskelet Disord. 2025;26(1):471.",
+   "url": "https://doi.org/10.1186/s12891-025-08672-2"
+  },
+  {
+   "cite": "Kim HJ, Park IB, Kim HJ, Lee CK. Dynamic Neuromuscular Stabilization for Midlife Women with Frozen Shoulder: Clinical Effects on COP and Pain. J Funct Morphol Kinesiol. 2026;11(1):45.",
+   "url": "https://doi.org/10.3390/jfmk11010045"
+  },
+  {
+   "cite": "Page MJ, Green S, Kramer S, et al. Manual therapy and exercise for adhesive capsulitis (frozen shoulder). Cochrane Database Syst Rev. 2014, Issue 8. Art. No.: CD011275.",
+   "url": "https://doi.org/10.1002/14651858.cd011275"
+  },
+  {
+   "cite": "Carette S, Moffet H, Tardif J, et al. Intraarticular corticosteroids, supervised physiotherapy, or a combination of the two in the treatment of adhesive capsulitis of the shoulder: a placebo-controlled trial. Arthritis Rheum. 2003;48(3):829–838.",
+   "url": "https://doi.org/10.1002/art.10954"
+  },
+  {
+   "cite": "Mertens MG, Meert L, Struyf F, Schwank A, Meeus M. Exercise Therapy Is Effective for Improvement in Range of Motion, Function, and Pain in Patients With Frozen Shoulder: A Systematic Review and Meta-analysis. Arch Phys Med Rehabil. 2022;103(5):998–1012.e14.",
+   "url": "https://doi.org/10.1016/j.apmr.2021.07.806"
+  },
+  {
+   "cite": "Kirker K, O'Connell M, Bradley L, Torres-Panchame RE, Masaracchio M. Manual therapy and exercise for adhesive capsulitis: a systematic review with meta-analysis. J Man Manip Ther. 2023;31(5):311–327.",
+   "url": "https://doi.org/10.1080/10669817.2023.2180702"
+  },
+  {
+   "cite": "Rangan A, Brealey SD, Keding A, et al. Management of adults with primary frozen shoulder in secondary care (UK FROST): a multicentre, pragmatic, three-arm, superiority randomised clinical trial. Lancet. 2020;396(10256):977–989.",
+   "url": "https://doi.org/10.1016/s0140-6736(20)31965-6"
+  }
+ ],
+ "ctaMid": true,
+ "format": "evidence",
+ "copy": {
+  "en": {
+   "metaTitle": "Exercise and physiotherapy for frozen shoulder: the evidence",
+   "metaDescription": "Trials, reviews and a Korean guideline on exercise, physiotherapy and injections for frozen shoulder, including a small trial in midlife women.",
+   "h1": "Exercise and physiotherapy for frozen shoulder: the evidence",
+   "dek": "What a clinical guideline, systematic reviews and randomised trials report about exercise and physiotherapy for painful, stiff shoulders, which are more common in women.",
+   "intro": [
+    "The 2025 clinical practice guideline developed in South Korea for the diagnosis and non-surgical treatment of primary frozen shoulder reports that approximately 2% to 5% of the general population is affected. It describes a higher incidence among people aged 40 to 65 years and states that females are more commonly affected than males.{1}",
+    "The UK's National Health Service (NHS) describes two main symptoms: shoulder pain, which can be worse at night and disturb sleep, and stiffness that makes the shoulder difficult to move. The NHS states that frozen shoulder happens when the tissue around the shoulder joint becomes inflamed, then gets tighter and shrinks.{2}",
+    "Dyer and colleagues (2025) analysed UK primary care records of 43,977 people newly diagnosed with type 2 diabetes and 43,977 matched people without diabetes. People with type 2 diabetes had a mean age of 59.4 years at diagnosis, and 57% were male. The adjusted hazard ratio for developing frozen shoulder with type 2 diabetes, compared with no diabetes, was 4.38 (95% CI 3.70 to 5.21).{3}"
+   ],
+   "sections": [
+    {
+     "heading": "A randomised trial in midlife women",
+     "paras": [
+      "Kim and colleagues (2026) randomly assigned 22 women aged 40 to 64 years who had been diagnosed with frozen shoulder in its frozen stage, with symptoms lasting more than 3 months. Eleven women did dynamic neuromuscular stabilisation exercises twice a week for 8 weeks; the other 11 did a program based on dynamic stretching. Mean age was 56.45 years in the stabilisation group and 59.00 years in the stretching group.{4}",
+      "The primary outcome measured variation in the centre of pressure, a measure of postural stability, while participants supported themselves with the hand on the affected side. After 8 weeks, the between-group difference in change was −0.0214 mm (95% CI −0.0388 to −0.0040), favouring the stabilisation group.{4}",
+      "On a pain scale from 0 to 10, mean pain changed from 6.27 to 1.90 in the stabilisation group and from 5.36 to 2.18 in the stretching group over 8 weeks. The authors reported no significant difference between the groups in the change over time (interaction p = 0.186).{4}"
+     ]
+    },
+    {
+     "heading": "Manual therapy and exercise compared with steroid injections",
+     "paras": [
+      "A 2014 Cochrane review by Page and colleagues included 32 trials with 1,836 adults with frozen shoulder. No trial compared a combination of manual therapy and exercise with placebo or no intervention.{5}",
+      "In one trial in that review, involving 107 participants, the mean improvement in pain at 7 weeks was 32 points on a 100-point scale after 6 weeks of manual therapy and exercise, compared with 58 points after a glucocorticoid injection (mean difference 26 points, 95% CI 15 to 37). Mean improvement in function was 14 points versus 39 points (mean difference 25 points).{5}",
+      "At 7 weeks, 46% (26 of 56) of participants receiving manual therapy and exercise reported treatment success, compared with 77% (40 of 52) receiving a glucocorticoid injection (risk ratio 0.6, 95% CI 0.44 to 0.83). Adverse events were reported by 56% (32 of 57) and 53% (30 of 57), respectively. The reviewers described group differences in pain and function at 6 and 12 months as not clinically important.{5}",
+      "Carette and colleagues (2003) randomly assigned 93 people who had had frozen shoulder for less than 1 year to four groups: corticosteroid injection with 12 sessions of supervised physiotherapy, corticosteroid injection alone, saline injection with supervised physiotherapy, or saline injection alone. All participants were taught a home exercise program.{6}",
+      "At 6 weeks, scores on the Shoulder Pain and Disability Index had improved significantly more in the two corticosteroid groups than in the two saline groups. At 12 months, all four groups had improved to a similar degree on all outcome measures.{6}"
+     ]
+    }
+   ],
+   "listHeading": "Comparisons and what the cited sources found",
+   "items": [
+    {
+     "name": "Dynamic neuromuscular stabilisation versus dynamic stretching in midlife women",
+     "why": "After 8 weeks, the between-group difference in change in postural stability favoured stabilisation exercises; pain decreased in both groups with no significant difference between them.{4}"
+    },
+    {
+     "name": "Manual therapy and exercise versus glucocorticoid injection",
+     "why": "At 7 weeks, treatment success was reported by 46% versus 77% of participants.{5}"
+    },
+    {
+     "name": "Supervised exercises versus home exercises",
+     "why": "A 2022 systematic review found preliminary evidence that supervised exercises were more beneficial for range of motion and function.{7}"
+    },
+    {
+     "name": "Arthroscopic capsular release versus early structured physiotherapy",
+     "why": "At 12 months, the difference in Oxford Shoulder Score was 3.06 points, below the trial's target difference of 5 points.{9}"
+    }
+   ],
+   "enoughHeading": "Who was studied and the limits",
+   "enough": [
+    "The only trial on this page limited to women included 22 participants, and its primary outcome was a laboratory measure of postural stability.{4} The larger UK FROST trial included adults aged 18 years and older who had been referred to hospital care.{9}",
+    "The diabetes study analysed existing medical records.{3} Cochrane reviewers reported that most evidence on other combinations of manual therapy and exercise, and on either intervention alone, was of low quality.{5} Mertens and colleagues stated that no conclusion could be drawn about long-term results or the most effective dose of exercise therapy.{7}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "Systematic reviews of different exercise programs",
+     "paras": [
+      "Mertens and colleagues (2022) included 33 studies in a systematic review of exercise therapy for frozen shoulder, 19 of which were in the meta-analysis. They found preliminary evidence that supervised exercises were more beneficial than home exercises for range of motion and function. Programs combining several types of treatment with exercise, compared with exercise alone, showed little to no difference in range of motion.{7}",
+      "Kirker and colleagues (2023) reviewed 16 studies of adults older than 18 years with primary frozen shoulder that used manual therapy, exercise, or both. All of their meta-analyses found non-significant effects on pain, disability and external rotation range of motion at short-term and long-term follow-up. They rated the evidence as very low to low.{8}"
+     ]
+    },
+    {
+     "heading": "Physiotherapy compared with surgery",
+     "paras": [
+      "Rangan and colleagues (2020) randomly assigned 503 adults at 35 UK hospital sites to manipulation under anaesthesia (201 participants), arthroscopic capsular release (203) or early structured physiotherapy (99). Early structured physiotherapy consisted of mobilisation techniques and a graduated home exercise program, supplemented by a steroid injection.{9}",
+      "At 12 months, mean Oxford Shoulder Scores, on a scale from 0 to 48, were 38.3 after manipulation, 40.3 after capsular release and 37.2 after early structured physiotherapy. The difference between capsular release and physiotherapy was 3.06 points (95% CI 0.71 to 5.41); the difference between manipulation and physiotherapy was 1.05 points (95% CI −1.28 to 3.39). The target difference for either comparison was 5 points.{9}",
+      "Eight serious adverse events were reported with capsular release and two with manipulation. The authors concluded that none of the three interventions was clinically superior.{9}"
+     ]
+    },
+    {
+     "heading": "About OnlineFitnessWorldwide",
+     "paras": [
+      "OnlineFitnessWorldwide offers live online 1:1 and small-group coaching—including host-sponsored online fitness for wedding guests, where wedding hosts provide complimentary live online sessions for their guests—with consultation via WhatsApp. None of the studies cited on this page tested its sessions."
+     ]
+    }
+   ],
+   "safety": [
+    "The 2025 Korean guideline states: \"Shoulder strengthening exercises may improve pain and functional recovery in patients with primary frozen shoulder. However, owing to the insufficient number of studies, the decision to implement strengthening exercises should be based on the clinical judgment of healthcare professionals.\" It rates this recommendation I (very low certainty).{1}",
+    "Under the heading \"Non-urgent advice: See a GP if:\", the NHS lists \"you have shoulder pain and stiffness that does not go away\" and \"the pain is so bad it makes it hard to move your arm and shoulder\". The NHS also states: \"do not make up your own strenuous exercises – for example, gym equipment can make the pain worse\".{2}"
+   ],
+   "faq": [
+    {
+     "q": "What did a trial in midlife women with frozen shoulder report?",
+     "a": "Among 22 women aged 40 to 64 years, stabilisation exercises were associated with a greater change in a measure of postural stability after 8 weeks than dynamic stretching. Pain decreased in both groups, without a significant difference between groups.{4}"
+    },
+    {
+     "q": "How did exercise and manual therapy compare with steroid injections in the short term?",
+     "a": "In one trial included in a 2014 Cochrane review, pain improved by 32 points on a 100-point scale after manual therapy and exercise and by 58 points after a glucocorticoid injection, measured at 7 weeks.{5}"
+    },
+    {
+     "q": "Was surgery clinically superior to physiotherapy in UK FROST?",
+     "a": "No. At 12 months, differences between the three groups were smaller than the trial's target differences, and the authors concluded that none of the three interventions was clinically superior.{9}"
+    }
+   ],
+   "updated": "2 January 2027",
+   "credentialsNote": "ASCA Level 1 (strength and conditioning) and ACE (anatomy and biomechanics). These are credentials held by the coach; neither is a medical or dietetic qualification. Neither body endorses this business or this article. The journals, authors and organisations cited on this page are cited only as sources and do not endorse OnlineFitnessWorldwide or this article.",
+   "labels": {
+    "home": "Home",
+    "blog": "Blog",
+    "why": "Why",
+    "how": "How",
+    "dose": "Dose",
+    "sources": "Sources",
+    "readIn": "Read this in",
+    "programs": "See the programs",
+    "whatsapp": "Ask on WhatsApp",
+    "whatsappText": "Hi Susmit, I read the post on exercise and physiotherapy for frozen shoulder and would like to book a consultation",
+    "skip": "Skip to content",
+    "crumb": "Exercise and physiotherapy for frozen shoulder"
+   },
+   "authorLine": "By Susmit Jalan, strength and conditioning coach at Online Fitness Worldwide."
+  },
+  "ar": {
+   "metaTitle": "التمارين والعلاج الطبيعي للكتف المتجمد: الأدلة",
+   "metaDescription": "تجارب ومراجعات وإرشادات كورية حول التمارين والعلاج الطبيعي والحقن للكتف المتجمد، بما فيها تجربة صغيرة على نساء في منتصف العمر.",
+   "h1": "التمارين والعلاج الطبيعي للكتف المتجمد: الأدلة",
+   "dek": "ما تورده إرشادات سريرية ومراجعات منهجية وتجارب عشوائية عن التمارين والعلاج الطبيعي للكتف المؤلمة والمتيبسة، وهي حالة أكثر شيوعًا لدى النساء.",
+   "intro": [
+    "تفيد إرشادات الممارسة السريرية لعام 2025، التي وُضعت في كوريا الجنوبية لتشخيص الكتف المتجمد الأولي وعلاجه دون جراحة، بأن نحو 2% إلى 5% من عامة السكان مصابون بهذه الحالة. وتذكر أن معدل حدوثها أعلى لدى الأشخاص الذين تتراوح أعمارهم بين 40 و65 عامًا، وأن النساء يصبن بها أكثر من الرجال.{1}",
+    "تصف هيئة الخدمات الصحية الوطنية البريطانية (NHS) عرضين رئيسيين: ألم في الكتف قد يزداد سوءًا ليلًا ويؤثر في النوم، وتيبس يجعل تحريك الكتف صعبًا. وتذكر NHS أن الكتف المتجمد يحدث عندما تلتهب الأنسجة المحيطة بمفصل الكتف، ثم تزداد شدتها وتنكمش.{2}",
+    "حلل Dyer وزملاؤه (2025) سجلات الرعاية الأولية في المملكة المتحدة لـ43,977 شخصًا شُخّصوا حديثًا بداء السكري من النوع 2 و43,977 شخصًا متناظرًا معهم وغير مصابين بداء السكري. كان متوسط عمر المصابين بداء السكري من النوع 2 عند التشخيص 59.4 عامًا، وكان 57% منهم من الرجال. وبلغت نسبة المخاطر المعدلة للإصابة بالكتف المتجمد لدى المصابين بداء السكري من النوع 2، مقارنة بغير المصابين بداء السكري، 4.38 (فاصل الثقة 95% من 3.70 إلى 5.21).{3}"
+   ],
+   "sections": [
+    {
+     "heading": "تجربة عشوائية على نساء في منتصف العمر",
+     "paras": [
+      "وزّع Kim وزملاؤه (2026) عشوائيًا 22 امرأة تتراوح أعمارهن بين 40 و64 عامًا، شُخّصن بالكتف المتجمد في مرحلة التجمد، واستمرت أعراضهن أكثر من 3 أشهر. مارست إحدى عشرة امرأة تمارين التثبيت العصبي العضلي الديناميكي مرتين أسبوعيًا لمدة 8 أسابيع، واتبعت النساء الـ11 الأخريات برنامجًا قائمًا على الإطالة الديناميكية. كان متوسط العمر 56.45 عامًا في مجموعة التثبيت و59.00 عامًا في مجموعة الإطالة.{4}",
+      "قاست النتيجة الأولية التباين في مركز الضغط، وهو مقياس لاستقرار وضعية الجسم، أثناء استناد المشاركات على يد الجانب المصاب. بعد 8 أسابيع، كان الفرق بين المجموعتين في مقدار التغير −0.0214 مم (فاصل الثقة 95% من −0.0388 إلى −0.0040)، لصالح مجموعة التثبيت.{4}",
+      "على مقياس ألم من 0 إلى 10، تغير متوسط الألم خلال 8 أسابيع من 6.27 إلى 1.90 في مجموعة التثبيت، ومن 5.36 إلى 2.18 في مجموعة الإطالة. وأفاد الباحثون بعدم وجود فرق ذي دلالة إحصائية بين المجموعتين في التغير بمرور الوقت (قيمة p للتفاعل = 0.186).{4}"
+     ]
+    },
+    {
+     "heading": "العلاج اليدوي والتمارين مقارنة بحقن الستيرويد",
+     "paras": [
+      "شملت مراجعة Cochrane لعام 2014، التي أجراها Page وزملاؤه، 32 تجربة ضمت 1,836 بالغًا مصابًا بالكتف المتجمد. ولم تقارن أي تجربة الجمع بين العلاج اليدوي والتمارين بعلاج وهمي أو بعدم التدخل.{5}",
+      "في إحدى التجارب الواردة في تلك المراجعة، وشارك فيها 107 أشخاص، كان متوسط تحسن الألم بعد 7 أسابيع 32 نقطة على مقياس من 100 نقطة بعد 6 أسابيع من العلاج اليدوي والتمارين، مقارنة بـ58 نقطة بعد حقن الغلوكوكورتيكويد (متوسط الفرق 26 نقطة، فاصل الثقة 95% من 15 إلى 37). وكان متوسط تحسن الوظيفة 14 نقطة مقابل 39 نقطة (متوسط الفرق 25 نقطة).{5}",
+      "بعد 7 أسابيع، أفاد 46% (26 من 56) من المشاركين الذين تلقوا العلاج اليدوي والتمارين بنجاح العلاج، مقارنة بـ77% (40 من 52) ممن تلقوا حقنة غلوكوكورتيكويد (نسبة الخطر 0.6، فاصل الثقة 95% من 0.44 إلى 0.83). وأُبلغ عن أحداث ضائرة لدى 56% (32 من 57) و53% (30 من 57) على التوالي. ووصف مراجعو الدراسة الفروق بين المجموعات في الألم والوظيفة بعد 6 و12 شهرًا بأنها غير مهمة سريريًا.{5}",
+      "وزّع Carette وزملاؤه (2003) عشوائيًا 93 شخصًا كانت مدة إصابتهم بالكتف المتجمد أقل من سنة واحدة على أربع مجموعات: حقنة كورتيكوستيرويد مع 12 جلسة علاج طبيعي تحت الإشراف، أو حقنة كورتيكوستيرويد وحدها، أو حقنة محلول ملحي مع علاج طبيعي تحت الإشراف، أو حقنة محلول ملحي وحدها. وتعلّم جميع المشاركين برنامج تمارين منزلية.{6}",
+      "بعد 6 أسابيع، تحسنت درجات مؤشر ألم الكتف والإعاقة بدرجة أكبر وذات دلالة إحصائية في مجموعتي الكورتيكوستيرويد مقارنة بمجموعتي المحلول الملحي. وبعد 12 شهرًا، تحسنت المجموعات الأربع بدرجة متماثلة في جميع مقاييس النتائج.{6}"
+     ]
+    }
+   ],
+   "listHeading": "المقارنات وما وجدته المصادر المستشهد بها",
+   "items": [
+    {
+     "name": "التثبيت العصبي العضلي الديناميكي مقابل الإطالة الديناميكية لدى نساء في منتصف العمر",
+     "why": "بعد 8 أسابيع، كان الفرق بين المجموعتين في تغير استقرار وضعية الجسم لصالح تمارين التثبيت؛ وانخفض الألم في كلتا المجموعتين دون فرق ذي دلالة إحصائية بينهما.{4}"
+    },
+    {
+     "name": "العلاج اليدوي والتمارين مقابل حقن الغلوكوكورتيكويد",
+     "why": "بعد 7 أسابيع، أفاد 46% مقابل 77% من المشاركين بنجاح العلاج.{5}"
+    },
+    {
+     "name": "التمارين تحت الإشراف مقابل التمارين المنزلية",
+     "why": "وجدت مراجعة منهجية لعام 2022 أدلة أولية على أن التمارين تحت الإشراف كانت أكثر فائدة لمدى الحركة والوظيفة.{7}"
+    },
+    {
+     "name": "تحرير محفظة المفصل بالمنظار مقابل العلاج الطبيعي المبكر المنظم",
+     "why": "بعد 12 شهرًا، كان الفرق في مقياس أكسفورد للكتف 3.06 نقطة، وهو أقل من الفرق المستهدف في التجربة والبالغ 5 نقاط.{9}"
+    }
+   ],
+   "enoughHeading": "من شملتهم الدراسات والقيود",
+   "enough": [
+    "ضمت التجربة الوحيدة في هذه الصفحة المقتصرة على النساء 22 مشاركة، وكانت نتيجتها الأولية قياسًا مخبريًا لاستقرار وضعية الجسم.{4} أما تجربة UK FROST الأكبر حجمًا، فشملت بالغين تبلغ أعمارهم 18 عامًا فأكثر أُحيلوا إلى الرعاية في المستشفيات.{9}",
+    "حللت دراسة داء السكري سجلات طبية موجودة مسبقًا.{3} وأفاد مراجعو Cochrane بأن معظم الأدلة المتعلقة بالتركيبات الأخرى من العلاج اليدوي والتمارين، وبكل تدخل على حدة، كانت منخفضة الجودة.{5} وذكر Mertens وزملاؤه أنه لا يمكن استخلاص أي نتيجة بشأن النتائج طويلة الأمد أو الجرعة الأكثر فعالية من العلاج بالتمارين.{7}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "مراجعات منهجية لبرامج تمارين مختلفة",
+     "paras": [
+      "بلغ عدد الدراسات التي أدرجها Mertens وزملاؤه (2022) في مراجعة منهجية للعلاج بالتمارين للكتف المتجمد 33 دراسة، دخلت 19 منها في التحليل التلوي. ووجدوا أدلة أولية على أن التمارين تحت الإشراف كانت أكثر فائدة من التمارين المنزلية لمدى الحركة والوظيفة. وأظهرت البرامج التي جمعت عدة أنواع من العلاج مع التمارين، مقارنة بالتمارين وحدها، فرقًا ضئيلًا أو معدومًا في مدى الحركة.{7}",
+      "بلغ عدد الدراسات التي راجعها Kirker وزملاؤه (2023) 16 دراسة على بالغين تزيد أعمارهم على 18 عامًا مصابين بالكتف المتجمد الأولي، استخدمت العلاج اليدوي أو التمارين أو كليهما. ووجدت جميع تحليلاتهم التلوية تأثيرات غير ذات دلالة إحصائية في الألم والإعاقة ومدى الدوران الخارجي عند المتابعة قصيرة الأمد وطويلة الأمد. وصنفوا الأدلة بأنها منخفضة جدًا إلى منخفضة.{8}"
+     ]
+    },
+    {
+     "heading": "العلاج الطبيعي مقارنة بالجراحة",
+     "paras": [
+      "وزّع Rangan وزملاؤه (2020) عشوائيًا 503 بالغين في 35 مستشفى في المملكة المتحدة على تحريك المفصل تحت التخدير (201 مشارك)، أو تحرير محفظة المفصل بالمنظار (203)، أو العلاج الطبيعي المبكر المنظم (99). وتألف العلاج الطبيعي المبكر المنظم من تقنيات تحريك المفصل وبرنامج تمارين منزلية متدرج، مع حقنة ستيرويد إضافية.{9}",
+      "بعد 12 شهرًا، كان متوسط درجات مقياس أكسفورد للكتف، على مقياس من 0 إلى 48، هو 38.3 بعد تحريك المفصل تحت التخدير، و40.3 بعد تحرير محفظة المفصل، و37.2 بعد العلاج الطبيعي المبكر المنظم. وبلغ الفرق بين تحرير محفظة المفصل والعلاج الطبيعي 3.06 نقطة (فاصل الثقة 95% من 0.71 إلى 5.41)؛ وبلغ الفرق بين تحريك المفصل تحت التخدير والعلاج الطبيعي 1.05 نقطة (فاصل الثقة 95% من −1.28 إلى 3.39). وكان الفرق المستهدف في أي من المقارنتين 5 نقاط.{9}",
+      "أُبلغ عن ثمانية أحداث ضائرة خطيرة مع تحرير محفظة المفصل وحدثين مع تحريك المفصل تحت التخدير. وخلص الباحثون إلى أنه لم يكن أي من التدخلات الثلاثة متفوقًا سريريًا على غيره.{9}"
+     ]
+    },
+    {
+     "heading": "حول OnlineFitnessWorldwide",
+     "paras": [
+      "تقدم OnlineFitnessWorldwide تدريبًا مباشرًا عبر الإنترنت فرديًا (1:1) وفي مجموعات صغيرة—بما في ذلك اللياقة المباشرة عبر الإنترنت لضيوف الزفاف برعاية المضيف، حيث يوفر مضيفو الزفاف جلسات مباشرة مجانية لضيوفهم—مع حجز الاستشارة عبر واتساب. لم تختبر أي من الدراسات المستشهد بها في هذه الصفحة جلساتها."
+     ]
+    }
+   ],
+   "safety": [
+    "تنص الإرشادات الكورية لعام 2025 على ما يلي: \"قد تحسن تمارين تقوية الكتف الألم والتعافي الوظيفي لدى المرضى المصابين بالكتف المتجمد الأولي. ومع ذلك، نظرًا لعدم كفاية عدد الدراسات، ينبغي أن يستند قرار تطبيق تمارين التقوية إلى التقدير السريري لمختصي الرعاية الصحية.\" وتصنف هذه التوصية بالدرجة I (درجة يقين منخفضة جدًا).{1}",
+    "تحت عنوان \"نصيحة غير عاجلة: راجع طبيبًا عامًا إذا:\", تدرج NHS الحالتين التاليتين: \"كان لديك ألم وتيبس في الكتف لا يزولان\" و\"كان الألم شديدًا لدرجة يصعب معها تحريك ذراعك وكتفك\". وتذكر NHS أيضًا: \"لا تبتكر تمارين مجهدة بنفسك – فعلى سبيل المثال، يمكن أن تزيد معدات الصالة الرياضية الألم سوءًا\".{2}"
+   ],
+   "faq": [
+    {
+     "q": "ماذا أفادت تجربة على نساء في منتصف العمر مصابات بالكتف المتجمد؟",
+     "a": "لدى 22 امرأة تتراوح أعمارهن بين 40 و64 عامًا، ارتبطت تمارين التثبيت بتغير أكبر في مقياس لاستقرار وضعية الجسم بعد 8 أسابيع مقارنة بالإطالة الديناميكية. وانخفض الألم في كلتا المجموعتين، دون فرق ذي دلالة إحصائية بينهما.{4}"
+    },
+    {
+     "q": "كيف كانت مقارنة التمارين والعلاج اليدوي بحقن الستيرويد على المدى القصير؟",
+     "a": "في تجربة شملتها مراجعة Cochrane لعام 2014، تحسن الألم بمقدار 32 نقطة على مقياس من 100 نقطة بعد العلاج اليدوي والتمارين، وبمقدار 58 نقطة بعد حقن الغلوكوكورتيكويد، وفق القياس بعد 7 أسابيع.{5}"
+    },
+    {
+     "q": "هل كانت الجراحة متفوقة سريريًا على العلاج الطبيعي في تجربة UK FROST؟",
+     "a": "لا. بعد 12 شهرًا، كانت الفروق بين المجموعات الثلاث أصغر من الفروق المستهدفة في التجربة، وخلص الباحثون إلى أنه لم يكن أي من التدخلات الثلاثة متفوقًا سريريًا على غيره.{9}"
+    }
+   ],
+   "updated": "2 يناير 2027",
+   "credentialsNote": "ASCA Level 1 (القوة واللياقة البدنية) وACE (التشريح والميكانيكا الحيوية). هذه شهادات يحملها المدرب، وليست أيٌّ منهما مؤهلًا طبيًا أو في التغذية العلاجية. ولا تؤيد أيٌّ من الجهتين هذا النشاط أو هذا المقال. وتُذكر المجلات والمؤلفون والمنظمات المذكورة في هذه الصفحة بوصفها مصادر فقط، ولا تؤيد OnlineFitnessWorldwide أو هذا المقال.",
+   "labels": {
+    "home": "الرئيسية",
+    "blog": "المدونة",
+    "why": "لماذا",
+    "how": "كيف",
+    "dose": "الجرعة",
+    "sources": "المصادر",
+    "readIn": "اقرأ بلغة أخرى",
+    "programs": "اطّلع على البرامج",
+    "whatsapp": "اسأل عبر واتساب",
+    "whatsappText": "مرحبًا Susmit، قرأت المقال عن التمارين والعلاج الطبيعي للكتف المتجمد وأود حجز استشارة",
+    "skip": "انتقل إلى المحتوى",
+    "crumb": "التمارين والعلاج الطبيعي للكتف المتجمد"
+   },
+   "authorLine": "بقلم سوسميت جالان، مدرب القوة واللياقة البدنية في Online Fitness Worldwide."
+  },
+  "hi": {
+   "metaTitle": "फ्रोज़न शोल्डर के लिए व्यायाम और फिजियोथेरेपी: साक्ष्य",
+   "metaDescription": "फ्रोज़न शोल्डर के लिए व्यायाम, फिजियोथेरेपी और इंजेक्शन पर परीक्षण, समीक्षाएँ और कोरियाई दिशानिर्देश; मध्यम आयु की महिलाओं पर एक परीक्षण सहित।",
+   "h1": "फ्रोज़न शोल्डर के लिए व्यायाम और फिजियोथेरेपी: साक्ष्य",
+   "dek": "दर्दनाक और अकड़े हुए कंधों के लिए व्यायाम और फिजियोथेरेपी के बारे में एक नैदानिक दिशानिर्देश, व्यवस्थित समीक्षाएँ और यादृच्छिक परीक्षण क्या बताते हैं; यह समस्या महिलाओं में अधिक आम है।",
+   "intro": [
+    "प्राथमिक फ्रोज़न शोल्डर के निदान और गैर-सर्जिकल उपचार के लिए 2025 में दक्षिण कोरिया में तैयार किया गया नैदानिक अभ्यास दिशानिर्देश बताता है कि सामान्य आबादी के लगभग 2% से 5% लोग इससे प्रभावित हैं। इसमें 40 से 65 वर्ष की आयु के लोगों में अधिक घटना दर बताई गई है और कहा गया है कि पुरुषों की तुलना में महिलाएँ इससे अधिक प्रभावित होती हैं।{1}",
+    "ब्रिटेन की राष्ट्रीय स्वास्थ्य सेवा (NHS) दो मुख्य लक्षणों का वर्णन करती है: कंधे में दर्द, जो रात में बढ़ सकता है और नींद में बाधा डाल सकता है, और अकड़न, जिससे कंधे को हिलाना कठिन होता है। NHS के अनुसार, फ्रोज़न शोल्डर तब होता है जब कंधे के जोड़ के आसपास के ऊतक में सूजन आ जाती है और फिर वह ऊतक तनकर सिकुड़ जाता है।{2}",
+    "Dyer और सहयोगियों (2025) ने ब्रिटेन के प्राथमिक देखभाल रिकॉर्ड का विश्लेषण किया, जिसमें हाल ही में टाइप 2 मधुमेह से निदान किए गए 43,977 लोग और उनसे मिलान किए गए बिना मधुमेह वाले 43,977 लोग शामिल थे। टाइप 2 मधुमेह वाले लोगों की निदान के समय औसत आयु 59.4 वर्ष थी और उनमें से 57% पुरुष थे। बिना मधुमेह वाले लोगों की तुलना में टाइप 2 मधुमेह वाले लोगों में फ्रोज़न शोल्डर विकसित होने का समायोजित हैज़र्ड अनुपात 4.38 था (95% CI 3.70 से 5.21)।{3}"
+   ],
+   "sections": [
+    {
+     "heading": "मध्यम आयु की महिलाओं पर एक यादृच्छिक परीक्षण",
+     "paras": [
+      "Kim और सहयोगियों (2026) ने 40 से 64 वर्ष की 22 महिलाओं को यादृच्छिक रूप से समूहों में बाँटा, जिन्हें फ्रोज़न शोल्डर के जमे हुए चरण में निदान किया गया था और जिनके लक्षण 3 महीने से अधिक समय से थे। ग्यारह महिलाओं ने 8 सप्ताह तक सप्ताह में दो बार गतिशील न्यूरोमस्कुलर स्थिरीकरण व्यायाम किए; अन्य 11 महिलाओं ने गतिशील स्ट्रेचिंग पर आधारित कार्यक्रम किया। स्थिरीकरण समूह में औसत आयु 56.45 वर्ष और स्ट्रेचिंग समूह में 59.00 वर्ष थी।{4}",
+      "मुख्य परिणाम में दबाव केंद्र में बदलाव को मापा गया, जो मुद्रा स्थिरता का एक माप है; इस दौरान प्रतिभागी प्रभावित हिस्से के हाथ से अपना सहारा ले रही थीं। 8 सप्ताह बाद, दोनों समूहों के परिवर्तन के बीच अंतर −0.0214 mm था (95% CI −0.0388 से −0.0040), जो स्थिरीकरण समूह के पक्ष में था।{4}",
+      "0 से 10 के दर्द पैमाने पर, 8 सप्ताह में औसत दर्द स्थिरीकरण समूह में 6.27 से 1.90 और स्ट्रेचिंग समूह में 5.36 से 2.18 हो गया। लेखकों ने समय के साथ होने वाले परिवर्तन में दोनों समूहों के बीच कोई महत्वपूर्ण अंतर नहीं बताया (इंटरैक्शन p = 0.186)।{4}"
+     ]
+    },
+    {
+     "heading": "स्टेरॉयड इंजेक्शन की तुलना में मैनुअल थेरेपी और व्यायाम",
+     "paras": [
+      "Page और सहयोगियों की 2014 की Cochrane समीक्षा में 32 परीक्षण शामिल थे, जिनमें फ्रोज़न शोल्डर वाले 1,836 वयस्क थे। किसी भी परीक्षण में मैनुअल थेरेपी और व्यायाम के संयोजन की तुलना प्लेसीबो या कोई हस्तक्षेप न करने से नहीं की गई थी।{5}",
+      "उस समीक्षा के एक परीक्षण में 107 प्रतिभागी थे। इसमें 7 सप्ताह पर 100-अंकीय पैमाने पर दर्द में औसत सुधार, 6 सप्ताह की मैनुअल थेरेपी और व्यायाम के बाद 32 अंक था, जबकि ग्लूकोकॉर्टिकॉइड इंजेक्शन के बाद 58 अंक था (औसत अंतर 26 अंक, 95% CI 15 से 37)। कार्यक्षमता में औसत सुधार 14 अंक बनाम 39 अंक था (औसत अंतर 25 अंक)।{5}",
+      "7 सप्ताह पर, मैनुअल थेरेपी और व्यायाम प्राप्त करने वाले 46% (56 में से 26) प्रतिभागियों ने उपचार की सफलता बताई, जबकि ग्लूकोकॉर्टिकॉइड इंजेक्शन प्राप्त करने वाले 77% (52 में से 40) प्रतिभागियों ने ऐसा बताया (जोखिम अनुपात 0.6, 95% CI 0.44 से 0.83)। प्रतिकूल घटनाएँ क्रमशः 56% (57 में से 32) और 53% (57 में से 30) प्रतिभागियों ने बताईं। समीक्षकों ने 6 और 12 महीने पर दर्द और कार्यक्षमता में समूहों के बीच के अंतर को चिकित्सकीय रूप से महत्वपूर्ण नहीं बताया।{5}",
+      "Carette और सहयोगियों (2003) ने 93 लोगों को, जिन्हें 1 वर्ष से कम समय से फ्रोज़न शोल्डर था, यादृच्छिक रूप से चार समूहों में बाँटा: कॉर्टिकोस्टेरॉइड इंजेक्शन के साथ पर्यवेक्षित फिजियोथेरेपी के 12 सत्र, केवल कॉर्टिकोस्टेरॉइड इंजेक्शन, सलाइन इंजेक्शन के साथ पर्यवेक्षित फिजियोथेरेपी, या केवल सलाइन इंजेक्शन। सभी प्रतिभागियों को घर पर करने वाला व्यायाम कार्यक्रम सिखाया गया।{6}",
+      "6 सप्ताह पर, कंधे के दर्द और अक्षमता सूचकांक के अंकों में दोनों कॉर्टिकोस्टेरॉइड समूहों में दोनों सलाइन समूहों की तुलना में काफी अधिक सुधार हुआ था। 12 महीने पर, सभी परिणाम मापों में चारों समूहों में समान स्तर का सुधार हुआ था।{6}"
+     ]
+    }
+   ],
+   "listHeading": "तुलनाएँ और उद्धृत स्रोतों ने क्या पाया",
+   "items": [
+    {
+     "name": "मध्यम आयु की महिलाओं में गतिशील न्यूरोमस्कुलर स्थिरीकरण बनाम गतिशील स्ट्रेचिंग",
+     "why": "8 सप्ताह बाद, मुद्रा स्थिरता में परिवर्तन के समूहों के बीच का अंतर स्थिरीकरण व्यायाम के पक्ष में था; दोनों समूहों में दर्द कम हुआ और उनके बीच कोई महत्वपूर्ण अंतर नहीं था।{4}"
+    },
+    {
+     "name": "मैनुअल थेरेपी और व्यायाम बनाम ग्लूकोकॉर्टिकॉइड इंजेक्शन",
+     "why": "7 सप्ताह पर, 46% बनाम 77% प्रतिभागियों ने उपचार की सफलता बताई।{5}"
+    },
+    {
+     "name": "पर्यवेक्षित व्यायाम बनाम घर पर व्यायाम",
+     "why": "2022 की एक व्यवस्थित समीक्षा में प्रारंभिक साक्ष्य मिले कि गति की सीमा और कार्यक्षमता के लिए पर्यवेक्षित व्यायाम अधिक लाभकारी थे।{7}"
+    },
+    {
+     "name": "आर्थ्रोस्कोपिक कैप्सुलर रिलीज़ बनाम प्रारंभिक संरचित फिजियोथेरेपी",
+     "why": "12 महीने पर, ऑक्सफ़ोर्ड शोल्डर स्कोर में अंतर 3.06 अंक था, जो परीक्षण के लक्षित अंतर 5 अंक से कम था।{9}"
+    }
+   ],
+   "enoughHeading": "किनका अध्ययन हुआ और सीमाएँ",
+   "enough": [
+    "इस पृष्ठ पर केवल महिलाओं तक सीमित एकमात्र परीक्षण में 22 प्रतिभागी थे, और इसका मुख्य परिणाम मुद्रा स्थिरता का एक प्रयोगशाला माप था।{4} बड़े UK FROST परीक्षण में 18 वर्ष और उससे अधिक आयु के वयस्क शामिल थे, जिन्हें अस्पताल में उपचार के लिए भेजा गया था।{9}",
+    "मधुमेह के अध्ययन में मौजूदा चिकित्सा रिकॉर्ड का विश्लेषण किया गया।{3} Cochrane समीक्षकों ने बताया कि मैनुअल थेरेपी और व्यायाम के अन्य संयोजनों, तथा इनमें से किसी एक हस्तक्षेप को अकेले अपनाने के बारे में अधिकांश साक्ष्य निम्न गुणवत्ता के थे।{5} Mertens और सहयोगियों ने कहा कि व्यायाम चिकित्सा के दीर्घकालिक परिणामों या उसकी सबसे प्रभावी मात्रा के बारे में कोई निष्कर्ष नहीं निकाला जा सकता था।{7}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "विभिन्न व्यायाम कार्यक्रमों की व्यवस्थित समीक्षाएँ",
+     "paras": [
+      "Mertens और सहयोगियों (2022) ने फ्रोज़न शोल्डर के लिए व्यायाम चिकित्सा की एक व्यवस्थित समीक्षा में 33 अध्ययन शामिल किए, जिनमें से 19 मेटा-विश्लेषण में थे। उन्हें प्रारंभिक साक्ष्य मिले कि गति की सीमा और कार्यक्षमता के लिए पर्यवेक्षित व्यायाम घर पर किए जाने वाले व्यायाम से अधिक लाभकारी थे। केवल व्यायाम की तुलना में, व्यायाम के साथ कई प्रकार के उपचारों को मिलाने वाले कार्यक्रमों में गति की सीमा में बहुत कम या कोई अंतर नहीं दिखा।{7}",
+      "Kirker और सहयोगियों (2023) ने प्राथमिक फ्रोज़न शोल्डर वाले 18 वर्ष से अधिक आयु के वयस्कों पर 16 अध्ययनों की समीक्षा की, जिनमें मैनुअल थेरेपी, व्यायाम या दोनों का उपयोग किया गया था। उनके सभी मेटा-विश्लेषणों में अल्पकालिक और दीर्घकालिक अनुवर्ती जाँच में दर्द, अक्षमता और बाहरी घुमाव की गति सीमा पर प्रभाव महत्वपूर्ण नहीं थे। उन्होंने साक्ष्यों को बहुत निम्न से निम्न श्रेणी में रखा।{8}"
+     ]
+    },
+    {
+     "heading": "सर्जरी की तुलना में फिजियोथेरेपी",
+     "paras": [
+      "Rangan और सहयोगियों (2020) ने ब्रिटेन के 35 अस्पतालों में 503 वयस्कों को यादृच्छिक रूप से एनेस्थीसिया के तहत मैनिपुलेशन (201 प्रतिभागी), आर्थ्रोस्कोपिक कैप्सुलर रिलीज़ (203) या प्रारंभिक संरचित फिजियोथेरेपी (99) के लिए निर्धारित किया। प्रारंभिक संरचित फिजियोथेरेपी में जोड़ को गति देने की तकनीकें और घर पर धीरे-धीरे बढ़ाया जाने वाला व्यायाम कार्यक्रम शामिल था, जिसके साथ स्टेरॉयड इंजेक्शन दिया गया।{9}",
+      "12 महीने पर, 0 से 48 के पैमाने पर औसत ऑक्सफ़ोर्ड शोल्डर स्कोर मैनिपुलेशन के बाद 38.3, कैप्सुलर रिलीज़ के बाद 40.3 और प्रारंभिक संरचित फिजियोथेरेपी के बाद 37.2 था। कैप्सुलर रिलीज़ और फिजियोथेरेपी के बीच अंतर 3.06 अंक था (95% CI 0.71 से 5.41); मैनिपुलेशन और फिजियोथेरेपी के बीच अंतर 1.05 अंक था (95% CI −1.28 से 3.39)। दोनों में से प्रत्येक तुलना के लिए लक्षित अंतर 5 अंक था।{9}",
+      "कैप्सुलर रिलीज़ के साथ आठ और मैनिपुलेशन के साथ दो गंभीर प्रतिकूल घटनाएँ दर्ज की गईं। लेखकों ने निष्कर्ष निकाला कि तीनों हस्तक्षेपों में से कोई भी चिकित्सकीय रूप से श्रेष्ठ नहीं था।{9}"
+     ]
+    },
+    {
+     "heading": "OnlineFitnessWorldwide के बारे में",
+     "paras": [
+      "OnlineFitnessWorldwide लाइव ऑनलाइन 1:1 और छोटे-समूह की कोचिंग प्रदान करता है—जिसमें शादी के मेहमानों के लिए मेजबान-प्रायोजित ऑनलाइन फिटनेस भी शामिल है, जहां मेजबान अपने मेहमानों को निःशुल्क लाइव ऑनलाइन सत्र उपलब्ध कराते हैं—और परामर्श WhatsApp के माध्यम से होता है। इस पृष्ठ पर उद्धृत किसी भी अध्ययन ने इसके सत्रों का परीक्षण नहीं किया है।"
+     ]
+    }
+   ],
+   "safety": [
+    "2025 का कोरियाई दिशानिर्देश कहता है: \"कंधे को मजबूत करने वाले व्यायाम प्राथमिक फ्रोज़न शोल्डर वाले रोगियों में दर्द और कार्यात्मक सुधार में मदद कर सकते हैं। हालांकि, अध्ययनों की अपर्याप्त संख्या के कारण, मजबूत करने वाले व्यायाम लागू करने का निर्णय स्वास्थ्य देखभाल पेशेवरों के नैदानिक निर्णय पर आधारित होना चाहिए।\" यह इस अनुशंसा को I (बहुत कम निश्चितता) श्रेणी देता है।{1}",
+    "\"गैर-तत्काल सलाह: किसी सामान्य चिकित्सक से मिलें, यदि:\" शीर्षक के अंतर्गत, NHS इन स्थितियों को सूचीबद्ध करता है: \"आपके कंधे में दर्द और अकड़न है जो ठीक नहीं हो रही\" और \"दर्द इतना अधिक है कि अपनी बाँह और कंधे को हिलाना कठिन हो\"। NHS यह भी कहता है: \"अपने लिए स्वयं कठिन व्यायाम न बनाएँ – उदाहरण के लिए, जिम के उपकरण दर्द को बढ़ा सकते हैं\"।{2}"
+   ],
+   "faq": [
+    {
+     "q": "फ्रोज़न शोल्डर वाली मध्यम आयु की महिलाओं पर एक परीक्षण में क्या बताया गया?",
+     "a": "40 से 64 वर्ष की 22 महिलाओं में, 8 सप्ताह बाद गतिशील स्ट्रेचिंग की तुलना में स्थिरीकरण व्यायाम मुद्रा स्थिरता के एक माप में अधिक परिवर्तन से जुड़े थे। दोनों समूहों में दर्द कम हुआ, और समूहों के बीच कोई महत्वपूर्ण अंतर नहीं था।{4}"
+    },
+    {
+     "q": "अल्पकाल में, व्यायाम और मैनुअल थेरेपी की तुलना स्टेरॉयड इंजेक्शन से कैसी रही?",
+     "a": "2014 की Cochrane समीक्षा में शामिल एक परीक्षण में, 7 सप्ताह पर किए गए माप में 100-अंकीय पैमाने पर दर्द में मैनुअल थेरेपी और व्यायाम के बाद 32 अंक और ग्लूकोकॉर्टिकॉइड इंजेक्शन के बाद 58 अंक का सुधार हुआ।{5}"
+    },
+    {
+     "q": "क्या UK FROST में सर्जरी फिजियोथेरेपी से चिकित्सकीय रूप से श्रेष्ठ थी?",
+     "a": "नहीं। 12 महीने पर, तीनों समूहों के बीच अंतर परीक्षण के लक्षित अंतर से कम थे, और लेखकों ने निष्कर्ष निकाला कि तीनों हस्तक्षेपों में से कोई भी चिकित्सकीय रूप से श्रेष्ठ नहीं था।{9}"
+    }
+   ],
+   "updated": "2 जनवरी 2027",
+   "credentialsNote": "ASCA Level 1 (स्ट्रेंथ और कंडीशनिंग) और ACE (एनाटॉमी और बायोमैकेनिक्स)। ये कोच के पास मौजूद प्रमाणपत्र हैं; इनमें से कोई भी चिकित्सा या आहार-विज्ञान योग्यता नहीं है। इनमें से कोई भी संस्था इस व्यवसाय या इस लेख का समर्थन नहीं करती। इस पृष्ठ पर उद्धृत पत्रिकाएँ, लेखक और संगठन केवल स्रोत के रूप में उद्धृत हैं और OnlineFitnessWorldwide या इस लेख का समर्थन नहीं करते।",
+   "labels": {
+    "home": "होम",
+    "blog": "ब्लॉग",
+    "why": "क्यों",
+    "how": "कैसे",
+    "dose": "डोज़",
+    "sources": "स्रोत",
+    "readIn": "इसे इस भाषा में पढ़ें",
+    "programs": "प्रोग्राम देखें",
+    "whatsapp": "WhatsApp पर पूछें",
+    "whatsappText": "नमस्ते Susmit, मैंने फ्रोज़न शोल्डर के लिए व्यायाम और फिजियोथेरेपी वाला लेख पढ़ा और परामर्श बुक करना चाहती/चाहता हूँ",
+    "skip": "सामग्री पर जाएँ",
+    "crumb": "फ्रोज़न शोल्डर के लिए व्यायाम और फिजियोथेरेपी"
+   },
+   "authorLine": "लेखक: सुस्मित जालान, Online Fitness Worldwide में स्ट्रेंथ और कंडीशनिंग कोच।"
+  },
+  "es": {
+   "metaTitle": "Ejercicio y fisioterapia para el hombro congelado: la evidencia",
+   "metaDescription": "Ensayos, revisiones y una guía coreana sobre ejercicio, fisioterapia e inyecciones para el hombro congelado, con un ensayo en mujeres de mediana edad.",
+   "h1": "Ejercicio y fisioterapia para el hombro congelado: la evidencia",
+   "dek": "Lo que una guía clínica, revisiones sistemáticas y ensayos aleatorizados comunican sobre el ejercicio y la fisioterapia para hombros dolorosos y rígidos, un problema más frecuente en mujeres.",
+   "intro": [
+    "La guía de práctica clínica de 2025 elaborada en Corea del Sur para el diagnóstico y el tratamiento no quirúrgico del hombro congelado primario informa de que aproximadamente entre el 2% y el 5% de la población general presenta esta afección. Describe una mayor incidencia en personas de 40 a 65 años e indica que las mujeres se ven afectadas con más frecuencia que los hombres.{1}",
+    "El Servicio Nacional de Salud del Reino Unido (NHS) describe dos síntomas principales: dolor en el hombro, que puede empeorar por la noche e interrumpir el sueño, y rigidez que dificulta mover el hombro. El NHS indica que el hombro congelado se produce cuando el tejido que rodea la articulación del hombro se inflama y después se tensa y se contrae.{2}",
+    "Dyer y sus colaboradores (2025) analizaron historias clínicas de atención primaria del Reino Unido de 43,977 personas recién diagnosticadas de diabetes tipo 2 y 43,977 personas emparejadas sin diabetes. Las personas con diabetes tipo 2 tenían una edad media de 59,4 años en el momento del diagnóstico, y el 57% eran hombres. El cociente de riesgos instantáneos ajustado para desarrollar hombro congelado con diabetes tipo 2, en comparación con la ausencia de diabetes, fue de 4,38 (IC del 95% 3,70 a 5,21).{3}"
+   ],
+   "sections": [
+    {
+     "heading": "Un ensayo aleatorizado en mujeres de mediana edad",
+     "paras": [
+      "Kim y sus colaboradores (2026) asignaron aleatoriamente a 22 mujeres de 40 a 64 años diagnosticadas de hombro congelado en su fase de congelación, con síntomas de más de 3 meses de duración. Once mujeres realizaron ejercicios de estabilización neuromuscular dinámica dos veces por semana durante 8 semanas; las otras 11 siguieron un programa basado en estiramientos dinámicos. La edad media era de 56,45 años en el grupo de estabilización y de 59,00 años en el grupo de estiramientos.{4}",
+      "El resultado principal midió la variación del centro de presión, una medida de la estabilidad postural, mientras las participantes se apoyaban con la mano del lado afectado. Tras 8 semanas, la diferencia entre grupos en el cambio fue de −0,0214 mm (IC del 95% −0,0388 a −0,0040), a favor del grupo de estabilización.{4}",
+      "En una escala de dolor de 0 a 10, el dolor medio pasó de 6,27 a 1,90 en el grupo de estabilización y de 5,36 a 2,18 en el grupo de estiramientos durante 8 semanas. Los autores no encontraron una diferencia significativa entre los grupos en el cambio a lo largo del tiempo (interacción p = 0,186).{4}"
+     ]
+    },
+    {
+     "heading": "Terapia manual y ejercicio en comparación con inyecciones de esteroides",
+     "paras": [
+      "Una revisión Cochrane de 2014 de Page y sus colaboradores incluyó 32 ensayos con 1,836 adultos con hombro congelado. Ningún ensayo comparó una combinación de terapia manual y ejercicio con placebo o con la ausencia de intervención.{5}",
+      "En uno de los ensayos de esa revisión, con 107 participantes, la mejoría media del dolor a las 7 semanas fue de 32 puntos en una escala de 100 puntos tras 6 semanas de terapia manual y ejercicio, frente a 58 puntos tras una inyección de glucocorticoides (diferencia media 26 puntos, IC del 95% 15 a 37). La mejoría media de la función fue de 14 puntos frente a 39 puntos (diferencia media 25 puntos).{5}",
+      "A las 7 semanas, el 46% (26 de 56) de los participantes que recibieron terapia manual y ejercicio notificaron éxito del tratamiento, frente al 77% (40 de 52) de los que recibieron una inyección de glucocorticoides (riesgo relativo 0,6, IC del 95% 0,44 a 0,83). Se notificaron acontecimientos adversos en el 56% (32 de 57) y el 53% (30 de 57), respectivamente. Los revisores describieron las diferencias entre grupos en dolor y función a los 6 y 12 meses como clínicamente no importantes.{5}",
+      "Carette y sus colaboradores (2003) asignaron aleatoriamente a 93 personas que llevaban menos de 1 año con hombro congelado a cuatro grupos: inyección de corticosteroides con 12 sesiones de fisioterapia supervisada, inyección de corticosteroides sola, inyección de solución salina con fisioterapia supervisada, o inyección de solución salina sola. A todos los participantes se les enseñó un programa de ejercicios para realizar en casa.{6}",
+      "A las 6 semanas, las puntuaciones del índice de dolor y discapacidad del hombro habían mejorado significativamente más en los dos grupos de corticosteroides que en los dos grupos de solución salina. A los 12 meses, los cuatro grupos habían mejorado en un grado similar en todas las medidas de resultado.{6}"
+     ]
+    }
+   ],
+   "listHeading": "Comparaciones y lo que encontraron las fuentes citadas",
+   "items": [
+    {
+     "name": "Estabilización neuromuscular dinámica frente a estiramiento dinámico en mujeres de mediana edad",
+     "why": "Tras 8 semanas, la diferencia entre grupos en el cambio de la estabilidad postural favoreció a los ejercicios de estabilización; el dolor disminuyó en ambos grupos sin una diferencia significativa entre ellos.{4}"
+    },
+    {
+     "name": "Terapia manual y ejercicio frente a inyección de glucocorticoides",
+     "why": "A las 7 semanas, el 46% frente al 77% de los participantes notificaron éxito del tratamiento.{5}"
+    },
+    {
+     "name": "Ejercicios supervisados frente a ejercicios en casa",
+     "why": "Una revisión sistemática de 2022 encontró evidencia preliminar de que los ejercicios supervisados eran más beneficiosos para la amplitud de movimiento y la función.{7}"
+    },
+    {
+     "name": "Liberación capsular artroscópica frente a fisioterapia estructurada temprana",
+     "why": "A los 12 meses, la diferencia en la puntuación de hombro de Oxford fue de 3,06 puntos, por debajo de la diferencia objetivo del ensayo, de 5 puntos.{9}"
+    }
+   ],
+   "enoughHeading": "Quiénes fueron estudiados y las limitaciones",
+   "enough": [
+    "El único ensayo de esta página limitado a mujeres incluyó a 22 participantes, y su resultado principal fue una medida de laboratorio de la estabilidad postural.{4} El ensayo UK FROST, de mayor tamaño, incluyó a adultos de 18 años o más que habían sido derivados a atención hospitalaria.{9}",
+    "El estudio sobre diabetes analizó historias clínicas existentes.{3} Los revisores de Cochrane informaron de que la mayor parte de la evidencia sobre otras combinaciones de terapia manual y ejercicio, y sobre cada intervención por separado, era de baja calidad.{5} Mertens y sus colaboradores indicaron que no podía extraerse ninguna conclusión sobre los resultados a largo plazo ni sobre la dosis más eficaz de terapia mediante ejercicio.{7}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "Revisiones sistemáticas de diferentes programas de ejercicio",
+     "paras": [
+      "Mertens y sus colaboradores (2022) incluyeron 33 estudios en una revisión sistemática de la terapia mediante ejercicio para el hombro congelado, 19 de los cuales formaron parte del metaanálisis. Encontraron evidencia preliminar de que los ejercicios supervisados eran más beneficiosos que los ejercicios en casa para la amplitud de movimiento y la función. Los programas que combinaban varios tipos de tratamiento con ejercicio, en comparación con el ejercicio solo, mostraron una diferencia escasa o nula en la amplitud de movimiento.{7}",
+      "Kirker y sus colaboradores (2023) revisaron 16 estudios de adultos mayores de 18 años con hombro congelado primario que utilizaron terapia manual, ejercicio o ambos. Todos sus metaanálisis encontraron efectos no significativos sobre el dolor, la discapacidad y la amplitud de rotación externa en el seguimiento a corto y largo plazo. Calificaron la evidencia como muy baja a baja.{8}"
+     ]
+    },
+    {
+     "heading": "Fisioterapia en comparación con la cirugía",
+     "paras": [
+      "Rangan y sus colaboradores (2020) asignaron aleatoriamente a 503 adultos de 35 hospitales del Reino Unido a manipulación bajo anestesia (201 participantes), liberación capsular artroscópica (203) o fisioterapia estructurada temprana (99). La fisioterapia estructurada temprana consistió en técnicas de movilización y un programa gradual de ejercicios en casa, complementados con una inyección de esteroides.{9}",
+      "A los 12 meses, las puntuaciones medias de hombro de Oxford, en una escala de 0 a 48, fueron de 38,3 tras la manipulación, 40,3 tras la liberación capsular y 37,2 tras la fisioterapia estructurada temprana. La diferencia entre la liberación capsular y la fisioterapia fue de 3,06 puntos (IC del 95% 0,71 a 5,41); la diferencia entre la manipulación y la fisioterapia fue de 1,05 puntos (IC del 95% −1,28 a 3,39). La diferencia objetivo para cualquiera de las dos comparaciones era de 5 puntos.{9}",
+      "Se notificaron ocho acontecimientos adversos graves con la liberación capsular y dos con la manipulación. Los autores concluyeron que ninguna de las tres intervenciones era clínicamente superior.{9}"
+     ]
+    },
+    {
+     "heading": "Sobre OnlineFitnessWorldwide",
+     "paras": [
+      "OnlineFitnessWorldwide ofrece entrenamiento online en vivo 1:1 y en grupos pequeños—incluido fitness online patrocinado por anfitriones para invitados de boda, donde los anfitriones ofrecen sesiones en vivo gratuitas a sus invitados—con consulta por WhatsApp. Ninguno de los estudios citados en esta página evaluó sus sesiones."
+     ]
+    }
+   ],
+   "safety": [
+    "La guía coreana de 2025 indica: \"Los ejercicios de fortalecimiento del hombro pueden mejorar el dolor y la recuperación funcional en pacientes con hombro congelado primario. Sin embargo, debido al número insuficiente de estudios, la decisión de aplicar ejercicios de fortalecimiento debe basarse en el juicio clínico de los profesionales sanitarios.\" Clasifica esta recomendación como I (certeza muy baja).{1}",
+    "Bajo el título \"Consejo no urgente: consulte a un médico de cabecera si:\", el NHS incluye \"tiene dolor y rigidez en el hombro que no desaparecen\" y \"el dolor es tan intenso que le resulta difícil mover el brazo y el hombro\". El NHS también indica: \"no invente sus propios ejercicios extenuantes; por ejemplo, los aparatos de gimnasio pueden empeorar el dolor\".{2}"
+   ],
+   "faq": [
+    {
+     "q": "¿Qué comunicó un ensayo en mujeres de mediana edad con hombro congelado?",
+     "a": "En 22 mujeres de 40 a 64 años, los ejercicios de estabilización se asociaron con un mayor cambio en una medida de estabilidad postural tras 8 semanas que los estiramientos dinámicos. El dolor disminuyó en ambos grupos, sin una diferencia significativa entre ellos.{4}"
+    },
+    {
+     "q": "¿Cómo se compararon el ejercicio y la terapia manual con las inyecciones de esteroides a corto plazo?",
+     "a": "En un ensayo incluido en una revisión Cochrane de 2014, el dolor mejoró 32 puntos en una escala de 100 puntos tras la terapia manual y el ejercicio, y 58 puntos tras una inyección de glucocorticoides, según la medición realizada a las 7 semanas.{5}"
+    },
+    {
+     "q": "¿Fue la cirugía clínicamente superior a la fisioterapia en UK FROST?",
+     "a": "No. A los 12 meses, las diferencias entre los tres grupos fueron menores que las diferencias objetivo del ensayo, y los autores concluyeron que ninguna de las tres intervenciones era clínicamente superior.{9}"
+    }
+   ],
+   "updated": "2 de enero de 2027",
+   "credentialsNote": "ASCA Level 1 (fuerza y acondicionamiento) y ACE (anatomía y biomecánica). Son credenciales del entrenador; ninguna es una titulación médica ni de dietética. Ninguno de los dos organismos respalda este negocio ni este artículo. Las revistas, los autores y las organizaciones citados en esta página se citan solo como fuentes y no respaldan a OnlineFitnessWorldwide ni este artículo.",
+   "labels": {
+    "home": "Inicio",
+    "blog": "Blog",
+    "why": "Por qué",
+    "how": "Cómo",
+    "dose": "Dosis",
+    "sources": "Fuentes",
+    "readIn": "Leer en",
+    "programs": "Ver los programas",
+    "whatsapp": "Pregunta por WhatsApp",
+    "whatsappText": "Hola Susmit, leí el artículo sobre ejercicio y fisioterapia para el hombro congelado y me gustaría reservar una consulta",
+    "skip": "Saltar al contenido",
+    "crumb": "Ejercicio y fisioterapia para el hombro congelado"
+   },
+   "authorLine": "Por Susmit Jalan, entrenador de fuerza y acondicionamiento en Online Fitness Worldwide."
+  },
+  "zh": {
+   "metaTitle": "肩周炎的运动与物理治疗：证据",
+   "metaDescription": "关于肩周炎的运动、物理治疗和注射治疗的试验、综述及韩国指南，包括一项针对中年女性的小型试验。",
+   "h1": "肩周炎的运动与物理治疗：证据",
+   "dek": "临床指南、系统综述和随机试验所报告的、针对疼痛僵硬肩部的运动与物理治疗情况；这种问题在女性中更为常见。",
+   "intro": [
+    "2025年韩国制定的原发性肩周炎诊断与非手术治疗临床实践指南报告，普通人群中约有2%至5%受此影响。该指南指出，40至65岁人群的发病率较高，女性比男性更常受影响。{1}",
+    "英国国民医疗服务体系（NHS）描述了两种主要症状：肩部疼痛，夜间可能加重并干扰睡眠；以及肩部僵硬，使肩部难以活动。NHS指出，肩周炎发生于肩关节周围组织发炎之后，这些组织随后变紧并收缩。{2}",
+    "Dyer及其同事（2025年）分析了英国初级保健记录，涉及43,977名新诊断为2型糖尿病的人和43,977名匹配的无糖尿病者。2型糖尿病患者确诊时的平均年龄为59.4岁，其中57%为男性。与无糖尿病者相比，2型糖尿病患者发生肩周炎的校正风险比为4.38（95% CI 3.70至5.21）。{3}"
+   ],
+   "sections": [
+    {
+     "heading": "一项针对中年女性的随机试验",
+     "paras": [
+      "Kim及其同事（2026年）对22名40至64岁的女性进行了随机分组，这些女性均被诊断为处于冻结期的肩周炎，症状持续超过3个月。11名女性每周进行两次动态神经肌肉稳定训练，持续8周；另外11名女性进行以动态拉伸为主的训练。稳定训练组的平均年龄为56.45岁，拉伸组为59.00岁。{4}",
+      "主要结局测量的是参与者用患侧手支撑身体时压力中心的变化，这是一项姿势稳定性指标。8周后，两组变化量之间的差异为−0.0214 mm（95% CI −0.0388至−0.0040），结果对稳定训练组更有利。{4}",
+      "在0至10分的疼痛量表上，8周内稳定训练组的平均疼痛评分从6.27变为1.90，拉伸组从5.36变为2.18。作者报告，两组随时间推移的变化没有显著差异（交互作用p = 0.186）。{4}"
+     ]
+    },
+    {
+     "heading": "手法治疗和运动与类固醇注射的比较",
+     "paras": [
+      "Page及其同事于2014年发表的Cochrane综述纳入了32项试验，共1,836名患有肩周炎的成年人。没有试验将手法治疗与运动的联合方案同安慰剂或不干预进行比较。{5}",
+      "在该综述所纳入的一项试验中，共有107名参与者。第7周时，接受6周手法治疗和运动后，疼痛在100分量表上平均改善32分，而接受糖皮质激素注射后平均改善58分（平均差26分，95% CI 15至37）。功能平均改善分别为14分和39分（平均差25分）。{5}",
+      "第7周时，接受手法治疗和运动的参与者中有46%（56人中的26人）报告治疗成功，接受糖皮质激素注射者为77%（52人中的40人）（风险比0.6，95% CI 0.44至0.83）。报告不良事件的比例分别为56%（57人中的32人）和53%（57人中的30人）。综述作者认为，第6个月和第12个月时两组在疼痛和功能方面的差异不具有临床重要性。{5}",
+      "Carette及其同事（2003年）将93名患肩周炎不足1年的人随机分配到四组：皮质类固醇注射加12次有监督的物理治疗、仅皮质类固醇注射、生理盐水注射加有监督的物理治疗，或仅生理盐水注射。所有参与者都学习了一套居家运动方案。{6}",
+      "第6周时，两个皮质类固醇组的肩部疼痛与功能障碍指数评分改善显著大于两个生理盐水组。第12个月时，四组在所有结局指标上的改善程度相似。{6}"
+     ]
+    }
+   ],
+   "listHeading": "各项比较及所引用资料的发现",
+   "items": [
+    {
+     "name": "中年女性的动态神经肌肉稳定训练与动态拉伸",
+     "why": "8周后，姿势稳定性变化的组间差异对稳定训练更有利；两组疼痛均减轻，组间无显著差异。{4}"
+    },
+    {
+     "name": "手法治疗和运动与糖皮质激素注射",
+     "why": "第7周时，分别有46%和77%的参与者报告治疗成功。{5}"
+    },
+    {
+     "name": "有监督的运动与居家运动",
+     "why": "2022年的一项系统综述发现了初步证据，表明有监督的运动对关节活动度和功能更有益。{7}"
+    },
+    {
+     "name": "关节镜下关节囊松解术与早期结构化物理治疗",
+     "why": "第12个月时，牛津肩关节评分的差异为3.06分，低于该试验设定的5分目标差异。{9}"
+    }
+   ],
+   "enoughHeading": "研究对象与局限",
+   "enough": [
+    "本页唯一仅限女性参与的试验纳入了22名参与者，其主要结局是姿势稳定性的实验室测量指标。{4}规模较大的UK FROST试验纳入了被转诊至医院治疗的18岁及以上成年人。{9}",
+    "糖尿病研究分析的是现有医疗记录。{3}Cochrane综述作者报告，关于手法治疗与运动的其他组合，以及单独使用其中任一干预的证据，大多质量较低。{5}Mertens及其同事指出，无法就运动疗法的长期结果或最有效剂量得出结论。{7}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "不同运动方案的系统综述",
+     "paras": [
+      "Mertens及其同事（2022年）在一项关于肩周炎运动疗法的系统综述中纳入了33项研究，其中19项进入荟萃分析。他们发现了初步证据，表明就关节活动度和功能而言，有监督的运动比居家运动更有益。与单纯运动相比，将多种治疗与运动相结合的方案在关节活动度方面几乎没有或完全没有差异。{7}",
+      "Kirker及其同事（2023年）回顾了16项研究，研究对象为18岁以上的原发性肩周炎成年患者，干预措施为手法治疗、运动或两者结合。在短期和长期随访中，其所有荟萃分析均发现，这些干预对疼痛、功能障碍和外旋活动度的效果不显著。他们将证据评为极低至低质量。{8}"
+     ]
+    },
+    {
+     "heading": "物理治疗与手术的比较",
+     "paras": [
+      "Rangan及其同事（2020年）将英国35家医院的503名成年人随机分配到麻醉下手法松解组（201名参与者）、关节镜下关节囊松解术组（203名）或早期结构化物理治疗组（99名）。早期结构化物理治疗包括关节松动技术和循序渐进的居家运动方案，并辅以类固醇注射。{9}",
+      "第12个月时，在0至48分的牛津肩关节评分上，麻醉下手法松解后的平均分为38.3分，关节囊松解术后为40.3分，早期结构化物理治疗后为37.2分。关节囊松解术与物理治疗之间的差异为3.06分（95% CI 0.71至5.41）；麻醉下手法松解与物理治疗之间的差异为1.05分（95% CI −1.28至3.39）。这两项比较的目标差异均为5分。{9}",
+      "关节囊松解术组报告了8起严重不良事件，麻醉下手法松解组报告了2起。作者得出结论，三种干预措施中没有一种在临床上优于其他措施。{9}"
+     ]
+    },
+    {
+     "heading": "关于 OnlineFitnessWorldwide",
+     "paras": [
+      "OnlineFitnessWorldwide 提供实时在线一对一及小团体指导——包括由婚礼主办方赞助的婚礼宾客在线健身，即主办方为宾客提供免费实时在线课程——通过 WhatsApp 预约咨询。本页引用的研究均未测试其课程。"
+     ]
+    }
+   ],
+   "safety": [
+    "2025年韩国指南指出：\"肩部力量训练可能改善原发性肩周炎患者的疼痛和功能恢复。然而，由于研究数量不足，是否实施力量训练应根据医疗专业人员的临床判断来决定。\"该指南将此项推荐评为I级（确定性极低）。{1}",
+    "在\"非紧急建议：如果出现以下情况，请咨询全科医生：\"这一标题下，NHS列出了\"肩部疼痛和僵硬持续不消失\"以及\"疼痛严重到难以移动手臂和肩部\"。NHS还指出：\"不要自行设计剧烈运动——例如，健身器械可能会使疼痛加重\"。{2}"
+   ],
+   "faq": [
+    {
+     "q": "一项针对患肩周炎的中年女性的试验报告了什么？",
+     "a": "在22名40至64岁的女性中，与动态拉伸相比，稳定训练在8周后与一项姿势稳定性指标的更大变化相关。两组疼痛均减轻，组间无显著差异。{4}"
+    },
+    {
+     "q": "短期内，运动和手法治疗与类固醇注射相比如何？",
+     "a": "在2014年Cochrane综述纳入的一项试验中，第7周测量时，手法治疗和运动后疼痛在100分量表上改善了32分，糖皮质激素注射后改善了58分。{5}"
+    },
+    {
+     "q": "在UK FROST试验中，手术在临床上优于物理治疗吗？",
+     "a": "否。第12个月时，三组之间的差异小于该试验设定的目标差异，作者得出结论，三种干预措施中没有一种在临床上优于其他措施。{9}"
+    }
+   ],
+   "updated": "2027年1月2日",
+   "credentialsNote": "ASCA Level 1（力量与体能）和 ACE（解剖学与生物力学）。这些是教练持有的资格证书，均不是医学或营养学资质。两家机构均不为本业务或本文背书。本页引用的期刊、作者和机构仅作为来源引用，不为 OnlineFitnessWorldwide 或本文背书。",
+   "labels": {
+    "home": "首页",
+    "blog": "博客",
+    "why": "为什么",
+    "how": "怎么做",
+    "dose": "训练量",
+    "sources": "参考来源",
+    "readIn": "其他语言版本",
+    "programs": "查看课程",
+    "whatsapp": "通过WhatsApp咨询",
+    "whatsappText": "你好 Susmit，我读了关于肩周炎的运动与物理治疗的文章，想预约咨询",
+    "skip": "跳到正文",
+    "crumb": "肩周炎的运动与物理治疗"
+   },
+   "authorLine": "作者：Susmit Jalan，Online Fitness Worldwide 力量与体能教练。"
+  },
+  "ja": {
+   "metaTitle": "凍結肩に対する運動と理学療法：エビデンス",
+   "metaDescription": "凍結肩に対する運動、理学療法、注射に関する試験、レビュー、韓国のガイドラインと、中年女性を対象とした小規模試験のデータ。",
+   "h1": "凍結肩に対する運動と理学療法：エビデンス",
+   "dek": "痛みやこわばりのある肩に対する運動と理学療法について、診療ガイドライン、システマティックレビュー、ランダム化比較試験が報告している内容です。凍結肩は女性により多く見られます。",
+   "intro": [
+    "原発性凍結肩の診断と非手術的治療について2025年に韓国で作成された診療ガイドラインは、一般人口の約2%から5%が罹患していると報告しています。40歳から65歳で発症率が高く、男性より女性に多いと記しています。{1}",
+    "英国国民保健サービス（NHS）は、主な症状を2つ挙げています。夜間に悪化して睡眠を妨げることがある肩の痛みと、肩を動かしにくくするこわばりです。NHSによると、凍結肩は肩関節周囲の組織に炎症が起こり、その組織が硬くなって縮むことで生じます。{2}",
+    "Dyerら（2025年）は、新たに2型糖尿病と診断された43,977人と、条件を一致させた糖尿病のない43,977人について、英国のプライマリケア記録を分析しました。2型糖尿病の人の診断時の平均年齢は59.4歳で、57%が男性でした。糖尿病のない人と比較した、2型糖尿病の人の凍結肩発症の調整ハザード比は4.38でした（95% CI 3.70～5.21）。{3}"
+   ],
+   "sections": [
+    {
+     "heading": "中年女性を対象としたランダム化比較試験",
+     "paras": [
+      "Kimら（2026年）は、凍結期の凍結肩と診断され、症状が3か月を超えて続いていた40歳から64歳の女性22人をランダムに割り付けました。11人は動的神経筋安定化運動を週2回、8週間行い、残りの11人は動的ストレッチを中心としたプログラムを行いました。平均年齢は安定化運動群が56.45歳、ストレッチ群が59.00歳でした。{4}",
+      "主要評価項目は、参加者が患側の手で身体を支えている間の圧中心の変動であり、姿勢の安定性を示す指標でした。8週間後の変化量の群間差は−0.0214 mm（95% CI −0.0388～−0.0040）で、安定化運動群のほうが良好でした。{4}",
+      "0から10の痛みの尺度では、8週間で平均疼痛スコアが安定化運動群では6.27から1.90に、ストレッチ群では5.36から2.18に変化しました。著者らは、経時的な変化に群間の有意差はなかったと報告しています（交互作用p = 0.186）。{4}"
+     ]
+    },
+    {
+     "heading": "徒手療法と運動、ステロイド注射との比較",
+     "paras": [
+      "Pageらによる2014年のCochraneレビューには、凍結肩の成人1,836人が参加した32件の試験が含まれていました。徒手療法と運動の併用を、プラセボまたは介入なしと比較した試験はありませんでした。{5}",
+      "このレビューに含まれた107人の試験では、7週時点の痛みの平均改善幅は100点満点の尺度で、6週間の徒手療法と運動の後が32点、グルココルチコイド注射の後が58点でした（平均差26点、95% CI 15～37）。機能の平均改善幅は14点対39点でした（平均差25点）。{5}",
+      "7週時点で治療成功を報告したのは、徒手療法と運動を受けた参加者の46%（56人中26人）、グルココルチコイド注射を受けた参加者の77%（52人中40人）でした（リスク比0.6、95% CI 0.44～0.83）。有害事象はそれぞれ56%（57人中32人）と53%（57人中30人）に報告されました。レビュー著者らは、6か月と12か月時点の痛みと機能の群間差は臨床的に重要ではないと述べています。{5}",
+      "Caretteら（2003年）は、凍結肩の罹患期間が1年未満の93人を、副腎皮質ステロイド注射と12回の監督下理学療法、副腎皮質ステロイド注射のみ、生理食塩水注射と監督下理学療法、生理食塩水注射のみの4群にランダムに割り付けました。すべての参加者に自宅で行う運動プログラムが指導されました。{6}",
+      "6週時点で、肩の痛みと障害指数のスコアは、生理食塩水の2群よりも副腎皮質ステロイドの2群で有意に大きく改善しました。12か月時点では、すべての評価項目において4群とも同程度に改善していました。{6}"
+     ]
+    }
+   ],
+   "listHeading": "比較と引用資料の結果",
+   "items": [
+    {
+     "name": "中年女性における動的神経筋安定化運動と動的ストレッチ",
+     "why": "8週間後の姿勢安定性の変化の群間差は安定化運動に有利でした。痛みは両群で軽減し、群間に有意差はありませんでした。{4}"
+    },
+    {
+     "name": "徒手療法と運動、グルココルチコイド注射との比較",
+     "why": "7週時点で治療成功を報告した参加者は、46%対77%でした。{5}"
+    },
+    {
+     "name": "監督下の運動と自宅での運動",
+     "why": "2022年のシステマティックレビューは、可動域と機能に対して監督下の運動のほうが有益であるという予備的なエビデンスを報告しました。{7}"
+    },
+    {
+     "name": "関節鏡視下関節包切離術と早期の体系的な理学療法",
+     "why": "12か月時点のオックスフォード肩スコアの差は3.06点で、試験が設定した目標差の5点を下回りました。{9}"
+    }
+   ],
+   "enoughHeading": "研究対象者と限界",
+   "enough": [
+    "このページで女性のみを対象とした唯一の試験の参加者は22人であり、その主要評価項目は姿勢安定性の実験室での測定値でした。{4}より大規模なUK FROST試験には、病院での治療を紹介された18歳以上の成人が含まれていました。{9}",
+    "糖尿病の研究は既存の診療記録を分析したものです。{3}Cochraneレビューの著者らは、徒手療法と運動のその他の組み合わせ、およびそれぞれの単独介入に関するエビデンスの大半は質が低いと報告しました。{5}Mertensらは、運動療法の長期的な結果や最も効果的な実施量について結論は出せないと述べています。{7}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "さまざまな運動プログラムに関するシステマティックレビュー",
+     "paras": [
+      "Mertensら（2022年）は、凍結肩に対する運動療法のシステマティックレビューに33件の研究を含め、そのうち19件をメタアナリシスの対象としました。可動域と機能については、自宅での運動よりも監督下の運動のほうが有益であるという予備的なエビデンスが得られました。複数の治療と運動を組み合わせたプログラムは、運動のみの場合と比べて、可動域にほとんど差がないか、差がありませんでした。{7}",
+      "Kirkerら（2023年）は、原発性凍結肩の18歳超の成人を対象に、徒手療法、運動、またはその両方を用いた16件の研究をレビューしました。すべてのメタアナリシスで、短期および長期の追跡調査において、痛み、障害、外旋可動域への効果は有意ではありませんでした。著者らはエビデンスの質を非常に低いから低いと評価しました。{8}"
+     ]
+    },
+    {
+     "heading": "理学療法と手術の比較",
+     "paras": [
+      "Ranganら（2020年）は、英国の35か所の病院で成人503人を、麻酔下授動術（201人）、関節鏡視下関節包切離術（203人）、早期の体系的な理学療法（99人）にランダムに割り付けました。早期の体系的な理学療法は、関節モビライゼーションと段階的な自宅運動プログラムで構成され、ステロイド注射が併用されました。{9}",
+      "12か月時点のオックスフォード肩スコア（0～48点）の平均は、麻酔下授動術後が38.3点、関節包切離術後が40.3点、早期の体系的な理学療法後が37.2点でした。関節包切離術と理学療法の差は3.06点（95% CI 0.71～5.41）、麻酔下授動術と理学療法の差は1.05点（95% CI −1.28～3.39）でした。どちらの比較でも目標差は5点でした。{9}",
+      "重大な有害事象は、関節包切離術で8件、麻酔下授動術で2件報告されました。著者らは、3つの介入のいずれも臨床的に優れてはいなかったと結論づけました。{9}"
+     ]
+    },
+    {
+     "heading": "OnlineFitnessWorldwide について",
+     "paras": [
+      "OnlineFitnessWorldwide は、ライブオンラインの1対1および少人数グループ指導（結婚式の主催者がゲストに無料のライブオンラインセッションを提供するホスト協賛型ゲストフィットネスを含む）を提供しており、相談は WhatsApp で受け付けています。本ページに引用された研究はいずれも同サービスのセッションを検証したものではありません。"
+     ]
+    }
+   ],
+   "safety": [
+    "2025年の韓国のガイドラインには、次のように記されています。\"肩の筋力強化運動は、原発性凍結肩の患者の痛みと機能回復を改善する可能性がある。ただし、研究数が不十分であるため、筋力強化運動を実施するかどうかの判断は、医療従事者の臨床的判断に基づくべきである。\"この推奨はI（確実性が非常に低い）と評価されています。{1}",
+    "\"緊急ではない助言：次の場合は、かかりつけ医に相談してください：\"という見出しの下で、NHSは\"肩の痛みとこわばりが治まらない\"および\"痛みがひどく、腕や肩を動かすのが難しい\"を挙げています。またNHSは、\"自分で激しい運動を作り出さないでください。たとえば、ジムの器具によって痛みが悪化することがあります\"と記しています。{2}"
+   ],
+   "faq": [
+    {
+     "q": "凍結肩のある中年女性を対象とした試験では、何が報告されましたか？",
+     "a": "40歳から64歳の女性22人では、8週間後、動的ストレッチよりも安定化運動のほうが姿勢安定性の指標の大きな変化と関連していました。痛みは両群で軽減し、群間に有意差はありませんでした。{4}"
+    },
+    {
+     "q": "短期的には、運動と徒手療法はステロイド注射と比べてどうでしたか？",
+     "a": "2014年のCochraneレビューに含まれた1件の試験では、7週時点の測定で、100点満点の尺度における痛みの改善は、徒手療法と運動の後が32点、グルココルチコイド注射の後が58点でした。{5}"
+    },
+    {
+     "q": "UK FROSTでは、手術は理学療法より臨床的に優れていましたか？",
+     "a": "いいえ。12か月時点で、3群間の差は試験の目標差より小さく、著者らは3つの介入のいずれも臨床的に優れてはいなかったと結論づけました。{9}"
+    }
+   ],
+   "updated": "2027年1月2日",
+   "credentialsNote": "ASCA Level 1（ストレングス＆コンディショニング）と ACE（解剖学とバイオメカニクス）。これらはコーチが保有する資格であり、いずれも医療資格や管理栄養士資格ではありません。いずれの団体もこの事業やこの記事を推奨していません。このページで引用している学術誌、著者、団体は情報源として引用しているだけであり、OnlineFitnessWorldwide やこの記事を推奨するものではありません。",
+   "labels": {
+    "home": "ホーム",
+    "blog": "ブログ",
+    "why": "なぜ",
+    "how": "やり方",
+    "dose": "回数・量",
+    "sources": "出典",
+    "readIn": "他の言語で読む",
+    "programs": "プログラムを見る",
+    "whatsapp": "WhatsAppで質問する",
+    "whatsappText": "こんにちは、Susmitさん。凍結肩に対する運動と理学療法についての記事を読みました。相談を予約したいです",
+    "skip": "本文へスキップ",
+    "crumb": "凍結肩に対する運動と理学療法"
+   },
+   "authorLine": "執筆：Susmit Jalan、Online Fitness Worldwide のストレングス＆コンディショニングコーチ。"
+  },
+  "gu": {
+   "metaTitle": "ફ્રોઝન શોલ્ડર માટે કસરત અને ફિઝિયોથેરાપી: પુરાવા",
+   "metaDescription": "ફ્રોઝન શોલ્ડર માટે કસરત, ફિઝિયોથેરાપી અને ઇન્જેક્શન અંગેના અભ્યાસો, સમીક્ષાઓ અને કોરિયાઈ માર્ગદર્શિકા, મધ્યમ વયની સ્ત્રીઓ પરના અભ્યાસ સહિત.",
+   "h1": "ફ્રોઝન શોલ્ડર માટે કસરત અને ફિઝિયોથેરાપી: પુરાવા",
+   "dek": "દુખાવાવાળા અને જકડાયેલા ખભા માટેની કસરત અને ફિઝિયોથેરાપી વિશે એક ક્લિનિકલ માર્ગદર્શિકા, વ્યવસ્થિત સમીક્ષાઓ અને રેન્ડમાઇઝ્ડ ટ્રાયલ શું જણાવે છે; આ સમસ્યા સ્ત્રીઓમાં વધુ સામાન્ય છે.",
+   "intro": [
+    "પ્રાથમિક ફ્રોઝન શોલ્ડરના નિદાન અને શસ્ત્રક્રિયા વિનાની સારવાર માટે 2025માં દક્ષિણ કોરિયામાં તૈયાર કરાયેલી ક્લિનિકલ પ્રેક્ટિસ માર્ગદર્શિકા જણાવે છે કે સામાન્ય વસ્તીના લગભગ 2% થી 5% લોકો આનાથી પ્રભાવિત છે. તેમાં 40 થી 65 વર્ષના લોકોમાં વધુ ઘટનાદર હોવાનું વર્ણવવામાં આવ્યું છે અને પુરુષો કરતાં સ્ત્રીઓ વધુ સામાન્ય રીતે પ્રભાવિત થતી હોવાનું કહેવામાં આવ્યું છે.{1}",
+    "બ્રિટનની રાષ્ટ્રીય આરોગ્ય સેવા (NHS) બે મુખ્ય લક્ષણોનું વર્ણન કરે છે: ખભામાં દુખાવો, જે રાત્રે વધી શકે છે અને ઊંઘમાં ખલેલ પહોંચાડી શકે છે, અને જકડન, જેનાથી ખભો હલાવવો મુશ્કેલ બને છે. NHS જણાવે છે કે જ્યારે ખભાના સાંધાની આસપાસની પેશીમાં બળતરા થાય છે અને પછી તે પેશી ખેંચાઈને સંકોચાય છે, ત્યારે ફ્રોઝન શોલ્ડર થાય છે.{2}",
+    "Dyer અને સહયોગીઓએ (2025) બ્રિટનના પ્રાથમિક સંભાળ રેકોર્ડનું વિશ્લેષણ કર્યું, જેમાં તાજેતરમાં ટાઇપ 2 ડાયાબિટીસનું નિદાન પામેલા 43,977 લોકો અને તેમની સાથે સુસંગત કરાયેલા ડાયાબિટીસ વિનાના 43,977 લોકોનો સમાવેશ થતો હતો. ટાઇપ 2 ડાયાબિટીસ ધરાવતા લોકોની નિદાન સમયે સરેરાશ ઉંમર 59.4 વર્ષ હતી અને તેમાંથી 57% પુરુષો હતા. ડાયાબિટીસ વિનાના લોકોની સરખામણીમાં ટાઇપ 2 ડાયાબિટીસ ધરાવતા લોકોમાં ફ્રોઝન શોલ્ડર થવાનો સમાયોજિત હેઝાર્ડ રેશિયો 4.38 હતો (95% CI 3.70 થી 5.21).{3}"
+   ],
+   "sections": [
+    {
+     "heading": "મધ્યમ વયની સ્ત્રીઓ પર રેન્ડમાઇઝ્ડ ટ્રાયલ",
+     "paras": [
+      "Kim અને સહયોગીઓએ (2026) 40 થી 64 વર્ષની 22 સ્ત્રીઓને રેન્ડમ રીતે જૂથોમાં વહેંચી, જેમને ફ્રોઝન શોલ્ડરના જકડાયેલા તબક્કાનું નિદાન થયું હતું અને જેમનાં લક્ષણો 3 મહિના કરતાં વધુ સમયથી હતાં. અગિયાર સ્ત્રીઓએ 8 અઠવાડિયાં સુધી અઠવાડિયામાં બે વાર ડાયનેમિક ન્યુરોમસ્ક્યુલર સ્થિરીકરણની કસરતો કરી; બાકીની 11 સ્ત્રીઓએ ડાયનેમિક સ્ટ્રેચિંગ પર આધારિત કાર્યક્રમ કર્યો. સ્થિરીકરણ જૂથમાં સરેરાશ ઉંમર 56.45 વર્ષ અને સ્ટ્રેચિંગ જૂથમાં 59.00 વર્ષ હતી.{4}",
+      "મુખ્ય પરિણામમાં દબાણ કેન્દ્રમાં થતા ફેરફારનું માપન કરવામાં આવ્યું, જે શારીરિક મુદ્રાની સ્થિરતાનું એક માપ છે; આ દરમિયાન સહભાગીઓ અસરગ્રસ્ત બાજુના હાથથી ટેકો લેતી હતી. 8 અઠવાડિયા પછી, બંને જૂથોના ફેરફાર વચ્ચેનો તફાવત −0.0214 mm હતો (95% CI −0.0388 થી −0.0040), જે સ્થિરીકરણ જૂથની તરફેણમાં હતો.{4}",
+      "0 થી 10ના દુખાવાના માપદંડ પર, 8 અઠવાડિયામાં સરેરાશ દુખાવો સ્થિરીકરણ જૂથમાં 6.27થી 1.90 અને સ્ટ્રેચિંગ જૂથમાં 5.36થી 2.18 થયો. લેખકોએ સમય જતાં થયેલા ફેરફારમાં બંને જૂથો વચ્ચે કોઈ નોંધપાત્ર તફાવત હોવાનું જણાવ્યું નહોતું (ઇન્ટરેક્શન p = 0.186).{4}"
+     ]
+    },
+    {
+     "heading": "સ્ટેરોઇડ ઇન્જેક્શનની સરખામણીમાં મેન્યુઅલ થેરાપી અને કસરત",
+     "paras": [
+      "Page અને સહયોગીઓની 2014ની Cochrane સમીક્ષામાં 32 ટ્રાયલનો સમાવેશ થતો હતો, જેમાં ફ્રોઝન શોલ્ડર ધરાવતા 1,836 પુખ્ત લોકો હતા. કોઈ પણ ટ્રાયલમાં મેન્યુઅલ થેરાપી અને કસરતના સંયોજનની સરખામણી પ્લેસિબો અથવા કોઈ હસ્તક્ષેપ વિનાની સ્થિતિ સાથે કરવામાં આવી નહોતી.{5}",
+      "તે સમીક્ષાની એક ટ્રાયલમાં 107 સહભાગીઓ હતા. તેમાં 7 અઠવાડિયે 100-અંકના માપદંડ પર દુખાવામાં સરેરાશ સુધારો, 6 અઠવાડિયાની મેન્યુઅલ થેરાપી અને કસરત પછી 32 અંક હતો, જ્યારે ગ્લુકોકોર્ટિકોઇડ ઇન્જેક્શન પછી 58 અંક હતો (સરેરાશ તફાવત 26 અંક, 95% CI 15 થી 37). કાર્યક્ષમતામાં સરેરાશ સુધારો 14 અંક સામે 39 અંક હતો (સરેરાશ તફાવત 25 અંક).{5}",
+      "7 અઠવાડિયે, મેન્યુઅલ થેરાપી અને કસરત મેળવનારા 46% (56માંથી 26) સહભાગીઓએ સારવાર સફળ રહી હોવાનું જણાવ્યું, જ્યારે ગ્લુકોકોર્ટિકોઇડ ઇન્જેક્શન મેળવનારા 77% (52માંથી 40) સહભાગીઓએ આમ જણાવ્યું (જોખમ ગુણોત્તર 0.6, 95% CI 0.44 થી 0.83). પ્રતિકૂળ ઘટનાઓ અનુક્રમે 56% (57માંથી 32) અને 53% (57માંથી 30) સહભાગીઓએ જણાવી. સમીક્ષકોએ 6 અને 12 મહિને દુખાવા અને કાર્યક્ષમતામાં જૂથો વચ્ચેના તફાવતોને ક્લિનિકલ રીતે મહત્વપૂર્ણ ન હોવાનું વર્ણવ્યું.{5}",
+      "Carette અને સહયોગીઓએ (2003) 1 વર્ષ કરતાં ઓછા સમયથી ફ્રોઝન શોલ્ડર ધરાવતા 93 લોકોને રેન્ડમ રીતે ચાર જૂથોમાં વહેંચ્યા: કોર્ટિકોસ્ટેરોઇડ ઇન્જેક્શન સાથે દેખરેખ હેઠળ ફિઝિયોથેરાપીનાં 12 સત્રો, માત્ર કોર્ટિકોસ્ટેરોઇડ ઇન્જેક્શન, સલાઇન ઇન્જેક્શન સાથે દેખરેખ હેઠળ ફિઝિયોથેરાપી, અથવા માત્ર સલાઇન ઇન્જેક્શન. તમામ સહભાગીઓને ઘરે કરવાનો કસરત કાર્યક્રમ શીખવવામાં આવ્યો હતો.{6}",
+      "6 અઠવાડિયે, ખભાના દુખાવા અને અક્ષમતા સૂચકાંકના સ્કોરમાં બંને કોર્ટિકોસ્ટેરોઇડ જૂથોમાં બંને સલાઇન જૂથો કરતાં નોંધપાત્ર રીતે વધુ સુધારો થયો હતો. 12 મહિને, તમામ પરિણામ માપદંડોમાં ચારેય જૂથોમાં સમાન પ્રમાણમાં સુધારો થયો હતો.{6}"
+     ]
+    }
+   ],
+   "listHeading": "તુલનાઓ અને ટાંકેલા સ્રોતોએ શું શોધ્યું",
+   "items": [
+    {
+     "name": "મધ્યમ વયની સ્ત્રીઓમાં ડાયનેમિક ન્યુરોમસ્ક્યુલર સ્થિરીકરણ વિરુદ્ધ ડાયનેમિક સ્ટ્રેચિંગ",
+     "why": "8 અઠવાડિયા પછી, શારીરિક મુદ્રાની સ્થિરતામાં થયેલા ફેરફારનો જૂથો વચ્ચેનો તફાવત સ્થિરીકરણ કસરતોની તરફેણમાં હતો; બંને જૂથોમાં દુખાવો ઘટ્યો અને તેમની વચ્ચે કોઈ નોંધપાત્ર તફાવત નહોતો.{4}"
+    },
+    {
+     "name": "મેન્યુઅલ થેરાપી અને કસરત વિરુદ્ધ ગ્લુકોકોર્ટિકોઇડ ઇન્જેક્શન",
+     "why": "7 અઠવાડિયે, 46% સામે 77% સહભાગીઓએ સારવાર સફળ રહી હોવાનું જણાવ્યું.{5}"
+    },
+    {
+     "name": "દેખરેખ હેઠળની કસરતો વિરુદ્ધ ઘરે કરવાની કસરતો",
+     "why": "2022ની એક વ્યવસ્થિત સમીક્ષામાં પ્રારંભિક પુરાવા મળ્યા કે હલનચલનની મર્યાદા અને કાર્યક્ષમતા માટે દેખરેખ હેઠળની કસરતો વધુ ફાયદાકારક હતી.{7}"
+    },
+    {
+     "name": "આર્થ્રોસ્કોપિક કેપ્સ્યુલર રિલીઝ વિરુદ્ધ પ્રારંભિક સંરચિત ફિઝિયોથેરાપી",
+     "why": "12 મહિને, ઑક્સફર્ડ શોલ્ડર સ્કોરમાં તફાવત 3.06 અંક હતો, જે ટ્રાયલના લક્ષિત તફાવત 5 અંક કરતાં ઓછો હતો.{9}"
+    }
+   ],
+   "enoughHeading": "કોનો અભ્યાસ થયો અને મર્યાદાઓ",
+   "enough": [
+    "આ પૃષ્ઠ પર માત્ર સ્ત્રીઓ સુધી મર્યાદિત એકમાત્ર ટ્રાયલમાં 22 સહભાગીઓ હતા, અને તેનું મુખ્ય પરિણામ શારીરિક મુદ્રાની સ્થિરતાનું પ્રયોગશાળા માપન હતું.{4} મોટી UK FROST ટ્રાયલમાં 18 વર્ષ અને તેથી વધુ ઉંમરના પુખ્ત લોકોનો સમાવેશ થતો હતો, જેમને હોસ્પિટલમાં સારવાર માટે મોકલવામાં આવ્યા હતા.{9}",
+    "ડાયાબિટીસના અભ્યાસમાં હાલના તબીબી રેકોર્ડનું વિશ્લેષણ કરવામાં આવ્યું હતું.{3} Cochrane સમીક્ષકોએ જણાવ્યું કે મેન્યુઅલ થેરાપી અને કસરતનાં અન્ય સંયોજનો વિશે, તેમજ આમાંથી કોઈ એક હસ્તક્ષેપને એકલા અપનાવવા વિશેના મોટાભાગના પુરાવા નીચી ગુણવત્તાના હતા.{5} Mertens અને સહયોગીઓએ જણાવ્યું કે કસરત ઉપચારનાં લાંબા ગાળાનાં પરિણામો અથવા તેના સૌથી અસરકારક પ્રમાણ વિશે કોઈ તારણ કાઢી શકાય તેમ નહોતું.{7}"
+   ],
+   "sectionsAfter": [
+    {
+     "heading": "વિવિધ કસરત કાર્યક્રમોની વ્યવસ્થિત સમીક્ષાઓ",
+     "paras": [
+      "Mertens અને સહયોગીઓએ (2022) ફ્રોઝન શોલ્ડર માટે કસરત ઉપચારની વ્યવસ્થિત સમીક્ષામાં 33 અભ્યાસોનો સમાવેશ કર્યો, જેમાંથી 19 મેટા-વિશ્લેષણમાં હતા. તેમને પ્રારંભિક પુરાવા મળ્યા કે હલનચલનની મર્યાદા અને કાર્યક્ષમતા માટે દેખરેખ હેઠળની કસરતો ઘરે કરવાની કસરતો કરતાં વધુ ફાયદાકારક હતી. માત્ર કસરતની સરખામણીમાં, કસરત સાથે ઘણા પ્રકારની સારવારને જોડતા કાર્યક્રમોમાં હલનચલનની મર્યાદામાં ખૂબ ઓછો અથવા કોઈ તફાવત દેખાયો નહીં.{7}",
+      "Kirker અને સહયોગીઓએ (2023) પ્રાથમિક ફ્રોઝન શોલ્ડર ધરાવતા 18 વર્ષથી વધુ ઉંમરના પુખ્ત લોકો પરના 16 અભ્યાસોની સમીક્ષા કરી, જેમાં મેન્યુઅલ થેરાપી, કસરત અથવા બંનેનો ઉપયોગ થયો હતો. તેમનાં તમામ મેટા-વિશ્લેષણોમાં ટૂંકા ગાળા અને લાંબા ગાળાના ફોલો-અપ સમયે દુખાવા, અક્ષમતા અને બહારની તરફ ફેરવવાની હલનચલનની મર્યાદા પરની અસરો નોંધપાત્ર નહોતી. તેમણે પુરાવાઓને ખૂબ નીચી થી નીચી શ્રેણીમાં મૂક્યા.{8}"
+     ]
+    },
+    {
+     "heading": "શસ્ત્રક્રિયાની સરખામણીમાં ફિઝિયોથેરાપી",
+     "paras": [
+      "Rangan અને સહયોગીઓએ (2020) બ્રિટનની 35 હોસ્પિટલોમાં 503 પુખ્ત લોકોને રેન્ડમ રીતે એનેસ્થેસિયા હેઠળ મેનિપ્યુલેશન (201 સહભાગીઓ), આર્થ્રોસ્કોપિક કેપ્સ્યુલર રિલીઝ (203) અથવા પ્રારંભિક સંરચિત ફિઝિયોથેરાપી (99) માટે ફાળવ્યા. પ્રારંભિક સંરચિત ફિઝિયોથેરાપીમાં સાંધાને ગતિ આપવાની તકનીકો અને ઘરે ધીમે ધીમે વધારવામાં આવતો કસરત કાર્યક્રમ સામેલ હતો, જેની સાથે સ્ટેરોઇડ ઇન્જેક્શન આપવામાં આવ્યું હતું.{9}",
+      "12 મહિને, 0 થી 48ના માપદંડ પર સરેરાશ ઑક્સફર્ડ શોલ્ડર સ્કોર મેનિપ્યુલેશન પછી 38.3, કેપ્સ્યુલર રિલીઝ પછી 40.3 અને પ્રારંભિક સંરચિત ફિઝિયોથેરાપી પછી 37.2 હતો. કેપ્સ્યુલર રિલીઝ અને ફિઝિયોથેરાપી વચ્ચેનો તફાવત 3.06 અંક હતો (95% CI 0.71 થી 5.41); મેનિપ્યુલેશન અને ફિઝિયોથેરાપી વચ્ચેનો તફાવત 1.05 અંક હતો (95% CI −1.28 થી 3.39). આ બંનેમાંથી દરેક સરખામણી માટે લક્ષિત તફાવત 5 અંક હતો.{9}",
+      "કેપ્સ્યુલર રિલીઝ સાથે આઠ અને મેનિપ્યુલેશન સાથે બે ગંભીર પ્રતિકૂળ ઘટનાઓ નોંધાઈ હતી. લેખકોએ તારણ કાઢ્યું કે ત્રણેય હસ્તક્ષેપોમાંથી એક પણ ક્લિનિકલ રીતે શ્રેષ્ઠ નહોતો.{9}"
+     ]
+    },
+    {
+     "heading": "OnlineFitnessWorldwide વિશે",
+     "paras": [
+      "OnlineFitnessWorldwide લાઇવ ઓનલાઇન 1:1 અને નાના-જૂથનું કોચિંગ આપે છે—જેમાં લગ્નના મહેમાનો માટે યજમાન-પ્રાયોજિત ઓનલાઇન ફિટનેસ પણ સામેલ છે, જ્યાં યજમાનો તેમના મહેમાનોને નિઃશુલ્ક લાઇવ ઓનલાઇન સત્રો ઉપલબ્ધ કરાવે છે—અને કન્સલ્ટેશન WhatsApp દ્વારા થાય છે. આ પૃષ્ઠ પર ટાંકેલા કોઈપણ અભ્યાસે તેના સત્રોનું પરીક્ષણ કર્યું નથી."
+     ]
+    }
+   ],
+   "safety": [
+    "2025ની કોરિયાઈ માર્ગદર્શિકા જણાવે છે: \"ખભાને મજબૂત બનાવતી કસરતો પ્રાથમિક ફ્રોઝન શોલ્ડર ધરાવતા દર્દીઓમાં દુખાવો અને કાર્યાત્મક સ્વસ્થતા સુધારી શકે છે. જોકે, અભ્યાસોની અપૂરતી સંખ્યાને કારણે, મજબૂત બનાવતી કસરતો લાગુ કરવાનો નિર્ણય આરોગ્યસંભાળ વ્યાવસાયિકોના ક્લિનિકલ નિર્ણય પર આધારિત હોવો જોઈએ.\" તે આ ભલામણને I (ખૂબ ઓછી નિશ્ચિતતા) તરીકે વર્ગીકૃત કરે છે.{1}",
+    "\"બિન-તાત્કાલિક સલાહ: સામાન્ય ચિકિત્સકને મળો, જો:\" શીર્ષક હેઠળ, NHS આ પરિસ્થિતિઓ દર્શાવે છે: \"તમારા ખભામાં દુખાવો અને જકડન છે જે દૂર થતાં નથી\" અને \"દુખાવો એટલો તીવ્ર છે કે તમારો હાથ અને ખભો હલાવવો મુશ્કેલ બને છે\". NHS એમ પણ જણાવે છે: \"તમારા માટે જાતે સખત કસરતો ન બનાવો – ઉદાહરણ તરીકે, જિમનાં સાધનો દુખાવો વધારી શકે છે\".{2}"
+   ],
+   "faq": [
+    {
+     "q": "ફ્રોઝન શોલ્ડર ધરાવતી મધ્યમ વયની સ્ત્રીઓ પરની એક ટ્રાયલમાં શું જણાવવામાં આવ્યું?",
+     "a": "40 થી 64 વર્ષની 22 સ્ત્રીઓમાં, 8 અઠવાડિયા પછી ડાયનેમિક સ્ટ્રેચિંગની સરખામણીમાં સ્થિરીકરણ કસરતો શારીરિક મુદ્રાની સ્થિરતાના એક માપદંડમાં વધુ ફેરફાર સાથે સંકળાયેલી હતી. બંને જૂથોમાં દુખાવો ઘટ્યો અને જૂથો વચ્ચે કોઈ નોંધપાત્ર તફાવત નહોતો.{4}"
+    },
+    {
+     "q": "ટૂંકા ગાળામાં, કસરત અને મેન્યુઅલ થેરાપીની સરખામણી સ્ટેરોઇડ ઇન્જેક્શન સાથે કેવી રહી?",
+     "a": "2014ની Cochrane સમીક્ષામાં સમાવિષ્ટ એક ટ્રાયલમાં, 7 અઠવાડિયે કરાયેલા માપનમાં 100-અંકના માપદંડ પર દુખાવામાં મેન્યુઅલ થેરાપી અને કસરત પછી 32 અંક અને ગ્લુકોકોર્ટિકોઇડ ઇન્જેક્શન પછી 58 અંકનો સુધારો થયો.{5}"
+    },
+    {
+     "q": "શું UK FROSTમાં શસ્ત્રક્રિયા ફિઝિયોથેરાપી કરતાં ક્લિનિકલ રીતે શ્રેષ્ઠ હતી?",
+     "a": "ના. 12 મહિને, ત્રણેય જૂથો વચ્ચેના તફાવતો ટ્રાયલના લક્ષિત તફાવતો કરતાં ઓછા હતા, અને લેખકોએ તારણ કાઢ્યું કે ત્રણેય હસ્તક્ષેપોમાંથી એક પણ ક્લિનિકલ રીતે શ્રેષ્ઠ નહોતો.{9}"
+    }
+   ],
+   "updated": "2 જાન્યુઆરી 2027",
+   "credentialsNote": "ASCA Level 1 (સ્ટ્રેન્થ અને કન્ડિશનિંગ) અને ACE (એનાટોમી અને બાયોમિકેનિક્સ). આ કોચ પાસેનાં પ્રમાણપત્રો છે; તેમાંથી કોઈ પણ તબીબી કે આહારશાસ્ત્ર લાયકાત નથી. આમાંની કોઈ પણ સંસ્થા આ વ્યવસાય કે આ લેખને સમર્થન આપતી નથી. આ પાના પર ટાંકેલાં જર્નલ્સ, લેખકો અને સંસ્થાઓ ફક્ત સ્રોત તરીકે ટાંકવામાં આવ્યાં છે અને OnlineFitnessWorldwide કે આ લેખને સમર્થન આપતાં નથી.",
+   "labels": {
+    "home": "હોમ",
+    "blog": "બ્લોગ",
+    "why": "શા માટે",
+    "how": "કેવી રીતે",
+    "dose": "ડોઝ",
+    "sources": "સ્રોતો",
+    "readIn": "આ ભાષામાં વાંચો",
+    "programs": "પ્રોગ્રામ જુઓ",
+    "whatsapp": "WhatsApp પર પૂછો",
+    "whatsappText": "નમસ્તે Susmit, મેં ફ્રોઝન શોલ્ડર માટે કસરત અને ફિઝિયોથેરાપી વિશેનો લેખ વાંચ્યો અને કન્સલ્ટેશન બુક કરવા માગું છું",
+    "skip": "સામગ્રી પર જાઓ",
+    "crumb": "ફ્રોઝન શોલ્ડર માટે કસરત અને ફિઝિયોથેરાપી"
+   },
+   "authorLine": "લેખક: સુસ્મિત જાલાન, Online Fitness Worldwide માં સ્ટ્રેન્થ અને કન્ડિશનિંગ કોચ."
+  }
+ }
+}
